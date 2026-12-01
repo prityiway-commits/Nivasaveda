@@ -300,6 +300,7 @@ footer{padding-block:20px 32px;font-size:13px;color:var(--muted);border-top:1px 
 .swaprow{display:flex;gap:8px;flex-wrap:wrap}.swaprow select{flex:1 1 140px;min-width:0}
 .nvlive{margin-top:8px;display:flex;flex-direction:column;gap:6px}
 #toiletList .rrow select[data-ttype]{max-width:150px}
+.gemfill{border:1px solid var(--good);border-left:4px solid var(--good);border-radius:6px;padding:10px 12px;font-size:15px;margin-bottom:8px}
 </style>
 
 <div class="wrap">
@@ -543,7 +544,7 @@ footer{padding-block:20px 32px;font-size:13px;color:var(--muted);border-top:1px 
             <div class="field"><span class="flabel">Also include</span><div class="checks"><label><input type="checkbox" id="dPuja" checked>Puja</label><label><input type="checkbox" id="dStudy" checked>Study</label><label><input type="checkbox" id="dPark" checked>Car parking</label></div></div>
           </div>
           <p class="hint">We lay out the ground floor on the 9-zone Vastu grid, mark the furniture, and match it to your chart. If you leave the size empty we use the shape of your uploaded plot picture.</p></div>
-        <p class="hint" id="roomHint">For each room, choose what it is used for. Then press <strong>Mark</strong> and tap the middle of that room on the plan: its zone is filled in for you. A room that crosses a zone line is judged by where its centre falls, and the report also notes the other zone. Centre is the Brahmasthan.</p>
+        <div class="gemfill" id="gemFill" hidden></div><p class="hint" id="roomHint">For each room, choose what it is used for. Then press <strong>Mark</strong> and tap the middle of that room on the plan: its zone is filled in for you. A room that crosses a zone line is judged by where its centre falls, and the report also notes the other zone. Centre is the Brahmasthan.</p>
         <div class="grid2" id="roomCountF">
           <div class="field"><label for="nRooms" id="nRoomsLbl">How many rooms?</label><input id="nRooms" type="number" min="1" max="15" value="3"></div>
           <div class="field" id="toiletCountF"><label for="nToilets">How many toilets / bathrooms?</label><input id="nToilets" type="number" min="0" max="10" value="2"></div>
@@ -3447,7 +3448,10 @@ function nvConvert(kind,i,to){const all=JSON.parse(JSON.stringify(MARKS));const 
   R.forEach((x,j)=>{if(x.m)MARKS["r"+j]=x.m;});T.forEach((x,j)=>{if(x.m)MARKS["t"+j]=x.m;});
   if(kind==="r"&&to==="__door"&&all.door)nvSetSel("door",all.door.zone);showParts();drawRoomsPlan();
   toast(kind==="r"?(to==="__toilet"?"Changed to a toilet.":"Set as the main entrance."):`Changed to ${ROOMS[to]?ROOMS[to].label.toLowerCase():"a room"}.`);}
-function nvLive(){const box=$("#nvLive");if(!box)return;const P=PLANS.floor,rows=nvRows();
+function nvFillNote(){const el=$("#gemFill");if(!el)return;const J=GEM_LAST;if(!J||!Array.isArray(J.rooms)){el.hidden=true;return;}
+  const nm=$$("#roomList .rrow").length,nt=$$("#toiletList [data-tdir]").length,mk=Object.keys(MARKS).filter(k=>/^[rt]\d+$/.test(k)).length;
+  el.hidden=false;el.innerHTML=`<strong>✓ Already filled in from ${J.model==="demo"?"the demo plan":"Gemini's reading"}.</strong> ${nm} room${nm===1?"":"s"} and ${nt} toilet${nt===1?"":"s"} have their type and zone chosen, and ${mk} of them are marked on the plan (R1, T1 and so on)${MARKS.door?", with the main door":""}. You only need to check them: change a type in its dropdown, use Swap below, or press Mark on a row and tap the plan to move it.`;}
+function nvLive(){nvFillNote();const box=$("#nvLive");if(!box)return;const P=PLANS.floor,rows=nvRows();
   ["#swapA","#swapB"].forEach((s,n)=>{const el=$(s);if(!el)return;const v=el.value;el.innerHTML=`<option value="">${n?"…with":"Swap…"}</option>`+rows.map(r=>`<option value="${r.id}">${esc(r.lbl)}</option>`).join("");if(rows.some(r=>r.id===v))el.value=v;});
   const its=rows.filter(r=>r.k&&(r.dir||MARKS[r.id])).map(r=>{const m=MARKS[r.id];const g=m&&P?geoPt(P.rect,m.x,m.y,P.W,P.H):null;const z16=g?g.z16:null,z8=g?g.z8:r.dir;const cat=CAT_OF[r.k]||r.k;
     const st=(z16&&rate16(cat,z16))||(ROOMS[r.k]&&z8?rateRoom(r.k,z8):"ok");return {...r,g,z16,z8,st};});
