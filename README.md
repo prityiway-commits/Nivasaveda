@@ -1,4 +1,4 @@
-# Nivasaveda prototype (v42, 1 Dec 2026)
+# Nivasaveda prototype (v43, 1 Dec 2026)
 
 - `index.html`: the whole site. HTML, CSS and JavaScript are all in this one file: the chart maths, Vastu rules, book checks, report and PDF export.
 - `places/`: the place-name search data (India Post offices, GeoNames towns, world cities). `index.html` loads one file per first letter.
@@ -20,3 +20,6 @@ The place search loads files, so open the page through a small web server, not b
 
 ## Simulated
 Login, Google sign-in and payment are simulated. A real site needs a backend: auth, database, Razorpay/Stripe and a server-side ephemeris.
+
+## Gemini floor-plan reading
+Step 3 has a Gemini AI Settings bar. Each visitor pastes their own Google AI Studio key; it is stored only in their browser (`localStorage` key `nivasaveda_gemini_key`) and sent only to `generativelanguage.googleapis.com` (model `gemini-2.5-flash`, JSON schema output). No key is stored in this repository. "Load Demo Floor Plan" works without a key.

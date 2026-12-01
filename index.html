@@ -273,6 +273,11 @@ footer{padding-block:20px 32px;font-size:13px;color:var(--muted);border-top:1px 
 #v-report.pdfmode .scroll{overflow:visible!important}#v-report.pdfmode table{width:100%!important;table-layout:auto}#v-report.pdfmode th,#v-report.pdfmode td{white-space:normal!important;word-break:normal;overflow-wrap:anywhere}
 #v-report.pdfmode td:first-child,#v-report.pdfmode th:first-child{white-space:nowrap!important;overflow-wrap:normal}
 #v-report.pdfmode [data-pdf="skip"],#v-report.pdfmode .pdfhide{display:none!important}
+.gem{border:1px solid var(--line);border-radius:10px;padding:8px 12px;margin-bottom:12px;background:var(--surface)}.gem summary{cursor:pointer;list-style:none}.gem summary::-webkit-details-marker{display:none}
+.gemin{margin-top:8px}.gemkey{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}.gemkey input{flex:1 1 220px;min-width:0}
+.gemrow{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:6px}.gemmsg{min-height:1.2em;margin:4px 0 12px;font-size:14px}.gemmsg.bad{color:var(--kumkum,#b3261e)}.gemmsg.good{color:var(--teal,#0b6e69)}
+.spin{display:inline-block;width:14px;height:14px;border:2px solid currentColor;border-right-color:transparent;border-radius:50%;animation:gspin .8s linear infinite;vertical-align:-2px;margin-right:6px}@keyframes gspin{to{transform:rotate(360deg)}}
+@media (prefers-reduced-motion:reduce){.spin{animation:none}}
 </style>
 
 <div class="wrap">
@@ -471,6 +476,11 @@ footer{padding-block:20px 32px;font-size:13px;color:var(--muted);border-top:1px 
   </form>
 
   <form class="panel" id="step3" novalidate hidden>
+    <details class="gem" id="gemBox"><summary><span><strong>Gemini AI Settings</strong> <span class="pill neutral" id="gemBadge">No key</span></span></summary>
+      <div class="gemin"><p class="hint">Paste your own Google AI Studio API key (free at aistudio.google.com). It is saved only in this browser (localStorage), never in our code, on GitHub or on any server, and is sent only to Google when you press Read.</p>
+      <div class="gemkey"><input id="gemKey" type="password" autocomplete="off" spellcheck="false" placeholder="AIzaSy…" aria-label="Google AI Studio API key"><button type="button" class="btn" id="gemSave">Save key</button><button type="button" class="btn plain" id="gemClear" hidden>Clear Key</button></div></div></details>
+    <div class="gemrow"><button type="button" class="btn" id="gemRun">Read my floor plan with Gemini</button><button type="button" class="btn plain" id="gemDemo">Load Demo Floor Plan (No API Key Needed)</button></div>
+    <p class="gemmsg" id="gemMsg" role="status"></p>
     <p class="hint">Upload a clear photo or image of each plan. Move the slider until North on your plan points straight up. The plan turns, and the 9-zone Vastu grid fits itself to the outer walls. If the red frame is not on the outer walls, drag its round handles onto them.</p>
     <div class="uploads">
       <div class="drop">
@@ -478,6 +488,7 @@ footer{padding-block:20px 32px;font-size:13px;color:var(--muted);border-top:1px 
         <input type="file" id="upFloor" accept="image/*" aria-label="Upload floor plan">
         <div class="planbox" id="boxFloor"><p class="empty">No floor plan yet</p></div>
         <div class="field" id="shapeBox"><span class="flabel" id="shapeLbl">Shape of the home</span><p class="hint" id="shapeHint">Upload a plan and we will look for cut corners.</p><div class="grid2" id="shapeFields"></div></div>
+        <div class="field"><label for="northQuick">North on this plan points</label><select id="northQuick"><option value="0">Up (top of the plan is North)</option><option value="45">Up-right (NE of the page)</option><option value="90">Right</option><option value="135">Down-right</option><option value="180">Down</option><option value="225">Down-left</option><option value="270">Left</option><option value="315">Up-left</option></select></div>
         <div class="field"><label for="northFloor">Where North points on this plan (degrees clockwise from the top)</label><div class="range"><input type="range" id="northFloor" min="0" max="359" value="0"><span class="mono" id="northFloorV">0°</span></div></div>
       </div>
       <div class="drop">
@@ -825,7 +836,7 @@ async function processPlan(key){
   const th=-angle*Math.PI/180,c=Math.abs(Math.cos(th)),si=Math.abs(Math.sin(th));
   const cv=document.createElement("canvas");cv.width=Math.round(w*c+h*si);cv.height=Math.round(w*si+h*c);const g=cv.getContext("2d");
   g.fillStyle=`rgb(${bg[0]},${bg[1]},${bg[2]})`;g.fillRect(0,0,cv.width,cv.height);g.translate(cv.width/2,cv.height/2);g.rotate(th);g.drawImage(t,-w/2,-h/2);
-  PLANS[key]={url:cv.toDataURL("image/jpeg",0.9),W:cv.width,H:cv.height,rect:autoRect(cv,bg),angle,mask:LAST_MASK};
+  PLANS[key]={url:cv.toDataURL("image/jpeg",0.9),W:cv.width,H:cv.height,_wh:[w,h],rect:autoRect(cv,bg),angle,mask:LAST_MASK};
   if(key==="floor")autoShape();
 }
 function autoRect(cv,bg){
@@ -1074,7 +1085,7 @@ function fillSample(){
   showStep(step);toast("Sample details filled in");
 }
 function readFile(input,key){const f=input.files[0];if(!f)return;if(!f.type.startsWith("image/")){toast("Upload an image file (JPG or PNG). PDF support comes in the full site.");input.value="";return;}
-  const r=new FileReader();r.onload=async()=>{images[key]=r.result;try{await processPlan(key);}catch(err){images[key]=null;PLANS[key]=null;toast("That image could not be read. Try a JPG or PNG.");}showStep(3);};r.readAsDataURL(f);}
+  const r=new FileReader();r.onload=async()=>{images[key]=r.result;if(key==="floor"){GEM_LAST=null;if($("#gemMsg"))gemMsg("Plan uploaded. Set where North points, then press Read my floor plan with Gemini, or mark the rooms yourself on the next step.","");}try{await processPlan(key);}catch(err){images[key]=null;PLANS[key]=null;toast("That image could not be read. Try a JPG or PNG.");}showStep(3);};r.readAsDataURL(f);}
 
 function collect(){
   const O=collectOwners();const M=O.owners.find(o=>o.main)||O.owners[0];
@@ -1088,7 +1099,7 @@ function collect(){
   return {...O,rtype,purpose:rtype==="vastu"&&purpose==="design"?"own":purpose,design,name:displayName(O),date:M.date,time:M.time,place:M.place,lat:M.lat,lon:M.lon,tzLabel:M.tzLabel,utc:M.utc,
     addr:$("#pAddr").value.trim(),pLat:$("#pLat").value,pLon:$("#pLon").value,mode:curMode(),ptype:MODES[curMode()].label,plotShape:MODES[curMode()].inBuilding?"":$("#pShape").value,slope:MODES[curMode()].inBuilding?"":$("#pSlope").value,facing:$("#pFacing").value,floor:MODES[curMode()].kind==="land"?"":$("#pFloor").value.trim(),
     roads:["N","E","S","W"].filter(r=>$("#road"+r).checked),bvm:true?{L:$("#bvmL").value,B:$("#bvmB").value,villageEn:$("#bvmVillageEn").value.trim(),vLat:$("#bvmVillageEn").dataset.lat||"",vLon:$("#bvmVillageEn").dataset.lon||"",village:$("#bvmVillage").value.trim()||tlName($("#bvmVillageEn").value),ownerHi:$("#bvmOwnerHi").value.trim()||tlName(bvmOwnerEn()),varna:$("#bvmVarna").value,soil_colour:$("#bvmSoilColour").value,soil_smell:$("#bvmSoilSmell").value,soil_taste:$("#bvmSoilTaste").value,soil_grass:$("#bvmSoilGrass").value,vdir:$("#bvmVdir").value,prishtha:$("#bvmPrishtha").value,live:$("#bvmLive").value,water:$("#bvmWater").value,soil:$("#bvmSoil").value,faults:Array.from(document.querySelectorAll("#bvmFaults input:checked")).map(x=>x.value),finds:Array.from(document.querySelectorAll("#bvmFinds input:checked")).map(x=>x.value)}:null,shoola:$("#pShoola").value,streets:$("#pStreets").value.trim(),
-    flats:purpose==="pick"?PICK.flats.map(x=>({...x,door:x.door?{...x.door}:null,cuts:[...(x.cuts||[])],name:(x.name||"").trim()||"Flat"})):[],furniture:(purpose==="design"||purpose==="pick")?[]:FURN.map((F,i)=>({i,dir:($("#fd"+i)||{}).value||"",face:($("#ff"+i)||{}).value||""})),shape:shapeState(),northFloor:+$("#northFloor").value,northSite:+$("#northSite").value,flatNote:$("#flatNote").value.trim(),rooms,marks:JSON.parse(JSON.stringify(MARKS)),geo:PLANS.floor&&PLANS.floor.rect?{rect:{...PLANS.floor.rect},W:PLANS.floor.W,H:PLANS.floor.H}:null};
+    flats:purpose==="pick"?PICK.flats.map(x=>({...x,door:x.door?{...x.door}:null,cuts:[...(x.cuts||[])],name:(x.name||"").trim()||"Flat"})):[],furniture:(purpose==="design"||purpose==="pick")?[]:FURN.map((F,i)=>({i,dir:($("#fd"+i)||{}).value||"",face:($("#ff"+i)||{}).value||""})),shape:shapeState(),northFloor:+$("#northFloor").value,northSite:+$("#northSite").value,flatNote:$("#flatNote").value.trim(),rooms,gem:GEM_LAST?JSON.parse(JSON.stringify(GEM_LAST)):null,marks:JSON.parse(JSON.stringify(MARKS)),geo:PLANS.floor&&PLANS.floor.rect?{rect:{...PLANS.floor.rect},W:PLANS.floor.W,H:PLANS.floor.H}:null};
 }
 function validate(n){
   const f=collect();
@@ -3187,6 +3198,94 @@ function ghatakTableHTML(ch,g){const r=ch.moonSign,G=GHATAK[r],fem=g==="Female";
 function mdTableHTML(ch,I){const now=Date.now(),yr=365.2425*864e5,u=I.utc;return `<h3>All mahadashas (120-year cycle)</h3><div class="scroll"><table><thead><tr><th>Mahadasha</th><th>Years</th><th>From–to</th><th>Age</th><th>Reading</th></tr></thead><tbody>${ch.dashas.map(D=>{const m=I.md.find(x=>x.lord===D.lord&&Math.abs(x.end-D.end)<864e5*2),nw=now>=D.start&&now<D.end,t=m?m.tone:planetScore(ch.planets.find(p=>p.k===D.lord),ch).tone;return `<tr ${nw?'style="font-weight:600"':""}><td>${PL[D.lord]}${nw?" ◀ now":""}</td><td class="mono">${DASHA_YRS[D.lord]}</td><td class="mono">${yrange(Math.max(D.start,u),D.end)}</td><td class="mono">${Math.round((Math.max(D.start,u)-u)/yr)}–${Math.round((D.end-u)/yr)}</td><td><span class="pill ${t}">${TONE_LABEL[t]}</span></td></tr>`;}).join("")}</tbody></table></div>`;}
 /* Female charts: BPHS's lists say "wife"; read them as "husband" */
 function genderFix(html,g){if(g!=="Female")return html;return html.replace(/BPHS lists:(<\/strong>)?[^<]*/g,s=>s.replace(/\bwives\b/g,"husbands").replace(/\bwife\b/g,"husband"));}
+/* ===== Gemini Vision floor-plan reading (browser only; the key stays in this browser's localStorage) ===== */
+const GEM_LS="nivasaveda_gemini_key",GEM_MODEL="gemini-2.5-flash";let GEM_LAST=null;
+const gemGet=()=>{try{return localStorage.getItem(GEM_LS)||"";}catch(e){return "";}};
+const gemSet=v=>{try{v?localStorage.setItem(GEM_LS,v):localStorage.removeItem(GEM_LS);return true;}catch(e){return false;}};
+const GD8=["N","NE","E","SE","S","SW","W","NW"],GZ16=["N","NNE","NE","ENE","E","ESE","SE","SSE","S","SSW","SW","WSW","W","WNW","NW","NNW","C"];
+const GZ16TO8={N:"N",NNE:"N",NE:"NE",ENE:"E",E:"E",ESE:"E",SE:"SE",SSE:"S",S:"S",SSW:"S",SW:"SW",WSW:"W",W:"W",WNW:"W",NW:"NW",NNW:"N",C:"C"};
+const GSHAPE_MAP={Rectangular:"rect",Square:"square",Gaumukhi:"gaumukhi",Vyaghramukhi:"shermukhi",Irregular:"irregular"};
+function gemTypes(){return [...new Set([...MODES[curMode()].rooms,"toilet","entrance","stairs","shaft","other"])];}
+function gemSchema(){return {type:"OBJECT",properties:{
+  plot_facing:{type:"STRING",enum:GD8},
+  plot_shape:{type:"STRING",enum:Object.keys(GSHAPE_MAP)},
+  entrance_pada:{type:"STRING",description:"Main door pada of the 32-pada ring, e.g. N4, E3, S3, W5 (direction letter + number 1-8 counted clockwise)"},
+  entrance_zone:{type:"STRING",enum:GZ16},
+  entrance_x_pct:{type:"NUMBER",description:"Main door centre, % of image width from the left edge (0-100)"},
+  entrance_y_pct:{type:"NUMBER",description:"Main door centre, % of image height from the top edge (0-100)"},
+  brahmasthan_status:{type:"OBJECT",properties:{status:{type:"STRING",enum:["clear","obstructed"]},reason:{type:"STRING"}},required:["status","reason"]},
+  corner_defects:{type:"ARRAY",items:{type:"OBJECT",properties:{corner:{type:"STRING",enum:GD8},defect:{type:"STRING",enum:["cut","extended"]},note:{type:"STRING"}},required:["corner","defect"]}},
+  rooms:{type:"ARRAY",items:{type:"OBJECT",properties:{name:{type:"STRING"},type:{type:"STRING",enum:gemTypes()},zone_16:{type:"STRING",enum:GZ16},element:{type:"STRING",enum:["Water","Fire","Earth","Air","Space"]},x_pct:{type:"NUMBER"},y_pct:{type:"NUMBER"}},required:["name","type","zone_16","element","x_pct","y_pct"]}}},
+ required:["plot_facing","plot_shape","entrance_pada","entrance_zone","entrance_x_pct","entrance_y_pct","brahmasthan_status","corner_defects","rooms"]};}
+function gemPrompt(angle){const lbl=GD8[Math.round(angle/45)%8];return `You are a Vastu Shastra plan reader. Read this floor plan image.
+North on this image points ${angle}° clockwise from the top edge (so the top of the image is roughly ${({N:"North",NE:"North-West",E:"West",SE:"South-West",S:"South",SW:"South-East",W:"East",NW:"North-East"})[lbl]}). Use that to name every direction.
+Return JSON only, following the schema:
+- plot_facing: the direction the main entrance side faces.
+- plot_shape: overall outline.
+- entrance_pada: the main door's pada in the 32-pada ring (8 padas per side, counted clockwise: N1 next to the north-west corner ... E1 next to the north-east corner ... S1 next to the south-east corner ... W1 next to the south-west corner). entrance_zone: its 16-zone direction.
+- entrance_x_pct / entrance_y_pct: the main door centre as a percentage of THIS image's width and height, measured from the top-left corner of the image as given (do not rotate).
+- brahmasthan_status: is the central ninth of the home open, or blocked by a wall, column, stair, toilet or kitchen? Give a short reason.
+- corner_defects: corners that are cut (missing) or extended beyond the rectangle that encloses the home. Empty array if none.
+- rooms: every room, toilet, staircase and shaft. type must be one of: ${gemTypes().join(", ")} (use "toilet" for any bath or WC, "other" if nothing fits). x_pct / y_pct is the room centre as a percentage of the image width and height from the top-left, not rotated. zone_16 is its Vastu zone from the centre of the home (C for the centre). element is the Vastu element of that zone.`;}
+async function gemImage(){const img=await loadImg(images.floor);const W=img.naturalWidth||img.width,H=img.naturalHeight||img.height,k=Math.min(1,1600/Math.max(W,H));
+  const c=document.createElement("canvas");c.width=Math.round(W*k);c.height=Math.round(H*k);const g=c.getContext("2d");g.fillStyle="#fff";g.fillRect(0,0,c.width,c.height);g.drawImage(img,0,0,c.width,c.height);return c.toDataURL("image/jpeg",0.9).split(",")[1];}
+async function gemCall(key,angle){const b64=await gemImage();let r;
+  try{r=await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${GEM_MODEL}:generateContent`,{method:"POST",headers:{"Content-Type":"application/json","x-goog-api-key":key},
+    body:JSON.stringify({contents:[{role:"user",parts:[{text:gemPrompt(angle)},{inline_data:{mime_type:"image/jpeg",data:b64}}]}],generationConfig:{temperature:0.1,responseMimeType:"application/json",responseSchema:gemSchema()}})});}
+  catch(e){throw new Error("We could not reach Google from this page. If you are viewing it inside the Claude app, open the site on its own web address (for example GitHub Pages) and try again. Also check your internet connection.");}
+  let j=null;try{j=await r.json();}catch(e){}
+  if(!r.ok){const m=((j&&j.error&&j.error.message)||"").toLowerCase();
+    if(r.status===429||/quota|rate/.test(m))throw new Error("Gemini says the key has hit its rate limit or free quota. Wait a minute and try again, or check your limits in Google AI Studio.");
+    if(r.status===400&&/api key|api_key/.test(m)||r.status===401||r.status===403)throw new Error("Google did not accept this API key. Check that you copied the whole key (it starts with AIza) and that the Gemini API is enabled for it in Google AI Studio.");
+    if(r.status>=500)throw new Error("Gemini is busy or down right now. Try again in a few minutes.");
+    throw new Error(`Gemini could not read the plan (error ${r.status}). Try a clearer, straight-on image.`);}
+  const t=j&&j.candidates&&j.candidates[0]&&j.candidates[0].content&&j.candidates[0].content.parts&&j.candidates[0].content.parts.map(p=>p.text||"").join("");
+  if(!t)throw new Error("Gemini returned no reading for this image. Try a clearer image of the floor plan.");
+  try{return JSON.parse(t);}catch(e){throw new Error("Gemini's answer was not valid JSON. Please try again.");}}
+/* image % (as uploaded) -> position on the turned plan (0-1) */
+function gemToPlan(xp,yp){const P=PLANS.floor;if(!P)return null;const th=-(P.angle||0)*Math.PI/180;
+  const w=P._wh?P._wh[0]:1,h=P._wh?P._wh[1]:1;const x=(xp/100-0.5)*w,y=(yp/100-0.5)*h;
+  const X=x*Math.cos(th)-y*Math.sin(th)+P.W/2,Y=x*Math.sin(th)+y*Math.cos(th)+P.H/2;return [X/P.W,Y/P.H];}
+function gemMark(id,xp,yp,z16){const R=PLANS.floor&&PLANS.floor.rect;const q=gemToPlan(xp,yp);let z=R&&q?zoneAt(R,q[0],q[1]):null;
+  if(z)MARKS[id]={x:q[0],y:q[1],...z};const el=$(selId(id));const zone=z?z.zone:GZ16TO8[z16]||"";if(el&&zone&&[...el.options].some(o=>o.value===zone))el.value=zone;return zone;}
+function gemApply(J,model){const types=MODES[curMode()].rooms;const R=(J.rooms||[]).filter(r=>r&&isFinite(+r.x_pct)&&isFinite(+r.y_pct));
+  const rooms=R.filter(r=>types.includes(r.type)).slice(0,15),toil=R.filter(r=>r.type==="toilet").slice(0,10),skipped=R.filter(r=>!types.includes(r.type)&&!["toilet","entrance","stairs"].includes(r.type));
+  if(rooms.length)$("#nRooms").value=rooms.length;$("#nToilets").value=toil.length;
+  buildRoomRows({rooms:rooms.map(r=>r.type),roomDirs:rooms.map(()=>""),toilets:toil.map(()=>"")});
+  rooms.forEach((r,i)=>gemMark("r"+i,+r.x_pct,+r.y_pct,r.zone_16));toil.forEach((r,i)=>gemMark("t"+i,+r.x_pct,+r.y_pct,r.zone_16));
+  const st=R.find(r=>r.type==="stairs");if(st&&$("#r_stairs")){const q=gemToPlan(+st.x_pct,+st.y_pct),Rr=PLANS.floor.rect,z=q&&Rr?zoneAt(Rr,q[0],q[1]):null;const zone=z?z.zone:GZ16TO8[st.zone_16];if(zone)$("#r_stairs").value=zone;}
+  if(isFinite(+J.entrance_x_pct)&&isFinite(+J.entrance_y_pct)&&$(selId("door")))gemMark("door",+J.entrance_x_pct,+J.entrance_y_pct,J.entrance_zone);
+  if(J.plot_facing&&$("#pFacing")&&[...$("#pFacing").options].some(o=>o.value===J.plot_facing))$("#pFacing").value=J.plot_facing;
+  if(!MODES[curMode()].inBuilding&&GSHAPE_MAP[J.plot_shape]&&$("#pShape"))$("#pShape").value=GSHAPE_MAP[J.plot_shape];
+  if(Array.isArray(J.corner_defects)){SHAPE_DIRS.forEach(d=>{const el=$("#sh_"+d);if(el)el.value="";});J.corner_defects.forEach(c=>{const el=$("#sh_"+c.corner);if(el)el.value=c.defect==="extended"?"ext":"cut";});shapeTouched=true;}
+  GEM_LAST={...J,model:model||GEM_MODEL,at:Date.now()};showParts();
+  return {rooms:rooms.length,toilets:toil.length,skipped:skipped.map(r=>r.name||r.type)};}
+function gemUI(){const k=gemGet();$("#gemBadge").textContent=k?"Key Saved ✓":"No key";$("#gemBadge").className="pill "+(k?"good":"neutral");$("#gemClear").hidden=!k;$("#gemKey").value="";$("#gemKey").placeholder=k?"Saved: AIza…"+k.slice(-4):"AIzaSy…";}
+function gemMsg(t,cls){const m=$("#gemMsg");m.className="gemmsg "+(cls||"");m.innerHTML=t;}
+async function gemRun(){const key=gemGet();if(!images.floor){gemMsg("Upload your floor plan image first (PNG, JPG or WebP).","bad");return;}
+  if(!key){$("#gemBox").open=true;gemMsg("Paste your Google AI Studio key in Gemini AI Settings above, or try the demo plan.","bad");return;}
+  const b=$("#gemRun");b.disabled=true;gemMsg('<span class="spin" aria-hidden="true"></span> Analyzing Vastu Purusha Mandala &amp; 16 Zones...',"busy");
+  try{const J=await gemCall(key,+$("#northFloor").value||0);const r=gemApply(J);gemDone(r,J,false);}
+  catch(e){gemMsg(esc(e.message||String(e)),"bad");}finally{b.disabled=false;}}
+function gemDone(r,J,demo){gemMsg(`✓ ${demo?"Demo plan read":"Gemini read your plan"}: ${r.rooms} room${r.rooms===1?"":"s"}, ${r.toilets} toilet${r.toilets===1?"":"s"}${J.entrance_pada?`, main door ${esc(J.entrance_pada)}`:""}, Brahmasthan ${esc(J.brahmasthan_status&&J.brahmasthan_status.status||"?")}${(J.corner_defects||[]).length?`, ${J.corner_defects.map(c=>esc(c.corner+" "+c.defect)).join(", ")}`:""}. Everything is filled in on the next step. Check the marks and correct anything the AI got wrong.${r.skipped.length?` Not used: ${r.skipped.map(esc).join(", ")}.`:""}`,"good");toast("Plan read. Check the rooms on the next step.");}
+const GEM_DEMO={plot_facing:"E",plot_shape:"Rectangular",entrance_pada:"E4",entrance_zone:"E",entrance_x_pct:95,entrance_y_pct:47,brahmasthan_status:{status:"clear",reason:"The central hall is open with no wall, column or toilet in the middle ninth."},corner_defects:[],
+  rooms:[{name:"Master bedroom",type:"bedroom",zone_16:"SW",element:"Earth",x_pct:20,y_pct:82},{name:"Bedroom 2",type:"bedroom2",zone_16:"WNW",element:"Air",x_pct:12,y_pct:30},{name:"Kitchen",type:"kitchen",zone_16:"NE",element:"Water",x_pct:80,y_pct:12},{name:"Living room",type:"living",zone_16:"E",element:"Air",x_pct:82,y_pct:45},{name:"Puja",type:"puja",zone_16:"N",element:"Water",x_pct:55,y_pct:15},{name:"Dining",type:"dining",zone_16:"W",element:"Space",x_pct:18,y_pct:55},{name:"Toilet 1",type:"toilet",zone_16:"NNE",element:"Water",x_pct:70,y_pct:10},{name:"Toilet 2",type:"toilet",zone_16:"WSW",element:"Earth",x_pct:12,y_pct:62}]};
+async function gemDemo(){gemMsg('<span class="spin" aria-hidden="true"></span> Analyzing Vastu Purusha Mandala &amp; 16 Zones...',"busy");
+  images.floor=svgURL(sampleFloor());$("#northFloor").value=0;$("#northFloorV").textContent="0°";if($("#northQuick"))$("#northQuick").value="0";await processPlan("floor");
+  await new Promise(r=>setTimeout(r,500));const r=gemApply(GEM_DEMO,"demo");gemDone(r,GEM_DEMO,true);showStep(3);}
+document.addEventListener("click",e=>{const id=e.target&&e.target.id;
+  if(id==="gemSave"){const v=$("#gemKey").value.trim();if(!/^AIza[\w-]{20,}$/.test(v)){gemMsg("That does not look like a Google AI Studio key. It starts with AIza and is about 39 characters long.","bad");return;}if(gemSet(v)){gemUI();gemMsg("Key saved in this browser only.","good");}else gemMsg("This browser blocked saving the key (private mode?).","bad");}
+  else if(id==="gemClear"){gemSet("");gemUI();gemMsg("Key cleared from this browser.","");}
+  else if(id==="gemRun")gemRun();else if(id==="gemDemo")gemDemo();});
+document.addEventListener("change",e=>{if(e.target&&e.target.id==="northQuick"){const v=+e.target.value;const s=$("#northFloor");s.value=v;s.dispatchEvent(new Event("input",{bubbles:true}));s.dispatchEvent(new Event("change",{bubbles:true}));}});
+/* report panel */
+function gemPanel(f){const J=f.gem;if(!J)return "";const B=J.brahmasthan_status||{};const EL={Water:"water",Fire:"fire",Earth:"earth",Air:"air",Space:"space (akasha)"};
+  return `<div class="panel"><h2>AI reading of your floor plan</h2><p class="srcnote">Source: ${J.model==="demo"?"the demo plan":"Google Gemini Vision ("+esc(J.model)+")"}. The AI marked the rooms and the door; the Vastu rules in this report are applied by our own calculator to those marks.</p>
+   <div class="items"><div class="item ${B.status==="obstructed"?"bad":"good"}"><h4>Brahmasthan (centre) <span class="pill ${B.status==="obstructed"?"bad":"good"}">${B.status==="obstructed"?"Obstructed":"Clear"}</span></h4><p>${esc(B.reason||"")} ${B.status==="obstructed"?"The centre should stay open, light and clean. Keep heavy furniture, pillars, toilets and stairs out of it; where a wall or column cannot move, keep the area bright and place a copper Vastu pyramid there.":"An open centre lets energy move through the home."}</p></div>
+   <div class="item neutral"><h4>Plan as the AI read it</h4><p>Faces ${esc(DIRNAME[J.plot_facing]?DIRNAME[J.plot_facing][1]:J.plot_facing||"?")}, ${esc((J.plot_shape||"").toLowerCase())} shape, main door at pada ${esc(J.entrance_pada||"?")} (${esc(J.entrance_zone||"?")}).${(J.corner_defects||[]).length?` Corners: ${J.corner_defects.map(c=>esc(`${c.corner} ${c.defect}`)).join(", ")}.`:" No cut or extended corners."}</p>
+    <div class="scroll"><table><thead><tr><th>Room</th><th>Zone (16)</th><th>Element of the zone</th></tr></thead><tbody>${(J.rooms||[]).map(r=>`<tr><td>${esc(r.name||r.type)}</td><td class="mono">${esc(r.zone_16||"")}</td><td>${esc(EL[r.element]||r.element||"")}</td></tr>`).join("")}</tbody></table></div></div></div></div>`;}
+
+try{setTimeout(()=>{if($("#gemBadge"))gemUI();},0);}catch(e){}
 function renderReport(){
   const {f,ch,vr,co,roads}=result;
   const {multi,ents}=result;const many=f.owners.length>1||f.companyCh;
@@ -3205,7 +3304,7 @@ ${f.rtype==="astro"?"":`  ${f.purpose==="buy"?buyPanel(f,vr,roads,ents):""}${f.p
   ${f.purpose==="pick"?pickPanel(f,ents):`<div class="panel"><h2>9. Your plans with the Vastu grid</h2>
     <div class="planpair">${planFig("floor",`Floor plan · North at ${f.northFloor}°`)}${planFig("site",`Building plan · North at ${f.northSite}°${f.flatNote?" · "+f.flatNote:""}`)}</div></div>
 
-  <div class="panel"><h2>10. Vastu analysis</h2>
+  ${gemPanel(f)}<div class="panel"><h2>10. Vastu analysis</h2>
     <div class="two"><div>${gridSVG(vr,zoneG)}</div><div><p class="label">Vastu score</p><p class="mono" style="font-size:40px;line-height:1.1;color:var(--${b})">${vr.score}<span style="font-size:18px;color:var(--muted)">/100</span></p><p class="hint" style="margin-top:8px">${vr.items.filter(i=>i.status==="bad").length} placements need attention, ${vr.items.filter(i=>i.status==="ok").length} are acceptable, ${vr.items.filter(i=>i.status==="good").length} are ideal. Small letters in each zone show the graha that rules it.</p></div></div>
     </div>${vastuDetailHTML(vr,f,ents)}${f.purpose==="design"?"":z16HTML(f,ents)}
 
