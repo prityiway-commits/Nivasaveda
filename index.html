@@ -6,26 +6,28 @@
 <style>
 /* Layout: one site, several views routed by hash. Info page first, then sign in, a four-step details wizard, free birth chart, checkout, full report. */
 :root{
-  --bg:#F2F3EF; --surface:#FFFFFF; --sunk:#E8EBE6; --ink:#13262B; --muted:#56676A; --line:#D3DAD6;
-  --peacock:#0E5A63; --peacock-ink:#FFFFFF; --haldi:#C98A0B; --haldi-soft:#F6E7C4; --kumkum:#B3302A;
-  --good:#2E7D4F; --ok:#A06A12; --bad:#B3302A;
+  /* Nivasaveda brand: warm alabaster, ivory cards, stone borders, deep terracotta, slate text, warm brass */
+  --bg:#FAF8F5; --surface:#FFFFFF; --sunk:#F4F1EC; --ink:#1E293B; --muted:#475569; --line:#E7E5E4;
+  --peacock:#9A3412; --peacock-hover:#7C2D12; --peacock-ink:#FFFFFF; --haldi:#D97706; --haldi-soft:#FDF0DC; --kumkum:#9A3412;
+  --good:#2E7D4F; --ok:#A16207; --bad:#B91C1C;
   --display:"Gotu", "Palatino Linotype", Georgia, serif;
   --body:"Mukta", "Segoe UI", system-ui, sans-serif;
   --mono:"IBM Plex Mono", ui-monospace, Menlo, monospace;
 }
 @media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
-  --bg:#0C171A; --surface:#132327; --sunk:#0F1D20; --ink:#E9E6DD; --muted:#93A4A4; --line:#26393D;
-  --peacock:#56B4B9; --peacock-ink:#08181B; --haldi:#F0B43A; --haldi-soft:#3A2F14; --kumkum:#E36A5F;
-  --good:#62C08A; --ok:#E4AA4C; --bad:#E36A5F; color-scheme:dark}}
+  --bg:#1C1917; --surface:#262220; --sunk:#211D1B; --ink:#F5F1EA; --muted:#A8A29E; --line:#3A3431;
+  --peacock:#F0A27A; --peacock-hover:#F6BE9F; --peacock-ink:#1C1917; --haldi:#F59E0B; --haldi-soft:#3D2A10; --kumkum:#F0A27A;
+  --good:#62C08A; --ok:#E4AA4C; --bad:#F08A80; color-scheme:dark}}
 :root[data-theme="dark"]{
-  --bg:#0C171A; --surface:#132327; --sunk:#0F1D20; --ink:#E9E6DD; --muted:#93A4A4; --line:#26393D;
-  --peacock:#56B4B9; --peacock-ink:#08181B; --haldi:#F0B43A; --haldi-soft:#3A2F14; --kumkum:#E36A5F;
-  --good:#62C08A; --ok:#E4AA4C; --bad:#E36A5F; color-scheme:dark}
+  --bg:#1C1917; --surface:#262220; --sunk:#211D1B; --ink:#F5F1EA; --muted:#A8A29E; --line:#3A3431;
+  --peacock:#F0A27A; --peacock-hover:#F6BE9F; --peacock-ink:#1C1917; --haldi:#F59E0B; --haldi-soft:#3D2A10; --kumkum:#F0A27A;
+  --good:#62C08A; --ok:#E4AA4C; --bad:#F08A80; color-scheme:dark}
 *{box-sizing:border-box}
 [hidden]{display:none!important}
 body{background:var(--bg);color:var(--ink);font:400 16px/1.55 var(--body);padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
 .wrap{max-width:1080px;margin:0 auto}
 h1,h2,h3{font-family:var(--display);font-weight:400;text-wrap:balance;margin:0;line-height:1.25}
+h1,h2{color:var(--peacock)}
 h1{font-size:clamp(28px,4.4vw,44px)} h2{font-size:clamp(22px,3vw,28px)} h3{font-size:19px}
 p{margin:0}
 a{color:var(--peacock)}
@@ -35,7 +37,9 @@ a{color:var(--peacock)}
 button,select,input,textarea{font:inherit;color:inherit}
 :focus-visible{outline:2px solid var(--haldi);outline-offset:2px}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:1px solid var(--peacock);background:var(--peacock);color:var(--peacock-ink);padding:10px 18px;border-radius:6px;cursor:pointer;font-weight:500;text-decoration:none}
+.btn:not(.ghost):not(.haldi):not(.plain):not(:disabled):hover{background:var(--peacock-hover);border-color:var(--peacock-hover)}
 .btn.ghost{background:transparent;color:var(--peacock)}
+.btn.ghost:not(:disabled):hover{background:color-mix(in srgb,var(--peacock) 8%,transparent)}
 .btn.haldi{background:var(--haldi);border-color:var(--haldi);color:#1B1405}
 .btn.plain{background:var(--surface);border-color:var(--line);color:var(--ink)}
 .btn:disabled{opacity:.5;cursor:default}
@@ -225,7 +229,7 @@ th{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--mute
 .dbar .fill{position:absolute;top:0;bottom:0;background:var(--peacock);opacity:.35;border-radius:99px}
 .dbar.now .fill{opacity:1;background:var(--haldi)}
 .dbar.now{font-weight:700}
-.chart-svg line,.chart-svg rect{stroke:var(--ink);stroke-width:1.2;fill:none}
+.chart-svg line,.chart-svg rect{stroke:var(--haldi);stroke-width:1.2;fill:none}
 .chart-svg .sn{fill:var(--muted);font-size:13px;font-family:var(--mono)}
 .chart-svg .pl{fill:var(--ink);font-size:14px;font-weight:500;font-family:var(--body)}
 .chart-svg .asc{fill:var(--kumkum);font-size:12px;font-family:var(--body)}
@@ -281,6 +285,11 @@ footer{padding-block:20px 32px;font-size:13px;color:var(--muted);border-top:1px 
 @media (prefers-reduced-motion:reduce){.spin{animation:none}}
 .noprint-sel{display:flex;flex-direction:column;gap:4px;align-items:flex-end}.cstyle{font-size:13px;display:flex;gap:6px;align-items:center}.tradlbl{font-size:12px;color:var(--muted)}
 @media print{.cstyle{display:none}}
+/* Ink-saving print and PDF theme: white page, black text, brand colour only on headers and thin lines */
+@media print{:root{--bg:#fff;--surface:#fff;--sunk:#fff;--haldi-soft:#fff;--ink:#000;--muted:#000;--line:#E7E5E4;--peacock:#9A3412;--haldi:#D97706}html,body{background:#fff!important;color:#000!important}*,*::before,*::after{background:transparent!important;background-image:none!important;box-shadow:none!important;text-shadow:none!important}p,li,td,th,span,div,small,strong,em,b,.hint,.label,.mono,.rl,h3,h4,summary{color:#000!important}.pill{color:#000!important;border-color:#D97706!important}h1,h2,#v-report>.rhead .label{color:#9A3412!important}#v-report>.rhead{border-bottom:2px solid #9A3412!important;padding-bottom:6px!important;margin-bottom:6px}h2{border-bottom:1px solid #D97706;padding-bottom:3px}.panel,.band,.item,details.bh,.kf{border-color:#E7E5E4!important}table{border-collapse:collapse}th,td{border-bottom:.5px solid #D97706!important}thead th{border-bottom:1px solid #9A3412!important;color:#9A3412!important}.chart-svg line,.chart-svg rect{stroke:#9A3412!important;stroke-width:1!important}.chart-svg text,.chart-svg .sn,.chart-svg .pl{fill:#000!important}.chart-svg .asc{fill:#9A3412!important}details.bh{display:block!important;break-inside:avoid;page-break-inside:avoid}details.bh>summary{display:flex!important;position:static!important}details.bh>summary>span:first-child::after{content:""!important}.bhin{display:block!important;position:static!important;height:auto!important;overflow:visible!important}.bhin>*{display:block;margin:0 0 6px!important;position:static!important}.bhin ul{display:block!important}[data-devonly]{display:none!important}}
+#v-report.pdfmode{--bg:#fff;--surface:#fff;--sunk:#fff;--haldi-soft:#fff;--ink:#000;--muted:#000;--line:#E7E5E4;--peacock:#9A3412;--haldi:#D97706}#v-report.pdfmode *,#v-report.pdfmode *::before,#v-report.pdfmode *::after{background:transparent!important;background-image:none!important;box-shadow:none!important;text-shadow:none!important}#v-report.pdfmode p,#v-report.pdfmode li,#v-report.pdfmode td,#v-report.pdfmode th,#v-report.pdfmode span,#v-report.pdfmode div,#v-report.pdfmode small,#v-report.pdfmode strong,#v-report.pdfmode em,#v-report.pdfmode b,#v-report.pdfmode .hint,#v-report.pdfmode .label,#v-report.pdfmode .mono,#v-report.pdfmode .rl,#v-report.pdfmode h3,#v-report.pdfmode h4,#v-report.pdfmode summary{color:#000!important}#v-report.pdfmode .pill{color:#000!important;border-color:#D97706!important}#v-report.pdfmode h1,#v-report.pdfmode h2,#v-report.pdfmode>.rhead .label{color:#9A3412!important}#v-report.pdfmode>.rhead{border-bottom:2px solid #9A3412!important;padding-bottom:6px!important;margin-bottom:6px}#v-report.pdfmode h2{border-bottom:1px solid #D97706;padding-bottom:3px}#v-report.pdfmode .panel,#v-report.pdfmode .band,#v-report.pdfmode .item,#v-report.pdfmode details.bh,#v-report.pdfmode .kf{border-color:#E7E5E4!important}#v-report.pdfmode table{border-collapse:collapse}#v-report.pdfmode th,#v-report.pdfmode td{border-bottom:.5px solid #D97706!important}#v-report.pdfmode thead th{border-bottom:1px solid #9A3412!important;color:#9A3412!important}#v-report.pdfmode .chart-svg line,#v-report.pdfmode .chart-svg rect{stroke:#9A3412!important;stroke-width:1!important}#v-report.pdfmode .chart-svg text,#v-report.pdfmode .chart-svg .sn,#v-report.pdfmode .chart-svg .pl{fill:#000!important}#v-report.pdfmode .chart-svg .asc{fill:#9A3412!important}#v-report.pdfmode details.bh{display:block!important;break-inside:avoid;page-break-inside:avoid}#v-report.pdfmode details.bh>summary{display:flex!important;position:static!important}#v-report.pdfmode details.bh>summary>span:first-child::after{content:""!important}#v-report.pdfmode .bhin{display:block!important;position:static!important;height:auto!important;overflow:visible!important}#v-report.pdfmode .bhin>*{display:block;margin:0 0 6px!important;position:static!important}#v-report.pdfmode .bhin ul{display:block!important}#v-report.pdfmode [data-devonly]{display:none!important}
+#v-report.pdfmode{background:#fff!important;color:#000!important}
+@media print{#v-report [data-pdf="skip"],#v-report .pdfhide,.noprint-sel{display:none!important}}
 </style>
 
 <div class="wrap">
@@ -1295,7 +1304,7 @@ function bhavaRead(ch,I,h,g){const P=Object.fromEntries(ch.planets.map(p=>[p.k,p
   return {h,sign,L,lp,occ,asp,kar,ks,tone,lordTxt,occTxt,aspTxt,act,rem};}
 const BH_LBL={good:"Strong",ok:"Mixed",bad:"Needs care"};
 function bhavaCard(ch,I,h,g){const B=bhavaRead(ch,I,h,g);
-  return `<details class="bh" data-pdfclosed="1"><summary><span><span class="mono">${h}</span> <strong>${bhavaName(h,g)}</strong> <span class="hint">${h===7&&g?(g==="Female"?"Husband and marriage":g==="Male"?"Wife and marriage":BH[7].en):BH[h].en}</span></span><span class="pill ${B.tone}">${BH_LBL[B.tone]}</span></summary><div class="bhin">
+  return `<details class="bh bhava"><summary><span><span class="mono">${h}</span> <strong>${bhavaName(h,g)}</strong> <span class="hint">${h===7&&g?(g==="Female"?"Husband and marriage":g==="Male"?"Wife and marriage":BH[7].en):BH[h].en}</span></span><span class="pill ${B.tone}">${BH_LBL[B.tone]}</span></summary><div class="bhin">
    <p><strong>Governs:</strong> ${BH[h].gov}.</p>
    <p><strong>Rashi:</strong> ${RASHI[B.sign]} brings its own colour to this area: ${SIGN_TRAITS[B.sign]}.</p>
    <p><strong>Bhavesh (lord):</strong> ${B.lordTxt}</p>
@@ -1418,7 +1427,7 @@ function adProse(ch,a){const P=Object.fromEntries(ch.planets.map(p=>[p.k,p]));co
   return `${AD_TXT[a.ad]} ${tone} ${owns.length?`As lord of house ${owns.join(" and ")}, it also brings up ${owns.map(x=>HAFF[x]).join(", and ")}.`:""} ${rel}`;}
 function dashaFullHTML(ch,I){const L=lifeDashas(ch,I.utc),now=Date.now(),yr=365.2425*864e5;const until=now+40*yr;
   return `<div class="panel"><h2>Dasha phal: the mahadashas ahead</h2><p class="hint">Each coming mahadasha over the next 40 years, with what every antardasha in it is likely to bring. Open a mahadasha, then an antardasha, to read it.</p><div class="bhlist">${ch.dashas.filter(D=>D.start>now&&D.start<until).map(D=>{const lord=D.lord;const M=I.md.find(m=>m.lord===lord&&Math.abs(m.start-D.start)<864e5)||{};const ads=L.filter(a=>a.md===lord&&a.start>=D.start-864e5&&a.end<=D.end+864e5&&a.end>now);
-    return `<details class="bh" data-ps="${D.start}" data-pe="${D.end}"><summary><span><strong>${PL[lord]} mahadasha</strong> <span class="hint">${fmtM(Math.max(D.start,I.utc))} to ${fmtM(D.end)} · age ${Math.round((Math.max(D.start,I.utc)-I.utc)/yr)}–${Math.round((D.end-I.utc)/yr)}</span></span><span class="pill ${M.tone||"ok"}">${TONE_LABEL[M.tone||"ok"]}</span></summary><div class="bhin">
+    return `<details class="bh" data-ps="${D.start}" data-pe="${D.end}"><summary><span><strong>${PL[lord]} mahadasha</strong> <span class="hint">${fmtM(Math.max(D.start,I.utc))} to ${fmtM(D.end)} · age ${Math.floor((Math.max(D.start,I.utc)-I.utc)/yr)}–${Math.floor((D.end-I.utc)/yr)}</span></span><span class="pill ${M.tone||"ok"}">${TONE_LABEL[M.tone||"ok"]}</span></summary><div class="bhin">
       ${bjMdHTML(ch,lord)}<p>${PL[lord]} brings ${KARAKA_POS[lord]}.${M.events?` Likely themes: ${M.events.join("; ")}.`:""}${M.neg&&M.neg.length?` Take care with ${M.neg.slice(0,2).join(" and ")}.`:""}</p>
       <div class="bhlist">${ads.map(a=>adCard(ch,a,I.utc,false)).join("")}</div></div></details>`;}).join("")}</div></div>`;}
 function pratyantar(ch,utc,from,to){const P=Object.fromEntries(ch.planets.map(p=>[p.k,p]));const sc=Object.fromEntries(ch.planets.map(p=>[p.k,planetScore(p,ch)]));const out=[];
@@ -1556,7 +1565,7 @@ function techHTML(ch,utc){const P=Object.fromEntries(ch.planets.map(p=>[p.k,p]))
    <p class="hint">Columns are houses from your Lagna. 28 points is average.</p>
    <div class="items">${Array.from({length:12},(_,i)=>{const v=A.sav[hs(i)];return v>=30||v<25?`<div class="item ${v>=30?"good":"bad"}"><h4>House ${i+1}, ${BH[i+1].en}: ${v} points</h4><p>${v>=30?`Strong: ${HAFF[i+1]} flourish more easily, and grahas transiting this house give better results.`:`Weak: ${HAFF[i+1]} need more effort; plan important steps here when Guru transits a stronger house.`}</p></div>`:"";}).join("")}
    ${Object.keys(A.bav).map(k=>{const v=A.bav[k][P[k].sign];return `<div class="item ${v>=5?"good":v<=3?"bad":""}"><h4>${PL[k]}: ${v} points in its own rashi</h4><p>${v>=5?`${PL[k]} is well supported where it sits, so its significations (${KARAKA_POS[k]}) come through strongly.`:v<=3?`${PL[k]} gets little support where it sits; its periods and transits need care.`:`${PL[k]} gets average support.`}</p></div>`;}).join("")}</div>`;
-  let ch2="";try{const SR=sripati(ch);ch2=`<div class="scroll"><table><thead><tr><th>Bhava</th><th>Start (sandhi)</th><th>Middle (madhya)</th><th>Grahas (chalit)</th></tr></thead><tbody>${Array.from({length:12},(_,i)=>{const h=i+1;const pr=h===1?12:h-1;return `<tr><td>${h}</td><td class="mono">${dmsL(SR.S[pr])}</td><td class="mono">${dmsL(SR.M[h])}</td><td>${ch.planets.filter(p=>SR.bhavaOf(p.lon)===h).map(p=>PL[p.k]+(p.house!==h?` <span class="pill ok">moved from ${p.house}</span>`:"")).join(", ")||"–"}</td></tr>`;}).join("")}</tbody></table></div><p class="hint">Bhava chalit by the Sripati method. A graha marked "moved" gives the results of its chalit bhava in many matters.</p>`;}catch(e){ch2="";}
+  let ch2="";try{const SR=sripati(ch);ch2=`<div class="scroll"><table><thead><tr><th>Bhava</th><th>Start (sandhi)</th><th>Middle (madhya)</th><th>End (sandhi)</th><th>Span</th><th>Grahas (chalit)</th></tr></thead><tbody>${Array.from({length:12},(_,i)=>{const h=i+1;const pr=h===1?12:h-1;return `<tr><td>${h}</td><td class="mono">${dmsL(SR.S[pr])}</td><td class="mono">${dmsL(SR.M[h])}${h===1?" (Lagna)":h===4?" (IC)":h===7?" (Desc.)":h===10?" (MC)":""}</td><td class="mono">${dmsL(SR.S[h])}</td><td class="mono">${dms(norm(SR.S[h]-SR.S[pr]))}</td><td>${ch.planets.filter(p=>SR.bhavaOf(p.lon)===h).map(p=>PL[p.k]+(p.house!==h?` <span class="pill ok">moved from ${p.house}</span>`:"")).join(", ")||"–"}</td></tr>`;}).join("")}</tbody></table></div><p class="hint">Bhava chalit by the Sripati method: the Lagna (${dmsL(ch.asc)}) is the middle of house 1 and the MC (${dmsL(ch.mc)}) the middle of house 10. Each quadrant between them is split into three equal parts, and a house runs from the half-way point before its middle to the half-way point after it, so the 12 houses together cover the full 360°. A graha marked "moved" gives the results of its chalit bhava in many matters.</p>`;}catch(e){ch2="";}
   const status=`<div class="scroll"><table><thead><tr><th>Graha</th><th>Dignity</th><th>Avastha (age state)</th><th>Combust</th><th>Motion</th></tr></thead><tbody>${ch.planets.map(p=>{const dist=Math.abs(((p.lon-P.Su.lon+540)%360)-180);const orb=COMB[p.k]?(retro(p.k)&&p.k==="Me"?12:retro(p.k)&&p.k==="Ve"?8:COMB[p.k]):0;const cb=p.k!=="Su"&&orb&&dist<orb;
     return `<tr><td>${PL[p.k]}</td><td>${p.dignity||"–"}</td><td>${avastha(p)}</td><td>${cb?`Yes (${dist.toFixed(1)}° from Surya)`:"No"}</td><td>${p.k==="Su"||p.k==="Mo"?"Direct":retro(p.k)?"Retrograde":"Direct"}</td></tr>`;}).join("")}</tbody></table></div>`;
   const war=[];["Ma","Me","Ju","Ve","Sa"].forEach((a,i,arr)=>arr.slice(i+1).forEach(b=>{if(Math.abs(((P[a].lon-P[b].lon+540)%360)-180)<1)war.push(`${PL[a]} and ${PL[b]} are within 1° of each other (graha yuddha). The one with the higher latitude wins; a jyotishi confirms which.`);}));
@@ -1585,7 +1594,7 @@ const PDK_B={C:{Su:{g:"confidence, praise at school and the father's support",c:
  O:{Su:{g:"respect and good standing",c:"heart, eyes and blood pressure"},Ju:{g:"blessings, joy from grandchildren and spiritual practice",c:"weight, sugar levels and liver health"},Ve:{g:"comforts and your spouse's company",c:"overindulgence, and your spouse's health"},Sa:{g:"rest, routine and finishing pending matters",c:"joint and back pain, and tiredness"},Ma:{g:"energy and property matters",c:"falls, blood pressure and anger"}}};
 const gH=(h,b)=>(GOOD_B[b]||GOOD_H)[h],cH=(h,b)=>(CARE_B[b]||CARE_H)[h],hT=(h,b)=>(HT_B[b]||HT)[h],pdK=(k,b)=>((PDK_B[b]||{})[k])||PD_K[k];
 function ageAt(t,utc){return (Math.max(t,Date.now())-utc)/(365.2425*864e5);}
-function bandNote(b,age){return `<p class="hint">Written for ${BAND_NAME[b]}: age ${Math.max(0,Math.floor(age))} when this period starts or now.</p>`;}
+function bandNote(b,age){return `<p class="hint">Written for ${BAND_NAME[b]}. Age at the start of this antardasha: ${Math.max(0,Math.floor(age))}.</p>`;}
 function adRemedy(k,b){const r=REM[k];return b==="C"?`<p><strong>Remedy:</strong> a parent can recite “${r.m}” 108 times on ${r.day}s for the child, and have the child donate ${r.give} with their own hands.</p>`:`<p><strong>Remedy:</strong> recite “${r.m}” 108 times on ${r.day}s, worship ${r.deity}, and donate ${r.give}.</p>`;}
 
 const GOOD_H=["","better health and energy, more confidence, and a fresh start or new direction in life","a rise in income and savings, family harmony, good food and comforts, and your words carrying weight","the courage to start new things, success through your own effort, support from younger siblings, and good results in writing, media, sales and short trips","buying a home, land or vehicle, renovating the home, your mother's support and wellbeing, and peace of mind","conception or good news about children, success in studies and exams, creative ideas, romance, and blessings from prayer and mantra","winning over rivals, clearing loans, getting a job or service role, success in court cases, and recovering from illness","marriage or engagement if you are single, a closer bond with the spouse, new business partnerships and contracts, and good public dealings","inheritance, insurance or money through the spouse's family, research and spiritual insight, and a deep inner change","luck working in your favour, support and blessings from your father, a teacher or a mentor, higher studies, long journeys or pilgrimage, and a stronger pull towards dharma","promotion, a new job or role, recognition and authority at work, business growth, and a better reputation","higher income and gains, wishes coming true, help from friends and elder siblings, and useful new contacts","foreign travel or settlement, spiritual growth, good rest, charity, and spending on worthwhile things"];
@@ -1597,12 +1606,12 @@ function adDetail(ch,a,utc){const age=ageAt(a.start,utc),b=ageBand(age);const P=
   const why=[];if(sc.tone==="good")why.push(`${PL[a.ad]} is strong in your chart (${sc.why.slice(0,2).join(", ")})`);else if(sc.tone==="bad")why.push(`${PL[a.ad]} is weak in your chart (${sc.why.slice(0,2).join(", ")})`);
   if(a.md!==a.ad){if(DUSTHANA.includes(a.rel))why.push(`${PL[a.ad]} sits ${a.rel} houses away from ${PL[a.md]}, the mahadasha lord, an uneasy 6-8-12 relationship, so the two pull in different directions`);else why.push(`${PL[a.ad]} and ${PL[a.md]} are placed well from each other, so they work together`);}
   return `<p>${AD_SUM[a.tone]}</p>
-   ${bandNote(b,age)}<p><strong>What this period is about:</strong> ${hs.map(h=>hT(h,b).toLowerCase()).join("; ")}. ${PL[a.ad]} ${owns.length?`sits in house ${P[a.ad].house} and rules house${owns.length>1?"s":""} ${owns.join(" and ")}`:`sits in house ${P[a.ad].house}`}, so these areas of life become active. ${b==="C"?AD_TXT_C[a.ad]:AD_TXT[a.ad]}</p>
+   ${bandNote(b,(a.start-utc)/(365.2425*864e5))}<p><strong>What this period is about:</strong> ${hs.map(h=>hT(h,b).toLowerCase()).join("; ")}. ${PL[a.ad]} ${owns.length?`sits in house ${P[a.ad].house} and rules house${owns.length>1?"s":""} ${owns.join(" and ")}`:`sits in house ${P[a.ad].house}`}, so these areas of life become active. ${b==="C"?AD_TXT_C[a.ad]:AD_TXT[a.ad]}</p>
    ${why.length?`<p><strong>Why:</strong> ${why.join("; ")}.</p>`:""}
    <p><strong>What can go well:</strong></p><ul>${hs.map(h=>`<li>${gH(h,b).replace(/^./,c=>c.toUpperCase())}.</li>`).join("")}</ul>
    <p><strong>Where to be careful:</strong></p><ul>${hs.map(h=>`<li>${cH(h,b).replace(/^./,c=>c.toUpperCase())}.</li>`).join("")}${a.tone!=="good"?`<li>${(b==="C"?KNEG_C:KARAKA_NEG)[a.ad].replace(/^./,c=>c.toUpperCase())}.</li>`:""}</ul>
    ${bphsAdHTML(ch,a,b)}${a.tone!=="good"?adRemedy(a.ad,b).replace("<strong>Remedy:</strong>","<strong>Simple daily remedy:</strong>"):""}`;}
-function adCard(ch,a,utc,open){const now=Date.now(),yr=365.2425*864e5;return `<details class="bh" ${open?"open":""} data-ps="${a.start}" data-pe="${a.end}" data-key="${a.tone!=="ok"&&(a.end-utc)/yr>=16?1:0}"><summary><span><strong>${PL[a.md]}–${PL[a.ad]}</strong> <span class="hint">${fmtM(Math.max(a.start,utc))} to ${fmtM(a.end)} · age ${Math.round((Math.max(a.start,utc)-utc)/yr)}–${Math.round((a.end-utc)/yr)}</span>${a.start<=now&&a.end>now?' <span class="pill ok">Now</span>':""}</span><span class="pill ${a.tone}">${AD_VERDICT[a.tone]}</span></summary><div class="bhin">${adDetail(ch,a,utc)}</div></details>`;}
+function adCard(ch,a,utc,open){const now=Date.now(),yr=365.2425*864e5;return `<details class="bh" ${open?"open":""} data-ps="${a.start}" data-pe="${a.end}" data-key="${a.tone!=="ok"&&(a.end-utc)/yr>=16?1:0}"><summary><span><strong>${PL[a.md]}–${PL[a.ad]}</strong> <span class="hint">${fmtM(Math.max(a.start,utc))} to ${fmtM(a.end)} · age ${Math.floor((Math.max(a.start,utc)-utc)/yr)}–${Math.floor((a.end-utc)/yr)}</span>${a.start<=now&&a.end>now?' <span class="pill ok">Now</span>':""}</span><span class="pill ${a.tone}">${AD_VERDICT[a.tone]}</span></summary><div class="bhin">${adDetail(ch,a,utc)}</div></details>`;}
 function curMdHTML(ch,I){const now=Date.now();const L=lifeDashas(ch,I.utc);const D=ch.dashas.find(d=>now>=d.start&&now<d.end);if(!D)return "";const ads=L.filter(a=>a.md===D.lord&&a.start>=D.start-864e5&&a.end<=D.end+864e5);const cur=ads.find(a=>a.start<=now&&a.end>now);
   return `<div class="panel"><h2>Antardasha predictions</h2><p class="srcnote">Source: Vimshottari dasha is from BPHS. Brihat Jataka uses a different (ayurdaya) dasha, so from it we use only its dasha quality (Sampurna, Rikta, Arohini, Avarohini, Mishra) and its results for each graha's dasha. Each antardasha card includes Parashara's own results, conditions and shanti from the Antardasha Phala chapters of BPHS. The plain-language summary above them is our reading of the houses involved.</p><p class="hint">You are in the ${PL[D.lord]} mahadasha (${fmtM(D.start)} to ${fmtM(D.end)}). Each antardasha below says what can go well, where to be careful, and why. Open one to read it.</p>${bjMdHTML(ch,D.lord)}
    ${cur?`<div class="item ${cur.tone}"><h4>Right now: ${PL[cur.md]}–${PL[cur.ad]}, until ${fmtM(cur.end)} <span class="pill ${cur.tone}">${AD_VERDICT[cur.tone]}</span></h4>${adDetail(ch,cur,I.utc)}</div>`:""}
@@ -1640,7 +1649,7 @@ function renderPredictions(I,ch){
   <div class="panel"><h2>7. Astrological remedies</h2><p class="srcnote">Source: BPHS prescribes japa (mantra), daan (gifts), homa and worship as shanti for difficult periods; those are given under each antardasha. Gemstones, colours and lucky numbers below come from later tradition, not from BPHS.</p>
     <p class="hint">For your running dasha lords and any graha that is weak in your chart.</p>
     <div class="items">${I.remList.map(k=>R(k,I.cur&&k===I.cur.lord?"Mahadasha lord":I.curAd&&k===I.curAd.lord?"Antardasha lord":"Weak in chart")).join("")}</div>
-    <p class="hint">Predictions follow classical Parashari rules applied by software. A personal reading by a jyotishi refines timing and remedies.</p></div>${remedyMoreHTML(ch,I)}${bjTestHTML(ch,I)}${techHTML(ch,I.utc)}`;
+    <p class="hint">Predictions follow classical Parashari rules applied by software. A personal reading by a jyotishi refines timing and remedies.</p></div>${remedyMoreHTML(ch,I)}${NV_DEV?`<div data-devonly data-pdf="skip">${bjTestHTML(ch,I)}</div>`:""}${techHTML(ch,I.utc)}`;
 }
 
 
@@ -2778,9 +2787,9 @@ function bvmDay(ms){const su=sidLon("Sun",ms),mo=sidLon("Moon",ms),ju=sidLon("Ju
 const GK_WD=[0,6,1,3,6,6,4,5,5,2,4,5],GK_TG=[1,5,2,2,3,5,4,1,3,4,3,5],GK_NAK=[9,12,14,16,18,21,23,26,1,3,5,8],GK_MOON_M=[0,4,8,1,5,9,2,6,3,7,10,11],GK_MOON_F=[0,7,6,8,3,2,5,1,9,10,4,11];
 const GK_TGN={1:"Nanda (1, 6, 11)",2:"Bhadra (2, 7, 12)",3:"Jaya (3, 8, 13)",4:"Rikta (4, 9, 14)",5:"Purna (5, 10, 15)"},GK_WDN=["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"];
 function gkPeople(f){return (f.owners||[]).map(o=>{try{if(!o.ch)return null;const r=o.ch.moonSign!=null?o.ch.moonSign:o.ch.planets.find(p=>p.k==="Mo").sign;return {name:(o.name||"").split(/\s+/)[0],main:!!o.main,r,fem:o.gender!=="Male"};}catch(e){return null;}}).filter(Boolean);}
-function gkHits(P,D,wd){const tg=((((D.tithi-1)%15)+1)-1)%5+1,h=[];if(GK_WD[P.r]===wd)h.push("weekday");if(GK_TG[P.r]===tg)h.push("tithi");if(GK_NAK[P.r]===D.nak)h.push("nakshatra");if((P.fem?GK_MOON_F:GK_MOON_M)[P.r]===D.moon)h.push("Moon's rashi");return h;}
+function gkHits(P,D,wd){const tg=((((D.tithi-1)%15)+1)-1)%5+1,h=[];if(GK_WD[P.r]===wd)h.push("weekday");if(GK_TG[P.r]===tg)h.push("tithi");if(GK_NAK[P.r]===D.nak)h.push("nakshatra");if(gkMoon(P.r,P.fem)===D.moon)h.push("Moon's rashi");return h;}
 function gkHTML(f){const ps=gkPeople(f);if(!ps.length)return null;
-  return ["neutral","Ghatak Chakra for each person who lives here",`The Ghatak Chakra (from later muhurta texts, not Brihad Vastu Mala) lists, for each Moon sign, a month, tithi group, weekday, nakshatra and Moon position that are harmful for that person. Avoid them for griha pravesh, the foundation, signing the purchase and moving in. The dates below already skip the main owner's ghatak days and name anyone else they affect.<br>${ps.map(P=>`<strong>${esc(P.name)}</strong> (Moon in ${RASHI[P.r]}): ${GHATAK[P.r][0]} month, ${GK_TGN[GK_TG[P.r]]} tithis, ${GK_WDN[GK_WD[P.r]]}, ${BVM_NAK[GK_NAK[P.r]]} nakshatra, Moon in ${RASHI[(P.fem?GK_MOON_F:GK_MOON_M)[P.r]]}.`).join("<br>")}<br><span class="hint">Texts agree on the month, tithi, weekday and nakshatra. The ghatak Moon differs between texts, and many give a separate one for men and women, as used here. Ask a jyotishi to confirm.</span>`];}
+  return ["neutral","Ghatak Chakra for each person who lives here",`The Ghatak Chakra (from later muhurta texts, not Brihad Vastu Mala) lists, for each Moon sign, a month, tithi group, weekday, nakshatra and Moon position that are harmful for that person. Avoid them for griha pravesh, the foundation, signing the purchase and moving in. The dates below already skip the main owner's ghatak days and name anyone else they affect.<br>${ps.map(P=>`<strong>${esc(P.name)}</strong> (Moon in ${RASHI[P.r]}): ${GHATAK[P.r][0]} month, ${GK_TGN[GK_TG[P.r]]} tithis, ${GK_WDN[GK_WD[P.r]]}, ${BVM_NAK[GK_NAK[P.r]]} nakshatra, Moon in ${RASHI[gkMoon(P.r,P.fem)]}.`).join("<br>")}<br><span class="hint">Texts agree on the month, tithi, weekday and nakshatra. The ghatak Moon differs between texts, and many give a separate one for men and women, as used here. Ask a jyotishi to confirm.</span>`];}
 function bvmMuhurtas(f){const lon=+f.pLon||77.2;const off=lon/15*36e5;const res={found:[],enter:[]};const GP=gkPeople(f),GM=GP.find(p=>p.main)||GP[0];
   const fac=f.facing,side={N:"N",S:"S",E:"E",W:"W"}[fac]||null;
   const start=new Date();start.setUTCHours(0,0,0,0);
@@ -2998,7 +3007,7 @@ function pdfBreaks(el){const top=el.getBoundingClientRect().top,set=new Set();el
 function pdfParts(el,lim){const kids=[...el.children].filter(c=>c.offsetHeight>0&&getComputedStyle(c).display!=="none");return el.offsetHeight>lim&&kids.length>1?kids.flatMap(c=>pdfParts(c,lim)):[el];}
 async function pdfBuild(rep){const {jsPDF}=window.jspdf;const pdf=new jsPDF({unit:"mm",format:"a4",orientation:"portrait"});
   const PW=210,PH=297,M=10,W=PW-2*M;let y=M;const rr=rep.getBoundingClientRect(),mmPx=W/rr.width;
-  const bg=getComputedStyle(document.body).backgroundColor||"#ffffff";
+  const bg="#ffffff";
   const parts=[...rep.children].filter(el=>el.offsetHeight>0&&getComputedStyle(el).display!=="none").flatMap(el=>pdfParts(el,7000));
   for(const el of parts){const r=el.getBoundingClientRect();const sc=Math.max(0.8,Math.min(1.5,Math.sqrt(1e7/Math.max(1,r.width*r.height))));const brk=pdfBreaks(el);
     const cv=await html2canvas(el,{scale:sc,useCORS:true,backgroundColor:bg,logging:false,scrollX:-window.scrollX,scrollY:-window.scrollY,windowWidth:Math.max(900,document.documentElement.clientWidth),ignoreElements:n=>n.id==="placesData"||(n.parentNode&&n!==el&&!n.contains(el)&&!el.contains(n)&&document.body.contains(n)&&n.tagName!=="STYLE"),onclone:pdfFixColors});
@@ -3014,12 +3023,12 @@ async function pdfBuild(rep){const {jsPDF}=window.jspdf;const pdf=new jsPDF({uni
 /* PDF trims the long dasha lists: past key milestones, the current period and the next 5 years */
 function pdfTrim(rep){const now=Date.now(),yr=365.2425*864e5,hid=[];rep.querySelectorAll("[data-ps][data-pe]").forEach(e=>{const ps=+e.dataset.ps,pe=+e.dataset.pe;if(ps>now+5*yr||pe<now){e.classList.add("pdfhide");hid.push(e);}});return hid;}
 async function pdfDownload(b){const lbl=b.textContent;b.disabled=true;b.textContent="Making PDF…";
-  const rep=$("#v-report");const shut=[...rep.querySelectorAll("details:not([open]):not([data-pdfclosed])")];shut.forEach(d=>d.open=true);
+  const rep=$("#v-report");const shut=[...rep.querySelectorAll("details:not([open])")];shut.forEach(d=>d.open=true);
   const hide=[...rep.querySelectorAll("#pdfBtn, .noprint")];hide.forEach(x=>x.style.display="none");const oldW=rep.style.cssText;rep.classList.add("pdfmode");const trimmed=pdfTrim(rep);rep.style.width="820px";rep.style.maxWidth="none";rep.style.minWidth="820px";await new Promise(r=>setTimeout(r,120));
   const name=((($("#oName0")||{}).value||"report").trim().split(/\s+/)[0]||"report").replace(/[^\w-]/g,"")||"report";
   const fn=`Nivasaveda-${name}-report.pdf`;
   try{/* On the site itself (not inside a frame) the browser's own print-to-PDF gives a small, sharp, text PDF in seconds */
-    if(window.self===window.top&&!window.__nvCanvas){rep.style.cssText=oldW;const t0=document.title;document.title=fn.replace(/\.pdf$/,"");try{window.print();}finally{document.title=t0;}b.textContent=lbl;return;}
+    if(window.self===window.top&&!window.__nvCanvas){rep.style.cssText=oldW;rep.classList.remove("pdfmode");const t0=document.title;document.title=fn.replace(/\.pdf$/,"");try{window.print();}finally{document.title=t0;}b.textContent=lbl;return;}
     await pdfLib();const blob=await pdfBuild(rep);const dl=window.claude?await claude.use("downloads"):null;
     if(dl){try{await dl.save({filename:fn,data:blob});b.textContent="PDF saved";}catch(e){b.textContent=e&&e.code==="declined"?lbl:"Could not save";}}
     else{const a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download=fn;document.body.appendChild(a);a.click();a.remove();b.textContent="PDF saved";}}
@@ -3204,12 +3213,16 @@ function lifeChaptersHTML(ch,I,g,old){const P=Object.fromEntries(ch.planets.map(
 /* Ghatak Chakra table (yoga, karana and the Moon differ more between texts than the rest) */
 const GK_YOGA=["Vishkumbha","Shula","Parigha","Vyaghata","Dhriti","Shula","Shukla","Vyatipata","Vajra","Vaidhriti","Ganda","Vajra"];
 const GK_KARANA=["Bava","Shakuni","Kaulava","Naga","Bava","Kaulava","Taitila","Garaja","Taitila","Shakuni","Kinstughna","Chatushpada"];
-function ghatakTableHTML(ch,g){const r=ch.moonSign,G=GHATAK[r],fem=g==="Female";const PR=["","1st (morning)","2nd (late morning to noon)","3rd (afternoon)","4th (evening)"];
+/* Verified rows (North Indian tradition), confirmed by Prity on 2026-12-01. They replace the common table for that Moon sign. */
+const GK_VERIFIED_N={7:{moon:1,tithi:"1, 6, 11 (Nanda)",wd:"Friday",nak:"Revati",yoga:"Parigha",karana:"Vanija",lagna:4}};
+function gkVer(r){return (typeof CHART_STYLE==="undefined"||CHART_STYLE!=="south")?GK_VERIFIED_N[r]:null;}
+function gkMoon(r,fem){const v=gkVer(r);return v?v.moon:(fem?GK_MOON_F:GK_MOON_M)[r];}
+function ghatakTableHTML(ch,g){const r=ch.moonSign,G=GHATAK[r],fem=g==="Female",V=gkVer(r);const PR=["","1st (morning)","2nd (late morning to noon)","3rd (afternoon)","4th (evening)"];
   return `<div class="panel lifech" data-ch="ghatak"><h2>Ghatak Chakra: your inauspicious times</h2><p class="srcnote">Tradition: <strong>${TRAD[CHART_STYLE].ghatak}</strong>. Not from BPHS; the Ghatak Chakra comes from later muhurta texts, and versions differ, most of all for the yoga, karana, lagna and the ghatak Moon.</p><p>For your Moon sign, ${RASHI[r]}. Avoid these for starting important work, signing big deals, long journeys, griha pravesh or planned surgery.</p>
-   <div class="scroll"><table><thead><tr><th>Month</th><th>Tithis</th><th>Weekday</th><th>Nakshatra</th><th>Yoga</th><th>Karana</th><th>Prahar</th><th>Lagna</th><th>Moon in</th></tr></thead><tbody><tr><td>${G[0]}</td><td>${G[1]}</td><td>${G[2]}</td><td>${G[3]}</td><td>${GK_YOGA[r]}</td><td>${GK_KARANA[r]}</td><td>${PR[G[4]]}</td><td>${RASHI[G[5]]}</td><td>${RASHI[(fem?GK_MOON_F:GK_MOON_M)[r]]}</td></tr></tbody></table></div>
+   <div class="scroll"><table><thead><tr><th>Month</th><th>Tithis</th><th>Weekday</th><th>Nakshatra</th><th>Yoga</th><th>Karana</th><th>Prahar</th><th>Lagna</th><th>Ghatak rashi (Moon in)</th></tr></thead><tbody><tr><td>${G[0]}</td><td>${V?V.tithi:G[1]}</td><td>${V?V.wd:G[2]}</td><td>${V?V.nak:G[3]}</td><td>${V?V.yoga:GK_YOGA[r]}</td><td>${V?V.karana:GK_KARANA[r]}</td><td>${PR[G[4]]}</td><td>${RASHI[V?V.lagna:G[5]]}</td><td>${RASHI[gkMoon(r,fem)]}${V?' <span class="pill good">Verified</span>':""}</td></tr></tbody></table></div>
    <p class="hint">Months are read in the ${TRAD[CHART_STYLE].masa} system (${CHART_STYLE==="south"?"each month ends on Amavasya":"each month ends on Purnima"}). The values above are the common table printed in North Indian panchangs; ${CHART_STYLE==="south"?"South Indian panchangs may give different values":"North Indian texts differ from each other on the yoga, karana and lagna"}. Some texts also give women a separate ghatak Moon${fem?", as used here":""}. A jyotishi should confirm these before you rely on them for a muhurta.</p></div>`;}
 /* 120-year mahadasha table */
-function mdTableHTML(ch,I){const now=Date.now(),yr=365.2425*864e5,u=I.utc;return `<h3>All mahadashas (120-year cycle)</h3><div class="scroll"><table><thead><tr><th>Mahadasha</th><th>Years</th><th>From–to</th><th>Age</th><th>Reading</th></tr></thead><tbody>${ch.dashas.map(D=>{const m=I.md.find(x=>x.lord===D.lord&&Math.abs(x.end-D.end)<864e5*2),nw=now>=D.start&&now<D.end,t=m?m.tone:planetScore(ch.planets.find(p=>p.k===D.lord),ch).tone;return `<tr ${nw?'style="font-weight:600"':""}><td>${PL[D.lord]}${nw?" ◀ now":""}</td><td class="mono">${DASHA_YRS[D.lord]}</td><td class="mono">${yrange(Math.max(D.start,u),D.end)}</td><td class="mono">${Math.round((Math.max(D.start,u)-u)/yr)}–${Math.round((D.end-u)/yr)}</td><td><span class="pill ${t}">${TONE_LABEL[t]}</span></td></tr>`;}).join("")}</tbody></table></div>`;}
+function mdTableHTML(ch,I){const now=Date.now(),yr=365.2425*864e5,u=I.utc;return `<h3>All mahadashas (120-year cycle)</h3><div class="scroll"><table><thead><tr><th>Mahadasha</th><th>Years</th><th>From–to</th><th>Age</th><th>Reading</th></tr></thead><tbody>${ch.dashas.map(D=>{const m=I.md.find(x=>x.lord===D.lord&&Math.abs(x.end-D.end)<864e5*2),nw=now>=D.start&&now<D.end,t=m?m.tone:planetScore(ch.planets.find(p=>p.k===D.lord),ch).tone;return `<tr ${nw?'style="font-weight:600"':""}><td>${PL[D.lord]}${nw?" ◀ now":""}</td><td class="mono">${DASHA_YRS[D.lord]}</td><td class="mono">${yrange(Math.max(D.start,u),D.end)}</td><td class="mono">${Math.floor((Math.max(D.start,u)-u)/yr)}–${Math.floor((D.end-u)/yr)}</td><td><span class="pill ${t}">${TONE_LABEL[t]}</span></td></tr>`;}).join("")}</tbody></table></div>`;}
 /* Female charts: BPHS's lists say "wife"; read them as "husband" */
 function genderFix(html,g){if(g!=="Female")return html;return html.replace(/BPHS lists:(<\/strong>)?[^<]*/g,s=>s.replace(/\bwives\b/g,"husbands").replace(/\bwife\b/g,"husband"));}
 /* ===== Gemini Vision floor-plan reading (browser only; the key stays in this browser's localStorage) ===== */
@@ -3336,11 +3349,18 @@ const CR_RULES=[
  [/(?<!house|houses|age|ages|pada)\s\((?:\d+(?:\.\d+)?(?:\s*[–-]\s*\d+(?:\.\d+)?)?(?:,\s*)?)+\)/g,""],[/\s*\(?\bverses?\s+[\d.,\s–-]+\)?/g," "],[/\bpp?\.\s*\d+(?:[–-]\d+)?/g,""],
  [/The two books read/g,"Two traditions read"],[/\bboth books\b/g,"both traditions"],[/\bthe two books\b/gi,"the two traditions"],[/\bthe books\b/g,"the shastras"],[/\bThe books\b/g,"The shastras"],[/\bthe book's\b/g,"the shastra's"],[/\bThe book's\b/g,"The shastra's"],[/\bthe book\b/g,"the shastra"],[/\bThe book\b/g,"The shastra"],
  [/the classics the classics/g,"the classics"],[/\(\s*\)/g,""],[/\s+([.,;:])/g,"$1"],[/ {2,}/g," "],[/^\s*(?:(?:and|or)\s+)?[:,;]\s*/,""],[/^\s*(?:and|or)\s+/,""],[/\s+and\s*:/g,":"],[/(^|[.!?]\s+)([a-z])/g,(m,a,b)=>a+b.toUpperCase()]];
+const CR_TRIG=new RegExp(`\\b(?:${CR_BOOKS})\\b|\\bbooks?\\b|\\bverses?\\b|\\bpp?\\.\\s*\\d|\\(\\d|\\bch\\.?\\s*\\d|Checked from|amshayu|Hindi tika|\\bof chapter\\b`);
 function cleanRefsText(t){for(const [re,to] of CR_RULES)t=t.replace(re,to);return t;}
 function cleanRefs(root){if(!root)return;root.querySelectorAll(".srcnote").forEach(e=>e.remove());
   const w=document.createTreeWalker(root,NodeFilter.SHOW_TEXT);const ns=[];while(w.nextNode())ns.push(w.currentNode);
-  ns.forEach(n=>{if(n.parentNode&&/^(SCRIPT|STYLE)$/.test(n.parentNode.nodeName))return;const t=n.nodeValue;if(!/\S/.test(t))return;const lead=t.match(/^\s*/)[0],trail=t.match(/\s*$/)[0];let c=cleanRefsText(t.trim());if(/^[a-z]/.test(c)&&/[A-Z]/.test(t.trim()[0]))c=c[0].toUpperCase()+c.slice(1);n.nodeValue=lead+c+trail;});
+  ns.forEach(n=>{if(n.parentNode&&/^(SCRIPT|STYLE)$/.test(n.parentNode.nodeName))return;const t=n.nodeValue;if(!/\S/.test(t)||!CR_TRIG.test(t))return;const lead=t.match(/^\s*/)[0],trail=t.match(/\s*$/)[0];let c=cleanRefsText(t.trim());if(/^[a-z]/.test(c)&&/[A-Z]/.test(t.trim()[0]))c=c[0].toUpperCase()+c.slice(1);n.nodeValue=lead+c+trail;});
   root.querySelectorAll("h2").forEach(h=>{if(/BPHS essentials/.test(h.textContent))h.textContent=h.textContent.replace("BPHS essentials","Birth charts in depth: D1, D9, D4 and key tables");});}
+/* Developer flag: add ?dev=1 to the address to show the classical verses test section on screen (never printed) */
+const NV_DEV=/[?&]dev=1\b/.test(location.search);
+/* Ctrl+P / browser print: open every card, trim the dasha lists like the PDF button */
+let NV_PRINT=null;
+addEventListener("beforeprint",()=>{const rep=$("#v-report");if(!rep||NV_PRINT)return;const shut=[...rep.querySelectorAll("details:not([open])")];shut.forEach(d=>d.open=true);NV_PRINT={shut,trim:pdfTrim(rep)};});
+addEventListener("afterprint",()=>{if(!NV_PRINT)return;NV_PRINT.shut.forEach(d=>d.open=false);NV_PRINT.trim.forEach(e=>e.classList.remove("pdfhide"));NV_PRINT=null;});
 function renderReport(){
   const {f,ch,vr,co,roads}=result;
   const {multi,ents}=result;const many=f.owners.length>1||f.companyCh;
