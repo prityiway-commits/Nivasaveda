@@ -290,6 +290,16 @@ footer{padding-block:20px 32px;font-size:13px;color:var(--muted);border-top:1px 
 #v-report.pdfmode{--bg:#fff;--surface:#fff;--sunk:#fff;--haldi-soft:#fff;--ink:#000;--muted:#000;--line:#E7E5E4;--peacock:#9A3412;--haldi:#D97706}#v-report.pdfmode *,#v-report.pdfmode *::before,#v-report.pdfmode *::after{background:transparent!important;background-image:none!important;box-shadow:none!important;text-shadow:none!important}#v-report.pdfmode p,#v-report.pdfmode li,#v-report.pdfmode td,#v-report.pdfmode th,#v-report.pdfmode span,#v-report.pdfmode div,#v-report.pdfmode small,#v-report.pdfmode strong,#v-report.pdfmode em,#v-report.pdfmode b,#v-report.pdfmode .hint,#v-report.pdfmode .label,#v-report.pdfmode .mono,#v-report.pdfmode .rl,#v-report.pdfmode h3,#v-report.pdfmode h4,#v-report.pdfmode summary{color:#000!important}#v-report.pdfmode .pill{color:#000!important;border-color:#D97706!important}#v-report.pdfmode h1,#v-report.pdfmode h2,#v-report.pdfmode>.rhead .label{color:#9A3412!important}#v-report.pdfmode>.rhead{border-bottom:2px solid #9A3412!important;padding-bottom:6px!important;margin-bottom:6px}#v-report.pdfmode h2{border-bottom:1px solid #D97706;padding-bottom:3px}#v-report.pdfmode .panel,#v-report.pdfmode .band,#v-report.pdfmode .item,#v-report.pdfmode details.bh,#v-report.pdfmode .kf{border-color:#E7E5E4!important}#v-report.pdfmode table{border-collapse:collapse}#v-report.pdfmode th,#v-report.pdfmode td{border-bottom:.5px solid #D97706!important}#v-report.pdfmode thead th{border-bottom:1px solid #9A3412!important;color:#9A3412!important}#v-report.pdfmode .chart-svg line,#v-report.pdfmode .chart-svg rect{stroke:#9A3412!important;stroke-width:1!important}#v-report.pdfmode .chart-svg text,#v-report.pdfmode .chart-svg .sn,#v-report.pdfmode .chart-svg .pl{fill:#000!important}#v-report.pdfmode .chart-svg .asc{fill:#9A3412!important}#v-report.pdfmode details.bh{display:block!important;break-inside:avoid;page-break-inside:avoid}#v-report.pdfmode details.bh>summary{display:flex!important;position:static!important}#v-report.pdfmode details.bh>summary>span:first-child::after{content:""!important}#v-report.pdfmode .bhin{display:block!important;position:static!important;height:auto!important;overflow:visible!important}#v-report.pdfmode .bhin>*{display:block;margin:0 0 6px!important;position:static!important}#v-report.pdfmode .bhin ul{display:block!important}#v-report.pdfmode [data-devonly]{display:none!important}
 #v-report.pdfmode{background:#fff!important;color:#000!important}
 @media print{#v-report [data-pdf="skip"],#v-report .pdfhide,.noprint-sel{display:none!important}}
+.degbox{width:76px;padding:6px 8px;border:1px solid var(--line);border-radius:6px;background:var(--surface);font-family:var(--mono)}
+.range{flex-wrap:wrap;gap:8px;align-items:center}
+.nvov{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;overflow:visible}
+.nvov .g9{stroke:var(--haldi);stroke-width:1;vector-effect:non-scaling-stroke;opacity:.4}
+.nvov .bs{fill:none;stroke:var(--peacock);stroke-width:2;stroke-dasharray:6 4;vector-effect:non-scaling-stroke}
+.nvov .ray{stroke:var(--peacock);stroke-width:1.2;vector-effect:non-scaling-stroke;opacity:.75}
+.nvov .zl{fill:var(--peacock);font-family:var(--mono);font-weight:600;text-anchor:middle;opacity:.85}
+.swaprow{display:flex;gap:8px;flex-wrap:wrap}.swaprow select{flex:1 1 140px;min-width:0}
+.nvlive{margin-top:8px;display:flex;flex-direction:column;gap:6px}
+#toiletList .rrow select[data-ttype]{max-width:150px}
 </style>
 
 <div class="wrap">
@@ -489,11 +499,11 @@ footer{padding-block:20px 32px;font-size:13px;color:var(--muted);border-top:1px 
 
   <form class="panel" id="step3" novalidate hidden>
     <details class="gem" id="gemBox"><summary><span><strong>Gemini AI Settings</strong> <span class="pill neutral" id="gemBadge">No key</span></span></summary>
-      <div class="gemin"><p class="hint">Paste your own Google AI Studio API key (free at aistudio.google.com). It is saved only in this browser (localStorage), never in our code, on GitHub or on any server, and is sent only to Google when you press Read.</p>
+      <div class="gemin"><p class="hint">Paste your own Google AI Studio API key (free at aistudio.google.com). It is saved only in this browser (localStorage), never in our code, on GitHub or on any server, and is sent only to Google when you press Read.</p><p class="hint"><strong>Where AI auto-read works:</strong> on our live website, <a href="https://prityiway-commits.github.io/Nivasaveda/" target="_blank" rel="noopener">prityiway-commits.github.io/Nivasaveda</a>. Inside the Claude preview the page cannot reach Google, so use the demo plan there.</p>
       <div class="gemkey"><input id="gemKey" type="password" autocomplete="off" spellcheck="false" placeholder="AIzaSy…" aria-label="Google AI Studio API key"><button type="button" class="btn" id="gemSave">Save key</button><button type="button" class="btn plain" id="gemClear" hidden>Clear Key</button></div></div></details>
     <div class="gemrow"><button type="button" class="btn" id="gemRun">Read my floor plan with Gemini</button><button type="button" class="btn plain" id="gemDemo">Load Demo Floor Plan (No API Key Needed)</button></div>
     <p class="gemmsg" id="gemMsg" role="status"></p>
-    <p class="hint">Upload a clear photo or image of each plan. Move the slider until North on your plan points straight up. The plan turns, and the 9-zone Vastu grid fits itself to the outer walls. If the red frame is not on the outer walls, drag its round handles onto them.</p>
+    <p class="hint">Upload a clear photo or image of each plan. Move the slider until North on your plan points straight up. You can also type the exact angle in the degree box (for example 181) or press Rotate plan 90°. The plan turns, and the Vastu grid fits itself to the outer walls: the 3×3 zones, the 81 padas (9×9) with the Brahmasthan box in the middle, and the 16 zone lines drawn from the centre. If the red frame is not on the outer walls, drag its round handles onto them.</p>
     <div class="uploads">
       <div class="drop">
         <h3 id="floorH">Floor plan of your home</h3>
@@ -501,13 +511,13 @@ footer{padding-block:20px 32px;font-size:13px;color:var(--muted);border-top:1px 
         <div class="planbox" id="boxFloor"><p class="empty">No floor plan yet</p></div>
         <div class="field" id="shapeBox"><span class="flabel" id="shapeLbl">Shape of the home</span><p class="hint" id="shapeHint">Upload a plan and we will look for cut corners.</p><div class="grid2" id="shapeFields"></div></div>
         <div class="field"><label for="northQuick">North on this plan points</label><select id="northQuick"><option value="0">Up (top of the plan is North)</option><option value="45">Up-right (NE of the page)</option><option value="90">Right</option><option value="135">Down-right</option><option value="180">Down</option><option value="225">Down-left</option><option value="270">Left</option><option value="315">Up-left</option></select></div>
-        <div class="field"><label for="northFloor">Where North points on this plan (degrees clockwise from the top)</label><div class="range"><input type="range" id="northFloor" min="0" max="359" value="0"><span class="mono" id="northFloorV">0°</span></div></div>
+        <div class="field"><label for="northFloor">Where North points on this plan (degrees clockwise from the top)</label><div class="range"><input type="range" id="northFloor" min="0" max="359" value="0"><span class="mono" id="northFloorV" hidden>0°</span><input type="number" class="degbox" id="northFloorN" min="0" max="360" step="1" value="0" inputmode="numeric" aria-label="North angle in degrees, 0 to 360"><span class="hint">°</span><button type="button" class="btn plain" data-rot90="Floor" title="Turn the plan a quarter turn">Rotate plan 90°</button></div></div>
       </div>
       <div class="drop">
         <h3 id="siteH">Building or site plan</h3>
         <input type="file" id="upSite" accept="image/*" aria-label="Upload building plan">
         <div class="planbox" id="boxSite"><p class="empty">No building plan yet</p></div>
-        <div class="field"><label for="northSite">Where North points on this plan (degrees clockwise from the top)</label><div class="range"><input type="range" id="northSite" min="0" max="359" value="0"><span class="mono" id="northSiteV">0°</span></div></div>
+        <div class="field"><label for="northSite">Where North points on this plan (degrees clockwise from the top)</label><div class="range"><input type="range" id="northSite" min="0" max="359" value="0"><span class="mono" id="northSiteV" hidden>0°</span><input type="number" class="degbox" id="northSiteN" min="0" max="360" step="1" value="0" inputmode="numeric" aria-label="North angle in degrees, 0 to 360"><span class="hint">°</span><button type="button" class="btn plain" data-rot90="Site" title="Turn the plan a quarter turn">Rotate plan 90°</button></div></div>
         <p class="hint" id="siteHint">Highlight your flat on the plan before uploading, or describe it below.</p>
         <div class="field" id="flatNoteF"><label for="flatNote" id="flatNoteLbl">Where is your flat in the building?</label><input id="flatNote" placeholder="e.g. Tower B, north-east corner"></div>
       </div>
@@ -542,6 +552,7 @@ footer{padding-block:20px 32px;font-size:13px;color:var(--muted);border-top:1px 
         <div class="grid2" id="shaftCountF"><div class="field"><label for="nShafts">Shafts, ducts or lift wells inside the home</label><input id="nShafts" type="number" min="0" max="6" value="0"></div></div>
         <div class="field" id="shaftField" hidden><span class="flabel">Shafts and ducts: type and zone</span><div class="rlist" id="shaftList"></div></div>
         <div class="field" id="toiletF"><span class="flabel">Toilets and bathrooms: zone of each</span><div class="rlist" id="toiletList"></div></div>
+        <div class="field" id="swapF"><span class="flabel">Renovated inside? Swap two rooms or relabel one</span><p class="hint">Builder plans often change. Pick two rooms and press Swap to exchange where they are, or change a room's type in its own dropdown (a room can also become a toilet or the main entrance).</p><div class="swaprow"><select id="swapA" aria-label="First room to swap"></select><select id="swapB" aria-label="Second room to swap"></select><button type="button" class="btn plain" id="swapBtn">Swap rooms</button></div><div id="nvLive" class="nvlive" aria-live="polite"></div></div>
         <div class="field" id="furnF"><span class="flabel">Furniture (optional): press Mark and tap where it stands, then choose its direction</span><div class="rlist" id="furnList"></div></div>
         <div class="field"><span class="flabel">Other features</span><div class="grid3" id="featureFields"></div></div>
         <div class="field" id="doorF"><span class="flabel">Main door on the plan</span><div class="rlist"><div class="rrow"><span>Door</span><span class="hint" style="grid-column:span 2;font-family:Mukta,sans-serif">Tap Mark, then tap the main door on the plan to find its exact pada, one of 32 door positions.</span><button type="button" class="btn plain mk" data-mark="door" aria-pressed="false">Mark</button></div></div></div>
@@ -641,6 +652,7 @@ const ROOMS={
     fix:"Eat facing east or north and keep the dining table square or rectangular.",ideal:"West or East"},
   study:{label:"Study / office",good:["NE","E","N","W"],ok:["NW","C"],
     fix:"Sit facing north or east with a solid wall behind you. Keep the desk away from the room's south-west corner.",ideal:"North-East, East, North or West"},
+  balcony:{label:"Balcony",good:["N","NE","E"],ok:["NW","W"],fix:"Keep a balcony in the south or west light: few heavy pots, no water feature, and tall plants or a screen along its outer edge.",ideal:"North, North-East or East"},
   store:{label:"Store room",good:["SW","S","W"],ok:["NW","SE"],
     fix:"Move heavy storage to the south-west of the room and keep grain and valuables off the floor.",ideal:"South-West, South or West"},
   /* features of houses, buildings and land */
@@ -720,7 +732,7 @@ const MODES={
  shop:{label:"Shop / showroom",kind:"work",inBuilding:true,unit:"shop",rooms:["counter","display","godown","pantry","puja","store"],features:["entrance","stairs"],req:"entrance",nr:3,nt:0,floorL:"Floor plan of your shop",siteL:"Market or building plan with your shop marked",siteHint:"Highlight your shop on the plan before uploading, or describe it below.",roomQ:"How many areas?",word:"Area",shapeL:"Shape of the shop"},
  commland:{label:"Commercial land",kind:"land",siteOpt:true,rooms:["building","parking","yard","security","open"],features:["gate","borewell","water","septic","generator","trees"],req:"gate",nr:3,nt:0,floorL:"Site layout or proposed plan",siteL:"Survey or location map (optional)",siteHint:"A survey sketch or map screenshot helps us check roads and neighbours.",roomQ:"How many areas or blocks?",word:"Area",shapeL:"Shape of the land"},
  farm:{label:"Farm land",kind:"land",siteOpt:true,rooms:["farmhouse","field","cattle","pond","grain","pump","compost","puja"],features:["gate","borewell","water","trees"],req:"gate",nr:4,nt:0,floorL:"Farm layout",siteL:"Survey or village map (optional)",siteHint:"A survey sketch or map screenshot helps us check roads and neighbours.",roomQ:"How many areas?",word:"Area",shapeL:"Shape of the farm"}};
-function ROOM_ORDER_HOME(){return ["bedroom","parents","bedroom2","kids","guest","kitchen","living","dining","puja","study","store"];}
+function ROOM_ORDER_HOME(){return ["bedroom","parents","bedroom2","kids","guest","kitchen","living","dining","puja","study","store","balcony"];}
 function curMode(){const v=($("#pType")||{}).value;return MODES[v]?v:"apartment";}
 const MODE_STEPS={home:["Owners and birth details","Property and surroundings","Floor plan and building plan","Rooms in each zone"],
   work:["Owners and birth details","Property and surroundings","Floor plan and building plan","Cabins and areas in each zone"],
@@ -890,7 +902,7 @@ function viewOf(P){if(P.full)return {x0:0,y0:0,x1:1,y1:1};const r=P.rect,mx=(r.x
 function rectStyle(r,V){V=V||{x0:0,y0:0,x1:1,y1:1};const vw=V.x1-V.x0,vh=V.y1-V.y0;return `left:${(r.x0-V.x0)/vw*100}%;top:${(r.y0-V.y0)/vh*100}%;width:${(r.x1-r.x0)/vw*100}%;height:${(r.y1-r.y0)/vh*100}%`;}
 function planHTML(key,editable,empty){const P=PLANS[key];if(!P)return `<p class="empty">${empty}</p>`;
   const V=P.view=viewOf(P),vw=V.x1-V.x0,vh=V.y1-V.y0,ar=(vw*P.W)/(vh*P.H);
-  return `<span class="pnorth">▲ NORTH</span><div class="pstage" data-plan="${key}" style="aspect-ratio:${ar};max-width:${Math.round(440*ar)}px"><div class="pclip"><img src="${P.url}" alt="${key==="floor"?"Floor plan":"Building plan"} turned with North up" draggable="false" style="width:${100/vw}%;height:${100/vh}%;left:${-V.x0/vw*100}%;top:${-V.y0/vh*100}%"></div><div class="prect" style="${rectStyle(P.rect,V)}">${(()=>{const S=key==="floor"?shapeState():{};return ZONES.map(z=>`<span class="${z==="C"?"c":""} ${S[z]==="cut"?"cutz":S[z]==="ext"?"extz":""}">${z}${S[z]==="cut"?" · cut":S[z]==="ext"?" · ext":""}</span>`).join("");})()}${editable?["t","r","b","l"].map(e=>`<i data-edge="${e}" role="slider" aria-label="Move ${{t:"top",r:"right",b:"bottom",l:"left"}[e]} edge"></i>`).join(""):""}</div></div>
+  return `<span class="pnorth">▲ NORTH</span><div class="pstage" data-plan="${key}" style="aspect-ratio:${ar};max-width:${Math.round(440*ar)}px"><div class="pclip"><img src="${P.url}" alt="${key==="floor"?"Floor plan":"Building plan"} turned with North up" draggable="false" style="width:${100/vw}%;height:${100/vh}%;left:${-V.x0/vw*100}%;top:${-V.y0/vh*100}%"></div><div class="prect" style="${rectStyle(P.rect,V)}">${key==="floor"?nvOverlay(P):""}${(()=>{const S=key==="floor"?shapeState():{};return ZONES.map(z=>`<span class="${z==="C"?"c":""} ${S[z]==="cut"?"cutz":S[z]==="ext"?"extz":""}">${z}${S[z]==="cut"?" · cut":S[z]==="ext"?" · ext":""}</span>`).join("");})()}${editable?["t","r","b","l"].map(e=>`<i data-edge="${e}" role="slider" aria-label="Move ${{t:"top",r:"right",b:"bottom",l:"left"}[e]} edge"></i>`).join(""):""}</div></div>
   ${editable?`<div class="pctl"><span>${P.rect.auto?"Grid fitted to the outer walls automatically.":"Could not find the walls. Drag the handles onto them."}</span><span style="display:flex;gap:6px"><button type="button" class="btn plain" data-full="${key}">${P.full?"Zoom to house":"Show whole plan"}</button><button type="button" class="btn plain" data-refit="${key}">Fit again</button></span></div>`:""}`;}
 function drawPlan(box,key,editable,empty){$(box).innerHTML=planHTML(key,editable,empty);}
 function bindPlanDrag(box){
@@ -999,10 +1011,11 @@ function buildRoomRows(preset){
   const keep=sel=>$$(sel).map(s=>s.value);
   const rp=preset?preset.rooms:keep("#roomList [data-purpose]"), rd=preset?preset.roomDirs:keep("#roomList [data-rdir]"), td=preset?preset.toilets:keep("#toiletList [data-tdir]");
   const nr=Math.max(1,clampN($("#nRooms"),15)), nt=clampN($("#nToilets"),10);
-  const purp=`<option value="">Used as…</option>`+MODES[curMode()].rooms.map(k=>`<option value="${k}">${ROOMS[k].label}</option>`).join("");
+  const purp=`<option value="">Used as…</option>`+MODES[curMode()].rooms.map(k=>`<option value="${k}">${ROOMS[k].label}</option>`).join("")+(MODES[curMode()].kind==="land"?"":`<option value="__toilet">Toilet</option><option value="__door">Main entrance</option>`);
+  const ttype=i=>`<select data-ttype="${i}" aria-label="Toilet ${i+1} type"><option value="toilet">Toilet</option>${MODES[curMode()].rooms.map(k=>`<option value="${k}">${ROOMS[k].label}</option>`).join("")}</select>`;
   const dir=`<option value="">Zone…</option>`+DIR_OPTS;
   $("#roomList").innerHTML=Array.from({length:nr},(_,i)=>`<div class="rrow"><span>${MODES[curMode()].word} ${i+1}</span><select id="rp${i}" data-purpose aria-label="${MODES[curMode()].word} ${i+1} used as">${purp}</select><select id="rd${i}" data-rdir aria-label="${MODES[curMode()].word} ${i+1} zone">${dir}</select><button type="button" class="btn plain mk" data-mark="r${i}" aria-pressed="false">Mark</button><span class="part" id="part_r${i}" hidden></span></div>`).join("");
-  $("#toiletList").innerHTML=nt?Array.from({length:nt},(_,i)=>`<div class="rrow"><span>Toilet ${i+1}</span><select id="td${i}" data-tdir aria-label="Toilet ${i+1} zone">${dir}</select><span></span><button type="button" class="btn plain mk" data-mark="t${i}" aria-pressed="false">Mark</button><span class="part" id="part_t${i}" hidden></span></div>`).join(""):`<p class="hint">No toilets inside this home.</p>`;
+  $("#toiletList").innerHTML=nt?Array.from({length:nt},(_,i)=>`<div class="rrow"><span>Toilet ${i+1}</span><select id="td${i}" data-tdir aria-label="Toilet ${i+1} zone">${dir}</select>${ttype(i)}<button type="button" class="btn plain mk" data-mark="t${i}" aria-pressed="false">Mark</button><span class="part" id="part_t${i}" hidden></span></div>`).join(""):`<p class="hint">No toilets inside this home.</p>`;
   $$("#roomList [data-purpose]").forEach((s,i)=>s.value=rp[i]||"");$$("#roomList [data-rdir]").forEach((s,i)=>s.value=rd[i]||"");$$("#toiletList [data-tdir]").forEach((s,i)=>s.value=td[i]||"");
   if(preset)for(const k in MARKS)delete MARKS[k];
   Object.keys(MARKS).forEach(id=>{if(!$(selId(id)))delete MARKS[id];});
@@ -1010,7 +1023,7 @@ function buildRoomRows(preset){
 }
 /* Marking rooms on the plan */
 const MARKS={};let armed=null;
-function zoneAt(r,x,y){if(x<r.x0||x>r.x1||y<r.y0||y>r.y1)return null;const fx=(x-r.x0)/(r.x1-r.x0)*3,fy=(y-r.y0)/(r.y1-r.y0)*3;
+function zoneAt9(r,x,y){if(x<r.x0||x>r.x1||y<r.y0||y>r.y1)return null;const fx=(x-r.x0)/(r.x1-r.x0)*3,fy=(y-r.y0)/(r.y1-r.y0)*3;
   const c=Math.min(2,Math.floor(fx)),w=Math.min(2,Math.floor(fy)),dc=fx-c,dr=fy-w,band=0.18;const G=[["NW","N","NE"],["W","C","E"],["SW","S","SE"]];
   let nc=c,nr=w,best=1;if(dc<band&&c>0&&dc<best){nc=c-1;nr=w;best=dc;}if(1-dc<band&&c<2&&1-dc<best){nc=c+1;nr=w;best=1-dc;}
   if(dr<band&&w>0&&dr<best){nc=c;nr=w-1;best=dr;}if(1-dr<band&&w<2&&1-dr<best){nc=c;nr=w+1;best=1-dr;}
@@ -2231,6 +2244,7 @@ function z16SVG(f,its,door){const g=f.geo,P=PLANS.floor;if(!g||!P||!P.url)return
   const col={good:"#2e7d4f",ok:"#b7791f",bad:"#b3261e"};
   let o=`<svg viewBox="${vx} ${vy} ${vw} ${vh}" width="100%" style="max-width:560px;display:block;margin:auto;background:#fff;border-radius:8px" role="img" aria-label="Floor plan with the 16 Vastu zones drawn from the centre"><image href="${P.url}" x="0" y="0" width="${W}" height="${H}" preserveAspectRatio="none" opacity=".55"/>`;
   o+=`<rect x="${X0}" y="${Y0}" width="${X1-X0}" height="${Y1-Y0}" fill="none" stroke="#b3261e" stroke-width="${fs/5}"/>`;
+  for(let k=1;k<9;k++){o+=`<line x1="${X0+(X1-X0)*k/9}" y1="${Y0}" x2="${X0+(X1-X0)*k/9}" y2="${Y1}" stroke="#D97706" stroke-width="${fs/20}" opacity=".45"/><line x1="${X0}" y1="${Y0+(Y1-Y0)*k/9}" x2="${X1}" y2="${Y0+(Y1-Y0)*k/9}" stroke="#D97706" stroke-width="${fs/20}" opacity=".45"/>`;}
   for(let k=0;k<32;k++){const [x,y,dx,dy]=ray(315+k*11.25);o+=`<line x1="${x}" y1="${y}" x2="${x+dx*fs*0.7}" y2="${y+dy*fs*0.7}" stroke="#555" stroke-width="${fs/12}"/>`;}
   for(let k=0;k<16;k++){const [x,y]=ray(11.25+k*22.5);o+=`<line x1="${cx}" y1="${cy}" x2="${x}" y2="${y}" stroke="#c99a06" stroke-width="${fs/9}" opacity=".9"/>`;}
   for(let k=0;k<16;k++){const [x,y,dx,dy]=ray(k*22.5);const z=Z16N[k];o+=`<text x="${x+dx*fs*1.5}" y="${y+dy*fs*1.5+fs*0.35}" font-size="${fs*(z.length<3?1:0.8)}" font-family="sans-serif" font-weight="700" text-anchor="middle" fill="#1f3b3e">${z}</text>`;}
@@ -2263,7 +2277,7 @@ function z16HTML(f,ents){const M=MODES[f.mode]||MODES.apartment;if(M.kind==="lan
   return `<div class="panel"><h2>16-zone analysis of your ${esc(M.unit||"home")}</h2>
    <p class="hint">Classical Vastu divides a home into 8 directions. Each one is split in half to give 16 zones of 22.5°, measured from the centre (Brahmasthan). Every zone governs one area of life. ${its.some(i=>i.exact)?"Rooms you marked on the plan are placed exactly. Rooms you did not mark use the direction you chose.":"You did not mark rooms on the plan, so each room uses the direction you chose. Mark them in step 4 for the exact zone."}</p>
    ${z16SVG(f,its,door)}
-   ${its.length?`<p class="hint" style="margin-top:8px">${its.map(i=>`<strong>${i.no}</strong> ${esc(i.label)}`).join(" · ")}${door?" · <strong>"+PADA[door.pada][0]+"</strong> main door":""}. Green is good, amber is acceptable, red is a dosha. The dashed square is the Brahmasthan.</p>`:""}
+   ${its.length?`<p class="hint" style="margin-top:8px">${its.map(i=>`<strong>${i.no}</strong> ${esc(i.label)}`).join(" · ")}${door?" · <strong>"+PADA[door.pada][0]+"</strong> main door":""}. Green is good, amber is acceptable, red is a dosha. The faint 9×9 grid shows the 81 padas; the dashed square in the middle (the central 3×3 padas) is the Brahmasthan.</p>`:""}
    <p style="margin-top:8px"><strong>${nB} ${nB===1?"placement needs":"placements need"} attention, ${nO} ${nO===1?"is":"are"} acceptable and ${nG} ${nG===1?"is":"are"} good.</strong></p></div>
   <div class="panel"><h2>Main entrance: the 32 door padas</h2>${doorHTML(f,M)}
    <div class="item"><h4>Door vedha: what should not block the door</h4><p>Brihad Vastu Mala (153–155, from Varahamihira) says a main door is "pierced" (viddha) when one of these stands straight in front of it: a road running into it (harm to the head of the family), a tree (bad for the children), mud or a puddle (grief), a drain or water channel (needless spending), a well (fits and nervous illness), a temple or idol (loss), a pillar or pole (trouble for the women), a corner of another building, or a wheel or machine. It is not a dosha if the obstacle is more than twice the door's height away.</p>
@@ -2290,7 +2304,7 @@ const POS_TXT={SW:"The South-West of the building gives stability, a strong head
 const CUT_TXT={NE:"The flat's North-East corner is missing, which weakens clarity, growth and the blessings of elders.",SW:"The flat's South-West corner is missing, which weakens stability and the head of the family.",
  NW:"The flat's North-West corner is missing, which can reduce support from others.",SE:"The flat's South-East corner is missing, which can affect cash flow and energy."};
 function flatGeo(f,fl){const g=f.geo;const W=g?g.W:1,H=g?g.H:1;const cx=(fl.x0+fl.x1)/2,cy=(fl.y0+fl.y1)/2;
-  const pos=g?(zoneAt(g.rect,Math.min(Math.max(cx,g.rect.x0),g.rect.x1),Math.min(Math.max(cy,g.rect.y0),g.rect.y1))||{zone:"C"}).zone:"C";
+  const pos=g?(zoneAt9(g.rect,Math.min(Math.max(cx,g.rect.x0),g.rect.x1),Math.min(Math.max(cy,g.rect.y0),g.rect.y1))||{zone:"C"}).zone:"C";
   const w=(fl.x1-fl.x0)*W,h=(fl.y1-fl.y0)*H,asp=Math.max(w,h)/Math.max(1,Math.min(w,h));let door=null;
   if(fl.door){const dx=(fl.door.x-cx)*W,dy=(fl.door.y-cy)*H,b=(Math.atan2(dx,-dy)*180/Math.PI+360)%360;door={b,pada:Math.floor(((b-315+360)%360)/11.25)%32,dir:DIR8[Math.round(b/45)%8]};}
   return {pos,asp,door};}
@@ -2826,7 +2840,7 @@ function bvmLandHTML(f){const land=BVM_MODES.includes(f.mode);const b=f.bvm||{};
   const ov=hnOk?dvVarga(hn):null,gv=vilOk?dvVarga(vil):null;
   if(hnOk||vilOk)add("neutral","Names in Hindi",`The book counts Hindi letters, so the checks below use ${hnOk?`<strong>${esc(hn)}</strong> for the owner`:""}${hnOk&&vilOk?" and ":""}${vilOk?`<strong>${esc(vil)}</strong> for the place`:""}. If your family spells these differently, correct them in step 2.`);
   if(ov&&gv&&vd&&vd!=="C"){const sum=ov.num+gv.num+BVM_DIGNUM[vd];const j=sum%3;
-    add(j===1?"good":j===2?"ok":"bad",`Bhumi: ${["Rakshasi","Jagrit (awake)","Samangati (even)"][j]}`,`Brihad Vastu Mala (94–95) adds the numbers of the owner's name (${esc(hn.split(/\s+/)[0])}: ${ov.letter} varga = ${ov.num}), the place (${esc(vil)}: ${gv.letter} varga = ${gv.num}) and the direction of the plot in it (${DIRNAME[vd][1]} = ${BVM_DIGNUM[vd]}) from the dig-varga chakra (p. 7). The total ${sum} leaves ${j||3} when divided by 3. ${j===1?"Remainder 1 is Jagrit bhumi: the land is awake and good to live on.":j===2?"Remainder 2 is Samangati bhumi: middling.":"Remainder 3 is Rakshasi bhumi, which the book says brings death to those who live on it. Ask a Vastu expert before building here."}`);
+    add(j===1?"good":j===2?"ok":"bad",`Bhumi: ${["Rakshasi","Jagrit (awake)","Samangati (even)"][j]}`,`Brihad Vastu Mala (94–95) adds the numbers of the owner's name (${esc(hn.split(/\s+/)[0])}: ${vgL(ov.v)} = ${ov.num}), the place (${esc(vil)}: ${vgL(gv.v)} = ${gv.num}) and the direction of the plot in it (${DIRNAME[vd][1]} = ${BVM_DIGNUM[vd]}) from the dig-varga chakra (p. 7). The total ${sum} leaves ${j||3} when divided by 3. ${j===1?"Remainder 1 is Jagrit bhumi: the land is awake and good to live on.":j===2?"Remainder 2 is Samangati bhumi: middling.":"Remainder 3 is Rakshasi bhumi, which the book says brings death to those who live on it. Ask a Vastu expert before building here."}`);
     const r=sum%9,D=BVM_DD[r];const seq=[0,1,2,3,4,5,6,7,8].map(i=>BVM_DD[(r+i)%9]);
     add(["Ju","Me","Ve","Mo"].includes(D[0])?"good":"bad",`Dig-dasha of the house: starts in ${PL[D[0]]}`,`By the ashtottari dig-dasha (21–26), the same total ${sum} divided by 9 leaves ${r||9}, so the house's life starts in ${PL[D[0]]}'s dasha of ${D[1]} years, which brings ${D[2]}. The order after that is ${seq.slice(1).map(x=>`${PL[x[0]]} ${x[1]} years (${x[2]})`).join(", ")}.`);}
   else add("neutral","Bhumi: Jagrit, Samangati or Rakshasi","Enter the main owner's name and the village, town or colony name in Hindi, and the side of it the plot is on (step 2), to work this out (94–95).");
@@ -2857,9 +2871,9 @@ function bvmLandHTML(f){const land=BVM_MODES.includes(f.mode);const b=f.bvm||{};
   if(owner&&vilOk){const vr=dvNameRashi(vil);if(vr){const h=((vr.rashi-owner.rashi+12)%12)+1;const g=[2,5,9,10,11].includes(h);
     add(g?"good":"bad","Place name and your rashi",`Narayan Bhatt and others (20): the village or town's name rashi should be the 2nd, 5th, 9th, 10th or 11th from the owner's. ${esc(vil)} starts with ${vr.syl}, which is ${RASHI[vr.rashi]}; that is the ${h}th from the owner's ${RASHI[owner.rashi]}${g?", which is good.":", which the book says is not good for living there."} Bhavan Bhaskar (p. 13) gives the result: ${g?"good for living":[1,7].includes(h)?"the 1st or 7th brings enmity":[3,6].includes(h)?"the 3rd or 6th brings loss":"the 4th, 8th or 12th brings illness"}.`);}}
   if(vd&&["NE","SE","SW","NW"].includes(vd))add("bad","A corner of the place",`Bhavan Bhaskar (p. 13): the four corners of a village or town belong to the rakshasis Charaki (north-east), Vidari (south-east), Putana (south-west) and Paparakshasi (north-west), so living in a corner of the place is a dosha. The property is in the ${DIRNAME[vd][1].toLowerCase()} of the place.`);
-  {const dvr=bvmDirVarga(ov,vd);if(dvr)add(dvr.st,"Your varga and the side of the place",`Brihad Vastu Mala (17, 19) and Narad Purana (in Bhavan Bhaskar, p. 12): each of the eight vargas rules a direction, and the 5th varga from yours is its enemy. ${esc(hn.split(/\s+/)[0])} is in the ${ov.letter} varga (${BVM_VARGA_ANIMAL[ov.v]}), and the property is in the ${DIRNAME[vd][1]} of the place: ${dvr.t}.${b.vLat?" The side was worked out from the property's latitude and longitude.":""}`);}
+  {const dvr=bvmDirVarga(ov,vd);if(dvr)add(dvr.st,"Your varga and the side of the place",`Brihad Vastu Mala (17, 19) and Narad Purana (in Bhavan Bhaskar, p. 12): each of the eight vargas rules a direction, and the 5th varga from yours is its enemy. ${esc(hn.split(/\s+/)[0])} is in the ${vgL(ov.v)}, whose animal is the ${BVM_VARGA_ANIMAL[ov.v]}, and the property is in the ${DIRNAME[vd][1]} of the place: ${dvr.t}.${b.vLat?" The side was worked out from the property's latitude and longitude.":""}`);}
   if(ov&&gv){const o1=ov.v+1,g1=gv.v+1,ko=((2*o1+g1)%8)||8,kg=((2*g1+o1)%8)||8;
-    add(ko===kg?"ok":"neutral","Kakini: who owes whom",`Kakini (18): double your own varga number and add the other's, then divide by 8. ${esc(hn.split(/\s+/)[0])} (${ov.letter} varga, ${o1}): ${o1}×2 + ${g1} = ${2*o1+g1}, remainder ${ko}. ${esc(vil)} (${gv.letter} varga, ${g1}): ${g1}×2 + ${o1} = ${2*g1+o1}, remainder ${kg}. ${ko===kg?"They are equal, so neither owes the other.":`The two books read this differently. Brihad Vastu Mala (18) says the one with more is the debtor: ${ko<kg?"the place owes you, so living here brings you gain":"you owe the place, so it takes more from you than it gives"}. Bhavan Bhaskar (p. 13) takes your number (${ko}) as your gain and the place's (${kg}) as your expense: ${ko>kg?"gain is larger, so it is good":"expense is larger, so it is not good"}.`}${(gv.v-ov.v+8)%8===4?` Also, ${gv.letter} is the 5th varga from ${ov.letter}, an enemy pair (17).`:""}`);}
+    add(ko===kg?"ok":"neutral","Kakini: who owes whom",`Kakini (18): double your own varga number and add the other's, then divide by 8. ${esc(hn.split(/\s+/)[0])} (${vgL(ov.v)}, ${o1}): ${o1}×2 + ${g1} = ${2*o1+g1}, remainder ${ko}. ${esc(vil)} (${vgL(gv.v)}, ${g1}): ${g1}×2 + ${o1} = ${2*g1+o1}, remainder ${kg}. ${[ov,gv].filter(x=>x.ch&&x.pos).map(x=>`${x.ch} is letter ${x.pos} of ${vgL(x.v)}, and ${vgL(x.v)} is varga ${x.v+1} of the eight.`).join(" ")} The varga number (अ 1, क 2, च 3, ट 4, त 5, प 6, य 7, श 8) is used here, not the letter's place inside its varga. ${ko===kg?"They are equal, so neither owes the other.":`The two books read this differently. Brihad Vastu Mala (18) says the one with more is the debtor: ${ko<kg?"the place owes you, so living here brings you gain":"you owe the place, so it takes more from you than it gives"}. Bhavan Bhaskar (p. 13) takes your number (${ko}) as your gain and the place's (${kg}) as your expense: ${ko>kg?"gain is larger, so it is good":"expense is larger, so it is not good"}.`}${(gv.v-ov.v+8)%8===4?` Also, ${vgL(gv.v)} is the 5th varga from ${vgL(ov.v)}, an enemy pair (17).`:""}`);}
   if(vilOk){const vr=dvNameRashi(vil);const res=(f.owners||[]).map(o=>{try{if(!o.ch)return null;const M=o.ch.planets.find(p=>p.k==="Mo");const jn=Math.floor(M.lon/(360/27))%27;const n=((jn-vr.nak+27)%27)+1;return {o,jn,n,r:bvmNara(n)};}catch(e){return null;}}).filter(Boolean);
     if(vr&&res.length){const worst=res.some(x=>x.r[3]==="bad")?(res.every(x=>x.r[3]==="bad")?"bad":"ok"):"good";
       add(worst,"Place nakshatra for each person who lives here",`Vasturatnavali (10–12): count from the place's nakshatra to each person's birth nakshatra and place the count on a human figure: 5 on the head bring gain, 3 on the mouth loss of money, 5 on the belly wealth and grain, 6 on the feet trouble for the wife and poverty, 1 on the back loss of position, 4 on the navel prosperity, then 1 each on the private parts (fear), right hand (grief) and left hand (quarrels). ${esc(vil)} starts with ${vr.syl}, which is ${BVM_NAK[vr.nak]}.<br>${res.map(x=>`<strong>${esc((x.o.name||"").split(/\s+/)[0])}</strong>: born in ${BVM_NAK[x.jn]}, count ${x.n}, on the ${x.r[1]}: ${x.r[2]} (${x.r[3]==="good"?"good":"not good"}).`).join("<br>")}`);}}
@@ -2907,8 +2921,9 @@ function dvFirst(s){s=dvClean(s).split(/\s+/)[0]||"";if(!s)return null;let c=s[0
   return {c,v,vowelStart:false};}
 /* Dig-varga of the first letter (BVM p. 5-7) */
 function dvVarga(s){const f=dvFirst(s);if(!f)return null;const c=f.c;let v;
+  const GR=["","कखगघङ","चछजझञ","टठडढण","तथदधन","पफबभम","यरलव","शषसह"];
   if(f.vowelStart)v=0;else if("कखगघङ".includes(c))v=1;else if("चछजझञ".includes(c))v=2;else if("टठडढण".includes(c))v=3;else if("तथदधन".includes(c))v=4;else if("पफबभम".includes(c))v=5;else if("यरलव".includes(c))v=6;else v=7;
-  return {v,dir:BVM_VARGA[v][1],letter:BVM_VARGA[v][0],num:BVM_DIGNUM[BVM_VARGA[v][1]]};}
+  return {v,ch:f.vowelStart?"":c,pos:f.vowelStart?0:GR[v].indexOf(c)+1,dir:BVM_VARGA[v][1],letter:BVM_VARGA[v][0],num:BVM_DIGNUM[BVM_VARGA[v][1]]};}
 /* Avakahada chakra: name syllable -> nakshatra pada -> name rashi */
 const DV_AVK="चू चे चो ला|ली लू ले लो|अ इ उ ए|ओ वा वी वू|वे वो का की|कू घ ङ छ|के को हा ही|हू हे हो डा|डी डू डे डो|मा मी मू मे|मो टा टी टू|टे टो पा पी|पू ष ण ठ|पे पो रा री|रू रे रो ता|ती तू ते तो|ना नी नू ने|नो या यी यू|ये यो भा भी|भू धा फा ढा|भे भो जा जी|खी खू खे खो|गा गी गू गे|गो सा सी सू|से सो दा दी|दू थ झ ञ|दे दो चा ची".split("|").map(x=>x.split(" "));
 function dvNameRashi(s){const f=dvFirst(s);if(!f)return null;let c=f.c;if(c==="श")c="स";if(c==="ब")c="व";if(c==="क"&&/^क्ष/.test(dvClean(s)))c="क";
@@ -2962,12 +2977,14 @@ document.addEventListener("focusin",e=>{if(e.target&&e.target.closest&&e.target.
 /* ---------- Place checks for the people who live there (BVM 10-12, 17, 18, 19) ---------- */
 const BVM_NARA=[[5,"head","gain (labh)","good"],[3,"mouth","loss of money","bad"],[5,"belly","wealth and grain","good"],[6,"feet","trouble for the wife and poverty","bad"],[1,"back","loss of position","bad"],[4,"navel","prosperity","good"],[1,"private parts","fear and pain","bad"],[1,"right hand","grief","bad"],[1,"left hand","quarrels and splits","bad"]];
 function bvmNara(n){let c=0;for(const r of BVM_NARA){c+=r[0];if(n<=c)return r;}return BVM_NARA[8];}
+const VG_ROMAN=["A","Ka","Cha","Ṭa","Ta","Pa","Ya","Sha"];
+function vgL(v){return `${BVM_VARGA[v][0]}-वर्ग (${VG_ROMAN[v]}-varga)`;}
 const BVM_VARGA_ANIMAL=["Garuda","cat","lion","dog","snake","rat","deer","ram"];
 /* the 5th varga is the enemy (17); Garuda, cat, lion and dog overpower snake, rat, deer and ram */
 function bvmDirVarga(ov,vd){if(!ov||!vd||vd==="C")return null;const dv=BVM_VARGA.findIndex(x=>x[1]===vd);if(dv<0)return null;
-  if(dv===ov.v)return {st:"good",t:`it is the direction of your own varga (${BVM_VARGA[dv][0]}), which is fine`};
-  if((dv-ov.v+8)%8!==4)return {st:"good",t:`its varga (${BVM_VARGA[dv][0]}, ${BVM_VARGA_ANIMAL[dv]}) is not the 5th from yours, so there is no objection`};
-  return {st:ov.v<4?"ok":"bad",t:`its varga (${BVM_VARGA[dv][0]}, ${BVM_VARGA_ANIMAL[dv]}) is the 5th from yours, the opposite direction. Narad Purana, as quoted in Bhavan Bhaskar (p. 12), says not to live there.${ov.v<4?` Brihad Vastu Mala's own example (19) points the other way for your ${BVM_VARGA_ANIMAL[ov.v]} varga, which overpowers the ${BVM_VARGA_ANIMAL[dv]}, so the two books differ here`:""}`};}
+  if(dv===ov.v)return {st:"good",t:`it is the direction of your own varga (${vgL(dv)}), which is fine`};
+  if((dv-ov.v+8)%8!==4)return {st:"good",t:`its varga (${vgL(dv)}, ${BVM_VARGA_ANIMAL[dv]}) is not the 5th from yours, so there is no objection`};
+  return {st:ov.v<4?"ok":"bad",t:`its varga (${vgL(dv)}, ${BVM_VARGA_ANIMAL[dv]}) is the 5th from yours, the opposite direction. Narad Purana, as quoted in Bhavan Bhaskar (p. 12), says not to live there.${ov.v<4?` Brihad Vastu Mala's own example (19) points the other way for your ${BVM_VARGA_ANIMAL[ov.v]} varga, which overpowers the ${BVM_VARGA_ANIMAL[dv]}, so the two books differ here`:""}`};}
 /* direction of the property from the place's centre */
 function bvmBearing(la1,lo1,la2,lo2){const dN=(la2-la1)*111.2,dE=(lo2-lo1)*111.2*Math.cos(la1*Math.PI/180);const km=Math.hypot(dN,dE);
   if(km<0.3)return {dir:"C",km};const a=(Math.atan2(dE,dN)*180/Math.PI+360)%360;return {dir:["N","NE","E","SE","S","SW","W","NW"][Math.round(a/45)%8],km};}
@@ -3226,91 +3243,101 @@ function mdTableHTML(ch,I){const now=Date.now(),yr=365.2425*864e5,u=I.utc;return
 /* Female charts: BPHS's lists say "wife"; read them as "husband" */
 function genderFix(html,g){if(g!=="Female")return html;return html.replace(/BPHS lists:(<\/strong>)?[^<]*/g,s=>s.replace(/\bwives\b/g,"husbands").replace(/\bwife\b/g,"husband"));}
 /* ===== Gemini Vision floor-plan reading (browser only; the key stays in this browser's localStorage) ===== */
-const GEM_LS="nivasaveda_gemini_key",GEM_MODEL="gemini-2.5-flash";let GEM_LAST=null;
+const GEM_LS="nivasaveda_gemini_key",GEM_MODEL="gemini-3.5-flash-lite";let GEM_LAST=null,GEM_USED=null;
+/* Tried in order; a 404 (model not available for this key) moves on to the next. If all fail, we ask Google which flash models this key can use. */
+const GEM_MODELS=["gemini-3.5-flash-lite","gemini-3.8-flash","gemini-3.6-flash"];
 const gemGet=()=>{try{return localStorage.getItem(GEM_LS)||"";}catch(e){return "";}};
 const gemSet=v=>{try{v?localStorage.setItem(GEM_LS,v):localStorage.removeItem(GEM_LS);return true;}catch(e){return false;}};
 const GD8=["N","NE","E","SE","S","SW","W","NW"],GZ16=["N","NNE","NE","ENE","E","ESE","SE","SSE","S","SSW","SW","WSW","W","WNW","NW","NNW","C"];
 const GZ16TO8={N:"N",NNE:"N",NE:"NE",ENE:"E",E:"E",ESE:"E",SE:"SE",SSE:"S",S:"S",SSW:"S",SW:"SW",WSW:"W",W:"W",WNW:"W",NW:"NW",NNW:"N",C:"C"};
 const GSHAPE_MAP={Rectangular:"rect",Square:"square",Gaumukhi:"gaumukhi",Vyaghramukhi:"shermukhi",Irregular:"irregular"};
 function gemTypes(){return [...new Set([...MODES[curMode()].rooms,"toilet","entrance","stairs","shaft","other"])];}
-function gemSchema(){return {type:"OBJECT",properties:{
-  plot_facing:{type:"STRING",enum:GD8},
-  plot_shape:{type:"STRING",enum:Object.keys(GSHAPE_MAP)},
-  entrance_pada:{type:"STRING",description:"Main door pada of the 32-pada ring, e.g. N4, E3, S3, W5 (direction letter + number 1-8 counted clockwise)"},
-  entrance_zone:{type:"STRING",enum:GZ16},
-  entrance_x_pct:{type:"NUMBER",description:"Main door centre, % of image width from the left edge (0-100)"},
-  entrance_y_pct:{type:"NUMBER",description:"Main door centre, % of image height from the top edge (0-100)"},
-  brahmasthan_status:{type:"OBJECT",properties:{status:{type:"STRING",enum:["clear","obstructed"]},reason:{type:"STRING"}},required:["status","reason"]},
-  corner_defects:{type:"ARRAY",items:{type:"OBJECT",properties:{corner:{type:"STRING",enum:GD8},defect:{type:"STRING",enum:["cut","extended"]},note:{type:"STRING"}},required:["corner","defect"]}},
-  rooms:{type:"ARRAY",items:{type:"OBJECT",properties:{name:{type:"STRING"},type:{type:"STRING",enum:gemTypes()},zone_16:{type:"STRING",enum:GZ16},element:{type:"STRING",enum:["Water","Fire","Earth","Air","Space"]},x_pct:{type:"NUMBER"},y_pct:{type:"NUMBER"}},required:["name","type","zone_16","element","x_pct","y_pct"]}}},
- required:["plot_facing","plot_shape","entrance_pada","entrance_zone","entrance_x_pct","entrance_y_pct","brahmasthan_status","corner_defects","rooms"]};}
-function gemPrompt(angle){const lbl=GD8[Math.round(angle/45)%8];return `You are a Vastu Shastra plan reader. Read this floor plan image.
-North on this image points ${angle}° clockwise from the top edge (so the top of the image is roughly ${({N:"North",NE:"North-West",E:"West",SE:"South-West",S:"South",SW:"South-East",W:"East",NW:"North-East"})[lbl]}). Use that to name every direction.
-Return JSON only, following the schema:
-- plot_facing: the direction the main entrance side faces.
-- plot_shape: overall outline.
-- entrance_pada: the main door's pada in the 32-pada ring (8 padas per side, counted clockwise: N1 next to the north-west corner ... E1 next to the north-east corner ... S1 next to the south-east corner ... W1 next to the south-west corner). entrance_zone: its 16-zone direction.
-- entrance_x_pct / entrance_y_pct: the main door centre as a percentage of THIS image's width and height, measured from the top-left corner of the image as given (do not rotate).
-- brahmasthan_status: is the central ninth of the home open, or blocked by a wall, column, stair, toilet or kitchen? Give a short reason.
-- corner_defects: corners that are cut (missing) or extended beyond the rectangle that encloses the home. Empty array if none.
-- rooms: every room, toilet, staircase and shaft. type must be one of: ${gemTypes().join(", ")} (use "toilet" for any bath or WC, "other" if nothing fits). x_pct / y_pct is the room centre as a percentage of the image width and height from the top-left, not rotated. zone_16 is its Vastu zone from the centre of the home (C for the centre). element is the Vastu element of that zone.`;}
+/* Gemini only detects: the outline of the home, the main door and each room's centre. All direction maths is done by our geometry engine (geoPt). */
+function gemSchema(){const pt={type:"OBJECT",properties:{x_pct:{type:"NUMBER"},y_pct:{type:"NUMBER"}},required:["x_pct","y_pct"]};return {type:"OBJECT",properties:{
+  plan_bounds:{type:"OBJECT",description:"Bounding box of the outer walls of the main home only, % of image width/height from the top-left",properties:{x0_pct:{type:"NUMBER"},y0_pct:{type:"NUMBER"},x1_pct:{type:"NUMBER"},y1_pct:{type:"NUMBER"}},required:["x0_pct","y0_pct","x1_pct","y1_pct"]},
+  entrance:{...pt,description:"Centre of the main entrance door of the home"},
+  rooms:{type:"ARRAY",items:{type:"OBJECT",properties:{name:{type:"STRING",description:"Label as written on the plan"},type:{type:"STRING",enum:gemTypes()},x_pct:{type:"NUMBER"},y_pct:{type:"NUMBER"}},required:["name","type","x_pct","y_pct"]}}},
+ required:["plan_bounds","entrance","rooms"]};}
+function gemPrompt(){return `You are reading an architectural floor plan image. Detect positions only. Do not work out any directions, zones or Vastu results.
+Return JSON following the schema. All coordinates are percentages (0-100) of THIS image's width and height, measured from its top-left corner, exactly as the image is given (do not rotate).
+- plan_bounds: the bounding box of the outer walls of the main home (the apartment or house itself). Ignore title blocks, legends, key plans, dimension lines, north arrows, notes, stamps and the page margin.
+- entrance: the centre of the main entrance door of the home.
+- rooms: every labelled room inside plan_bounds, including toilets, baths, kitchen, balconies, store, puja and stairs. name is the label written on the plan; x_pct / y_pct is the centre of that room. type must be one of: ${gemTypes().join(", ")}. Use "bedroom" for the master or largest bedroom, "bedroom2" for other bedrooms, "toilet" for any bath, WC or powder room, "balcony" for balconies, decks and utility balconies, "other" if nothing fits.`;}
 async function gemImage(){const img=await loadImg(images.floor);const W=img.naturalWidth||img.width,H=img.naturalHeight||img.height,k=Math.min(1,1600/Math.max(W,H));
   const c=document.createElement("canvas");c.width=Math.round(W*k);c.height=Math.round(H*k);const g=c.getContext("2d");g.fillStyle="#fff";g.fillRect(0,0,c.width,c.height);g.drawImage(img,0,0,c.width,c.height);return c.toDataURL("image/jpeg",0.9).split(",")[1];}
-async function gemCall(key,angle){const b64=await gemImage();let r;
-  try{r=await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${GEM_MODEL}:generateContent`,{method:"POST",headers:{"Content-Type":"application/json","x-goog-api-key":key},
-    body:JSON.stringify({contents:[{role:"user",parts:[{text:gemPrompt(angle)},{inline_data:{mime_type:"image/jpeg",data:b64}}]}],generationConfig:{temperature:0.1,responseMimeType:"application/json",responseSchema:gemSchema()}})});}
-  catch(e){throw new Error("We could not reach Google from this page. If you are viewing it inside the Claude app, open the site on its own web address (for example GitHub Pages) and try again. Also check your internet connection.");}
-  let j=null;try{j=await r.json();}catch(e){}
-  if(!r.ok){const m=((j&&j.error&&j.error.message)||"").toLowerCase();
-    if(r.status===429||/quota|rate/.test(m))throw new Error("Gemini says the key has hit its rate limit or free quota. Wait a minute and try again, or check your limits in Google AI Studio.");
-    if(r.status===400&&/api key|api_key/.test(m)||r.status===401||r.status===403)throw new Error("Google did not accept this API key. Check that you copied the whole key (it starts with AIza) and that the Gemini API is enabled for it in Google AI Studio.");
-    if(r.status>=500)throw new Error("Gemini is busy or down right now. Try again in a few minutes.");
-    throw new Error(`Gemini could not read the plan (error ${r.status}). Try a clearer, straight-on image.`);}
-  const t=j&&j.candidates&&j.candidates[0]&&j.candidates[0].content&&j.candidates[0].content.parts&&j.candidates[0].content.parts.map(p=>p.text||"").join("");
-  if(!t)throw new Error("Gemini returned no reading for this image. Try a clearer image of the floor plan.");
-  try{return JSON.parse(t);}catch(e){throw new Error("Gemini's answer was not valid JSON. Please try again.");}}
+const GEM_API="https://generativelanguage.googleapis.com/v1beta";
+async function gemPost(key,model,body){let r;try{r=await fetch(`${GEM_API}/models/${encodeURIComponent(model)}:generateContent`,{method:"POST",headers:{"Content-Type":"application/json","x-goog-api-key":key},body});}
+  catch(e){throw Object.assign(new Error("We could not reach Google from this page. AI auto-read works on our live site (prityiway-commits.github.io/Nivasaveda), not inside the Claude preview. Also check your internet connection."),{net:true});}
+  let j=null;try{j=await r.json();}catch(e){}return {r,j};}
+async function gemListFlash(key,tried){try{const r=await fetch(`${GEM_API}/models?pageSize=200`,{headers:{"x-goog-api-key":key}});if(!r.ok)return [];const j=await r.json();
+  const v=n=>(n.match(/(\d+(?:\.\d+)?)/)||[0,0])[1]*1;
+  return (j.models||[]).filter(m=>(m.supportedGenerationMethods||[]).includes("generateContent")&&/flash/.test(m.name)&&!/(tts|audio|image|live|embedding|thinking-exp)/.test(m.name)).map(m=>m.name.replace(/^models\//,"")).filter(n=>!tried.includes(n)).sort((a,b)=>v(b)-v(a)||(/lite/.test(a)?1:0)-(/lite/.test(b)?1:0)).slice(0,3);}catch(e){return [];}}
+function gemErr(status,j,model){const g=j&&j.error||{};const msg=g.message||"(no message)";const exact=`Google said (HTTP ${status}${g.status?" "+g.status:""}, model ${model}): ${msg}`;const m=msg.toLowerCase();
+  if(status===429||/quota|rate limit/.test(m))return "Gemini says this key has hit its rate limit or free quota. Wait a minute and try again. "+exact;
+  if((status===400&&/api key|api_key/.test(m))||status===401||status===403)return "Google did not accept this API key. Check that the whole key was copied and the Gemini API is enabled for it in Google AI Studio. "+exact;
+  if(status>=500)return "Gemini is busy or down right now. Try again in a few minutes. "+exact;
+  return exact;}
+async function gemCall(key,angle){const b64=await gemImage();
+  const body=JSON.stringify({contents:[{role:"user",parts:[{text:gemPrompt()},{inline_data:{mime_type:"image/jpeg",data:b64}}]}],generationConfig:{temperature:0.1,responseMimeType:"application/json",responseSchema:gemSchema()}});
+  const tried=[];let last=null;let queue=[...GEM_MODELS];let listed=false;
+  while(queue.length){const model=queue.shift();tried.push(model);const {r,j}=await gemPost(key,model,body);
+    if(r.ok){GEM_USED=model;const t=j&&j.candidates&&j.candidates[0]&&j.candidates[0].content&&j.candidates[0].content.parts&&j.candidates[0].content.parts.map(p=>p.text||"").join("");
+      if(!t)throw new Error(`Gemini (${model}) returned no reading for this image${j&&j.candidates&&j.candidates[0]&&j.candidates[0].finishReason?" (finish reason "+j.candidates[0].finishReason+")":""}. Try again, or try a clearer image.`);
+      try{return JSON.parse(t);}catch(e){throw new Error(`Gemini (${model}) answered, but not in valid JSON. Please try again.`);}}
+    last={status:r.status,j,model};
+    if(r.status!==404)throw new Error(gemErr(r.status,j,model));
+    if(!queue.length&&!listed){listed=true;queue=await gemListFlash(key,tried);}}
+  throw new Error(`None of the Gemini models we tried are available for this key (${tried.join(", ")}). `+gemErr(last.status,last.j,last.model));}
 /* image % (as uploaded) -> position on the turned plan (0-1) */
 function gemToPlan(xp,yp){const P=PLANS.floor;if(!P)return null;const th=-(P.angle||0)*Math.PI/180;
   const w=P._wh?P._wh[0]:1,h=P._wh?P._wh[1]:1;const x=(xp/100-0.5)*w,y=(yp/100-0.5)*h;
   const X=x*Math.cos(th)-y*Math.sin(th)+P.W/2,Y=x*Math.sin(th)+y*Math.cos(th)+P.H/2;return [X/P.W,Y/P.H];}
-function gemMark(id,xp,yp,z16){const R=PLANS.floor&&PLANS.floor.rect;const q=gemToPlan(xp,yp);let z=R&&q?zoneAt(R,q[0],q[1]):null;
-  if(z)MARKS[id]={x:q[0],y:q[1],...z};const el=$(selId(id));const zone=z?z.zone:GZ16TO8[z16]||"";if(el&&zone&&[...el.options].some(o=>o.value===zone))el.value=zone;return zone;}
+function gemMark(id,xp,yp){const P=PLANS.floor;const q=gemToPlan(xp,yp);if(!P||!q)return "";
+  const x=Math.min(Math.max(q[0],P.rect.x0),P.rect.x1),y=Math.min(Math.max(q[1],P.rect.y0),P.rect.y1);const z=zoneAt(P.rect,x,y);if(!z)return "";
+  MARKS[id]={x,y,...z,src:[xp,yp]};nvSetSel(id,z.zone);return z.zone;}
 function gemApply(J,model){const types=MODES[curMode()].rooms;const R=(J.rooms||[]).filter(r=>r&&isFinite(+r.x_pct)&&isFinite(+r.y_pct));
+  const B=J.plan_bounds;NV_BOUNDS=B&&[B.x0_pct,B.y0_pct,B.x1_pct,B.y1_pct].every(v=>isFinite(+v))&&+B.x1_pct>+B.x0_pct&&+B.y1_pct>+B.y0_pct?{x0_pct:+B.x0_pct,y0_pct:+B.y0_pct,x1_pct:+B.x1_pct,y1_pct:+B.y1_pct}:null;
+  const br=nvBoundsRect();if(br&&PLANS.floor)PLANS.floor.rect=br;
   const rooms=R.filter(r=>types.includes(r.type)).slice(0,15),toil=R.filter(r=>r.type==="toilet").slice(0,10),skipped=R.filter(r=>!types.includes(r.type)&&!["toilet","entrance","stairs"].includes(r.type));
   if(rooms.length)$("#nRooms").value=rooms.length;$("#nToilets").value=toil.length;
   buildRoomRows({rooms:rooms.map(r=>r.type),roomDirs:rooms.map(()=>""),toilets:toil.map(()=>"")});
-  rooms.forEach((r,i)=>gemMark("r"+i,+r.x_pct,+r.y_pct,r.zone_16));toil.forEach((r,i)=>gemMark("t"+i,+r.x_pct,+r.y_pct,r.zone_16));
-  const st=R.find(r=>r.type==="stairs");if(st&&$("#r_stairs")){const q=gemToPlan(+st.x_pct,+st.y_pct),Rr=PLANS.floor.rect,z=q&&Rr?zoneAt(Rr,q[0],q[1]):null;const zone=z?z.zone:GZ16TO8[st.zone_16];if(zone)$("#r_stairs").value=zone;}
-  if(isFinite(+J.entrance_x_pct)&&isFinite(+J.entrance_y_pct)&&$(selId("door")))gemMark("door",+J.entrance_x_pct,+J.entrance_y_pct,J.entrance_zone);
-  if(J.plot_facing&&$("#pFacing")&&[...$("#pFacing").options].some(o=>o.value===J.plot_facing))$("#pFacing").value=J.plot_facing;
-  if(!MODES[curMode()].inBuilding&&GSHAPE_MAP[J.plot_shape]&&$("#pShape"))$("#pShape").value=GSHAPE_MAP[J.plot_shape];
-  if(Array.isArray(J.corner_defects)){SHAPE_DIRS.forEach(d=>{const el=$("#sh_"+d);if(el)el.value="";});J.corner_defects.forEach(c=>{const el=$("#sh_"+c.corner);if(el)el.value=c.defect==="extended"?"ext":"cut";});shapeTouched=true;}
-  GEM_LAST={...J,model:model||GEM_MODEL,at:Date.now()};showParts();
-  return {rooms:rooms.length,toilets:toil.length,skipped:skipped.map(r=>r.name||r.type)};}
+  rooms.forEach((r,i)=>gemMark("r"+i,+r.x_pct,+r.y_pct));toil.forEach((r,i)=>gemMark("t"+i,+r.x_pct,+r.y_pct));
+  const st=R.find(r=>r.type==="stairs");if(st&&$("#r_stairs")){const P=PLANS.floor,q=gemToPlan(+st.x_pct,+st.y_pct),z=q&&P?zoneAt(P.rect,Math.min(Math.max(q[0],P.rect.x0),P.rect.x1),Math.min(Math.max(q[1],P.rect.y0),P.rect.y1)):null;if(z)$("#r_stairs").value=z.zone;}
+  const E=J.entrance||{};let door=null;if(isFinite(+E.x_pct)&&isFinite(+E.y_pct)&&$(selId("door"))){gemMark("door",+E.x_pct,+E.y_pct);const P=PLANS.floor,m=MARKS.door;if(m&&P)door=geoPt(P.rect,m.x,m.y,P.W,P.H);}
+  if(door&&$("#pFacing")){const side=PADA[door.pada][0][0];if([...$("#pFacing").options].some(o=>o.value===side))$("#pFacing").value=side;}
+  const P=PLANS.floor,calc=id=>{const m=MARKS[id];return m&&P?geoPt(P.rect,m.x,m.y,P.W,P.H):null;};
+  const out=[...rooms.map((r,i)=>({name:r.name,type:r.type,g:calc("r"+i)})),...toil.map((r,i)=>({name:r.name,type:"toilet",g:calc("t"+i)}))].filter(r=>r.g);
+  const inC=out.filter(r=>r.g.centre&&["toilet","kitchen","stairs","store"].includes(r.type));
+  const bs={status:inC.length?"obstructed":"clear",reason:inC.length?`${inC.map(r=>r.name).join(", ")} ${inC.length>1?"fall":"falls"} inside the central ninth of the plan.`:"No toilet, kitchen, store or stair falls inside the central ninth of the plan."};
+  GEM_LAST={plan_bounds:NV_BOUNDS,model:model||GEM_MODEL,at:Date.now(),brahmasthan_status:bs,entrance:door?{deg:Math.round(door.deg),z16:door.z16,pada:PADA[door.pada][0]}:null,
+    rooms:out.map(r=>({name:r.name,type:r.type,deg:Math.round(r.g.deg),z16:r.g.z16,z8:r.g.z8}))};
+  showParts();nvLive();
+  return {rooms:rooms.length,toilets:toil.length,skipped:skipped.map(r=>r.name||r.type),door:GEM_LAST.entrance,bs};}
 function gemUI(){const k=gemGet();$("#gemBadge").textContent=k?"Key Saved ✓":"No key";$("#gemBadge").className="pill "+(k?"good":"neutral");$("#gemClear").hidden=!k;$("#gemKey").value="";$("#gemKey").placeholder=k?"Saved: AIza…"+k.slice(-4):"AIzaSy…";}
 function gemMsg(t,cls){const m=$("#gemMsg");m.className="gemmsg "+(cls||"");m.innerHTML=t;}
 async function gemRun(){const key=gemGet();if(!images.floor){gemMsg("Upload your floor plan image first (PNG, JPG or WebP).","bad");return;}
   if(!key){$("#gemBox").open=true;gemMsg("Paste your Google AI Studio key in Gemini AI Settings above, or try the demo plan.","bad");return;}
   const b=$("#gemRun");b.disabled=true;gemMsg('<span class="spin" aria-hidden="true"></span> Analyzing Vastu Purusha Mandala &amp; 16 Zones...',"busy");
-  try{const J=await gemCall(key,+$("#northFloor").value||0);const r=gemApply(J);gemDone(r,J,false);}
+  try{const J=await gemCall(key,0);const r=gemApply(J,GEM_USED);gemDone(r,J,false);}
   catch(e){gemMsg(esc(e.message||String(e)),"bad");}finally{b.disabled=false;}}
-function gemDone(r,J,demo){gemMsg(`✓ ${demo?"Demo plan read":"Gemini read your plan"}: ${r.rooms} room${r.rooms===1?"":"s"}, ${r.toilets} toilet${r.toilets===1?"":"s"}${J.entrance_pada?`, main door ${esc(J.entrance_pada)}`:""}, Brahmasthan ${esc(J.brahmasthan_status&&J.brahmasthan_status.status||"?")}${(J.corner_defects||[]).length?`, ${J.corner_defects.map(c=>esc(c.corner+" "+c.defect)).join(", ")}`:""}. Everything is filled in on the next step. Check the marks and correct anything the AI got wrong.${r.skipped.length?` Not used: ${r.skipped.map(esc).join(", ")}.`:""}`,"good");toast("Plan read. Check the rooms on the next step.");}
-const GEM_DEMO={plot_facing:"E",plot_shape:"Rectangular",entrance_pada:"E4",entrance_zone:"E",entrance_x_pct:95,entrance_y_pct:47,brahmasthan_status:{status:"clear",reason:"The central hall is open with no wall, column or toilet in the middle ninth."},corner_defects:[],
-  rooms:[{name:"Master bedroom",type:"bedroom",zone_16:"SW",element:"Earth",x_pct:20,y_pct:82},{name:"Bedroom 2",type:"bedroom2",zone_16:"WNW",element:"Air",x_pct:12,y_pct:30},{name:"Kitchen",type:"kitchen",zone_16:"NE",element:"Water",x_pct:80,y_pct:12},{name:"Living room",type:"living",zone_16:"E",element:"Air",x_pct:82,y_pct:45},{name:"Puja",type:"puja",zone_16:"N",element:"Water",x_pct:55,y_pct:15},{name:"Dining",type:"dining",zone_16:"W",element:"Space",x_pct:18,y_pct:55},{name:"Toilet 1",type:"toilet",zone_16:"NNE",element:"Water",x_pct:70,y_pct:10},{name:"Toilet 2",type:"toilet",zone_16:"WSW",element:"Earth",x_pct:12,y_pct:62}]};
-async function gemDemo(){gemMsg('<span class="spin" aria-hidden="true"></span> Analyzing Vastu Purusha Mandala &amp; 16 Zones...',"busy");
+function gemDone(r,J,demo){gemMsg(`✓ ${demo?"Demo plan read":"Gemini ("+esc(GEM_USED||GEM_MODEL)+") read your plan"}: ${r.rooms} rooms, ${r.toilets} toilets${r.door?`, main door at ${r.door.deg}° (pada ${esc(r.door.pada)})`:""}, Brahmasthan ${r.bs.status}. Zones were worked out by our geometry engine from the centre of the plan. Check the marks on the next step, and swap or relabel rooms if the layout has changed.${r.skipped.length?` Not used: ${r.skipped.map(esc).join(", ")}.`:""}`,"good");toast("Plan read. Check the rooms on the next step.");}
+const GEM_DEMO={plan_bounds:null,entrance:{x_pct:95,y_pct:47},
+  rooms:[{name:"Master bedroom",type:"bedroom",x_pct:20,y_pct:82},{name:"Bedroom 2",type:"bedroom2",x_pct:12,y_pct:30},{name:"Kitchen",type:"kitchen",x_pct:80,y_pct:12},{name:"Living room",type:"living",x_pct:82,y_pct:45},{name:"Puja",type:"puja",x_pct:55,y_pct:15},{name:"Dining",type:"dining",x_pct:18,y_pct:55},{name:"Toilet 1",type:"toilet",x_pct:70,y_pct:10},{name:"Toilet 2",type:"toilet",x_pct:12,y_pct:62}]};
+async function gemDemo(){gemMsg('<span class="spin" aria-hidden="true"></span> Analyzing Vastu Purusha Mandala &amp; 16 Zones...',"busy");NV_BOUNDS=null;for(const k in MARKS)delete MARKS[k];
   images.floor=svgURL(sampleFloor());$("#northFloor").value=0;$("#northFloorV").textContent="0°";if($("#northQuick"))$("#northQuick").value="0";await processPlan("floor");
-  await new Promise(r=>setTimeout(r,500));const r=gemApply(GEM_DEMO,"demo");gemDone(r,GEM_DEMO,true);showStep(3);}
+  const R=PLANS.floor.rect;const D={...GEM_DEMO,plan_bounds:{x0_pct:R.x0*100,y0_pct:R.y0*100,x1_pct:R.x1*100,y1_pct:R.y1*100}};
+  await new Promise(r=>setTimeout(r,500));const r=gemApply(D,"demo");gemDone(r,D,true);showStep(3);}
 document.addEventListener("click",e=>{const id=e.target&&e.target.id;
   if(id==="gemSave"){const v=$("#gemKey").value.trim();if(!/^AIza[\w-]{20,}$/.test(v)){gemMsg("That does not look like a Google AI Studio key. It starts with AIza and is about 39 characters long.","bad");return;}if(gemSet(v)){gemUI();gemMsg("Key saved in this browser only.","good");}else gemMsg("This browser blocked saving the key (private mode?).","bad");}
   else if(id==="gemClear"){gemSet("");gemUI();gemMsg("Key cleared from this browser.","");}
   else if(id==="gemRun")gemRun();else if(id==="gemDemo")gemDemo();});
 document.addEventListener("change",e=>{if(e.target&&e.target.id==="northQuick"){const v=+e.target.value;const s=$("#northFloor");s.value=v;s.dispatchEvent(new Event("input",{bubbles:true}));s.dispatchEvent(new Event("change",{bubbles:true}));}});
 /* report panel */
-function gemPanel(f){const J=f.gem;if(!J)return "";const B=J.brahmasthan_status||{};const EL={Water:"water",Fire:"fire",Earth:"earth",Air:"air",Space:"space (akasha)"};
-  return `<div class="panel"><h2>AI reading of your floor plan</h2><p class="srcnote">Source: ${J.model==="demo"?"the demo plan":"Google Gemini Vision ("+esc(J.model)+")"}. The AI marked the rooms and the door; the Vastu rules in this report are applied by our own calculator to those marks.</p>
-   <div class="items"><div class="item ${B.status==="obstructed"?"bad":"good"}"><h4>Brahmasthan (centre) <span class="pill ${B.status==="obstructed"?"bad":"good"}">${B.status==="obstructed"?"Obstructed":"Clear"}</span></h4><p>${esc(B.reason||"")} ${B.status==="obstructed"?"The centre should stay open, light and clean. Keep heavy furniture, pillars, toilets and stairs out of it; where a wall or column cannot move, keep the area bright and place a copper Vastu pyramid there.":"An open centre lets energy move through the home."}</p></div>
-   <div class="item neutral"><h4>Plan as the AI read it</h4><p>Faces ${esc(DIRNAME[J.plot_facing]?DIRNAME[J.plot_facing][1]:J.plot_facing||"?")}, ${esc((J.plot_shape||"").toLowerCase())} shape, main door at pada ${esc(J.entrance_pada||"?")} (${esc(J.entrance_zone||"?")}).${(J.corner_defects||[]).length?` Corners: ${J.corner_defects.map(c=>esc(`${c.corner} ${c.defect}`)).join(", ")}.`:" No cut or extended corners."}</p>
-    <div class="scroll"><table><thead><tr><th>Room</th><th>Zone (16)</th><th>Element of the zone</th></tr></thead><tbody>${(J.rooms||[]).map(r=>`<tr><td>${esc(r.name||r.type)}</td><td class="mono">${esc(r.zone_16||"")}</td><td>${esc(EL[r.element]||r.element||"")}</td></tr>`).join("")}</tbody></table></div></div></div></div>`;}
+function gemPanel(f){const J=f.gem;if(!J||!Array.isArray(J.rooms))return "";const B=J.brahmasthan_status||{};
+  return `<div class="panel"><h2>AI reading of your floor plan</h2><p class="hint">${J.model==="demo"?"Demo plan":"Read by Google Gemini Vision ("+esc(J.model)+")"}. The AI only found the outline of the home, the main door and the centre of each room. Every angle, zone and pada below was worked out by our own geometry engine from the centre of the plan, after turning it so North points up.</p>
+   <div class="items"><div class="item ${B.status==="obstructed"?"bad":"good"}"><h4>Brahmasthan (centre) <span class="pill ${B.status==="obstructed"?"bad":"good"}">${B.status==="obstructed"?"Obstructed":"Clear"}</span></h4><p>${esc(B.reason||"")} ${B.status==="obstructed"?"The centre should stay open, light and clean. Where a wall or room cannot move, keep the area bright and place a copper Vastu pyramid there.":"An open centre lets energy move through the home."}</p></div>
+   <div class="item neutral"><h4>Rooms the AI found</h4>${J.entrance?`<p>Main door at ${J.entrance.deg}° from North, ${esc(J.entrance.z16)} zone, pada ${esc(J.entrance.pada)}.</p>`:""}
+    <div class="scroll"><table><thead><tr><th>Label on the plan</th><th>Angle</th><th>16 zones</th><th>Element of the zone</th></tr></thead><tbody>${J.rooms.map(r=>`<tr><td>${esc(r.name||r.type)}</td><td class="mono">${r.deg}°</td><td>${esc(r.z16==="C"?"Centre":r.z16)}</td><td>${esc((Z16[r.z16]||{}).el||"")}</td></tr>`).join("")}</tbody></table></div><p class="hint">If you swapped or relabelled rooms after the AI read the plan, the rest of this report uses your changes.</p></div></div></div>`;}
 
 try{setTimeout(()=>{if($("#gemBadge"))gemUI();},0);}catch(e){}
 /* ===== Chart style: North Indian (diamond, Purnimanta) or South Indian (fixed signs, Amanta) ===== */
@@ -3348,8 +3375,8 @@ const CR_RULES=[
  [new RegExp(`\\b(?:${CR_BOOKS})'s\\b`,"g"),"the classical"],[new RegExp(`\\b(?:${CR_BOOKS})\\b\\s*`,"g"),""],
  [/(?<!house|houses|age|ages|pada)\s\((?:\d+(?:\.\d+)?(?:\s*[–-]\s*\d+(?:\.\d+)?)?(?:,\s*)?)+\)/g,""],[/\s*\(?\bverses?\s+[\d.,\s–-]+\)?/g," "],[/\bpp?\.\s*\d+(?:[–-]\d+)?/g,""],
  [/The two books read/g,"Two traditions read"],[/\bboth books\b/g,"both traditions"],[/\bthe two books\b/gi,"the two traditions"],[/\bthe books\b/g,"the shastras"],[/\bThe books\b/g,"The shastras"],[/\bthe book's\b/g,"the shastra's"],[/\bThe book's\b/g,"The shastra's"],[/\bthe book\b/g,"the shastra"],[/\bThe book\b/g,"The shastra"],
- [/the classics the classics/g,"the classics"],[/\(\s*\)/g,""],[/\s+([.,;:])/g,"$1"],[/ {2,}/g," "],[/^\s*(?:(?:and|or)\s+)?[:,;]\s*/,""],[/^\s*(?:and|or)\s+/,""],[/\s+and\s*:/g,":"],[/(^|[.!?]\s+)([a-z])/g,(m,a,b)=>a+b.toUpperCase()]];
-const CR_TRIG=new RegExp(`\\b(?:${CR_BOOKS})\\b|\\bbooks?\\b|\\bverses?\\b|\\bpp?\\.\\s*\\d|\\(\\d|\\bch\\.?\\s*\\d|Checked from|amshayu|Hindi tika|\\bof chapter\\b`);
+ [/\(\s*[,;:]\s*[^()]*\)/g,""],[/(^|\s)\(\d+(?:\.\d+)?(?:\s*[–-]\s*\d+)?(?:\s*,\s*\d+(?:\.\d+)?(?:\s*[–-]\s*\d+)?)*\)(?=[\s:;,.]|$)/g,"$1"],[/^\s*[:;,]\s*/,""],[/the classics the classics/g,"the classics"],[/\(\s*\)/g,""],[/\s+([.,;:])/g,"$1"],[/ {2,}/g," "],[/^\s*(?:(?:and|or)\s+)?[:,;]\s*/,""],[/^\s*(?:and|or)\s+/,""],[/\s+and\s*:/g,":"],[/(^|\s)\(\d+(?:\.\d+)?(?:\s*[–-]\s*\d+)?(?:\s*,\s*\d+(?:\.\d+)?(?:\s*[–-]\s*\d+)?)*\)(?=[\s:;,.]|$)/g,"$1"],[/^\s*(?:and|or)?\s*[:;,]\s*/,""],[/(^|[.!?]\s+)([a-z])/g,(m,a,b)=>a+b.toUpperCase()]];
+const CR_TRIG=new RegExp(`\\b(?:${CR_BOOKS})\\b|\\bbooks?\\b|\\bverses?\\b|\\bpp?\\.\\s*\\d|\\(\\d|\\bch\\.?\\s*\\d|\\(\\s*,|Checked from|amshayu|Hindi tika|\\bof chapter\\b`);
 function cleanRefsText(t){for(const [re,to] of CR_RULES)t=t.replace(re,to);return t;}
 function cleanRefs(root){if(!root)return;root.querySelectorAll(".srcnote").forEach(e=>e.remove());
   const w=document.createTreeWalker(root,NodeFilter.SHOW_TEXT);const ns=[];while(w.nextNode())ns.push(w.currentNode);
@@ -3361,6 +3388,92 @@ const NV_DEV=/[?&]dev=1\b/.test(location.search);
 let NV_PRINT=null;
 addEventListener("beforeprint",()=>{const rep=$("#v-report");if(!rep||NV_PRINT)return;const shut=[...rep.querySelectorAll("details:not([open])")];shut.forEach(d=>d.open=true);NV_PRINT={shut,trim:pdfTrim(rep)};});
 addEventListener("afterprint",()=>{if(!NV_PRINT)return;NV_PRINT.shut.forEach(d=>d.open=false);NV_PRINT.trim.forEach(e=>e.classList.remove("pdfhide"));NV_PRINT=null;});
+/* ===== v46: deterministic plan geometry, North degree box, plan overlay, swap / relabel rooms, live 16-zone check ===== */
+/* Angle from the Brahmasthan (centre of the plan frame) to a point on the North-up plan: 16 zones of 22.5°, 8 directions of 45°, 32 door padas of 11.25° */
+function geoPt(r,x,y,W,H){const cx=(r.x0+r.x1)/2,cy=(r.y0+r.y1)/2,dx=(x-cx)*W,dy=(y-cy)*H,deg=(Math.atan2(dx,-dy)*180/Math.PI+360)%360;
+  const fx=(x-r.x0)/(r.x1-r.x0),fy=(y-r.y0)/(r.y1-r.y0),centre=Math.abs(fx-.5)<1/6&&Math.abs(fy-.5)<1/6;
+  return {deg,centre,fx,fy,z16:centre?"C":Z16N[Math.round(deg/22.5)%16],z8:centre?"C":GD8[Math.round(deg/45)%8],pada:Math.floor(((deg-315+360)%360)/11.25)%32};}
+function zoneAt(r,x,y,W,H){if(x<r.x0||x>r.x1||y<r.y0||y>r.y1)return null;
+  if(W==null){const P=PLANS.floor;W=P?P.W:1;H=P?P.H:1;}const g=geoPt(r,x,y,W,H);let part=null;
+  if(g.centre){const e=Math.max(Math.abs(g.fx-.5),Math.abs(g.fy-.5));if(e>1/6-0.025)part=GD8[Math.round(g.deg/45)%8];}
+  else{const i=Math.round(g.deg/45)%8,off=((g.deg-i*45+540)%360)-180;if(Math.abs(off)>17)part=GD8[(i+(off>0?1:7))%8];
+    const e=Math.max(Math.abs(g.fx-.5),Math.abs(g.fy-.5));if(!part&&e<1/6+0.025)part="C";}
+  return {zone:g.z8,part,z16:g.z16,deg:Math.round(g.deg*10)/10};}
+/* point on the turned plan (0-1) -> % of the image as uploaded, so marks survive a new North angle */
+function planToSrc(x,y){const P=PLANS.floor;if(!P||!P._wh)return null;const th=-(P.angle||0)*Math.PI/180,w=P._wh[0],h=P._wh[1];
+  const X=x*P.W-P.W/2,Y=y*P.H-P.H/2,u=X*Math.cos(th)+Y*Math.sin(th),v=-X*Math.sin(th)+Y*Math.cos(th);return [(u/w+.5)*100,(v/h+.5)*100];}
+let NV_BOUNDS=null;/* outline of the home from Gemini, % of the image as uploaded */
+function nvBoundsRect(){const P=PLANS.floor,B=NV_BOUNDS;if(!P||!B)return null;const cs=[[B.x0_pct,B.y0_pct],[B.x1_pct,B.y0_pct],[B.x0_pct,B.y1_pct],[B.x1_pct,B.y1_pct]].map(([a,b])=>gemToPlan(a,b));
+  const xs=cs.map(c=>c[0]),ys=cs.map(c=>c[1]),cl=v=>Math.min(1,Math.max(0,v));const r={x0:cl(Math.min(...xs)),y0:cl(Math.min(...ys)),x1:cl(Math.max(...xs)),y1:cl(Math.max(...ys)),auto:true,ai:true};
+  return r.x1-r.x0>0.05&&r.y1-r.y0>0.05?r:null;}
+function nvSrcAll(){for(const id in MARKS){const m=MARKS[id];if(m&&!m.src){const s=planToSrc(m.x,m.y);if(s)m.src=s;}}}
+function nvSetSel(id,zone){const el=$(selId(id));if(el&&zone&&[...el.options].some(o=>o.value===zone))el.value=zone;}
+function nvRezone(){const P=PLANS.floor;if(!P)return;for(const id in MARKS){const m=MARKS[id];if(!m)continue;
+  if(m.src){const q=gemToPlan(m.src[0],m.src[1]);if(q){m.x=q[0];m.y=q[1];}}
+  const z=zoneAt(P.rect,Math.min(Math.max(m.x,P.rect.x0),P.rect.x1),Math.min(Math.max(m.y,P.rect.y0),P.rect.y1));if(z){Object.assign(m,z);nvSetSel(id,z.zone);}}
+  showParts();if(typeof step!=="undefined"&&step===4)drawRoomsPlan();nvLive();}
+processPlan=(orig=>async function(key){if(key==="floor")nvSrcAll();await orig(key);
+  if(key==="floor"&&PLANS.floor){const br=nvBoundsRect();if(br)PLANS.floor.rect=br;nvRezone();}nvSyncDeg();})(processPlan);
+/* North: slider, exact degree box and Rotate 90° stay in step */
+function nvSyncDeg(){["Floor","Site"].forEach(k=>{const s=$("#north"+k),n=$("#north"+k+"N");if(s&&n&&document.activeElement!==n)n.value=s.value;});}
+function nvSetNorth(k,v){v=((Math.round(+v)%360)+360)%360;const s=$("#north"+k);if(!s)return;s.value=v;s.dispatchEvent(new Event("input",{bubbles:true}));s.dispatchEvent(new Event("change",{bubbles:true}));
+  const q=$("#northQuick");if(k==="Floor"&&q)q.value=[...q.options].some(o=>+o.value===v)?String(v):q.value;}
+document.addEventListener("input",e=>{const t=e.target;if(!t||!t.id)return;const m=t.id.match(/^north(Floor|Site)(N?)$/);if(!m)return;
+  if(m[2]){if(t.value===""||!isFinite(+t.value))return;const v=Math.max(0,Math.min(360,+t.value));nvSetNorth(m[1],v===360?0:v);}else nvSyncDeg();});
+document.addEventListener("click",e=>{const b=e.target.closest&&e.target.closest("[data-rot90]");if(!b)return;const k=b.dataset.rot90,s=$("#north"+k);if(s)nvSetNorth(k,(+s.value||0)+90);});
+/* plan overlay: 9×9 padas, Brahmasthan box (central 3×3 padas) and 16 zone rays */
+function nvOverlay(P){const r=P.rect,RW=(r.x1-r.x0)*P.W,RH=(r.y1-r.y0)*P.H;if(!(RW>0&&RH>0))return "";const cx=RW/2,cy=RH/2;let o="";
+  for(let k=1;k<9;k++){const x=RW*k/9,y=RH*k/9;o+=`<line x1="${x}" y1="0" x2="${x}" y2="${RH}" class="g9"/><line x1="0" y1="${y}" x2="${RW}" y2="${y}" class="g9"/>`;}
+  o+=`<rect x="${RW*3/9}" y="${RH*3/9}" width="${RW*3/9}" height="${RH*3/9}" class="bs"/>`;
+  for(let k=0;k<16;k++){const th=(11.25+k*22.5)*Math.PI/180,dx=Math.sin(th),dy=-Math.cos(th);let t=1e9;if(dx>1e-9)t=Math.min(t,(RW-cx)/dx);if(dx<-1e-9)t=Math.min(t,-cx/dx);if(dy>1e-9)t=Math.min(t,(RH-cy)/dy);if(dy<-1e-9)t=Math.min(t,-cy/dy);
+    o+=`<line x1="${cx}" y1="${cy}" x2="${cx+dx*t}" y2="${cy+dy*t}" class="ray"/>`;}
+  for(let k=0;k<16;k++){const th=k*22.5*Math.PI/180,dx=Math.sin(th),dy=-Math.cos(th);let t=1e9;if(dx>1e-9)t=Math.min(t,(RW-cx)/dx);if(dx<-1e-9)t=Math.min(t,-cx/dx);if(dy>1e-9)t=Math.min(t,(RH-cy)/dy);if(dy<-1e-9)t=Math.min(t,-cy/dy);
+    if(k%2===0)continue;const fs=Math.min(RW,RH)/34;o+=`<text x="${cx+dx*t*0.9}" y="${cy+dy*t*0.9+fs*0.35}" font-size="${fs}" class="zl">${Z16N[k]}</text>`;}
+  return `<svg class="nvov" viewBox="0 0 ${RW} ${RH}" preserveAspectRatio="none" aria-hidden="true">${o}</svg>`;}
+/* Swap two rooms, relabel a room, live 16-zone check */
+function nvRows(){const W=(MODES[curMode()]||{}).word||"Room";const rows=[];
+  $$("#roomList [data-purpose]").forEach((s,i)=>{const k=s.value;rows.push({id:"r"+i,kind:"r",i,k,lbl:`${W} ${i+1}${k&&ROOMS[k]?": "+ROOMS[k].label:""}`,dir:($("#rd"+i)||{}).value||""});});
+  $$("#toiletList [data-tdir]").forEach((s,i)=>rows.push({id:"t"+i,kind:"t",i,k:"toilet",lbl:`Toilet ${i+1}`,dir:s.value||""}));return rows;}
+function nvSwap(a,b){if(!a||!b||a===b)return false;const ma=MARKS[a],mb=MARKS[b];const sa=$(selId(a)),sb=$(selId(b));const da=sa?sa.value:"",db=sb?sb.value:"";
+  delete MARKS[a];delete MARKS[b];if(mb)MARKS[a]=mb;if(ma)MARKS[b]=ma;if(sa)sa.value=db;if(sb)sb.value=da;showParts();drawRoomsPlan();return true;}
+function nvConvert(kind,i,to){const all=JSON.parse(JSON.stringify(MARKS));const R=[],T=[];
+  $$("#roomList [data-purpose]").forEach((s,j)=>R.push({t:s.value,d:($("#rd"+j)||{}).value||"",m:all["r"+j]||null}));
+  $$("#toiletList [data-tdir]").forEach((s,j)=>T.push({d:s.value,m:all["t"+j]||null}));
+  let moved;if(kind==="r"){moved=R.splice(i,1)[0];if(to==="__toilet")T.push({d:moved.d,m:moved.m});else if(to==="__door"){if(moved.m)all.door=moved.m;else delete all.door;nvSetSel("door",moved.d);}}
+  else{moved=T.splice(i,1)[0];R.push({t:to,d:moved.d,m:moved.m});}
+  $("#nRooms").value=Math.max(1,R.length);$("#nToilets").value=T.length;
+  buildRoomRows({rooms:R.map(x=>x.t),roomDirs:R.map(x=>x.d),toilets:T.map(x=>x.d)});
+  for(const k in MARKS)delete MARKS[k];for(const k in all)if(!/^[rt]\d+$/.test(k))MARKS[k]=all[k];
+  R.forEach((x,j)=>{if(x.m)MARKS["r"+j]=x.m;});T.forEach((x,j)=>{if(x.m)MARKS["t"+j]=x.m;});
+  if(kind==="r"&&to==="__door"&&all.door)nvSetSel("door",all.door.zone);showParts();drawRoomsPlan();
+  toast(kind==="r"?(to==="__toilet"?"Changed to a toilet.":"Set as the main entrance."):`Changed to ${ROOMS[to]?ROOMS[to].label.toLowerCase():"a room"}.`);}
+function nvLive(){const box=$("#nvLive");if(!box)return;const P=PLANS.floor,rows=nvRows();
+  ["#swapA","#swapB"].forEach((s,n)=>{const el=$(s);if(!el)return;const v=el.value;el.innerHTML=`<option value="">${n?"…with":"Swap…"}</option>`+rows.map(r=>`<option value="${r.id}">${esc(r.lbl)}</option>`).join("");if(rows.some(r=>r.id===v))el.value=v;});
+  const its=rows.filter(r=>r.k&&(r.dir||MARKS[r.id])).map(r=>{const m=MARKS[r.id];const g=m&&P?geoPt(P.rect,m.x,m.y,P.W,P.H):null;const z16=g?g.z16:null,z8=g?g.z8:r.dir;const cat=CAT_OF[r.k]||r.k;
+    const st=(z16&&rate16(cat,z16))||(ROOMS[r.k]&&z8?rateRoom(r.k,z8):"ok");return {...r,g,z16,z8,st};});
+  const dm=MARKS.door,dg=dm&&P?geoPt(P.rect,dm.x,dm.y,P.W,P.H):null;
+  if(!its.length&&!dg){box.innerHTML=`<p class="hint">Rooms you add or mark appear here with their 16-zone result.</p>`;return;}
+  const n=its.length,nG=its.filter(i=>i.st==="good").length,nO=its.filter(i=>i.st==="ok").length,sc=n?Math.round(100*(nG+0.5*nO)/n):0;
+  const el={};its.forEach(i=>{const z=i.z16&&Z16[i.z16];const e=z?String(z.el).split(" ")[0]:null;if(e)el[e]=(el[e]||0)+1;});
+  box.innerHTML=`<p><strong>16-zone check: ${sc}/100</strong> <span class="hint">${nG} good, ${nO} acceptable, ${n-nG-nO} dosha. Updates as you mark, swap or relabel.</span></p>
+   <div class="scroll"><table><thead><tr><th>Room</th><th>Angle</th><th>16 zones</th><th>8 directions</th><th>Result</th></tr></thead><tbody>${its.map(i=>`<tr><td>${esc(i.lbl)}</td><td class="mono">${i.g?Math.round(i.g.deg)+"°":"–"}</td><td>${i.z16?(i.z16==="C"?"Centre":i.z16):"mark it"}</td><td>${i.z8||"–"}</td><td><span class="pill ${i.st}">${{good:"Good",ok:"Acceptable",bad:"Dosha"}[i.st]}</span></td></tr>`).join("")}
+   ${dg?`<tr><td>Main entrance</td><td class="mono">${Math.round(dg.deg)}°</td><td>${dg.z16}</td><td>Pada ${PADA[dg.pada][0]} ${PADA[dg.pada][1]}</td><td><span class="pill ${PADA[dg.pada][2]}">${{good:"Good",ok:"Mixed",bad:"Avoid"}[PADA[dg.pada][2]]}</span></td></tr>`:""}</tbody></table></div>
+   ${Object.keys(el).length?`<p class="hint">Element balance of the occupied zones: ${Object.entries(el).map(([k,v])=>`${k} ${v}`).join(" · ")}.</p>`:""}`;}
+drawRoomsPlan=(orig=>function(){orig();nvLive();})(drawRoomsPlan);
+document.addEventListener("click",e=>{if(e.target&&e.target.id==="swapBtn"){const a=$("#swapA").value,b=$("#swapB").value;if(!a||!b||a===b){toast("Pick two different rooms to swap.");return;}nvSwap(a,b);toast("Rooms swapped.");}});
+document.addEventListener("change",e=>{const t=e.target;if(!t)return;
+  if(t.matches&&t.matches("#roomList [data-purpose]")&&/^__/.test(t.value)){const i=+t.id.slice(2);nvConvert("r",i,t.value);return;}
+  if(t.matches&&t.matches("#toiletList [data-ttype]")&&t.value!=="toilet"){nvConvert("t",+t.dataset.ttype,t.value);return;}
+  if(t.closest&&t.closest("#step4"))setTimeout(nvLive,0);});
+document.addEventListener("pointerup",e=>{if(e.target.closest&&e.target.closest("#boxFloor [data-edge]")||NV_DRAG)setTimeout(()=>{NV_DRAG=false;nvRezone();drawPlan("#boxFloor","floor",true,"");},0);});
+let NV_DRAG=false;document.addEventListener("pointerdown",e=>{if(e.target.closest&&e.target.closest("#boxFloor [data-edge]"))NV_DRAG=true;});
+/* Page 3: the full 16-zone breakdown, from the same calculation as the 16-zone and door pages */
+function nvSummary16(f){const M=MODES[f.mode]||MODES.apartment;if(M.kind==="land"||!f.geo)return "";const its=items16(f),door=geoOf(f,"door");if(!its.length&&!door)return "";
+  const inZ={};its.forEach(i=>(inZ[i.z]=inZ[i.z]||[]).push(i));const lbl={good:"Good",ok:"Acceptable",bad:"Dosha"};
+  return `<h3 style="margin-top:12px">16-zone breakdown</h3><p class="hint">Every angle is measured from the Brahmasthan (centre of the frame) after turning the plan so North points up. The same numbers are used in the 16-zone and main entrance sections.</p>
+   <div class="scroll"><table><thead><tr><th>#</th><th>Room</th><th>Angle from North</th><th>16 zones</th><th>8 directions</th><th>Result</th></tr></thead><tbody>${its.map(i=>`<tr><td>${i.no}</td><td>${esc(i.label)}</td><td class="mono">${i.exact?Math.round(i.g.deg)+"°":"not marked"}</td><td>${(Z16[i.z]||{}).nm||i.z}</td><td>${i.exact?(i.g.z==="C"?"Centre":DIRNAME[GD8[Math.round(i.g.deg/45)%8]][1]):DIRNAME[i.dir]?DIRNAME[i.dir][1]:i.dir}</td><td><span class="pill ${i.st}">${lbl[i.st]}</span></td></tr>`).join("")}
+   ${door?`<tr><td>${PADA[door.pada][0]}</td><td>Main entrance</td><td class="mono">${Math.round(door.deg)}°</td><td>${(Z16[door.z]||{}).nm||door.z}</td><td>Pada ${PADA[door.pada][0]} ${PADA[door.pada][1]}</td><td><span class="pill ${PADA[door.pada][2]}">${{good:"Good",ok:"Mixed",bad:"Avoid"}[PADA[door.pada][2]]}</span></td></tr>`:""}</tbody></table></div>
+   <div class="scroll"><table><thead><tr><th>Zone</th><th>Governs</th><th>In it now</th></tr></thead><tbody>${[...Z16N,"C"].map(k=>{const z=Z16[k],h=inZ[k]||[];return `<tr><td><strong>${k==="C"?"Centre":k}</strong> ${z.nm}</td><td>${z.gov}</td><td>${h.length?h.map(i=>`${esc(i.label)} <span class="pill ${i.st}">${lbl[i.st]}</span>`).join(", "):"–"}</td></tr>`;}).join("")}</tbody></table></div>`;}
 function renderReport(){
   const {f,ch,vr,co,roads}=result;
   const {multi,ents}=result;const many=f.owners.length>1||f.companyCh;
@@ -3377,7 +3490,7 @@ ${f.rtype==="astro"?"":`  ${f.purpose==="buy"?buyPanel(f,vr,roads,ents):""}${f.p
   ${bvmLandHTML(f)}
 
   ${f.purpose==="pick"?pickPanel(f,ents):`<div class="panel"><h2>9. Your plans with the Vastu grid</h2>
-    <div class="planpair">${planFig("floor",`Floor plan · North at ${f.northFloor}°`)}${planFig("site",`Building plan · North at ${f.northSite}°${f.flatNote?" · "+f.flatNote:""}`)}</div></div>
+    <div class="planpair">${planFig("floor",`Floor plan · North at ${f.northFloor}°`)}${planFig("site",`Building plan · North at ${f.northSite}°${f.flatNote?" · "+f.flatNote:""}`)}</div>${nvSummary16(f)}</div>
 
   ${gemPanel(f)}<div class="panel"><h2>10. Vastu analysis</h2>
     <div class="two"><div>${gridSVG(vr,zoneG)}</div><div><p class="label">Vastu score</p><p class="mono" style="font-size:40px;line-height:1.1;color:var(--${b})">${vr.score}<span style="font-size:18px;color:var(--muted)">/100</span></p><p class="hint" style="margin-top:8px">${vr.items.filter(i=>i.status==="bad").length} placements need attention, ${vr.items.filter(i=>i.status==="ok").length} are acceptable, ${vr.items.filter(i=>i.status==="good").length} are ideal. Small letters in each zone show the graha that rules it.</p></div></div>
