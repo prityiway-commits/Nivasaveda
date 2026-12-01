@@ -1,4 +1,4 @@
-<title>Grahavaas</title>
+<title>Nivasaveda</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gotu&family=Mukta:wght@400;500;700&family=IBM+Plex+Mono:wght@400;500&display=swap">
@@ -270,9 +270,9 @@ footer{padding-block:20px 32px;font-size:13px;color:var(--muted);border-top:1px 
 
 <div class="wrap">
 <header class="top">
-  <a class="brand" href="#home" aria-label="Grahavaas home">
+  <a class="brand" href="#home" aria-label="Nivasaveda home">
     <svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true"><rect x="1.5" y="1.5" width="31" height="31" fill="none" stroke="var(--peacock)" stroke-width="2"/><path d="M1.5 1.5 32.5 32.5 M32.5 1.5 1.5 32.5 M17 1.5 32.5 17 17 32.5 1.5 17Z" fill="none" stroke="var(--peacock)" stroke-width="1.4"/><circle cx="17" cy="17" r="3.2" fill="var(--haldi)"/></svg>
-    <span><b>Grahavaas</b><small>Jyotish · Vastu Shastra</small></span>
+    <span><b>Nivasaveda</b><small>Jyotish · Vastu Shastra</small></span>
   </a>
   <nav class="links" aria-label="Account"><span id="authArea"></span></nav>
 </header>
@@ -529,12 +529,12 @@ footer{padding-block:20px 32px;font-size:13px;color:var(--muted);border-top:1px 
 <!-- FULL REPORT -->
 <section class="view" id="v-report" data-view="report" hidden></section>
 </main>
-<footer>Grahavaas prototype · Reports are for guidance and are not a substitute for a consultation with a qualified jyotishi or Vastu expert.</footer>
+<footer>Nivasaveda prototype · Reports are for guidance and are not a substitute for a consultation with a qualified jyotishi or Vastu expert.</footer>
 </div>
 <div class="toast" id="toast" hidden></div>
-<button type="button" class="chatfab" id="chatFab" aria-expanded="false" aria-controls="chatPanel"><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M2 3h14v9H7l-4 3v-3H2z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>Ask Grahavaas AI</button>
-<section class="chatpanel" id="chatPanel" hidden aria-label="Ask Grahavaas AI">
-  <header><div><strong>Ask Grahavaas AI</strong><small>Jyotish and Vastu questions</small></div><button type="button" class="chatx" id="chatClose" aria-label="Close chat">×</button></header>
+<button type="button" class="chatfab" id="chatFab" aria-expanded="false" aria-controls="chatPanel"><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M2 3h14v9H7l-4 3v-3H2z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>Ask Nivasaveda AI</button>
+<section class="chatpanel" id="chatPanel" hidden aria-label="Ask Nivasaveda AI">
+  <header><div><strong>Ask Nivasaveda AI</strong><small>Jyotish and Vastu questions</small></div><button type="button" class="chatx" id="chatClose" aria-label="Close chat">×</button></header>
   <p class="chatnote">AI guidance only, not a consultation. Always confirm with a qualified astrologer and Vastu expert before making changes.</p>
   <div class="chatlog" id="chatLog" aria-live="polite"></div>
   <div class="chatsugg" id="chatSugg"></div>
@@ -1304,7 +1304,7 @@ function deepHTML(ch,I,g,d9,d10){const P=Object.fromEntries(ch.planets.map(p=>[p
    <div class="item ${yog.length>del.length?"good":del.length>yog.length?"ok":"ok"}"><h4>Santan yogas</h4><p>${yog.length?yog.join(" "):"No strong classical santan yoga shows, which is common and not a denial."}</p></div>
    ${del.length?`<div class="item ok"><h4>Delaying factors</h4><p>${del.join(" ")} These usually mean patience or a later timing, not denial.</p></div>`:""}
    <div class="item"><h4>Supportive periods</h4><p>Periods of the 5th lord, Guru and the 9th lord (the 5th from the 5th), from age 22:</p>${list(windows(ch,utc,[L5,"Ju",Lh(9)],22,45,4,true))}</div>
-   <div class="item"><h4>Remedies</h4><p>Recite the Santan Gopal mantra “Om Devaki Suta Govinda Vasudeva Jagatpate, Dehi Me Tanayam Krishna Tvamaham Sharanam Gatah” 108 times daily. Worship Guru on Thursdays with yellow flowers and chana dal, and keep a Tulsi plant. Strengthen ${nm(L5)} on ${REM[L5].day}s.</p><p class="hint">Grahavaas does not predict the number of children. If you have been trying for a year (six months over 35), please see a doctor alongside any remedies.</p></div></div></div>`;
+   <div class="item"><h4>Remedies</h4><p>Recite the Santan Gopal mantra “Om Devaki Suta Govinda Vasudeva Jagatpate, Dehi Me Tanayam Krishna Tvamaham Sharanam Gatah” 108 times daily. Worship Guru on Thursdays with yellow flowers and chana dal, and keep a Tulsi plant. Strengthen ${nm(L5)} on ${REM[L5].day}s.</p><p class="hint">Nivasaveda does not predict the number of children. If you have been trying for a year (six months over 35), please see a doctor alongside any remedies.</p></div></div></div>`;
   // Career
   const L10=Lh(10),o10=inH(10),dl=SIGN_LORD[d10.lagna],L10d=SIGN_LORD[(d10.lagna+9)%12];
   const cand=[...new Set([L10,...o10.map(p=>p.k),L10d])].sort((a,b)=>sc(b).s-sc(a).s);
@@ -1327,7 +1327,7 @@ function deepHTML(ch,I,g,d9,d10){const P=Object.fromEntries(ch.planets.map(p=>[p
   const ayu=`<div class="panel"><h2>Ayu (Mrityu) bhava in depth: change and hidden matters</h2><div class="items">
    <div class="item"><h4>What this bhava shows for you</h4><p>The 8th lord ${nm(L8)} sits in house ${P[L8].house}${o8.length?", and "+o8.map(p=>nm(p.k)).join(", ")+" sit"+(o8.length>1?"":"s")+" in the 8th":""}. This points to ${th.join("; ")}. Shani, the karaka of longevity, is ${{good:"strong",ok:"of middling strength",bad:"weak"}[sc("Sa").tone]}.</p></div>
    <div class="item ok"><h4>Periods that need extra care</h4><p>During these periods, prefer regular health check-ups, safe driving and careful money decisions:</p>${list(windows(ch,utc,[L8,...o8.map(p=>p.k)],Math.max(0,(Date.now()-utc)/(365.2425*864e5)),99,3))}</div>
-   <div class="item"><p class="hint">Grahavaas does not predict lifespan or the time of death. Classical texts warn against it, and no software can judge it reliably.</p></div></div></div>`;
+   <div class="item"><p class="hint">Nivasaveda does not predict lifespan or the time of death. Classical texts warn against it, and no software can judge it reliably.</p></div></div></div>`;
   // Ghatak
   const G=GHATAK[ch.moonSign];
   const gh=`<div class="panel"><h2>Ghatak Chakra: your inauspicious times</h2><p class="srcnote">Source: not from BPHS; the Ghatak Chakra comes from later muhurta texts.</p><p>Based on your Moon sign, ${RASHI[ch.moonSign]}. Avoid starting important work, signing big deals, long journeys, griha pravesh or planned surgery at these times.</p>
@@ -2987,7 +2987,7 @@ async function pdfDownload(b){const lbl=b.textContent;b.disabled=true;b.textCont
   const rep=$("#v-report");const shut=[...rep.querySelectorAll("details:not([open])")];shut.forEach(d=>d.open=true);
   const hide=[...rep.querySelectorAll("#pdfBtn, .noprint")];hide.forEach(x=>x.style.display="none");const oldW=rep.style.cssText;rep.style.width="820px";rep.style.maxWidth="none";rep.style.minWidth="820px";await new Promise(r=>setTimeout(r,120));
   const name=((($("#oName0")||{}).value||"report").trim().split(/\s+/)[0]||"report").replace(/[^\w-]/g,"")||"report";
-  const fn=`Grahavaas-${name}-report.pdf`;
+  const fn=`Nivasaveda-${name}-report.pdf`;
   try{await pdfLib();const blob=await pdfBuild(rep);const dl=window.claude?await claude.use("downloads"):null;
     if(dl){try{await dl.save({filename:fn,data:blob});b.textContent="PDF saved";}catch(e){b.textContent=e&&e.code==="declined"?lbl:"Could not save";}}
     else{const a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download=fn;document.body.appendChild(a);a.click();a.remove();b.textContent="PDF saved";}}
@@ -3043,7 +3043,7 @@ function mandala(){
 
 /* ---------- AI chat (asks Claude through the viewer's account in this prototype; the real site would call the Claude API from the server) ---------- */
 const CHAT={turns:[],busy:false,ctl:null,sample:undefined};
-const CHAT_RULES=`You are Grahavaas AI, an assistant on an Astro-Vastu website for ordinary home owners in India.
+const CHAT_RULES=`You are Nivasaveda AI, an assistant on an Astro-Vastu website for ordinary home owners in India.
 Follow Vedic Jyotish (sidereal, Lahiri ayanamsa, whole-sign houses, Vimshottari dasha) and classical Vastu Shastra only. Never use Western astrology.
 Direction rulers: Surya East, Chandra North-West, Mangal South, Budh North, Guru North-East, Shukra South-East, Shani West, Rahu South-West, Ketu North-East.
 Answer the user's question directly and practically in plain English, in under 180 words unless they ask for more. Use short paragraphs and "- " bullet lists; no headings, no tables.
