@@ -13,15 +13,8 @@
   --display:"Gotu", "Palatino Linotype", Georgia, serif;
   --body:"Mukta", "Segoe UI", system-ui, sans-serif;
   --mono:"IBM Plex Mono", ui-monospace, Menlo, monospace;
+  color-scheme:light;
 }
-@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
-  --bg:#1C1917; --surface:#262220; --sunk:#211D1B; --ink:#F5F1EA; --muted:#A8A29E; --line:#3A3431;
-  --peacock:#F0A27A; --peacock-hover:#F6BE9F; --peacock-ink:#1C1917; --haldi:#F59E0B; --haldi-soft:#3D2A10; --kumkum:#F0A27A;
-  --good:#62C08A; --ok:#E4AA4C; --bad:#F08A80; color-scheme:dark}}
-:root[data-theme="dark"]{
-  --bg:#1C1917; --surface:#262220; --sunk:#211D1B; --ink:#F5F1EA; --muted:#A8A29E; --line:#3A3431;
-  --peacock:#F0A27A; --peacock-hover:#F6BE9F; --peacock-ink:#1C1917; --haldi:#F59E0B; --haldi-soft:#3D2A10; --kumkum:#F0A27A;
-  --good:#62C08A; --ok:#E4AA4C; --bad:#F08A80; color-scheme:dark}
 *{box-sizing:border-box}
 [hidden]{display:none!important}
 body{background:var(--bg);color:var(--ink);font:400 16px/1.55 var(--body);padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
@@ -3254,13 +3247,13 @@ const GZ16TO8={N:"N",NNE:"N",NE:"NE",ENE:"E",E:"E",ESE:"E",SE:"SE",SSE:"S",S:"S"
 const GSHAPE_MAP={Rectangular:"rect",Square:"square",Gaumukhi:"gaumukhi",Vyaghramukhi:"shermukhi",Irregular:"irregular"};
 function gemTypes(){return [...new Set([...MODES[curMode()].rooms,"toilet","entrance","stairs","shaft","other"])];}
 /* Gemini only detects: the outline of the home, the main door and each room's centre. All direction maths is done by our geometry engine (geoPt). */
-function gemSchema(){const pt={type:"OBJECT",properties:{x_pct:{type:"NUMBER"},y_pct:{type:"NUMBER"}},required:["x_pct","y_pct"]};return {type:"OBJECT",properties:{
-  plan_bounds:{type:"OBJECT",description:"Bounding box of the outer walls of the main home only, % of image width/height from the top-left",properties:{x0_pct:{type:"NUMBER"},y0_pct:{type:"NUMBER"},x1_pct:{type:"NUMBER"},y1_pct:{type:"NUMBER"}},required:["x0_pct","y0_pct","x1_pct","y1_pct"]},
+function gemSchema(){const N={type:"NUMBER",minimum:0,maximum:100,description:"Percent of the image, 0 to 100"};const pt={type:"OBJECT",properties:{x_pct:N,y_pct:N},required:["x_pct","y_pct"]};return {type:"OBJECT",properties:{
+  plan_bounds:{type:"OBJECT",description:"Bounding box of the outer walls of the main home only, % of image width/height from the top-left",properties:{x0_pct:N,y0_pct:N,x1_pct:N,y1_pct:N},required:["x0_pct","y0_pct","x1_pct","y1_pct"]},
   entrance:{...pt,description:"Centre of the main entrance door of the home"},
-  rooms:{type:"ARRAY",items:{type:"OBJECT",properties:{name:{type:"STRING",description:"Label as written on the plan"},type:{type:"STRING",enum:gemTypes()},x_pct:{type:"NUMBER"},y_pct:{type:"NUMBER"}},required:["name","type","x_pct","y_pct"]}}},
+  rooms:{type:"ARRAY",items:{type:"OBJECT",properties:{name:{type:"STRING",description:"Label as written on the plan"},type:{type:"STRING",enum:gemTypes()},x_pct:N,y_pct:N},required:["name","type","x_pct","y_pct"]}}},
  required:["plan_bounds","entrance","rooms"]};}
 function gemPrompt(){return `You are reading an architectural floor plan image. Detect positions only. Do not work out any directions, zones or Vastu results.
-Return JSON following the schema. All coordinates are percentages (0-100) of THIS image's width and height, measured from its top-left corner, exactly as the image is given (do not rotate).
+Return JSON following the schema. All coordinates are percentages from 0 to 100 (not fractions from 0 to 1, and not a 0-1000 scale; for example a point one third of the way across is 33.3) of THIS image's width and height, measured from its top-left corner, exactly as the image is given (do not rotate).
 - plan_bounds: the bounding box of the outer walls of the main home (the apartment or house itself). Ignore title blocks, legends, key plans, dimension lines, north arrows, notes, stamps and the page margin.
 - entrance: the centre of the main entrance door of the home.
 - rooms: every labelled room inside plan_bounds, including toilets, baths, kitchen, balconies, store, puja and stairs. name is the label written on the plan; x_pct / y_pct is the centre of that room. type must be one of: ${gemTypes().join(", ")}. Use "bedroom" for the master or largest bedroom, "bedroom2" for other bedrooms, "toilet" for any bath, WC or powder room, "balcony" for balconies, decks and utility balconies, "other" if nothing fits.`;}
@@ -3296,7 +3289,12 @@ function gemToPlan(xp,yp){const P=PLANS.floor;if(!P)return null;const th=-(P.ang
 function gemMark(id,xp,yp){const P=PLANS.floor;const q=gemToPlan(xp,yp);if(!P||!q)return "";
   const x=Math.min(Math.max(q[0],P.rect.x0),P.rect.x1),y=Math.min(Math.max(q[1],P.rect.y0),P.rect.y1);const z=zoneAt(P.rect,x,y);if(!z)return "";
   MARKS[id]={x,y,...z,src:[xp,yp]};nvSetSel(id,z.zone);return z.zone;}
-function gemApply(J,model){const types=MODES[curMode()].rooms;const R=(J.rooms||[]).filter(r=>r&&isFinite(+r.x_pct)&&isFinite(+r.y_pct));
+/* Models sometimes answer in fractions (0-1) or on a 0-1000 grid instead of percent. Detect the scale from all the numbers and bring them to 0-100. */
+function gemScale(J){const nums=[];const B=J.plan_bounds||{},E=J.entrance||{};["x0_pct","y0_pct","x1_pct","y1_pct"].forEach(k=>isFinite(+B[k])&&nums.push(+B[k]));["x_pct","y_pct"].forEach(k=>isFinite(+E[k])&&nums.push(+E[k]));
+  (J.rooms||[]).forEach(r=>{if(r&&isFinite(+r.x_pct))nums.push(+r.x_pct);if(r&&isFinite(+r.y_pct))nums.push(+r.y_pct);});if(!nums.length)return {J,k:1};
+  const mx=Math.max(...nums.map(Math.abs));const k=mx<=1.0001?100:mx>100.5?(mx<=1000.5?0.1:100/mx):1;if(k===1)return {J,k};
+  const f=v=>isFinite(+v)?+v*k:v,J2={...J,plan_bounds:J.plan_bounds?{x0_pct:f(B.x0_pct),y0_pct:f(B.y0_pct),x1_pct:f(B.x1_pct),y1_pct:f(B.y1_pct)}:J.plan_bounds,entrance:J.entrance?{x_pct:f(E.x_pct),y_pct:f(E.y_pct)}:J.entrance,rooms:(J.rooms||[]).map(r=>({...r,x_pct:f(r.x_pct),y_pct:f(r.y_pct)}))};return {J:J2,k};}
+function gemApply(J0,model){const SC=gemScale(J0),J=SC.J;const types=MODES[curMode()].rooms;const R=(J.rooms||[]).filter(r=>r&&isFinite(+r.x_pct)&&isFinite(+r.y_pct));
   const B=J.plan_bounds;NV_BOUNDS=B&&[B.x0_pct,B.y0_pct,B.x1_pct,B.y1_pct].every(v=>isFinite(+v))&&+B.x1_pct>+B.x0_pct&&+B.y1_pct>+B.y0_pct?{x0_pct:+B.x0_pct,y0_pct:+B.y0_pct,x1_pct:+B.x1_pct,y1_pct:+B.y1_pct}:null;
   const br=nvBoundsRect();if(br&&PLANS.floor)PLANS.floor.rect=br;
   const rooms=R.filter(r=>types.includes(r.type)).slice(0,15),toil=R.filter(r=>r.type==="toilet").slice(0,10),skipped=R.filter(r=>!types.includes(r.type)&&!["toilet","entrance","stairs"].includes(r.type));
@@ -3312,8 +3310,9 @@ function gemApply(J,model){const types=MODES[curMode()].rooms;const R=(J.rooms||
   const bs={status:inC.length?"obstructed":"clear",reason:inC.length?`${inC.map(r=>r.name).join(", ")} ${inC.length>1?"fall":"falls"} inside the central ninth of the plan.`:"No toilet, kitchen, store or stair falls inside the central ninth of the plan."};
   GEM_LAST={plan_bounds:NV_BOUNDS,model:model||GEM_MODEL,at:Date.now(),brahmasthan_status:bs,entrance:door?{deg:Math.round(door.deg),z16:door.z16,pada:PADA[door.pada][0]}:null,
     rooms:out.map(r=>({name:r.name,type:r.type,deg:Math.round(r.g.deg),z16:r.g.z16,z8:r.g.z8}))};
+  const pos=out.map(r=>Math.round(r.g.deg));const same=out.length>2&&new Set(pos).size===1;GEM_LAST.scale=SC.k;
   showParts();nvLive();
-  return {rooms:rooms.length,toilets:toil.length,skipped:skipped.map(r=>r.name||r.type),door:GEM_LAST.entrance,bs};}
+  return {rooms:rooms.length,toilets:toil.length,skipped:skipped.map(r=>r.name||r.type),door:GEM_LAST.entrance,bs,same};}
 function gemUI(){const k=gemGet();$("#gemBadge").textContent=k?"Key Saved ✓":"No key";$("#gemBadge").className="pill "+(k?"good":"neutral");$("#gemClear").hidden=!k;$("#gemKey").value="";$("#gemKey").placeholder=k?"Saved: AIza…"+k.slice(-4):"AIzaSy…";}
 function gemMsg(t,cls){const m=$("#gemMsg");m.className="gemmsg "+(cls||"");m.innerHTML=t;}
 async function gemRun(){const key=gemGet();if(!images.floor){gemMsg("Upload your floor plan image first (PNG, JPG or WebP).","bad");return;}
@@ -3321,7 +3320,7 @@ async function gemRun(){const key=gemGet();if(!images.floor){gemMsg("Upload your
   const b=$("#gemRun");b.disabled=true;gemMsg('<span class="spin" aria-hidden="true"></span> Analyzing Vastu Purusha Mandala &amp; 16 Zones...',"busy");
   try{const J=await gemCall(key,0);const r=gemApply(J,GEM_USED);gemDone(r,J,false);}
   catch(e){gemMsg(esc(e.message||String(e)),"bad");}finally{b.disabled=false;}}
-function gemDone(r,J,demo){gemMsg(`✓ ${demo?"Demo plan read":"Gemini ("+esc(GEM_USED||GEM_MODEL)+") read your plan"}: ${r.rooms} rooms, ${r.toilets} toilets${r.door?`, main door at ${r.door.deg}° (pada ${esc(r.door.pada)})`:""}, Brahmasthan ${r.bs.status}. Zones were worked out by our geometry engine from the centre of the plan. Check the marks on the next step, and swap or relabel rooms if the layout has changed.${r.skipped.length?` Not used: ${r.skipped.map(esc).join(", ")}.`:""}`,"good");toast("Plan read. Check the rooms on the next step.");}
+function gemDone(r,J,demo){gemMsg(`✓ ${demo?"Demo plan read":"Gemini ("+esc(GEM_USED||GEM_MODEL)+") read your plan"}: ${r.rooms} rooms, ${r.toilets} toilets${r.door?`, main door at ${r.door.deg}° (pada ${esc(r.door.pada)})`:""}, Brahmasthan ${r.bs.status}. Zones were worked out by our geometry engine from the centre of the plan. ${r.same?" <strong>Warning: every room landed on the same spot, so the positions Gemini sent look wrong. Press Read again, or mark the rooms yourself on the next step.</strong>":""} Check the marks on the next step, and swap or relabel rooms if the layout has changed.${r.skipped.length?` Not used: ${r.skipped.map(esc).join(", ")}.`:""}`,"good");toast("Plan read. Check the rooms on the next step.");}
 const GEM_DEMO={plan_bounds:null,entrance:{x_pct:95,y_pct:47},
   rooms:[{name:"Master bedroom",type:"bedroom",x_pct:20,y_pct:82},{name:"Bedroom 2",type:"bedroom2",x_pct:12,y_pct:30},{name:"Kitchen",type:"kitchen",x_pct:80,y_pct:12},{name:"Living room",type:"living",x_pct:82,y_pct:45},{name:"Puja",type:"puja",x_pct:55,y_pct:15},{name:"Dining",type:"dining",x_pct:18,y_pct:55},{name:"Toilet 1",type:"toilet",x_pct:70,y_pct:10},{name:"Toilet 2",type:"toilet",x_pct:12,y_pct:62}]};
 async function gemDemo(){gemMsg('<span class="spin" aria-hidden="true"></span> Analyzing Vastu Purusha Mandala &amp; 16 Zones...',"busy");NV_BOUNDS=null;for(const k in MARKS)delete MARKS[k];
