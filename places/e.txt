@@ -1,0 +1,1487 @@
+Etawah|Etawah|7|26.776|79.021|0
+Ellore|Eluru|14|16.713|81.104|0
+Erode|Erode|4|11.343|77.727|0
+Emmiganur|Kurnool|14|15.772|77.483|0
+Etawa|Firozabad|7|24.184|78.203|0
+Ellenabad|Hanumangarh|8|29.453|74.661|0
+Erattupetta|Kottayam|19|9.687|76.779|0
+Egra|Medinipur East|3|21.899|87.538|0
+Erandol|Jalgaon|0|20.922|75.326|0
+Elur|Ernakulam|19|10.067|76.283|0
+Erraguntla|Y.S.R.|14|14.639|78.540|0
+Elamanchili|Anakapalli|14|17.549|82.857|0
+Elumalai|Madurai|4|9.865|77.699|0
+Ettaiyapuram|Tuticorin|4|9.144|77.991|0
+Etikoppaka|Anakapalli|14|17.500|82.733|0
+Eraniel|Kanniyakumari|4|8.206|77.317|0
+Erumaippatti|Namakkal|4|11.147|78.290|0
+Eral|Tuticorin|4|8.626|78.023|0
+Elayirampannai|Virudhunagar|4|9.270|77.825|0
+Edakkulam|Thrissur|19|10.610|76.184|0
+Erikichedu|Jogulamba Gadwal|6|16.089|77.547|0
+Eligandla|Narayanpet|6|16.591|77.673|0
+Erraballi|Siddipet|6|17.759|78.754|0
+Edavalli|Suryapet|6|17.312|79.671|0
+E D Peta|Visakhapatanam|14|17.583|82.548|0
+Edupuram|Srikakulam|14|19.117|84.686|0
+Erameshlow Gaon|Dibrugarh|17|27.270|94.890|0
+Eradighalpani|Karbi Anglong|17|25.841|93.425|0
+Endakuduru|Krishna|14|16.403|80.915|1
+Etimogga|Krishna|14|16.403|80.915|1
+EDWARDPET|Palnadu|14|16.334|79.926|0
+Ellamanda|Palnadu|14|16.180|80.050|0
+Edubadu|Bapatla|14|16.046|80.253|0
+Eastkattakindapalli|Prakasam|14|15.143|79.369|0
+Elchuru|Bapatla|14|16.077|79.925|0
+Enugutuni|Anakapalli|14|17.568|82.878|0
+Eksara|Nalanda|10|25.210|85.430|1
+ENISARPURA|Patna|10|25.590|85.115|0
+Elmidi|Raipur|20|18.570|80.560|0
+Erpagutta|Na|36|19.101|80.454|0
+Etpal|Raipur|20|18.830|80.760|0
+ERAMNAR|Raipur|20|18.792|80.821|0
+Ermur|Raipur|20|19.211|81.384|0
+Erwar|Na|36|19.083|81.606|0
+Edururu|Kurnool|14|15.770|77.671|1
+Erraguduru|Nandyal|14|15.420|78.456|1
+Erukalacheruvu|Kurnool|14|15.770|77.671|1
+Erragudi|Y.S.R.|14|14.189|77.815|0
+Eturu|Y.S.R.|14|14.636|78.690|0
+Elakatur|Chittoor|14|13.377|79.676|0
+Eswrawaka|Tirupati|14|13.930|80.044|0
+Enamadala|Guntur|14|16.227|80.330|0
+Ekdari|Purbi Champaran|10|26.826|85.003|0
+Ekraha|Purnia|10|25.947|87.097|0
+Ekma|Supaul|10|26.132|86.611|0
+Ekma Nautan|Saran|10|25.965|84.535|0
+Ekderwa|Gopalganj|10|26.570|84.346|0
+Entwan|Aurangabad|10|19.876|75.343|0
+Ekrasi|Buxar|10|25.515|84.287|0
+Ekvaipalli|Ranga Reddy|6|17.295|78.486|1
+Eklaskhampet|Ranga Reddy|6|17.295|78.486|1
+Eliminedu|Ranga Reddy|6|17.145|78.593|0
+Ellampalle Kothuru|Chittoor|14|14.220|77.929|0
+Edigapalle|Chittoor|14|14.099|78.331|0
+Eguvagangireddipalli|Sri Sathya Sai|14|14.117|77.671|1
+Elukuntla|Sri Sathya Sai|14|14.117|77.671|1
+Edulaballapuram|Sri Sathya Sai|14|14.117|77.671|1
+Ellarthi|Kurnool|14|15.770|77.671|1
+Erigeri|Kurnool|14|15.770|77.671|1
+Erabamundi|Barpeta|17|26.329|91.010|0
+Ekauni|Palamu|18|24.578|84.058|0
+Edramhatu|Ranchi|18|23.540|84.562|0
+Edelbera|East Singhbum|18|22.593|86.474|0
+Erragudi|Ballari|2|15.272|77.091|0
+Enigi Basapura|Vijaynagar|2|15.107|76.078|0
+Eklera|Bidar|2|17.907|77.343|1
+Enhoor|Na|36|20.060|80.898|0
+Erpanar|Kanker|20|19.800|80.440|0
+Eragaon|Kondagaon|20|19.204|81.934|0
+Ekhoo|Solan|26|30.904|77.097|0
+Eksal|Bharuch|5|21.698|72.798|0
+E. Thimmasandra|Chikkaballapura|2|13.622|77.949|0
+Erandi|Panch Mahals|5|22.802|73.720|0
+Erthan|Surat|5|21.275|72.708|0
+Endla|Ahmadabad|5|23.009|72.450|1
+Ellemela|Chamarajanagara|2|12.047|77.110|1
+Ellare|Udupi|2|13.376|74.977|0
+Ezhupunna|Alappuzha|19|9.823|76.308|0
+Ezhupunna South|Alappuzha|19|9.825|76.312|0
+Edathala North|Ernakulam|19|10.072|76.381|0
+Ezhattumugham|Ernakulam|19|10.284|76.420|0
+Elanthikara|Ernakulam|19|10.175|76.267|0
+Eroor South|Ernakulam|19|9.973|76.335|0
+Eroor West|Ernakulam|19|9.957|76.331|0
+Elamdesom|Idukki|19|9.862|76.801|0
+Ellumpuram|Idukki|19|9.814|76.747|0
+Ezhacherry|Kottayam|19|9.820|76.535|0
+Ezhakadavu|Alappuzha|19|9.263|76.531|0
+Eramathoor|Alappuzha|19|9.307|76.528|0
+Enamakkal|Thrissur|19|10.400|76.213|1
+Elanad|Thrissur|19|10.400|76.213|1
+Elanthur East|Pathanamthitta|19|9.280|76.740|0
+Elanthur Pariyaram|Pathanamthitta|19|9.300|76.750|0
+Edenthar|Aizawl|22|23.754|92.718|0
+Edamulackal|Kollam|19|8.920|76.890|0
+Edapalayam|Kollam|19|8.960|77.130|0
+Edappallycotta|Kollam|19|9.010|76.540|0
+Edathara|Kollam|19|8.840|76.900|0
+Edayaramula West|Pathanamthitta|19|9.324|76.677|0
+Exservicemens Colony|Thiruvananthapuram|19|8.760|77.030|0
+Eravannur|Kozhikode|19|11.350|75.870|0
+Ettikulam|Kannur|19|12.014|75.206|0
+Elambulasseri|Palakkad|19|10.837|76.576|0
+Etapalam|Palakkad|19|11.290|75.792|0
+Eramangalam|Kozhikode|19|11.430|75.800|0
+Eramala|Kozhikode|19|11.680|75.600|0
+Eintkhedi|Bhopal|9|23.350|77.420|0
+Etawa Masod|Betul|9|21.837|77.923|1
+Eklera|Dewas|9|23.153|76.396|0
+Eklera Mataji|Dewas|9|23.162|76.384|0
+Ekhatpur|Solapur|0|17.483|75.148|0
+Endore|Ashoknagar|9|24.830|77.880|0
+Endar|Shivpuri|9|25.010|77.730|0
+Ethar|Bhind|9|26.560|78.672|0
+Endori|Bhind|9|26.522|78.320|0
+Ekatara|Kalahandi|13|20.221|83.449|0
+Elumnyu|Wokha|27|25.674|94.112|0
+Eranli|Dibang Valley|31|28.354|95.485|0
+Edilin|Dibang Valley|31|28.395|96.020|0
+Elephant Flat|West Kameng|31|27.531|92.352|0
+Emrapassa|Unakoti|25|24.379|92.160|1
+East Kanchanbari|Unakoti|25|24.379|92.160|1
+East Masli|Dhalai|25|23.906|91.991|1
+East Huruah|North Tripura|25|24.379|92.165|1
+Eguagre|North Garo Hills|28|25.831|90.671|0
+Ekalpar|Jaisalmer|8|27.238|70.348|0
+Erayangadu|Vellore|4|12.923|78.999|0
+Ennamangalam|Erode|4|11.645|77.593|0
+Elathur Chettipalayam|Erode|4|11.396|77.300|0
+Errasigalahalli|Dharmapuri|4|12.519|78.214|0
+Erumaipatti|Salem|4|11.563|77.917|0
+Elandakuttai|Namakkal|4|11.406|77.775|0
+Elayamuthur|Tiruppur|4|10.973|77.454|1
+Edappadi|Salem|4|11.453|78.641|0
+Erumapalayam|Salem|4|11.631|78.170|0
+Ervadi pethampatti|Salem|4|11.560|78.109|0
+Erakondampatti|Salem|4|11.843|77.948|0
+Erahanahalli|Erode|4|11.717|76.963|0
+Ethilodu|Dindigul|4|10.110|77.880|0
+Erramanaickenpatti|Dindigul|4|10.480|77.590|0
+Eravipudurkadai|Kanniyakumari|4|8.290|77.260|0
+Elavuvilai|Kanniyakumari|4|8.280|77.220|0
+Erada|Bhadrak|13|21.091|86.612|0
+Elana|Jalore|8|25.397|72.390|0
+Enambakkam|Thiruvallur|4|13.143|79.909|0
+Eraiyur|Villupuram|4|12.060|79.650|0
+Eyyakunam|Villupuram|4|12.310|79.350|0
+Eyyal|Villupuram|4|12.410|79.330|0
+Erumaivettipalayam|Thiruvallur|4|13.220|80.112|0
+Elaneerkundram|Tiruvannamalai|4|12.270|78.762|0
+Erumpoondi|Tiruvannamalai|4|13.373|80.333|0
+Eithan|Dehradun|21|30.943|77.850|0
+East Bishnupur|24 Paraganas North|3|22.908|88.781|0
+East Udayrajpur|24 Paraganas North|3|22.698|88.472|0
+Etore|Murshidabad|3|24.105|88.252|0
+Eruli|Nadia|3|23.165|88.684|0
+Ekauni|Bhadohi|7|25.450|82.460|0
+Esmail Pir|Azamgarh|7|25.950|82.650|1
+Ekgharwa|Shravasti|7|27.776|82.051|0
+Ekauna|Deoria|7|26.730|83.290|0
+Egara|Paschim Bardhaman|3|23.592|87.116|0
+Eral|Purba Bardhaman|3|23.420|87.630|0
+Ekarukhi|Medinipur West|3|22.692|87.772|0
+Ektarpur|Hooghly|3|22.870|87.870|0
+Ekdala|Fatehpur|7|25.951|80.781|0
+Erkudi Achampathu|Madurai|4|9.938|78.067|0
+Enathi|Sivaganga|4|9.840|78.310|0
+Ennanagaram|Cuddalore|4|11.420|79.670|0
+Elleri|Cuddalore|4|11.410|79.540|0
+Edakkalpadi|Tiruppur|4|10.737|77.532|0
+Elavanur|Karur|4|10.840|77.900|0
+Eduthukatti|Mayiladuthurai|4|11.000|79.790|0
+Erukkur|Mayiladuthurai|4|11.280|79.720|0
+Erayangudi|Nagapattinam|4|10.670|79.740|0
+ELVANGARGUDI|Thiruvarur|4|10.780|79.620|0
+Enadi|Thanjavur|4|10.470|79.280|0
+Enathikarambai|Thanjavur|4|10.310|79.140|0
+Eachankottai|Thanjavur|4|10.650|79.170|0
+Edalpur|Hathras|7|27.600|78.050|0
+Edaiyathur|Pudukkottai|4|10.060|79.200|0
+Elangaicheri|Ariyalur|4|11.240|79.190|0
+Eyyanur|Kallakurichi|4|11.620|79.060|0
+Eruvelipattu|Villupuram|4|11.840|79.430|0
+Emappur|Villupuram|4|11.880|79.380|0
+E.Keeranur|Cuddalore|4|11.450|79.120|0
+Eluthur|Cuddalore|4|11.440|79.010|0
+Emmiganur|Ballari|2|15.397|76.709|0
+Edapally|Ernakulam|19|10.019|76.304|0
+Edakochi|Ernakulam|19|9.902|76.300|0
+Edavanakad|Ernakulam|19|10.094|76.207|0
+Elappara|Idukki|19|9.633|76.098|0
+Erattayar|Idukki|19|9.797|77.106|0
+Edakkaliyur|Thrissur|19|10.618|75.998|0
+Elamannur|Pathanamthitta|19|9.630|76.200|0
+Elampal|Kollam|19|9.840|76.920|0
+Edathua|Alappuzha|19|9.370|76.460|0
+Eranhipalam|Kozhikode|19|11.279|75.781|0
+Eklehra|Chhindwara|9|22.209|78.696|0
+Esagarh|Ashoknagar|9|24.518|77.715|0
+Eram|Bhadrak|13|20.936|86.798|0
+East Of Kailash PhaseI|South East|1|28.559|77.257|0
+Engineering College Burla|Sambalpur|13|21.509|83.900|0
+Ekhunagar|Ranipet|4|13.173|79.693|0
+Esplanade|Kolkata|3|22.566|88.350|0
+Elias Road|24 Paraganas North|3|22.690|88.370|0
+Egra Kasba|Medinipur East|3|21.903|87.538|0
+Erode Collectorate|Erode|4|11.338|77.707|0
+Erode Market|Erode|4|11.345|77.731|0
+Elachipalayam|Namakkal|4|11.385|78.008|0
+Elathur S.O (Tirunelveli)|Tenkasi|4|9.001|77.260|0
+Eraiyur S.O (Perambalur)|Perambalur|4|11.237|78.862|0
+Eraiyur S.O (Villupuram)|Kallakurichi|4|11.945|79.495|0
+Etawah Kutchery|Etawah|7|26.770|79.112|1
+Eka|Firozabad|7|24.458|78.334|1
+Ellamanchili|West Godavari|14|16.480|81.783|0
+Elamarru|Krishna|14|16.369|80.926|0
+Etukuru|Guntur|14|16.233|80.395|0
+Etcherla|Srikakulam|14|18.282|83.825|0
+Ekchari|Bhagalpur|10|25.227|87.214|0
+Echoda|Adilabad|6|19.430|78.454|0
+Ellanthakunta|Rajanna Sircilla|6|18.309|78.952|0
+Edavally|Eluru|14|17.010|81.192|0
+Epigunta|Eluru|14|17.099|81.082|0
+Edulamaddali|Krishna|14|16.400|80.940|0
+Erramadu|Ntr|14|17.113|80.602|0
+Elchireddipalli|Bhadradri Kothagudem|6|17.931|80.816|0
+East Lokaram|Khammam|6|17.229|80.524|0
+Eswaramadharam|Khammam|6|17.210|79.893|0
+Edullacheruvu|Khammam|6|17.350|80.007|0
+Edavalli|Khammam|6|17.281|80.180|0
+Enagali|Khammam|6|16.805|80.529|0
+Eddanapudi|Krishna|14|16.403|80.915|1
+Elamanchipadu|Spsr Nellore|14|14.573|79.972|0
+Edaravaripalli|Prakasam|14|15.415|79.380|0
+Eksari|Nalanda|10|25.120|85.880|0
+Engpalli|Raipur|20|18.523|80.761|0
+EETAMPAR|Bijapur|20|19.014|81.032|0
+Errabore|Raipur|20|19.600|81.510|1
+Errakot|Bastar|20|19.050|81.880|0
+Esebeda|Kanker|20|20.052|81.025|1
+Edullaguda|Yadadri Bhuvanagiri|6|17.382|78.967|0
+Eklara|Kamareddy|6|18.419|77.654|0
+Esaipet|Kamareddy|6|18.365|78.448|0
+Elakalapalli|Peddapalli|6|18.630|79.429|1
+Enkapalli|Jayashankar Bhupalapally|6|18.691|80.072|0
+Enubamula|Suryapet|6|17.216|79.669|0
+Edurepalli|Nagarkurnool|6|16.443|78.360|1
+Ekmamidi|Vikarabad|6|17.413|77.891|0
+Electric Veng|Dima Hasao|17|24.732|92.843|0
+Ektara|Madhubani|10|26.637|85.984|0
+Elamanchili|Srikakulam|14|18.519|84.152|0
+Enikapadu|Prakasam|14|15.512|79.873|0
+Elavarru|Bapatla|14|15.912|80.212|1
+Eturu|Ntr|14|16.631|80.296|0
+Ekilapalli|Y.S.R.|14|14.604|78.643|1
+Eguvagottiveedu|Y.S.R.|14|14.604|78.643|1
+Endapalli|Y.S.R.|14|14.604|78.643|1
+East Nadimpalle|Sri Sathya Sai|14|14.117|77.671|1
+Errakuntapalle|Sri Sathya Sai|14|14.117|77.671|1
+Eddupenta|Nandyal|14|15.420|78.456|1
+E.Thandrapadu|Kurnool|14|15.770|77.671|1
+Ellampalle|Y.S.R.|14|14.733|78.772|0
+Errakotapalle|Annamayya|14|13.656|78.350|1
+Erramaraju Palle|Chittoor|14|13.420|79.350|0
+Ekchari Khawas|Bhagalpur|10|25.223|86.733|1
+Ekdara|Bhagalpur|10|24.872|86.987|0
+Ekwari|Bhojpur|10|25.287|84.587|0
+Ekauni|Buxar|10|25.533|84.130|0
+Ekangerdih|Nalanda|10|25.210|85.250|0
+Elwath|Nirmal|6|19.090|78.282|1
+Elegoan|Nirmal|6|19.060|77.918|0
+Eklaspur|Jogulamba Gadwal|6|16.049|77.639|0
+Etigadda Kistapur|Siddipet|6|18.048|78.858|1
+Etta|Ranchi|18|23.344|85.310|0
+Ekamba|Bidar|2|17.907|77.343|1
+Enoli|Kalaburagi|2|17.499|77.441|0
+Ekalva|Patan|5|15.593|72.723|0
+Engilageri|Kodagu|2|12.267|75.865|0
+Erda|Porbandar|5|21.544|69.863|0
+Echhvada|Surendranagar|5|23.401|71.892|0
+Eral|Panch Mahals|5|22.599|72.571|0
+Ekelbara|Vadodara|5|15.590|72.920|0
+Endergota|Valsad|5|20.665|72.990|0
+Erandeshwar|Parbhani|0|19.298|76.956|0
+Erli Khandar|Bhandara|0|20.941|79.699|0
+Erathuvadakara|Kottayam|19|9.482|76.735|0
+Eravuchira|Kottayam|19|9.524|76.594|0
+Edakkattuvayal|Ernakulam|19|9.868|76.437|0
+Ellakallu|Idukki|19|10.000|77.066|0
+Edadidukki|Idukki|19|9.753|76.865|0
+Ezhumuttom|Idukki|19|9.921|76.757|0
+Eravathur|Thrissur|19|10.190|76.280|0
+Elinjipra|Thrissur|19|10.340|76.390|0
+Edappady|Kottayam|19|9.697|76.724|0
+Edavattom|Kottayam|19|9.779|76.450|0
+Eravu|Thrissur|19|10.400|76.213|1
+Elakollur|Pathanamthitta|19|9.250|76.830|0
+Elikattoor|Kollam|19|9.050|76.890|0
+Edakulangara|Kollam|19|9.070|76.540|0
+Edappavoor|Pathanamthitta|19|9.359|76.760|0
+Elakamon|Thiruvananthapuram|19|8.790|76.723|0
+Ekalwara|Dhar|9|22.601|75.300|1
+Ekdara|Amravati|0|21.430|78.390|0
+EKARA|Chandrapur|0|20.490|79.130|0
+Eksare|Satara|0|17.966|73.842|0
+Ellora Caves|Aurangabad|0|20.024|75.162|0
+Eta|Aurangabad|0|20.267|75.133|0
+Engaon|Jalgaon|0|20.882|75.250|1
+Elavattom|Thiruvananthapuram|19|8.670|77.030|0
+Eranhikkal|Kozhikode|19|11.320|75.780|0
+Elampara|Kannur|19|11.929|75.512|0
+Eruvattychapparapadava|Kannur|19|12.174|75.414|0
+Edavaramba|Kannur|19|12.288|75.424|0
+Ettukudukka|Kannur|19|12.204|75.233|0
+Elad|Malappuram|19|10.898|76.257|0
+Ezhupathekkar|Malappuram|19|11.178|76.358|0
+Elakkad|Palakkad|19|10.853|76.522|0
+Edapuzha|Kannur|19|12.000|75.780|0
+Edayur|Malappuram|19|10.928|76.100|0
+Ekarool|Kozhikode|19|11.440|75.880|0
+Emmamparamba|Kozhikode|19|11.520|75.890|0
+Etawa Tamia|Chhindwara|9|22.187|78.846|1
+Erukkancheri|Chennai|4|13.112|80.224|0
+Echur|Tiruvannamalai|4|12.450|79.554|0
+Erumbur|Tiruvannamalai|4|12.450|79.554|0
+Endal|Tiruvannamalai|4|12.784|79.824|0
+Elangadu|Tiruvannamalai|4|12.450|79.408|1
+Elayankanni|Tiruvannamalai|4|12.530|80.166|0
+Elavambadi|Vellore|4|12.884|79.035|0
+Eachanari|Coimbatore|4|10.923|76.983|0
+Elur|Coimbatore|4|10.842|77.008|0
+Errapeyanahalli|Dharmapuri|4|12.131|78.120|0
+Erangattur|Erode|4|11.528|77.463|0
+Erudukotta|Krishnagiri|4|12.441|77.808|0
+Erisinampatti|Tiruppur|4|10.973|77.454|1
+Erikutti|Vellore|4|12.928|78.732|0
+East Badanavadi|Tirupathur|4|12.463|78.484|0
+Eranch|Cuttack|13|20.247|86.059|0
+Erabanka|Jajapur|13|20.764|86.289|0
+Ekdal|Cuttack|13|20.411|85.125|0
+Elopa|Lower Dibang Valley|31|28.200|95.855|0
+Ezengo|Dibang Valley|31|28.219|95.377|0
+East Bachaibari|Khowai|25|23.979|91.596|1
+Edenbari Rongkhon|West Garo Hills|28|25.653|90.320|1
+Engarsingi|Gajapati|13|19.004|84.319|0
+Ekal|Barmer|8|24.985|71.074|0
+Ekta|Bharatpur|8|27.116|77.461|0
+Eket|Karauli|8|26.245|76.647|0
+Ekambaranallur|Ranipet|4|12.925|79.367|0
+Esayanur|Ranipet|4|12.852|79.425|0
+Eranthangal|Vellore|4|12.893|79.211|0
+Elutchur|Kanchipuram|4|12.777|80.020|0
+Eojnagar|24 Paraganas North|3|22.707|88.722|0
+Ekghoria Khanqua|Murshidabad|3|24.060|87.887|0
+Eroali|Murshidabad|3|24.160|87.944|0
+Ekla Rasulpur|Meerut|7|28.990|77.900|0
+Edilpur|Azamgarh|7|26.180|82.910|0
+Emalipur|Azamgarh|7|25.950|82.650|1
+Ekail|Ballia|7|25.990|83.840|0
+Ekdangwa|Siddharth Nagar|7|27.374|83.153|0
+Ekdangi|Basti|7|26.864|82.414|0
+Ekali|Mirzapur|7|25.038|82.980|0
+Eja|Hardoi|7|27.441|79.956|0
+Ekla Mishraulia|Deoria|7|26.730|83.290|0
+Emmampoondi|Erode|4|11.318|77.314|0
+Elavanthi|Tiruppur|4|10.919|77.303|0
+Eraviputhur|Kanniyakumari|4|8.170|77.500|0
+Enayam|Kanniyakumari|4|8.222|77.180|0
+East Pandavarmangalam|Tuticorin|4|9.140|77.860|0
+Endapuli|Theni|4|10.125|77.546|0
+E.Kottapatty|Madurai|4|9.964|77.788|0
+Eyyalur|Cuddalore|4|11.190|79.520|0
+Enayetpur|24 Paraganas South|3|22.249|88.332|0
+East Pendam|Pakyong|34|27.200|88.560|0
+Enathirimangalam|Cuddalore|4|11.860|79.490|0
+Endapuli|Tiruchirappalli|4|10.120|77.560|0
+Erukattur|Thiruvarur|4|10.740|79.560|0
+Eganivayal|Pudukkottai|4|10.130|79.170|0
+Ennai|Pudukkottai|4|10.500|78.600|0
+Erukkalakkottai|Pudukkottai|4|10.590|78.830|0
+Elambalur|Perambalur|4|11.270|78.880|0
+Edumalai|Tiruchirappalli|4|11.050|78.720|0
+Edayakurichi|Ariyalur|4|11.320|79.270|0
+Edayathangudi|Ariyalur|4|11.020|79.110|0
+Esanakorai|Tiruchirappalli|4|10.850|78.800|0
+Edaikkal|Kallakurichi|4|11.670|79.270|0
+Endal|Kallakurichi|4|11.910|79.020|0
+Elrampattu|Villupuram|4|11.940|79.250|0
+Erumanur|Cuddalore|4|11.540|79.290|0
+Ekari|Etawah|7|26.654|79.131|0
+Eknaur|Etawah|7|26.610|79.149|0
+EXTENSION COUNTER BHIWARI I.A. POST OFFICE|Na|36|19.268|80.991|1
+Eachambadi|Dharmapuri|4|12.113|78.493|0
+Erampatti|Namakkal|4|11.145|78.288|0
+Eathamozhi|Kanniyakumari|4|8.121|77.475|0
+Emaneswaram|Ramanathapuram|4|9.548|78.599|0
+Ettapalli|Gadchiroli|0|19.603|80.230|0
+Ellora|Aurangabad|0|20.025|75.163|0
+E P I P|Bengaluru Urban|2|12.987|77.732|0
+Electronics City|Bengaluru Urban|2|12.840|77.664|0
+Edapalli|Nizamabad|6|18.678|77.948|0
+Elgaid|Peddapalli|6|18.554|79.260|0
+Ecil|Medchal Malkajgiri|6|17.466|78.571|0
+Erragondapalem|Prakasam|14|16.045|79.308|0
+Eluru Bus Station|Eluru|14|16.708|81.091|0
+Eluru R.S|Eluru|14|16.715|81.113|0
+Enkoor|Khammam|6|17.337|80.443|0
+Edlapadu|Palnadu|14|16.170|80.227|0
+Ethamukkala|Prakasam|14|15.374|80.114|0
+Etikoppaka|Visakhapatanam|14|17.489|82.745|0
+Eramallur|Alappuzha|19|9.499|76.338|0
+Edathala|Ernakulam|19|10.059|76.394|0
+Eroor SO Ernakulam|Ernakulam|19|10.110|76.360|0
+Elamkunnapuzha|Ernakulam|19|10.019|76.227|0
+Eriyad|Thrissur|19|10.226|76.163|0
+Ettumanur Junction|Kottayam|19|9.670|76.560|0
+Ennakkad|Alappuzha|19|9.291|76.553|0
+Enkakad|Thrissur|19|10.659|76.256|0
+Elanthur|Pathanamthitta|19|9.270|76.370|0
+Ezhukone|Kollam|19|8.980|76.720|0
+Edayarnmula|Pathanamthitta|19|9.324|76.677|0
+Eraviperoor|Pathanamthitta|19|9.381|76.627|0
+Eachur|Kannur|19|11.875|75.370|0
+Elapulli|Palakkad|19|10.800|76.642|0
+Eranholi|Kannur|19|11.753|75.491|0
+Edakulam Koyilandi|Kozhikode|19|11.420|75.712|0
+Erakudi|Tiruchirappalli|4|11.190|78.500|0
+Ekdil|Etawah|7|26.750|79.089|0
+Ekangersarai|Nalanda|10|25.229|85.232|0
+East Of Kailash|South East|1|28.558|77.246|0
+Ellisbridge|Ahmadabad|5|23.019|72.570|0
+Elliot Road|Kolkata|3|22.551|88.362|0
+Ehiapur|Purba Bardhaman|3|23.690|87.950|0
+Ergoda|Jhargram|3|22.476|86.857|0
+Ellaboni|Medinipur West|3|22.432|87.298|0
+Etamogra|Medinipur East|3|22.250|88.108|0
+Ekashi|Munger|10|25.289|86.573|0
+Esuwa|Sheikhpura|10|25.124|85.459|0
+Eghara|Rohtas|10|25.056|84.171|0
+Edkapalli|Na|36|19.153|80.659|0
+Etepal|Dantewada|20|18.830|80.760|0
+Edavalli|Palnadu|14|16.098|80.066|0
+Endugumpalem|Palnadu|14|16.198|80.133|0
+Elgur Station|Warangal|6|17.861|79.735|0
+Edlurapadu|Prakasam|14|15.224|79.834|0
+East Veerayapalem|Prakasam|14|15.756|79.739|0
+Edupugallu|Krishna|14|16.459|80.749|0
+Enikepadu|Ntr|14|16.511|80.701|0
+Edara|Eluru|14|16.727|80.752|0
+Erraguntla|Nandyal|14|15.420|78.456|1
+Eernapadu|Nandyal|14|15.420|78.456|1
+Erragudidinne|Nandyal|14|15.420|78.456|1
+Errapalle|Y.S.R.|14|14.802|78.640|0
+Erraballe|Y.S.R.|14|14.422|78.221|0
+Ellamanda|Tirupati|14|13.958|79.865|1
+Empedu|Tirupati|14|13.958|79.865|1
+Ellamanchili Lanka|West Godavari|14|16.490|81.809|0
+Enamadala|Eluru|14|16.790|80.800|0
+Edira|Mulugu|6|18.102|80.875|0
+Edurallapalli|East Godavari|14|17.660|81.005|0
+Edicharlapalli|Mulugu|6|18.296|80.555|0
+Easgaon V|Kumuram Bheem Asifabad|6|19.380|79.525|0
+Empaid|Jayashankar Bhupalapally|6|18.387|79.846|1
+Erdandi|Jagitial|6|18.946|78.559|0
+Ekeenpur|Jagitial|6|18.796|78.698|0
+Edulapally|Sangareddy|6|17.719|77.729|0
+English|Siwan|10|26.241|84.155|0
+Erki|Aurangabad|10|19.876|75.343|1
+Ekauna Dubauli|Buxar|10|25.659|84.169|0
+Edganpalli|Mahabubnagar|6|16.754|77.919|1
+ENUMAMULA|Hanumakonda|6|17.993|79.558|1
+Edulabad|Medchal Malkajgiri|6|17.418|78.705|0
+Eachaneri|Chittoor|14|13.277|78.962|0
+Erracheruvupalle|Chittoor|14|13.384|79.082|0
+Ethirajupalli|Y.S.R.|14|14.780|79.040|0
+Eguvanelatur|Y.S.R.|14|14.760|78.990|0
+Erradoddi|Kurnool|14|15.770|77.671|1
+Ekamba Nishara|Purnia|10|25.980|87.584|0
+Eraligool|Karimganj|17|24.680|92.340|0
+Edla|Chatra|18|24.314|85.237|0
+Enigi|Vijaynagar|2|15.137|76.079|0
+Ekchinti|Yadgir|2|16.530|76.950|0
+Echagatta|Chitradurga|2|14.090|76.280|0
+Ekamba|Jashpur|20|23.130|83.866|0
+Ebs Hisar|Hisar|12|29.508|75.454|0
+Erandgaon|Nashik|0|20.550|74.529|0
+Erandgaon Jeur|Nashik|0|20.026|74.430|0
+Ekurga|Latur|0|18.510|76.846|0
+Ethai Bazar|Bishnupur|24|24.427|93.835|0
+EAST CHAWNGTUI|Champhai|22|23.392|93.322|1
+Ehunnu|Kohima|27|25.969|94.274|0
+Elathur|Dakshina Kannada|2|13.085|74.835|0
+Ezhikkara|Ernakulam|19|10.106|76.231|0
+Edavoor|Ernakulam|19|10.165|76.466|0
+Eara North|Alappuzha|19|9.486|76.500|0
+Elamkadu|Kottayam|19|9.633|76.899|0
+Edakadathy|Kottayam|19|9.425|76.912|0
+Ettithope|Idukki|19|9.845|77.099|0
+Edavetty|Idukki|19|9.893|76.745|0
+Erayamkudi|Thrissur|19|10.450|76.300|0
+Eravinalloor|Kottayam|19|9.500|76.533|0
+Edanad|Kottayam|19|8.863|76.704|0
+Enadi|Kottayam|19|9.800|76.395|0
+Eravimangalam|Kottayam|19|9.820|76.535|0
+Erezha North|Alappuzha|19|9.229|76.531|0
+Edakkad|Pathanamthitta|19|9.100|76.660|0
+Ellimullumplackal|Pathanamthitta|19|9.250|76.900|0
+Elappupara|Pathanamthitta|19|9.200|76.840|0
+Ezhiyam Vattathra Mala Mukku|Kollam|19|8.880|76.900|0
+Eklara|Buldhana|0|20.349|76.253|0
+Estapur|Gadchiroli|0|19.453|80.014|0
+Elgur|Gadchiroli|0|20.773|79.815|0
+Etikheda|Gondia|0|20.877|79.992|0
+Erandoli|Ahmednagar|0|18.840|74.630|0
+Elachi|Mandsaur|9|23.879|76.198|0
+Ekrukhe|Ahmednagar|0|19.706|74.542|0
+Ekrukhe|Solapur|0|17.822|75.653|0
+Elampazhannur|Kollam|19|8.870|76.870|0
+Elanjimel|Alappuzha|19|9.330|76.452|1
+Elakamonkizhakkepuram|Thiruvananthapuram|19|8.790|76.726|0
+Edakkad West Hill|Kozhikode|19|11.250|75.790|0
+Eruvassi|Kannur|19|12.076|75.560|0
+Ezhilode|Kannur|19|12.092|75.249|0
+Elerithattu|Kasaragod|19|12.331|75.309|0
+Edachakai|Kasaragod|19|12.167|75.158|0
+Edneer|Kasaragod|19|12.523|75.072|0
+Ednad|Kasaragod|19|12.596|74.989|0
+Edapatta|Malappuram|19|11.062|76.306|0
+Edayattur|Malappuram|19|11.070|76.252|0
+Elankur|Malappuram|19|10.046|76.322|0
+Edathanttukara|Palakkad|19|11.009|76.347|0
+EdakodePavukonam|Palakkad|19|10.892|75.999|0
+Erattakulam Alathur|Palakkad|19|10.678|76.502|0
+Edavarad|Kozhikode|19|11.590|75.730|0
+Erai|Datia|9|25.730|78.333|0
+Emaliya Lanji|Damoh|9|23.822|79.429|0
+Endwa|Sawai Madhopur|8|26.175|76.520|0
+Erbong|Puri|13|19.943|86.080|0
+Ekdali|Mayurbhanj|13|21.812|86.714|1
+Edayarpalayam|Coimbatore|4|11.040|76.924|0
+Ellapudayampatti|Dharmapuri|4|12.050|78.480|0
+Elavadai|Dharmapuri|4|12.152|78.380|0
+Elagiri|Dharmapuri|4|12.127|78.158|0
+Enusonai|Krishnagiri|4|12.733|77.830|0
+Eggur|Krishnagiri|4|12.251|78.633|0
+Elanagar|Namakkal|4|11.314|78.050|0
+Elayampalayam|Namakkal|4|11.365|77.946|0
+Ebbanad|The Nilgiris|4|11.495|76.771|0
+Edayapatti|Salem|4|11.755|78.493|0
+Erumbukadu|Kanniyakumari|4|8.150|77.390|0
+Etalin Bridge Point|Dibang Valley|31|28.363|95.522|0
+Engolin|Dibang Valley|31|28.344|95.322|0
+Effa|East Kameng|31|27.302|92.543|0
+Emangiri|South Garo Hills|28|25.357|90.597|0
+Ekatali|Dhenkanal|13|20.884|85.878|0
+Eta|Ganganagar|8|29.165|74.175|0
+Egattur|Thiruvallur|4|13.107|79.884|0
+Embalam|Pondicherry|23|11.875|79.715|0
+Erumaivetti|Tiruvannamalai|4|12.270|78.762|0
+Embalam|Tiruvannamalai|4|12.492|79.837|0
+Eriyur Amirthi|Tiruvannamalai|4|12.645|78.992|0
+East Sakunibala|Coochbehar|3|26.390|89.410|0
+Ethelbari Crossing|Alipurduar|3|26.710|89.090|0
+Eekon|Jalaun|7|26.334|79.394|0
+Ekdari|Sonbhadra|7|24.202|83.248|0
+Elavanur|Thiruvarur|4|10.490|79.460|0
+Eravangudi|Ariyalur|4|11.280|79.430|0
+Edangimangalam|Tiruchirappalli|4|10.920|78.860|0
+Edayar|Ariyalur|4|11.200|79.230|0
+Eduthavainatham|Kallakurichi|4|11.810|78.830|0
+Eruvaipattinam|Kallakurichi|4|11.840|79.430|0
+Enathimangalam|Villupuram|4|11.900|79.390|0
+Edapalayam|Villupuram|4|11.910|79.260|0
+Eluvankottai|Sivaganga|4|9.947|78.766|0
+E.Meenakshipuram|Tenkasi|4|8.949|77.425|0
+Errampatti|Madurai|4|10.085|78.091|0
+Ettivayal|Ramanathapuram|4|9.380|78.740|0
+Erukkanthurai|Tirunelveli|4|8.237|77.633|0
+Elankulam|Tirunelveli|4|8.428|77.735|0
+Elumedu|Cuddalore|4|11.770|79.620|0
+Emur|Karur|4|10.910|78.110|0
+East Thavittupalayam|Karur|4|11.090|78.000|0
+Elayalur|Mayiladuthurai|4|11.080|79.720|0
+Elathur|Mayiladuthurai|4|11.260|79.650|0
+Ekma|Sant Kabeer Nagar|7|26.790|83.076|0
+Eksarwa|Maharajganj|7|27.160|83.681|0
+Ekri|Meerut|7|29.100|77.580|0
+Etmadpur|Meerut|7|28.960|77.880|0
+Ethora|Paschim Bardhaman|3|23.723|86.895|0
+Eriamara|Medinipur West|3|22.824|87.241|0
+Engineering College S.O (Jabalpur)|Jabalpur|9|23.192|79.987|0
+East Khadki|Pune|0|18.551|73.869|0
+Ertal|Bhadrak|13|21.068|86.672|0
+Edavalli|Prakasam|14|15.376|79.011|0
+Etukuru Road(Guntur)|Guntur|14|16.475|80.741|0
+Engg College|Chandigarh|16|30.767|76.784|0
+Eros Bajra Road|Ludhiana|11|30.957|75.889|0
+E.G.Ratangarh|Churu|8|28.495|74.912|1
+EGMORE|Chennai|4|13.076|80.262|0
+Engineering College S.O (Chennai)|Chennai|4|13.045|80.238|0
+Erumbi|Thiruvallur|4|12.860|79.429|0
+Elamakkara|Ernakulam|19|10.019|76.023|0
+Ernakulam College|Ernakulam|19|9.982|76.269|0
+Edamuttam|Thrissur|19|9.751|76.385|0
+Edathirinji|Thrissur|19|10.334|76.183|0
+Ettumanur|Kottayam|19|9.669|76.555|0
+Enathu|Pathanamthitta|19|9.089|76.755|0
+Ettichuvadu|Pathanamthitta|19|9.760|76.912|0
+Eravipuram|Kollam|19|8.860|76.620|0
+Edayannur|Kannur|19|11.875|75.370|0
+Edavanna|Malappuram|19|11.217|76.141|0
+Erimayur|Palakkad|19|10.642|76.545|0
+Ettanur|Palakkad|19|10.800|76.642|0
+Ekeshwar A|Pauri Garhwal|21|29.943|78.817|0
+EKT|Kolkata|3|22.513|88.405|0
+Esanyamadam|Tiruvannamalai|4|12.270|79.073|0
+Erode Railway Colony|Erode|4|11.328|77.728|0
+ERODE MUNICIPAL COLONY|Erode|4|11.345|77.718|0
+Emerald|The Nilgiris|4|11.321|76.624|0
+Eripalayam|Tiruppur|4|10.595|77.244|0
+Eriyodu|Dindigul|4|10.525|78.062|0
+Ervadi Dargha|Ramanathapuram|4|9.210|78.711|0
+Erichanatham|Virudhunagar|4|9.631|77.818|0
+Eravancheri|Thiruvarur|4|10.780|79.710|0
+ETTARAI|Tiruchirappalli|4|10.845|78.596|0
+Elavanasur|Kallakurichi|4|11.714|79.185|0
+Etawah City|Etawah|7|26.773|79.020|0
+ESI|West|1|28.659|77.132|0
+Ellenabad|Sirsa|12|29.449|74.663|0
+Ekra|Purulia|3|23.151|86.092|0
+Ektarpur|Medinipur East|3|22.661|88.063|0
+Endapalli|Jagitial|6|18.769|79.184|0
+Endriyal|Kamareddy|6|18.279|78.234|0
+Edgikalan|Kamareddy|6|18.389|77.595|0
+Eraspalli|Nizamabad|6|18.533|77.619|0
+Erukulagudem|Karimnagar|6|18.265|79.367|0
+Elmela|Sangareddy|6|17.477|78.239|0
+Erravaram|Suryapet|6|16.934|79.925|0
+Edulapoosalapalli|Mahabubabad|6|17.638|80.002|0
+Engal|Warangal|6|17.821|79.745|0
+Edurur|Anantapur|14|15.080|77.490|0
+Edumudi|Prakasam|14|15.729|80.172|0
+Eastpalem|Konaseema|14|16.780|81.966|1
+Elivada|Alluri Sitharama Raju|14|17.691|81.781|0
+East Gonagudem|East Godavari|14|17.091|81.913|0
+Edapalli|Bijapur|20|19.012|81.025|0
+Ehkeli|Na|36|19.008|81.052|0
+Eslanar|Kondagaon|20|19.600|81.664|1
+Erla|Kondagaon|20|19.232|81.478|0
+Erakbhatti|Na|36|19.656|81.226|0
+Ekauna|Bhojpur|10|25.521|84.646|0
+Ekdanga|Patna|10|25.390|85.702|0
+Ellapuram|Eluru|14|16.840|80.990|0
+Endroy|Palnadu|14|16.514|80.378|0
+Elakurru|Krishna|14|16.403|80.915|1
+Emmajigudem|Palnadu|14|16.583|79.951|0
+ECONAMPET|Palnadu|14|16.576|79.388|0
+Ekrabari|Udalguri|17|26.594|91.988|0
+Ekamba|Begusarai|10|25.417|86.129|0
+Ekrah|Saharsa|10|25.883|86.601|0
+Ellamrajupalle|Chittoor|14|13.233|79.182|0
+Eguvaramapuram|Y.S.R.|14|15.150|78.900|0
+Elakuntla|Sri Sathya Sai|14|14.117|77.671|1
+Erradoddi|Sri Sathya Sai|14|14.117|77.671|1
+Enumulavaripalli|Sri Sathya Sai|14|14.117|77.671|1
+Ethodu|Sri Sathya Sai|14|14.117|77.671|1
+Enigabala|Kurnool|14|15.770|77.671|1
+Errabadu|Kurnool|14|15.770|77.671|1
+Endrapalle|Prakasam|14|16.110|79.320|0
+Errabalem|Prakasam|14|16.190|79.490|0
+Eruvapalem|Y.S.R.|14|14.853|78.613|0
+Erripalle|Y.S.R.|14|14.451|78.282|0
+Eduru|West Godavari|14|16.675|81.603|0
+Eranpally|Vikarabad|6|17.149|77.595|0
+Eriangalgi|Ballari|2|15.256|76.838|0
+Ervada|Surendranagar|5|23.424|71.867|0
+Ena|Surat|5|21.089|72.977|0
+Eachalabeedu|Hassan|2|12.700|75.870|0
+Elinje|Dakshina Kannada|2|13.089|74.869|0
+Eklara|Sabar Kantha|5|23.748|72.809|0
+Ekalbara|Chhotaudepur|5|15.593|72.927|0
+Edrana|Banas Kantha|5|24.014|72.434|0
+Erikulam|Kasaragod|19|12.305|75.157|0
+Erumamunda|Malappuram|19|11.362|76.221|0
+Eranhikode|Malappuram|19|11.230|76.157|0
+Edivanna|Malappuram|19|11.182|76.262|0
+Eranhimangad|Malappuram|19|11.311|76.208|0
+Eravakkad|Palakkad|19|10.787|76.046|0
+Elavancheri|Palakkad|19|10.538|76.648|0
+Elapulli South|Palakkad|19|10.678|76.502|0
+Erattakulam|Palakkad|19|10.678|76.502|0
+Eduppukulam|Palakkad|19|10.737|76.834|0
+Eruvatty|Kannur|19|11.810|75.520|0
+Edwan|Palghar|0|19.604|72.834|0
+Elangkhangpokpi|Thoubal|24|24.610|94.055|0
+East Bagabassa|Gomati|25|23.541|91.492|1
+East Mirza|Gomati|25|23.541|91.492|1
+East Bagafa|South Tripura|25|23.541|91.492|1
+Ebya|Upper Subansiri|31|28.225|93.593|0
+Eyum|Upper Subansiri|31|28.222|94.054|0
+Esso|Upper Subansiri|31|28.165|94.538|0
+Etalin|Dibang Valley|31|28.344|95.511|1
+Ekshiv|Solapur|0|18.011|74.751|0
+Elavoor|Ernakulam|19|9.983|76.358|0
+Edayarickapuzha|Kottayam|19|9.512|76.708|0
+Edapally North|Ernakulam|19|10.042|76.298|0
+Ezhakkaranad|Ernakulam|19|9.923|76.439|0
+Ezhakkaranadu South|Ernakulam|19|9.923|76.439|0
+Erattayar North|Idukki|19|9.813|77.105|0
+Ezhukunvayal|Idukki|19|9.819|77.118|0
+Elikulam|Kottayam|19|9.728|76.706|0
+Erickavu|Alappuzha|19|9.272|76.433|0
+Erezha South|Alappuzha|19|9.214|76.531|0
+Eravankara|Alappuzha|19|9.247|76.577|0
+EdakkaraThrissur|Thrissur|19|10.400|76.213|1
+Eyyal|Thrissur|19|10.400|76.213|1
+Eravimangalam|Thrissur|19|10.400|76.213|1
+Edassery|Thrissur|19|10.400|76.213|1
+Edathitta|Pathanamthitta|19|9.200|76.770|0
+Edakulam|Pathanamthitta|19|9.350|76.800|0
+Eraviperoor East|Pathanamthitta|19|9.330|76.740|1
+Eramallikkara|Alappuzha|19|9.330|76.452|1
+Elluvila|Thiruvananthapuram|19|8.410|77.180|0
+Elettil|Kozhikode|19|11.400|75.910|0
+Etawa Teegaon|Chhindwara|9|22.187|78.846|1
+Ekondi|Kolhapur|0|16.685|74.251|1
+Elephanta Caves Po|Mumbai|0|18.939|72.838|0
+Ekal Singha|Ajmer|8|25.990|74.740|0
+Ekori|Nabarangpur|13|19.398|82.325|0
+East Kamesawar|North Tripura|25|24.379|92.165|1
+Emangre|South Garo Hills|28|25.356|90.600|0
+Erdang Natra|Kendrapara|13|20.647|86.482|0
+Edanganasalai|Salem|4|11.618|78.007|0
+Egapuram|Salem|4|11.621|77.970|0
+Eachangal|Tirupathur|4|12.680|78.584|0
+Elavampatti|Tirupathur|4|12.446|78.547|0
+Erasinampalayam|Tiruppur|4|10.843|77.742|0
+Emakkalapuram|Dindigul|4|10.270|78.060|0
+Edalakudy|Kanniyakumari|4|8.160|77.450|0
+Ettimangalam|Madurai|4|10.060|78.320|0
+Eluvanur|Ramanathapuram|4|9.500|78.360|0
+Ekkakudi|Ramanathapuram|4|9.350|78.750|0
+Erasakkanayakanur|Theni|4|9.790|77.397|0
+Erumalainayakanpatti|Theni|4|10.130|77.630|0
+Emankulam|Tirunelveli|4|8.457|77.703|0
+Eluvaraimukki|Tuticorin|4|8.512|77.948|0
+Edaiyur|Chengalpattu|4|12.597|80.056|0
+Ekanampet|Kanchipuram|4|12.804|79.768|0
+Ekanapuram|Kanchipuram|4|12.967|79.942|0
+Echoor|Kanchipuram|4|12.852|79.875|0
+Echambadi|Thiruvallur|4|13.339|79.443|0
+Eraiyanur|Villupuram|4|12.200|79.660|0
+Endiyur|Villupuram|4|12.210|79.690|0
+Edapalayam|Thiruvallur|4|13.189|80.112|0
+Edathanur|Tiruvannamalai|4|12.009|78.433|0
+Elathur|Tiruvannamalai|4|12.464|79.021|0
+Eripudur|Vellore|4|12.853|78.963|0
+Eriyur|Tiruvannamalai|4|12.755|78.910|0
+Edayansathu|Vellore|4|12.870|79.124|0
+Ettimadai|Coimbatore|4|10.890|76.908|0
+Easalpatti|Dharmapuri|4|12.127|78.158|0
+Elavamalai|Erode|4|11.456|77.660|0
+Elavanatham|Erode|4|11.131|77.738|0
+E.Pudupatti|Namakkal|4|11.381|78.089|0
+Eripatti|Coimbatore|4|11.018|76.983|1
+Ekta|Dholpur|8|26.811|77.636|0
+East Matasar|Barmer|8|25.802|71.599|0
+Ed Manji|Barmer|8|25.541|71.783|0
+Ekiri|Nayagarh|13|20.110|85.150|1
+Ekagharia|Anugul|13|21.044|85.162|0
+Erendei|Kendujhar|13|21.597|85.926|0
+Ektali|Jharsuguda|13|21.867|84.001|0
+Ekah|Jaisalmer|8|27.109|71.874|0
+Eranji|Kallakurichi|4|11.600|79.170|0
+Eswarakandanallur|Kallakurichi|4|11.750|79.430|0
+Eeton|Jalaun|7|26.324|79.332|0
+Edrakpur|Birbhum|3|24.449|87.826|0
+Ekpaharia Sayedpur|Murshidabad|3|24.060|87.887|0
+Elajanerkuthi|Coochbehar|3|26.240|89.330|0
+Ellenbarrie Tea Estate|Darjeeling|3|26.940|88.278|1
+Enayetpur|Maldah|3|25.163|88.340|0
+Erumbur|Cuddalore|4|11.460|79.520|0
+Erachapadi|Tiruppur|4|10.737|77.532|0
+Engan|Thiruvarur|4|10.810|79.540|0
+Erukkattanchery|Mayiladuthurai|4|11.040|79.830|0
+Edamanal|Mayiladuthurai|4|11.250|79.800|0
+Eravancherry|Nagapattinam|4|10.770|79.710|0
+Ervadi|Nagapattinam|4|10.910|79.730|0
+Ettukudi|Nagapattinam|4|10.610|79.720|0
+Edayathimangalam|Pudukkottai|4|10.840|78.820|0
+Elumur|Perambalur|4|11.290|78.990|0
+Evur|Tiruchirappalli|4|10.930|78.520|0
+Elangadu TPL|Thanjavur|4|10.840|78.930|0
+Ernakulam|Ernakulam|19|9.972|76.282|0
+Elgandal|Karimnagar|6|18.429|79.039|0
+Emani|Guntur|14|16.330|80.658|0
+Engg.College|Kakinada|14|16.981|82.241|0
+Ekma|Saran|10|25.965|84.536|0
+Election Commission|New Delhi|1|28.624|77.211|0
+Eru Ac|Navsari|5|20.930|72.910|0
+Engg College Muthal|Sonipat|12|29.377|76.968|0
+Eastern Extn|Hassan|2|13.013|76.107|0
+Elanji|Ernakulam|19|9.830|76.545|0
+Ernakulam High Court|Ernakulam|19|9.988|76.281|0
+Edathuruthy|Thrissur|19|10.379|76.148|0
+Engandiyur|Thrissur|19|10.502|76.061|0
+Erumapetty|Thrissur|19|10.681|76.166|0
+Elavanthitta|Pathanamthitta|19|9.264|76.712|0
+Ezhumattoor|Pathanamthitta|19|9.421|76.702|0
+Edat|Kannur|19|12.042|75.357|0
+Ezhimala Naval Academy|Kannur|19|12.042|75.357|0
+Edakkaranilambur|Malappuram|19|11.356|76.305|0
+Etakkad|Kannur|19|11.753|75.491|0
+Edarikode|Malappuram|19|10.994|75.980|0
+Edacheri|Kozhikode|19|11.661|75.615|0
+Ex. Serviceman Colony|Pune|0|18.511|73.820|0
+Engineering School|Ganjam|13|19.309|84.824|0
+EGMORE MDO|Chennai|4|13.067|80.256|0
+ETHIRAJ SALAI|Chennai|4|13.066|80.257|0
+Ernavur|Thiruvallur|4|13.101|80.450|0
+Erode East|Erode|4|11.340|77.734|0
+Elathagiri|Krishnagiri|4|12.527|78.216|0
+Ellis Nagar|Madurai|4|9.913|78.099|0
+Ervadi|Ramanathapuram|4|9.261|78.798|0
+Eriyur|Sivaganga|4|10.043|78.510|0
+Elangakurichi|Tiruchirappalli|4|10.320|78.190|0
+Etawah New City|Etawah|7|26.777|79.025|0
+Erich|Jhansi|7|25.787|79.087|0
+Erayan|Fatehpur|7|25.175|81.115|0
+Employeement Exchange|Kanpur Nagar|7|26.477|80.308|0
+Eye Hospital|Sitapur|7|27.564|80.675|0
+ESD M|24 Paraganas North|3|22.820|88.380|0
+Erupmalla|Vikarabad|6|17.117|77.760|0
+Edavally|Narayanpet|6|16.567|77.554|0
+Elakurthy|Medak|6|17.585|78.050|0
+Eklaspur|Karimnagar|6|18.247|79.284|0
+Eklaspur|Peddapalli|6|18.647|79.684|0
+Erdanur|Sangareddy|6|17.614|78.163|0
+Eduloor|Nalgonda|6|17.239|79.308|0
+Etoor|Suryapet|6|17.427|79.435|0
+Edra|Ranga Reddy|6|17.295|78.486|1
+Eleckicherla|Ranga Reddy|6|17.295|78.486|1
+Edulapalli|Mahabubabad|6|17.981|80.089|0
+Elgur|Hanumakonda|6|17.879|79.739|0
+Elkurthy|Hanumakonda|6|17.992|79.747|0
+Edunuthala|Jangoan|6|17.574|79.493|0
+Enkatala|Vikarabad|6|17.255|77.722|1
+Eddulapalli|Anantapur|14|15.090|77.600|0
+Eduru|Spsr Nellore|14|14.391|80.124|0
+Eastgangavaram|Prakasam|14|15.713|79.842|0
+Edlapalli|Bapatla|14|15.912|80.212|1
+Edasmeta|Na|36|18.906|81.113|0
+Edka|Narayanpur|20|19.443|81.075|1
+Echarikata Balijan|Majuli|17|27.140|94.110|0
+Eguna|Gaya|10|24.721|84.857|0
+Erki|Gaya|10|25.235|84.673|0
+Ekrama|Sheikhpura|10|25.072|85.897|0
+Ekhathha|Madhubani|10|26.258|86.161|0
+Ekhari|Madhubani|10|26.359|86.136|1
+East Yedavally|Eluru|14|16.977|81.260|0
+Edagali|Spsr Nellore|14|14.232|79.970|0
+Edulapuram|Khammam|6|17.435|81.329|0
+Edlalanka|Krishna|14|16.403|80.915|1
+Edurumondi|Krishna|14|16.403|80.915|1
+Enugupalem|Palnadu|14|16.025|79.822|0
+Eksar|Saran|10|26.018|84.497|0
+Enai|Saran|10|25.761|84.674|0
+Errandlapalle|Chittoor|14|13.196|78.913|0
+Erlampalle|Chittoor|14|14.220|77.929|0
+Erraballe|Annamayya|14|13.656|78.350|1
+Etur|Y.S.R.|14|14.601|78.672|0
+Edapalli|Y.S.R.|14|14.604|78.643|1
+Eddulavaripalli|Sri Sathya Sai|14|14.117|77.671|1
+Erramattam|Nandyal|14|15.420|78.456|1
+Edduladoddi|Kurnool|14|15.770|77.671|1
+Eguvacherlopalle|Prakasam|14|15.910|79.090|0
+Enamadurru|West Godavari|14|16.489|81.529|0
+Eletipadu|West Godavari|14|16.686|81.742|0
+East Vipparru|West Godavari|14|16.720|81.733|0
+Elvi|Nirmal|6|19.029|77.865|0
+Easgaon Camp|Kumuram Bheem Asifabad|6|19.357|79.528|0
+Etur|Mulugu|6|18.339|80.430|0
+ELA|Na|36|19.268|80.991|1
+Enjar|Surendranagar|5|23.141|71.291|0
+Eru|Navsari|5|20.920|72.910|0
+Endhal|Navsari|5|20.850|73.060|0
+Eshwarahalli|Chikkamagaluru|2|13.275|75.965|0
+Eera|Shimla|26|30.915|77.654|0
+Echaghatta|Davangere|2|14.352|76.018|0
+Emmenatha|Kolar|2|13.099|78.413|0
+Eta|Banas Kantha|5|24.167|71.531|0
+Ethe|Khunti|18|22.997|85.005|0
+Eklera|Surat|5|21.117|72.880|0
+Endla|Patan|5|15.593|72.329|1
+Eklera|Amreli|5|21.630|71.481|0
+Eralibill|Dimapur|27|25.889|93.776|0
+Englan|Wokha|27|26.172|94.251|0
+Emiya|Dibang Valley|31|28.401|95.502|0
+Etalin H.Q.|Dibang Valley|31|28.375|95.522|0
+Ekke|Upper Subansiri|31|28.252|94.358|0
+Ebo|Upper Subansiri|31|28.174|94.498|0
+Eravimangalam|Malappuram|19|10.944|76.244|0
+Ezhuvanthala|Palakkad|19|10.400|76.300|0
+Elavampadam|Palakkad|19|10.678|76.502|0
+Eruttenpadi|Palakkad|19|10.737|76.834|0
+Elangot|Kannur|19|11.750|75.600|0
+Edayur North|Malappuram|19|10.921|76.098|0
+Eravattur|Kozhikode|19|11.570|75.730|0
+Edacheri North|Kozhikode|19|11.690|75.610|0
+Ekarjuna|Chandrapur|0|20.222|79.015|0
+Etawa|Ujjain|9|23.353|75.766|1
+Echanur|Tumakuru|2|12.983|76.863|0
+Edayar|Ernakulam|19|9.869|76.552|0
+Enanalloor|Ernakulam|19|9.998|76.625|0
+Elampally|Kottayam|19|9.587|76.714|0
+Edakkunnam|Kottayam|19|9.552|76.838|0
+Edamalakudi|Idukki|19|10.203|76.963|0
+Ezhallur|Idukki|19|9.946|76.726|0
+Edakulam|Thrissur|19|10.330|76.220|0
+Edamaruku|Kottayam|19|9.740|76.764|0
+Erumapramattom|Kottayam|19|10.347|76.374|0
+Ezhumanthuruth|Kottayam|19|9.820|76.535|0
+Elakad|Kottayam|19|10.347|76.374|0
+Evur|Alappuzha|19|9.227|76.481|0
+Eruva|Alappuzha|19|9.193|76.500|0
+Elavally|Thrissur|19|10.400|76.213|1
+Elavally South|Thrissur|19|10.400|76.213|1
+Eranellur|Thrissur|19|10.400|76.213|1
+Edakkalathur|Thrissur|19|10.400|76.213|1
+Edapariyaram|Pathanamthitta|19|9.290|76.740|0
+Elamadu|Kollam|19|8.900|76.830|0
+Elicode|Kollam|19|9.010|76.900|0
+Edanad|Kollam|19|8.860|76.740|0
+Extension Trg Centre|Kollam|19|8.980|76.770|0
+Edayam|Kollam|19|8.940|76.860|0
+Erumakkad|Pathanamthitta|19|9.330|76.740|1
+Edanad|Alappuzha|19|9.330|76.630|0
+Edakode|Thiruvananthapuram|19|8.672|76.836|0
+Edakkara Quilandy|Kozhikode|19|11.330|75.840|0
+Edavaka|Wayanad|19|11.800|76.030|0
+Ellumannam|Wayanad|19|11.790|75.950|0
+Echchome|Wayanad|19|11.700|76.040|0
+Edakkom|Kannur|19|12.146|75.402|0
+Eriam|Kannur|19|12.139|75.379|0
+Eramam Desom|Kannur|19|12.159|75.264|0
+Eklahare|Pune|0|18.396|73.867|0
+Ekambe|Satara|0|17.698|74.165|0
+Ekdara|Ahmednagar|0|19.644|73.814|0
+Ektuni|Aurangabad|0|19.749|75.577|0
+Emlai|Damoh|9|23.830|79.439|0
+Ekalduna|Dhar|9|22.644|75.467|0
+Eklahare|Jalgaon|0|21.143|74.918|0
+Eklara|Nanded|0|18.637|77.526|0
+Ekurga|Osmanabad|0|17.864|76.479|0
+Ekrukha|Hingoli|0|19.326|77.043|0
+Ekal Gudda|Amritsar|11|31.510|75.070|0
+Ena Khera|Sri Muktsar Sahib|11|30.485|74.086|0
+Eklingpura|Chittorgarh|8|24.787|75.731|0
+Ekma|Sundargarh|13|22.298|84.311|0
+Ekalpur|Ganjam|13|19.666|84.394|0
+Erendra|Ganjam|13|19.453|84.624|0
+Ekamba|Nabarangpur|13|19.654|82.436|0
+Emandurabangda|East Garo Hills|28|25.629|90.615|1
+Egopara|West Garo Hills|28|25.841|90.299|0
+Endal|Jajapur|13|20.851|85.963|0
+Erukkambattu|Vellore|4|12.950|78.684|0
+Elagiri|Tirupathur|4|12.545|78.585|0
+Ellapalayam|Coimbatore|4|11.196|77.058|0
+Erachakulam|Kanniyakumari|4|8.230|77.430|0
+Enayamputhenthurai|Kanniyakumari|4|8.220|77.180|0
+Erumarpatti|Madurai|4|9.900|77.770|0
+Ethakovil|Theni|4|10.000|77.620|0
+Eravarpatti|Madurai|4|10.050|77.870|0
+Ettankulam|Tirunelveli|4|8.867|77.619|0
+Ed Sindhari|Barmer|8|25.568|71.956|0
+Edewali|Jaisalmer|8|26.755|69.711|0
+Edayambudur|Kanchipuram|4|12.676|79.897|0
+Elaganar|Kanchipuram|4|12.614|79.757|0
+Emrkandigai|Thiruvallur|4|13.168|79.473|0
+Eachur|Villupuram|4|12.070|79.490|1
+Edoor|Thiruvallur|4|13.465|80.037|0
+Elavur|Thiruvallur|4|13.470|80.106|0
+Elangunni|Tiruvannamalai|4|12.450|79.408|1
+Eraiyur|Tiruvannamalai|4|12.268|78.941|0
+Ettivadi|Tiruvannamalai|4|11.746|79.764|0
+Edayapalayam|Coimbatore|4|11.040|76.924|0
+Erupalli|Dharmapuri|4|12.133|77.896|0
+Erranahalli|Dharmapuri|4|12.317|78.010|0
+Elumathur|Erode|4|11.191|77.771|0
+Ennegolpudur|Krishnagiri|4|12.519|78.214|0
+Emakkalnatham|Krishnagiri|4|12.531|78.203|0
+Ettipatti|Krishnagiri|4|12.204|78.622|0
+Ernapuram|Namakkal|4|11.255|78.097|0
+Elur|Namakkal|4|11.364|78.111|0
+Edappulinadu|Namakkal|4|11.373|78.357|0
+Emappalli|Namakkal|4|11.326|77.833|0
+Ektali|Mayurbhanj|13|21.911|86.091|0
+Emdi|Rajsamand|8|25.030|73.910|0
+Elabans|Mainpuri|7|27.455|78.415|0
+Edalgarhi|Mathura|7|27.470|77.690|0
+Erka Bherka|Hardoi|7|27.190|80.560|0
+Echhey|Kalimpong|3|27.079|88.519|0
+East Bhaktinagar|Jalpaiguri|3|26.600|88.740|1
+Ekborna|Maldah|3|25.058|88.135|0
+Erenda|Medinipur East|3|21.932|87.587|0
+Eluru|Eluru|14|16.705|81.106|0
+Elakurichi|Ariyalur|4|10.960|79.160|0
+Edayathimangalam|Tiruchirappalli|4|10.850|78.800|0
+Ellaigramam|Kallakurichi|4|11.790|79.210|0
+Eduthanur|Kallakurichi|4|11.960|79.030|0
+Elayanarkuppam|Kallakurichi|4|11.980|79.020|0
+Edaiyur|Cuddalore|4|11.520|79.300|0
+Entai Rampur|Balrampur|7|27.188|82.449|0
+Edirkottai|Virudhunagar|4|9.370|77.720|0
+Edayarkuppam|Cuddalore|4|11.750|79.600|0
+Elamanam|Tiruchirappalli|4|10.490|78.280|0
+Edakiam|Mayiladuthurai|4|11.010|79.570|0
+Eraharam|Thanjavur|4|10.990|79.360|0
+Eripurakarai|Thanjavur|4|10.330|79.380|0
+Ezhilur|Thiruvarur|4|10.540|79.600|0
+Erasanayakkanpatti|Pudukkottai|4|10.640|78.590|0
+Eraiyur|Perambalur|4|11.170|78.890|0
+Etah|Etah|7|27.558|78.656|0
+Eturunagaram|Mulugu|6|18.339|80.430|0
+EME Records|Hyderabad|6|17.487|78.508|0
+Ekambarakuppam|Chittoor|14|13.317|79.568|0
+Eluru Collectorate|Eluru|14|16.719|81.097|0
+Escortsnagar Faridabad|Faridabad|12|28.383|77.326|0
+Erumathala|Ernakulam|19|10.085|76.390|0
+Erumely|Kottayam|19|9.478|76.867|0
+Ernakulam North|Ernakulam|19|9.991|76.281|0
+Ellapatti|Idukki|19|10.129|77.210|0
+Edavilangu|Thrissur|19|10.245|76.171|0
+Elthuruth|Thrissur|19|10.509|76.179|0
+Edamon|Kollam|19|9.580|76.970|0
+Eroor SO Kollam|Kollam|19|8.887|76.590|0
+East Kallada|Kollam|19|9.020|76.650|0
+Edava|Thiruvananthapuram|19|8.763|76.698|0
+Elathur SO Kozhikode|Kozhikode|19|11.343|75.740|0
+Ezhome|Kannur|19|12.042|75.357|0
+Elambachi|Kasaragod|19|12.120|75.183|0
+Edathara|Palakkad|19|10.800|76.642|0
+Edapal|Malappuram|19|10.785|76.001|0
+Eramangalam|Malappuram|19|10.715|75.978|0
+Ersama|Jagatsinghapur|13|20.304|86.359|0
+Engineering College Kota|Kota|8|25.143|75.805|0
+Etwa Bhopji|Jaipur|8|26.831|74.812|0
+Elapakkam|Chengalpattu|4|12.925|80.199|0
+Edayarpakkam|Kanchipuram|4|12.986|79.802|0
+Enathur|Kanchipuram|4|12.925|80.199|0
+Ennore Thermal Station|Chennai|4|13.341|80.520|0
+Elampillai|Salem|4|11.605|78.008|0
+Erthangal|Vellore|4|12.951|78.824|0
+Ellisnagar|Tiruppur|4|10.735|77.515|0
+Eppodumvendran|Tuticorin|4|9.014|78.033|0
+Eruvadi|Tirunelveli|4|8.439|77.606|0
+Ellanaickenpatti|Tuticorin|4|8.737|77.919|0
+Elandangudi|Mayiladuthurai|4|10.760|79.847|0
+Enangudi|Nagapattinam|4|10.880|79.680|0
+EVR Nagar|Tiruchirappalli|4|10.850|78.700|0
+Edamalaipatti Pudur|Tiruchirappalli|4|10.778|78.674|0
+Etmadpur|Agra|7|27.232|78.196|0
+Elgin Mills|Kanpur Nagar|7|26.488|80.337|0
+East Belghoria|24 Paraganas North|3|22.660|88.390|0
+Elbasan||41|41.112|20.082|0
+Esquina||44|-30.015|-59.529|0
+Esquel||44|-42.911|-71.319|0
+Esperanza||44|-31.449|-60.932|0
+Embarcacion||44|-23.210|-64.100|0
+Eggenberg||45|47.070|15.399|0
+Essendon||46|-37.750|144.911|0
+Epping||46|-37.650|145.033|0
+Endeavour Hills||46|-37.977|145.259|0
+Ellenbrook||46|-31.767|115.969|0
+Evergem||52|51.113|3.710|0
+Edegem||52|51.157|4.445|0
+Eusebio||60|-3.890|-38.451|0
+Esperantina||60|-3.902|-42.234|0
+Escada||60|-8.359|-35.224|0
+Espirito Santo do Pinhal||60|-22.116|-46.683|0
+Eunapolis||60|-16.378|-39.580|0
+Euclides da Cunha||60|-10.508|-39.016|0
+Estrela||60|-28.061|-50.938|0
+Esteio||60|-29.861|-51.179|0
+Estancia Velha||60|-29.648|-51.174|0
+Estancia||60|-11.268|-37.438|0
+Esmeraldas||60|-19.762|-44.314|0
+Erechim||60|-27.635|-52.275|0
+Entre Rios||60|-11.942|-38.084|0
+Embu Guacu||60|-23.832|-46.811|0
+Embu||60|-23.649|-46.852|0
+East Gwillimbury||66|44.101|-79.438|0
+Edmonton||66|53.550|-113.469|0
+Etobicoke||66|43.654|-79.567|0
+East York||66|43.691|-79.328|0
+Emmen||70|47.078|8.273|0
+El Monte||72|-33.680|-70.985|0
+Eseka||73|3.650|10.767|0
+Edea||73|3.800|10.133|0
+Ebolowa||73|2.900|11.150|0
+Ezhou||74|30.400|114.833|0
+Enshi||74|30.300|109.483|0
+Encheng||74|22.187|112.304|0
+Erdaojiang||74|41.776|126.032|0
+Espinal||75|4.149|-74.884|0
+Envigado||75|6.176|-75.592|0
+El Charco||75|2.479|-78.110|0
+El Cerrito||75|3.685|-76.314|0
+El Carmen de Bolivar||75|9.717|-75.120|0
+El Banco||75|9.001|-73.976|0
+El Bagre||75|7.603|-74.810|0
+Esmeralda||77|21.851|-78.117|0
+Encrucijada||77|22.618|-79.866|0
+Eimsbuttel||82|53.574|9.957|0
+Euskirchen||82|50.661|6.787|0
+Ettlingen||82|48.941|8.408|0
+Esslingen||82|48.740|9.305|0
+Essen||82|51.457|7.012|0
+Espelkamp||82|52.383|8.621|0
+Eschweiler||82|50.819|6.272|0
+Eschwege||82|51.184|10.053|0
+Eschborn||82|50.143|8.571|0
+Erlangen||82|49.591|11.008|0
+Erkrath||82|51.222|6.908|0
+Erkelenz||82|51.079|6.315|0
+Erfurt||82|50.979|11.033|0
+Erftstadt||82|50.815|6.794|0
+Erding||82|48.306|11.907|0
+Eppingen||82|49.136|8.912|0
+Ennigerloh||82|51.838|8.031|0
+Ennepetal||82|51.298|7.363|0
+Engelskirchen||82|50.989|7.414|0
+Emsdetten||82|52.173|7.528|0
+Emmerich||82|51.839|6.248|0
+Emmendingen||82|48.121|7.854|0
+Emden||82|53.367|7.208|0
+Elsdorf||82|50.937|6.568|0
+Elmshorn||82|53.754|9.653|0
+Ellwangen||82|48.962|10.132|0
+Eislingen||82|48.695|9.707|0
+Eisenhuttenstadt||82|52.150|14.650|0
+Eisenach||82|50.981|10.315|0
+Einbeck||82|51.820|9.870|0
+Ehingen||82|48.283|9.727|0
+Edewecht||82|53.127|7.984|0
+Eckernforde||82|54.469|9.838|0
+Eberswalde||82|52.835|13.820|0
+Eidelstedt||82|53.607|9.905|0
+Eisleben Lutherstadt||82|51.528|11.548|0
+Esbjerg||84|55.470|8.452|0
+Esperanza||85|19.585|-70.985|0
+el hed||86|36.650|4.774|0
+Es Senia||86|35.648|-0.624|0
+El Tarf||86|36.767|8.314|0
+El Oued||86|33.356|6.863|0
+El Kseur||86|36.679|4.856|0
+El Khroub||86|36.263|6.694|0
+El Kala||86|36.896|8.443|0
+El Idrissia||86|34.445|2.527|0
+El Hadjira||86|32.613|5.513|0
+El Hadjar||86|36.804|7.737|0
+El Eulma||86|36.153|5.690|0
+El Bayadh||86|33.683|1.019|0
+El Attaf||86|36.224|1.672|0
+El Aouinet||86|35.867|7.887|0
+El Amria||86|35.524|-1.016|0
+El Affroun||86|36.470|2.625|0
+El Achir||86|36.064|4.627|0
+El Abiodh Sidi Cheikh||86|32.893|0.548|0
+El Abadia||86|36.270|1.686|0
+Ech Chettia||86|36.196|1.255|0
+Esmeraldas||87|0.959|-79.654|0
+El Triunfo||87|-1.933|-79.967|0
+Eloy Alfaro||87|-2.176|-79.855|0
+Estepona||92|36.428|-5.146|0
+El Puerto de Santa Maria||92|36.594|-6.233|0
+El Ejido||92|36.776|-2.815|0
+Elda||92|38.478|-0.792|0
+Elche||92|38.262|-0.701|0
+Ecija||92|37.542|-5.083|0
+El Campello||92|38.429|-0.398|0
+El Vendrell||92|41.217|1.533|0
+Errenteria||92|43.312|-1.902|0
+El Masnou||92|41.480|2.319|0
+Esplugues de Llobregat||92|41.377|2.088|0
+Esparreguera||92|41.538|1.870|0
+Erandio||92|43.304|-2.974|0
+El Prat de Llobregat||92|41.328|2.095|0
+el Raval||92|41.380|2.169|0
+Eibar||92|43.185|-2.472|0
+el Clot||92|41.410|2.191|0
+Eixample||92|41.389|2.162|0
+el Poblenou||92|41.404|2.204|0
+El Carmel||92|41.418|2.159|0
+el Baix Guinardo||92|41.412|2.168|0
+el Putxet i el Farro||92|41.407|2.144|0
+el Camp d'en Grassot i Gracia Nova||92|41.406|2.165|0
+el Camp de l'Arpa del Clot||92|41.412|2.182|0
+el Besos i el Maresme||92|41.413|2.217|0
+el Guinardo||92|41.419|2.174|0
+Espoo||94|60.205|24.652|0
+Eysines||96|44.884|-0.651|0
+Evry||96|48.633|2.440|0
+Evreux||96|49.024|1.151|0
+Etampes||96|48.435|2.162|0
+Ermont||96|48.990|2.258|0
+Epinay-sur-Seine||96|48.953|2.315|0
+Epinal||96|48.183|6.453|0
+Epernay||96|49.040|3.959|0
+Elancourt||96|48.784|1.955|0
+Echirolles||96|45.146|5.714|0
+Eaubonne||96|48.997|2.282|0
+Exmouth||98|50.617|-3.402|0
+Exeter||98|50.724|-3.528|0
+Evesham||98|52.092|-1.949|0
+Esher||98|51.370|-0.367|0
+Epsom||98|51.331|-0.270|0
+Enfield Town||98|51.651|-0.085|0
+Ellesmere Port||98|53.279|-2.901|0
+Elgin||98|57.649|-3.318|0
+Egham||98|51.432|-0.552|0
+Edinburgh||98|55.952|-3.196|0
+Eccles||98|53.483|-2.333|0
+Ebbw Vale||98|51.777|-3.208|0
+Eastleigh||98|50.967|-1.350|0
+East Kilbride||98|55.764|-4.177|0
+East Grinstead||98|51.124|-0.006|0
+East Dereham||98|52.683|0.933|0
+Eastbourne||98|50.769|0.285|0
+Ewell||98|51.349|-0.249|0
+Elmina||101|5.085|-1.351|0
+Ejura||101|7.386|-1.356|0
+Ebebiyin||106|2.151|11.335|0
+Elefsina||107|38.041|23.543|0
+Esquipulas||108|14.566|-89.352|0
+Escuintla||108|14.301|-90.786|0
+El Progreso||113|15.400|-87.800|0
+Eger||116|47.903|20.373|0
+Esztergom||116|47.793|18.741|0
+Erzsebetvaros||116|47.502|19.072|0
+Erd||116|47.395|18.914|0
+Ende||117|-8.843|121.662|0
+Ennis||118|52.844|-8.986|0
+Et Taiyiba||119|32.266|35.009|0
+Eilat||119|29.558|34.948|0
+Erbil||121|36.183|44.012|0
+Esfarayen||122|37.076|57.510|0
+Eqbaliyeh||122|35.302|51.536|0
+Enna||124|37.566|14.274|0
+Ercolano||124|40.808|14.350|0
+Empoli||124|43.718|10.948|0
+Eboli||124|40.617|15.057|0
+Enzan||128|35.700|138.733|0
+Edosaki||128|35.950|140.317|0
+Ebetsu||128|43.108|141.551|0
+Embu||129|-0.540|37.457|0
+Eldoret||129|0.520|35.270|0
+Eisen||135|36.822|128.631|0
+Esik||138|43.355|77.452|0
+Ekibastuz||138|51.724|75.323|0
+En Naqoura||140|33.118|35.140|0
+Eravur Town||142|7.778|81.604|0
+Eiguliai||145|54.931|23.932|0
+Esch-sur-Alzette||146|49.496|5.981|0
+Essaouira||149|31.512|-9.770|0
+El Jadid||149|33.257|-8.509|0
+El Hajeb||149|33.688|-5.371|0
+El Aioun||149|34.583|-2.506|0
+Errachidia||149|31.931|-4.427|0
+Edinet||151|48.172|27.303|0
+Erdenet||158|49.033|104.083|0
+Escarcega||167|18.609|-90.745|0
+Emiliano Zapata||167|18.841|-99.185|0
+Ecatepec de Morelos||167|19.605|-99.061|0
+Ebano||167|22.218|-98.377|0
+El Pueblito||167|20.540|-100.438|0
+Escuinapa||167|22.833|-105.778|0
+Ensenada||167|31.871|-116.601|0
+Encarnacion de Diaz||167|21.527|-102.240|0
+Empalme||167|27.962|-110.814|0
+El Salto||167|23.778|-105.362|0
+El Grullo||167|19.806|-104.218|0
+Esperanza||167|27.579|-109.930|0
+Ezza-Ohu||173|6.441|8.084|0
+Esuk Oron||173|4.803|8.253|0
+Epe||173|6.584|3.983|0
+Enugu-Ukwu||173|6.171|7.005|0
+Enugu||173|6.441|7.499|0
+Emure-Ekiti||173|7.436|5.459|0
+Elele||173|5.101|6.814|0
+Ekpoma||173|6.743|6.140|0
+Eket||173|4.642|7.924|0
+Ejigbo||173|7.903|4.314|0
+Eha Amufu||173|6.659|7.760|0
+Efon-Alaaye||173|7.656|4.922|0
+Effium||173|6.631|8.058|0
+Ebute Ikorodu||173|6.601|3.488|0
+El Rama||174|12.160|-84.220|0
+Esteli||174|13.092|-86.354|0
+El Viejo||174|12.663|-87.167|0
+Epe||175|52.347|5.983|0
+Enschede||175|52.218|6.896|0
+Emmen||175|52.779|6.907|0
+Emmeloord||175|52.711|5.749|0
+Elst||175|51.919|5.842|0
+Elburg||175|52.447|5.843|0
+Eindhoven||175|51.441|5.478|0
+Ede||175|52.033|5.658|0
+Escalante||184|10.840|123.499|0
+Eminabad||185|32.042|74.260|0
+Ełk||186|53.828|22.365|0
+Elblag||186|54.152|19.409|0
+East Jerusalem||188|31.783|35.234|0
+Evora||189|38.567|-7.900|0
+Estoril||189|38.706|-9.398|0
+Esposende||189|41.536|-8.782|0
+Espinho||189|41.008|-8.641|0
+Ermesinde||189|41.217|-8.553|0
+Encarnacion||190|-27.331|-55.867|0
+Ezhva||195|61.813|50.728|0
+Engel’s||195|51.484|46.105|0
+Elista||195|46.308|44.256|0
+Elektrougli||195|55.724|38.209|0
+Elektrostal’||195|55.790|38.447|0
+Elektrogorsk||195|55.884|38.786|0
+Ekazhevo||195|43.212|44.823|0
+El Obeid||200|13.184|30.217|0
+El Fasher||200|13.628|25.349|0
+El Daein||200|11.462|26.126|0
+Ed Damer||200|17.599|33.972|0
+Eskilstuna||201|59.367|16.508|0
+Enkoping||201|59.636|17.078|0
+El Kef||220|36.174|8.705|0
+El Jem||220|35.300|10.717|0
+El Hamma||220|33.892|9.796|0
+Erzin||222|36.953|36.198|0
+Eskisehir||222|39.777|30.521|0
+Erzurum||222|39.909|41.277|0
+Erzincan||222|39.739|39.490|0
+Ergani||222|38.269|39.754|0
+Eregli||222|37.513|34.047|0
+Erdemli||222|36.605|34.308|0
+Ercis||222|39.026|43.360|0
+Emirdag||222|39.020|31.150|0
+Emet||222|39.343|29.258|0
+Elmadag||222|39.921|33.231|0
+Elbistan||222|38.206|37.198|0
+Elazıg||222|38.674|39.223|0
+Edremit||222|39.596|27.024|0
+Esenyurt||222|41.027|28.677|0
+Esenler||222|41.044|28.876|0
+Erdek||222|40.400|27.793|0
+Erbaa||222|40.669|36.568|0
+Eminonu||222|41.018|28.974|0
+Edirne||222|41.677|26.556|0
+Energodar||226|47.499|34.657|0
+Entebbe||227|0.056|32.479|0
+East Florence||228|34.810|-87.649|0
+Enterprise||228|31.315|-85.855|0
+East Lake||228|28.111|-82.695|0
+East Naples||228|26.138|-81.766|0
+East Pensacola Heights||228|30.429|-87.180|0
+Edgewater||228|28.989|-80.902|0
+Egypt Lake-Leto||228|28.018|-82.506|0
+Ensley||228|30.519|-87.273|0
+Estero||228|26.438|-81.807|0
+East Point||228|33.680|-84.439|0
+Evans||228|33.534|-82.131|0
+East Saint Louis||228|38.624|-90.151|0
+Edwardsville||228|38.811|-89.953|0
+Evansville||228|37.975|-87.556|0
+Emporia||228|38.404|-96.182|0
+Elizabethtown||228|37.694|-85.859|0
+Edgewood||228|39.419|-76.294|0
+Eldersburg||228|39.404|-76.950|0
+Ellicott City||228|39.267|-76.798|0
+Essex||228|39.309|-76.475|0
+East Independence||228|39.096|-94.355|0
+Edmond||228|35.653|-97.478|0
+Enid||228|36.396|-97.878|0
+Easley||228|34.830|-82.602|0
+East Chattanooga||228|35.065|-85.249|0
+East Ridge||228|35.014|-85.252|0
+Edinburg||228|26.302|-98.163|0
+Euless||228|32.837|-97.082|0
+East Hampton||228|37.037|-76.332|0
+East Hartford||228|41.782|-72.612|0
+East Haven||228|41.276|-72.868|0
+East Norwalk||228|41.106|-73.398|0
+Enfield||228|41.976|-72.592|0
+East Garfield Park||228|41.881|-87.703|0
+East Moline||228|41.501|-90.444|0
+East Peoria||228|40.666|-89.580|0
+Elgin||228|42.037|-88.281|0
+Elk Grove Village||228|42.004|-87.970|0
+Elmhurst||228|41.899|-87.940|0
+Elmwood Park||228|41.921|-87.809|0
+Englewood||228|41.780|-87.646|0
+Evanston||228|42.041|-87.690|0
+East Chicago||228|41.639|-87.455|0
+Elkhart||228|41.682|-85.977|0
+Easton||228|42.025|-71.129|0
+Everett||228|42.408|-71.054|0
+East Lansing||228|42.737|-84.484|0
+Eastpointe||228|42.468|-82.955|0
+Eagan||228|44.804|-93.167|0
+Eden Prairie||228|44.855|-93.471|0
+Edina||228|44.890|-93.350|0
+Elk River||228|45.304|-93.567|0
+East Concord||228|43.242|-71.538|0
+East Brunswick||228|40.428|-74.416|0
+East Orange||228|40.767|-74.205|0
+Edison||228|40.519|-74.412|0
+Elizabeth||228|40.664|-74.211|0
+Ewing||228|40.270|-74.800|0
+East Elmhurst||228|40.761|-73.865|0
+East Flatbush||228|40.654|-73.930|0
+East Meadow||228|40.714|-73.559|0
+East New York||228|40.667|-73.882|0
+East Northport||228|40.877|-73.325|0
+East Patchogue||228|40.767|-72.996|0
+East Tremont||228|40.845|-73.891|0
+East Village||228|40.729|-73.987|0
+Elmira||228|42.090|-76.808|0
+Elmont||228|40.701|-73.713|0
+Elyria||228|41.368|-82.108|0
+Euclid||228|41.593|-81.527|0
+Erie||228|42.129|-80.085|0
+East Providence||228|41.814|-71.370|0
+Eau Claire||228|44.811|-91.498|0
+El Mirage||228|33.613|-112.325|0
+East Los Angeles||228|34.024|-118.172|0
+East Palo Alto||228|37.469|-122.141|0
+El Cajon||228|32.795|-116.963|0
+El Centro||228|32.792|-115.563|0
+El Cerrito||228|37.916|-122.312|0
+El Dorado Hills||228|38.686|-121.082|0
+El Monte||228|34.069|-118.028|0
+Elk Grove||228|38.409|-121.372|0
+Encinitas||228|33.037|-117.292|0
+Encino||228|34.159|-118.501|0
+Escondido||228|33.119|-117.086|0
+Eagle Pass||228|28.709|-100.500|0
+El Paso||228|31.759|-106.487|0
+Eureka||228|40.802|-124.164|0
+Eagle||228|43.695|-116.354|0
+Elko||228|40.832|-115.763|0
+Eugene||228|44.052|-123.087|0
+Eagle Mountain||228|40.314|-112.007|0
+East Millcreek||228|40.700|-111.810|0
+Edmonds||228|47.811|-122.377|0
+Eagle River||228|61.321|-149.568|0
+East Harlem||228|40.795|-73.942|0
+East Lake-Orient Park||228|27.983|-82.379|0
+East Hill-Meridian||228|47.411|-122.174|0
+East Honolulu||228|21.289|-157.717|0
+Eastmont||228|47.897|-122.182|0
+Enchanted Hills||228|35.337|-106.593|0
+Eastvale||228|33.964|-117.564|0
+Echo Park||228|34.078|-118.261|0
+Encanto||228|33.479|-112.078|0
+El Vigia||232|8.614|-71.657|0
+El Tocuyo||232|9.787|-69.793|0
+El Tigre||232|8.889|-64.253|0
+El Limon||232|10.306|-67.632|0
+El Hatillo||232|10.424|-66.826|0
+Ejido||232|8.547|-71.241|0
+El Cafetal||232|10.465|-66.830|0
+eMkhomazi||240|-30.207|30.798|0
+eSikhaleni||240|-28.871|31.900|0
+Ermelo||240|-26.533|29.983|0
+Empangeni||240|-28.762|31.893|0
+eMbalenhle||240|-26.533|29.067|0
+Edenvale||240|-26.141|28.152|0
+East London||240|-33.015|27.912|0
+Ekangala||240|-25.696|28.749|0
+Epworth||242|-17.890|31.148|0

@@ -1,0 +1,4368 @@
+Lucknow|Lucknow|7|26.839|80.923|0
+Ludhiana|Ludhiana|11|30.912|75.854|0
+Latur|Latur|0|18.397|76.568|0
+Lal Bahadur Nagar|Ranga Reddy|6|17.348|78.558|0
+Loni|Ghaziabad|7|28.751|77.290|0
+Lakhimpur|Kheri|7|27.948|80.779|0
+Lalitpur|Lalitpur|7|24.690|78.419|0
+Luckeesarai|Lakhisarai|10|25.177|86.095|0
+Ladnun|Nagaur|8|27.653|74.400|0
+Lonavla|Pune|0|18.753|73.406|0
+Laharpur|Sitapur|7|27.708|80.903|0
+Lohardaga|Lohardaga|18|23.433|84.680|0
+Lunglei|Aizawl|22|22.892|92.742|0
+Lachhmangarh Sikar|Sikar|8|27.823|75.028|0
+Limbdi|Surendranagar|5|22.565|71.811|0
+Leh|Leh Ladakh|33|34.165|77.584|0
+Lunavada|Mahisagar|5|23.128|73.610|0
+Lakshmeshwar|Gadag|2|15.127|75.469|0
+Lakhyabad|Purulia|3|23.667|86.667|0
+Lahar|Bhind|9|26.194|78.941|0
+Lalganj|Vaishali|10|25.869|85.174|0
+Lalsot|Dausa|8|26.560|76.329|0
+Lingsugur|Raichur|2|16.159|76.522|0
+Lakheri|Bundi|8|25.672|76.177|0
+Lalgola|Murshidabad|3|24.422|88.252|0
+Losal|Sikar|8|27.400|74.917|0
+Lar|Deoria|7|26.204|83.969|0
+Lumding Railway Colony|Karbi Anglong|17|25.749|93.170|0
+Lalganj|Jaunpur|7|25.932|81.705|0
+Ladwa|Kurukshetra|12|29.994|77.046|0
+Lathi|Amreli|5|21.723|71.388|0
+Laungowal|Sangrur|11|30.194|75.681|0
+Lonar|Buldhana|0|19.985|76.520|0
+Lalgudi|Tiruchirappalli|4|10.874|78.819|0
+Latehar|Latehar|18|23.744|84.500|0
+Lawar Khas|Meerut|7|29.111|77.778|0
+Laksar|Haridwar|21|29.759|78.041|0
+Lakhnadon|Jabalpur|9|22.600|79.601|0
+Leteri|Vidisha|9|24.060|77.409|0
+Lalpur|Jamnagar|5|22.191|69.964|0
+Lakhtar|Surendranagar|5|22.857|71.788|0
+Lakhipur|Dhubri|17|26.030|90.306|0
+Lasalgaon|Nashik|0|20.143|74.239|0
+Lohogaon|Pune|0|18.599|73.927|0
+Lanja|Ratnagiri|0|16.861|73.550|0
+Lakhipur|Cachar|17|24.793|93.009|0
+Lormi|Mungeli|20|22.274|81.702|0
+Loharu|Bhiwani|12|28.430|75.808|0
+Lakhna|Etawah|7|26.648|79.148|0
+Lakshettipet|Mancherial|6|18.867|79.217|0
+Lala|Hailakandi|17|24.554|92.616|0
+Lodhikheda|Chhindwara|9|21.582|78.859|0
+Lalam|Kottayam|19|9.717|76.700|0
+Lansdowne|Pauri Garhwal|21|29.842|78.680|0
+Lohaghat|Champawat|21|29.404|80.090|0
+Londa|Belagavi|2|15.469|74.519|0
+Longleng|Longleng|27|26.490|94.818|0
+Laxmareddipalli|Jayashankar Bhupalapally|6|18.387|79.846|1
+Lakcherla|Vikarabad|6|17.058|77.722|0
+Lingampaly|Mahabubnagar|6|16.840|78.152|0
+Lingaipally|Medak|6|18.076|78.027|0
+Lingareddipally|Siddipet|6|18.073|78.521|0
+Laxmapuram|Yadadri Bhuvanagiri|6|17.350|79.116|0
+Lakhora|Nizamabad|6|18.797|78.349|0
+Lingupalli|Kamareddy|6|18.412|78.690|0
+Lakdaram|Sangareddy|6|17.585|78.202|0
+Lonikurd|Sangareddy|6|17.753|77.838|0
+Legisipalli|Alluri Sitharama Raju|14|18.056|82.665|0
+Latchireddipalem|Kakinada|14|17.380|82.420|0
+Lododdi|Alluri Sitharama Raju|14|17.482|82.297|0
+Lakshmipuram|Parvathipuram Manyam|14|18.761|83.632|1
+Lakkonda|Alluri Sitharama Raju|14|17.389|81.907|0
+Lakkavaram|Alluri Sitharama Raju|14|17.741|81.512|0
+Labham|Srikakulam|14|18.519|83.799|0
+Lukulam|Srikakulam|14|18.434|83.985|0
+Loharibanda|Srikakulam|14|18.856|84.556|0
+Loddaputti|Srikakulam|14|19.117|84.686|0
+Laxmidevipeta|Srikakulam|14|18.296|83.894|0
+Lotturu|Srikakulam|14|18.862|84.352|0
+LINGALAVALASA|Srikakulam|14|18.606|84.157|0
+Logisa|Vizianagaram|14|18.291|83.295|0
+Lankapillipalem|Vizianagaram|14|18.126|83.603|0
+Lezai|Dibrugarh|17|27.100|95.220|0
+Letekupukhuri|Lakhimpur|17|27.480|95.010|0
+Laholial|Lakhimpur|17|27.010|93.920|0
+Lakhipathar|Dhemaji|17|27.600|94.760|0
+Lorenthepi|Karbi Anglong|17|25.841|93.425|0
+Langminso|West Karbi Anglong|17|25.904|92.666|0
+Lamsakhang|Hojai|17|26.349|92.701|0
+Lengeribori|Marigaon|17|26.350|92.692|0
+Lachagudem|Bhadradri Kothagudem|6|17.609|80.704|1
+Lalthanda|Bhadradri Kothagudem|6|17.565|80.553|0
+Lingareddipalem|Krishna|14|16.403|80.915|1
+Lellagaruvu|Krishna|14|16.403|80.915|1
+Lankalakurapadu|Palnadu|14|16.311|80.113|0
+Lagadapadu|Palnadu|14|16.483|80.227|0
+LOYAPALLI|Palnadu|14|16.302|79.368|0
+Lingamgunta B.O-An|Spsr Nellore|14|14.520|79.825|1
+Lakshmipuram|West Godavari|14|17.019|81.564|0
+Lemellepadu|Guntur|14|16.338|80.441|1
+Layaganda|Visakhapatanam|14|18.365|82.880|0
+Lingapuram|Visakhapatanam|14|17.567|82.668|0
+Lohra|Jamui|10|24.937|86.170|0
+Lohchi|Munger|10|25.122|86.553|0
+Lohan|Sheikhpura|10|25.018|85.873|0
+Lagma|Munger|10|25.375|86.474|0
+Lodipur|Sheikhpura|10|25.142|85.863|1
+Lalpur|Nawada|10|24.833|85.884|0
+LAKHANA|Patna|10|25.366|85.370|0
+LAHSUNA|Patna|10|25.987|85.125|0
+Lilwachh|Rohtas|10|25.301|84.136|0
+Loma|Vaishali|10|26.004|85.082|0
+Lankapalli|Raipur|20|18.512|80.752|0
+Lanjakota|Prakasam|14|15.550|79.000|0
+Lingojipalle|Prakasam|14|15.620|79.160|0
+Lingambodu|Nandyal|14|15.420|78.456|1
+Lebaka|Y.S.R.|14|14.571|78.683|0
+Lalapeta|Tirupati|14|13.956|79.581|0
+Lalpuram|Guntur|14|16.274|80.414|0
+Lakshmipuram|Khammam|6|17.097|80.267|0
+Lingala|Khammam|6|17.154|80.513|0
+Lingagudem|Khammam|6|17.262|80.240|0
+Lingalapalli|Bhadradri Kothagudem|6|17.596|81.057|0
+Lodiyahi|Begusarai|10|25.417|86.129|0
+Lakhanpatti|Begusarai|10|25.417|86.129|0
+Lakhminia Bazar|Begusarai|10|25.417|86.129|0
+Laruara|Begusarai|10|25.417|86.129|0
+Loam|Darbhanga|10|26.217|85.997|0
+Lahatta|Darbhanga|10|26.241|86.177|0
+Laxmipur Pokhariya|Purbi Champaran|10|26.856|84.786|0
+Laufa|Madhubani|10|26.398|86.160|0
+Laxmipur|Madhubani|10|26.359|86.495|0
+Lalmania|Madhubani|10|26.398|86.160|0
+Laukahi|Madhubani|10|26.398|86.160|0
+Laukahi Dhanchhiha|Madhubani|10|26.359|86.136|1
+Lohna|Madhubani|10|26.359|86.495|0
+Loma|Muzaffarpur|10|26.121|85.365|0
+Laucha|Kishanganj|10|26.313|87.758|0
+Ladugarh|Purnia|10|25.771|87.471|0
+Latauna|Supaul|10|26.121|86.881|0
+Ladaura Dargah|Samastipur|10|25.863|85.781|0
+Lagunia Surya Kanth|Samastipur|10|25.863|85.781|0
+Larua|Samastipur|10|25.863|85.781|0
+Lauwa Kala|Saran|10|26.000|84.689|0
+Latrahiya|Saran|10|25.886|85.027|0
+Laheji|Siwan|10|26.091|84.462|0
+Lakari|Siwan|10|26.220|84.357|0
+Lahathua|Gaya|10|24.457|85.139|0
+Lakhanpur|Munger|10|25.256|86.474|1
+Laxmipur Babhania|Bhagalpur|10|25.223|86.733|1
+Launaparsa|Munger|10|25.256|86.474|1
+Lauhar Farna|Bhojpur|10|25.646|84.693|0
+Lachhutola|Bhojpur|10|25.663|84.495|0
+Lilari|Bhojpur|10|25.390|84.462|0
+Lakhandihara|Buxar|10|25.547|84.183|0
+Laxmapur|Nagarkurnool|6|16.443|78.360|1
+Laknaram|Nagarkurnool|6|16.443|78.360|1
+Lingampalli|Ranga Reddy|6|17.204|78.715|0
+Lachumpalli|Anantapur|14|15.070|77.520|0
+Lakshumpalli|Anantapur|14|15.190|77.820|0
+Lingareddy Palli|Y.S.R.|14|14.410|78.790|0
+Lingarajupalli|Y.S.R.|14|14.604|78.643|1
+Locherla|Sri Sathya Sai|14|14.117|77.671|1
+Lichubari|Jorhat|17|26.725|94.229|0
+Lamagaon|Tinsukia|17|27.290|95.660|0
+Laupati|Tinsukia|17|27.480|95.350|0
+Lakhiganj Bazar|Kokrajhar|17|26.303|90.230|0
+Labdangguri Gaon|Barpeta|17|26.329|91.010|0
+Lafakuchi|Baksa|17|26.445|91.438|0
+Leelachela|Karimganj|17|24.549|92.428|0
+Lalpani|Hailakandi|17|24.400|92.560|0
+Lowairpoa|Karimganj|17|24.360|92.850|0
+Latu|Karimganj|17|24.820|92.290|0
+Laboc T E|Cachar|17|24.812|93.021|0
+Larsing T E|Cachar|17|24.880|92.880|0
+Landasangvi|Adilabad|6|19.489|78.526|1
+Laxmipur|Mancherial|6|18.876|79.280|0
+Lurunga|Hazaribagh|18|23.783|85.329|0
+Lem|Chatra|18|24.206|84.871|0
+Lokai|Koderma|18|24.472|85.610|0
+Lalgarha|Palamu|18|24.163|83.973|0
+Lotaniya|Palamu|18|24.533|83.998|0
+Largari|Latehar|18|23.803|84.456|0
+Lagma|Palamu|18|24.037|84.262|1
+Lahlahe|Palamu|18|23.980|84.216|0
+Lodhma|Ranchi|18|23.236|85.198|0
+Late|Ranchi|18|23.364|85.327|0
+Lota|Ranchi|18|23.344|85.310|0
+Lungtu|Ranchi|18|23.950|84.740|0
+Londra|Gumla|18|23.103|84.841|0
+Loyo|Ranchi|18|23.371|84.984|0
+Laxmipur Bhojichak|Godda|18|24.998|87.205|0
+Lohandia Bazar|Godda|18|24.499|86.671|0
+Lakhoria|Deoghar|18|24.367|86.814|0
+Lakhikundi|Dumka|18|24.240|87.257|0
+Lailor|West Singhbhum|18|22.318|85.161|0
+Lupungdih|Saraikela Kharsawan|18|22.957|86.053|0
+Lepatand|Saraikela Kharsawan|18|23.047|85.913|0
+Lakkondanahalli|Bengaluru Rural|2|13.120|77.770|0
+Lakshmipura|Bengaluru Urban|2|13.040|77.460|0
+Lakkojanahalli|Ramanagara|2|12.640|77.280|0
+Lakkenahalli|Ramanagara|2|13.060|77.300|0
+Lakkundi|Belagavi|2|15.860|74.760|0
+Linganmath|Belagavi|2|15.460|74.730|0
+Lokikere|Vijaynagar|2|14.626|76.501|0
+Lingadalli|Vijayapura|2|16.753|75.975|1
+Lakkalkatti|Gadag|2|15.771|75.899|0
+Lad Chincholi|Kalaburagi|2|17.470|76.640|0
+Leda|Raipur|20|18.721|81.839|0
+Lendara|Raipur|20|19.600|81.510|1
+Lutra|Bilaspur|20|22.154|82.379|0
+Lalpur|Mungeli|20|22.110|81.539|0
+Lakhali|Janjgir-Champa|20|21.907|82.774|0
+Latesara|Janjgir-Champa|20|21.743|83.192|0
+Limora|Balod|20|20.685|81.403|0
+Lolki|Surajpur|20|23.567|83.234|0
+Loing|Raigarh|20|21.857|83.494|0
+Lendhra|Raigarh|20|21.644|83.029|0
+Laripani|Raigarh|20|22.308|83.499|0
+Lower Ghanala|Mandi|26|31.860|76.640|0
+Lailon|Shimla|26|31.473|77.753|0
+Lalung|Lahul And Spiti|26|32.619|77.378|0
+LUDARA SHASHAN|Shimla|26|30.990|77.812|0
+Lafughati|Shimla|26|31.235|77.632|0
+Lanapalar|Sirmaur|26|30.696|77.426|0
+Leonana|Sirmaur|26|30.850|77.299|0
+Lunas|Solan|26|31.185|76.778|0
+Lachipora|Baramulla|15|34.351|74.172|0
+Lehar|Jammu|15|32.900|74.742|0
+Logate|Kathua|15|32.468|75.449|1
+LIKIR|Leh Ladakh|33|34.290|77.213|0
+Lam|Rajouri|15|33.323|74.418|1
+Langer|Rajouri|15|33.323|74.418|1
+Litter|Pulwama|15|33.870|74.890|1
+Lathpora|Pulwama|15|33.870|74.890|1
+Larkipora|Anantnag|15|33.645|75.174|0
+Lajoora|Pulwama|15|33.870|74.890|1
+Levidoora|Anantnag|15|33.731|75.150|0
+Lurgam|Pulwama|15|33.870|74.890|1
+Ladha|Udhampur|15|32.926|75.144|1
+Landhar|Udhampur|15|32.926|75.144|1
+Laghla|Bokaro|18|23.658|86.113|1
+Ludharia|Dhanbad|18|23.796|86.430|0
+Lataki|Giridih|18|24.230|86.120|0
+Langala|Bhavnagar|5|21.787|71.735|0
+Lakhanka|Botad|5|21.956|71.664|0
+Lavadia|Jamnagar|5|22.320|70.120|0
+Laloi|Jamnagar|5|22.220|70.240|0
+Limadhra|Junagadh|5|21.297|70.577|0
+Lodhva|Gir Somnath|5|20.832|70.570|0
+Leriya|Junagadh|5|21.399|70.716|0
+Loria|Kachchh|5|23.426|69.675|0
+Lodai|Kachchh|5|23.399|69.887|0
+Luni|Kachchh|5|22.871|69.811|0
+Lajai|Morbi|5|23.084|70.396|0
+Lalpar|Morbi|5|22.888|70.862|0
+LakhavadNani|Rajkot|5|22.159|71.095|0
+Lilapur|Surendranagar|5|22.929|71.832|0
+Lingda|Anand|5|22.689|73.074|0
+Lakhgam|Surat|5|21.396|73.808|0
+Laxmikheda|Tapi|5|21.477|74.198|0
+Lavchali|Dang|5|20.897|73.734|0
+Limbi|Tapi|5|21.326|73.881|0
+Lilod|Vadodara|5|15.593|73.260|1
+Lakkammanahalli|Chikkamagaluru|2|13.377|75.913|0
+Lakya|Chikkamagaluru|2|13.345|75.871|0
+Lingapatna|Mandya|2|12.535|76.870|1
+Limdi|Bharuch|5|21.818|72.728|0
+Langdi|Narmada|5|21.474|73.975|0
+Luna|Bharuch|5|21.518|73.165|0
+Latwa|Vadodara|5|15.590|73.780|0
+Lakadbari|Navsari|5|20.634|73.256|0
+Lilapore|Valsad|5|20.638|72.933|0
+Lalpur|Ambala|12|30.457|77.135|0
+Lalheri Kalan|Yamunanagar|12|30.326|77.377|0
+Ledi|Yamunanagar|12|30.301|77.392|0
+Lad|Charki Dadri|12|28.509|75.938|0
+Libra|Raigarh|20|22.108|83.503|0
+Lathbora|Jashpur|20|22.546|83.968|0
+Latapara|Gariyaband|20|21.500|81.500|0
+Lambar|Mahasamund|20|21.500|81.500|0
+Lamkeni|Mahasamund|20|21.185|82.595|0
+Lampur|North|1|28.851|77.088|0
+Lunpur|Banas Kantha|5|24.165|72.089|0
+Luvana|Banas Kantha|5|24.560|71.807|0
+Lakroda|Gandhinagar|5|23.440|72.790|0
+Lunasan|Mahesana|5|23.258|72.429|0
+Lolada|Patan|5|15.593|72.668|0
+Lotia|Patan|5|15.593|73.173|0
+Laxmipura|Patan|5|15.593|72.329|1
+Lank|Arvalli|5|23.164|73.250|0
+Lei|Sabar Kantha|5|23.852|72.897|0
+Limbodara|Arvalli|5|23.515|73.615|0
+Lambadiya|Sabar Kantha|5|24.273|73.061|0
+Lalinomath|Arvalli|5|23.349|73.109|0
+Luvariya|Amreli|5|21.617|71.400|0
+Lakhapadar|Amreli|5|21.303|71.281|0
+Lokra|Gurugram|12|28.272|76.741|0
+Lisan|Rewari|12|28.293|76.622|1
+Lilodh|Rewari|12|28.293|76.622|1
+Lookhi|Rewari|12|28.409|76.397|0
+Ludesar|Sirsa|12|29.546|74.975|1
+Lajwan Kalan|Jind|12|29.475|76.191|1
+Lakhmari|Kurukshetra|12|30.084|76.987|0
+Ladana Chaku|Kaithal|12|29.800|76.417|0
+Lowa Kalan|Jhajjar|12|28.644|76.927|0
+Loharheri|Jhajjar|12|28.672|76.748|0
+Lahra|Chamba|26|32.783|76.088|0
+Ludret|Kangra|26|32.018|76.094|0
+Lahla|Kangra|26|32.051|76.274|1
+Lathial|Kangra|26|31.987|75.857|0
+Larji|Kullu|26|31.720|77.220|0
+Lagdhar|Mandi|26|31.708|76.936|0
+Lavgan|Ratnagiri|0|16.901|73.503|0
+Lowale|Ratnagiri|0|17.168|73.546|0
+Lingiware|Sangli|0|17.420|74.940|0
+Lodhivali|Raigad|0|18.890|73.210|0
+Lipniwave|Raigad|0|18.081|73.176|0
+Lonad|Thane|0|19.272|72.965|0
+Lohgad|Akola|0|20.480|77.080|0
+Ladegaon|Washim|0|20.630|77.540|0
+Loni Sm|Washim|0|19.910|76.620|0
+Liha BK|Buldhana|0|20.882|76.180|0
+LOKHANDA|Buldhana|0|20.348|76.238|0
+Lakhamapur Bori|Gadchiroli|0|19.761|80.115|1
+LETCHMI ESTATE|Idukki|19|10.064|76.999|0
+Lohrala|Nanded|0|18.804|77.583|0
+Lakshminagar|Nanded|0|19.210|77.379|0
+Lakhmapur|Nashik|0|20.558|74.348|0
+Lohgaon|Parbhani|0|19.146|76.804|0
+Lingshiphai|Pherzawl|24|24.304|93.680|0
+Lamboi Khongnagkhong|Imphal West|24|24.811|93.900|0
+Lambui|Ukhrul|24|25.033|94.281|0
+Luwangsangbam|Imphal East|24|24.892|93.903|0
+Liwachangning|Tengnoupal|24|24.413|94.011|0
+Lemta|Tamenglong|24|24.956|93.717|0
+Longpram|Tamenglong|24|25.138|93.567|0
+LIANPUI|Champhai|22|23.392|93.322|1
+LUNGMAWI|Hnahthial|22|22.999|92.953|1
+LONGPUIGHAT|Lawngtlai|22|22.509|92.881|1
+Lungchem|Aizawl|22|23.128|92.612|0
+LUANGPAWL|Aizawl|22|23.726|92.719|1
+Lungtian|Saiha|22|22.728|92.965|0
+Laki|Saiha|22|22.152|93.010|0
+Lawngban|Saiha|22|22.287|92.873|0
+Lungpho|Serchhip|22|23.381|93.002|0
+Liowokha Old|Wokha|27|26.095|94.256|0
+Laweri|Balaghat|9|21.780|80.214|1
+Lawni|Balaghat|9|21.780|80.214|1
+Lingapounar|Balaghat|9|21.780|80.214|1
+LATRI|Balaghat|9|21.780|80.214|1
+LENDEJHARI|Balaghat|9|21.780|80.214|1
+Lafra|Mandla|9|22.507|80.415|0
+Lato|Mandla|9|22.941|80.456|1
+Ladradadar|Dindori|9|22.335|81.220|0
+Lahargawan|Panna|9|24.306|80.401|0
+Lar|Tikamgarh|9|24.673|79.001|0
+Luharguwn|Niwari|9|25.247|78.789|1
+Laron|Tikamgarh|9|24.882|79.050|1
+Lodhdi|Hoshangabad|9|22.706|77.767|1
+Look|Rewa|9|24.537|81.304|0
+Laxmanpur|Rewa|9|24.537|81.304|0
+Lohi|Rewa|9|24.537|81.304|0
+Latagaon|Satna|9|24.579|81.832|0
+Latar|Anuppur|9|23.160|81.910|0
+Lakhaura|Anuppur|9|22.990|81.500|0
+Lashkarpur|Vidisha|9|23.618|77.797|0
+Limbodapar|Indore|9|22.850|75.550|0
+Lingapani|Dewas|9|22.839|76.972|0
+Lasudia Brahmin|Dewas|9|23.135|76.244|0
+Latamali|Dhar|9|22.379|75.195|0
+Lunhera|Dhar|9|22.601|75.300|1
+Lahadpur|East Nimar|9|22.154|76.811|0
+Lalkheda|Khargone|9|21.880|76.033|0
+Luharia|Neemuch|9|24.594|74.863|0
+Lasur|Neemuch|9|24.594|74.863|0
+Lalakheda|Ratlam|9|23.640|75.120|0
+Luni|Ratlam|9|23.610|75.740|0
+Lodh|Ratlam|9|23.720|75.370|0
+Leemachouhan|Rajgarh|9|23.745|76.487|0
+Likhithwada|Chandrapur|0|19.785|79.692|0
+Lawri Umri|Bhandara|0|21.082|79.997|0
+Lohara|Gondia|0|21.320|80.390|0
+Lohitola|Gondia|0|21.310|80.180|1
+Ledada|Gondia|0|21.320|79.870|0
+Lakhi Jehangir|Yavatmal|0|19.898|77.551|0
+Loni Mavala|Ahmednagar|0|19.050|74.230|0
+Loni Haveli|Ahmednagar|0|18.880|74.360|0
+Laul|Solapur|0|18.037|75.393|0
+Lonikand|Pune|0|18.629|74.033|0
+Lhasurne|Satara|0|17.698|74.165|0
+Loni|Satara|0|17.163|74.236|0
+Lingdeo|Ahmednagar|0|19.442|74.059|0
+Lonkarwasti|Ahmednagar|0|19.870|75.552|0
+Lamkana|Aurangabad|0|19.969|75.554|0
+Lohare|Jalgaon|0|20.882|75.250|1
+Londhari|Jalgaon|0|20.882|75.250|1
+Lonkheda|Nandurbar|0|21.568|74.486|0
+Londhe|Jalgaon|0|20.605|74.867|0
+Lohatar|Jalgaon|0|20.647|75.271|0
+Lashkarpur|Rajgarh|9|23.618|77.797|0
+Lasudiakhas|Sehore|9|23.094|76.863|0
+Lahori|Shajapur|9|23.376|76.566|1
+Lalgarh|Ujjain|9|23.353|75.766|1
+Lamkana|Datia|9|25.670|78.250|0
+Lalpura|Bhind|9|26.238|78.925|0
+Lallu Basai|Morena|9|26.574|78.225|0
+Lala ka pura|Morena|9|26.680|78.409|0
+Loliem Polem|South Goa|30|15.292|73.971|1
+Lohgarh Thakran|Firozepur|11|30.918|74.616|0
+Lalle|Firozepur|11|30.918|74.616|0
+Leel Kalan|Gurdaspur|11|31.800|75.360|0
+Langah|Gurdaspur|11|32.020|75.280|0
+Laksian|Hoshiarpur|11|31.560|75.450|0
+Lidhran|Jalandhar|11|31.320|75.591|0
+Lakhanpal|Jalandhar|11|31.185|75.728|0
+Ladpura|Ajmer|8|25.153|75.121|0
+Loharwara|Ajmer|8|26.300|74.370|0
+Lamba Khari Ka|Bhilwara|8|25.892|74.609|0
+Luhariya|Bhilwara|8|25.478|74.430|0
+Ladpura|Bhilwara|8|25.153|75.121|0
+Lasadiya|Bhilwara|8|25.504|74.756|0
+Luharia|Pratapgarh|8|24.718|74.344|0
+Leemi|Jhalawar|8|24.638|76.372|0
+Lakh Sanija|Kota|8|25.450|76.200|0
+Lesarda|Bundi|8|25.346|75.914|0
+Leeleda|Bundi|8|25.568|75.766|1
+Lebda|Balangir|13|20.264|83.019|0
+Lastala|Bargarh|13|21.797|83.592|0
+Lenda|Bargarh|13|22.031|83.775|0
+Lakhamara|Bargarh|13|21.089|83.024|0
+Lebidi|Bargarh|13|21.287|83.469|0
+Lariapali|Sambalpur|13|22.010|84.439|0
+Lulang|Deogarh|13|21.292|84.751|0
+Lahanda|Sundargarh|13|22.284|84.915|0
+Latalaga|Sundargarh|13|22.172|84.393|0
+Lathipada|Ganjam|13|19.787|84.520|0
+Landajuali|Ganjam|13|19.700|84.626|0
+Liligada|Gajapati|13|19.457|84.361|0
+Litisargi|Nuapada|13|20.441|82.642|1
+Larka|Nuapada|13|20.197|82.668|0
+Lubengarh|Kalahandi|13|20.208|83.715|0
+Lakhana|Nuapada|13|20.733|82.651|0
+Latiguda|Nuapada|13|19.595|83.829|0
+Longmisa|Mokokchung|27|26.355|94.604|0
+Longsa|Mokokchung|27|26.221|94.549|0
+Longpong Senghe|Mon|27|26.773|95.069|0
+Losami|Phek|27|25.618|94.442|0
+Longtang|Tuensang|27|26.330|94.744|0
+Luyang Valley|Mokokchung|27|26.668|94.640|0
+Lankamura|West Tripura|25|23.833|91.287|1
+Lalsingmura|Sepahijala|25|23.492|91.279|1
+Latiacherra|Sepahijala|25|23.492|91.279|1
+Logum Jining|West Siang|31|28.197|94.825|0
+Laggi Gamlin|West Siang|31|28.599|94.336|0
+Lanka|Papum Pare|31|26.572|93.312|0
+Luchi|Upper Subansiri|31|28.738|94.220|0
+Lissing|East Siang|31|28.296|94.483|0
+Lhou|Tawang|31|27.580|91.942|0
+Longsom|Longding|31|26.562|95.183|0
+Lenko|Kurung Kumey|31|27.465|93.373|0
+Lota|Kurung Kumey|31|28.032|93.473|0
+Ledum|East Siang|31|27.939|95.125|0
+Longpong|Pakke Kessang|31|27.116|93.162|0
+Lada|East Kameng|31|27.570|92.781|0
+Lumdung|East Kameng|31|27.172|93.413|0
+Londa|East Kameng|31|27.305|93.112|0
+Lochung|East Kameng|31|27.314|93.360|0
+Lao|East Kameng|31|27.057|93.171|0
+Loiliang|Lohit|31|27.935|96.164|0
+Libia|Lower Subansiri|31|27.595|93.313|0
+Lakraichowdhuripara|Dhalai|25|23.906|91.991|1
+Lalcherra Colony|North Tripura|25|24.379|92.165|1
+Laxmipur|Dhalai|25|23.906|91.991|1
+Laitryngew|East Khasi Hills|28|25.574|91.879|1
+Lawsohtun|East Khasi Hills|28|25.574|91.879|1
+Laitdombah|West Khasi Hills|28|25.600|91.028|1
+Laitnongrim|South West Khasi Hills|28|25.432|91.442|1
+Lailad|Ri Bhoi|28|25.897|91.902|1
+Langdongdai|West Khasi Hills|28|25.600|91.028|1
+Lynshing|East Khasi Hills|28|25.574|91.879|1
+Laru|West Jaintia Hills|28|25.776|92.122|0
+Langmar|West Khasi Hills|28|25.343|90.887|0
+Loharwa|Barmer|8|25.230|71.529|0
+Lunada|Barmer|8|25.908|71.534|0
+Langon Ki Dhani|Barmer|8|26.428|71.407|0
+Ladkhan @ Nayagaon|Bikaner|8|27.698|72.734|0
+Lohiya|Bikaner|8|27.724|72.881|0
+Likhmisar|Bikaner|8|27.899|73.873|0
+Lambor Bari|Churu|8|28.565|75.369|0
+Lilawati|Churu|8|28.451|75.399|0
+Ladhasar|Churu|8|28.148|74.633|0
+Loonasar|Churu|8|28.564|74.259|0
+Lohar|Jaisalmer|8|26.916|70.908|1
+Longasar|Jaisalmer|8|26.458|71.750|0
+Loona Khurd|Jaisalmer|8|26.916|70.908|1
+Lamba|Jodhpur|8|26.199|73.577|0
+Loonawas Khara|Jodhpur|8|26.082|72.806|0
+Laxminagar|Jodhpur|8|26.436|73.024|1
+Lalsari|Nagaur|8|27.400|74.576|0
+Ladoli|Nagaur|8|26.971|74.611|0
+Lambiya|Pali|8|26.202|73.944|0
+Lapod|Pali|8|25.271|73.565|0
+Ladhana|Sikar|8|27.486|75.335|0
+Likhma Ka Bas|Sikar|8|27.302|75.335|0
+Ladikabas|Sikar|8|27.671|75.978|0
+Lamiya|Sikar|8|27.299|75.415|0
+Loonawas|Jalore|8|25.116|72.112|0
+Lakshmapuram|Coimbatore|4|11.018|76.983|1
+Lakshminaickenpalayam|Coimbatore|4|10.925|77.151|0
+Lembo|Jajapur|13|21.005|85.899|0
+Lalitgiri|Cuttack|13|20.600|86.258|0
+Lekhanpur|Cuttack|13|20.555|86.083|0
+Lathanga|Jagatsinghapur|13|20.271|86.436|0
+Lakhanasahi|Mayurbhanj|13|21.806|86.623|0
+Labanyadeipur|Mayurbhanj|13|21.812|86.714|1
+Luhakani|Mayurbhanj|13|21.812|86.714|1
+Lendu|Khordha|13|19.983|85.550|0
+Litiguda|Koraput|13|18.763|82.928|0
+Landubari|Rayagada|13|19.251|83.641|1
+Laba|Rayagada|13|19.188|83.947|0
+Laxmipur|Rayagada|13|19.251|83.641|1
+Limapadar|Rayagada|13|19.303|83.774|0
+Lundru|Boudh|13|20.787|84.271|1
+Ladapadar|Boudh|13|20.787|84.271|1
+Lethingia|Kandhamal|13|20.093|84.056|0
+Lodhi Majra|Rupnagar|11|30.967|76.372|0
+Leel|Ludhiana|11|31.151|75.579|0
+Lehra|Ludhiana|11|30.707|75.850|0
+Lalori Kalan|Ludhiana|11|30.730|76.209|0
+Lang|Patiala|11|30.410|76.350|0
+Lad Banjara|Sangrur|11|29.990|75.983|0
+Lohgarh|Amritsar|11|31.560|75.210|0
+Lalpura|Tarn Taran|11|31.378|75.000|0
+Lehra Bega|Bathinda|11|30.247|75.163|0
+Lallian Wali|Mansa|11|30.140|74.939|0
+Lande|Moga|11|30.786|75.205|0
+Lamba Kalan|Tonk|8|26.127|75.557|0
+Lasani|Rajsamand|8|25.580|74.010|0
+Losing|Udaipur|8|24.800|73.630|0
+Lunda|Udaipur|8|24.390|74.320|0
+Lodia|Pratapgarh|8|24.022|74.457|0
+Lathuni|Udaipur|8|24.240|73.380|0
+Ladpur|Alwar|8|28.555|76.782|0
+Lehchora Kalan|Bharatpur|8|27.011|77.332|0
+Lalpur Rehsena|Dholpur|8|26.750|78.025|0
+Langariyawas|Jaipur|8|25.728|76.233|0
+Liloj|Dausa|8|27.080|76.638|0
+Luniawas|Jaipur|8|26.014|75.101|0
+Labana|Jaipur|8|27.111|75.963|0
+Lahsoda|Sawai Madhopur|8|25.830|76.331|0
+Lilanwali|Hanumangarh|8|29.696|74.378|0
+Likhmewala|Ganganagar|8|29.524|73.437|0
+Lodhwari|Rae Bareli|7|26.150|81.330|0
+Lilsi|Sitapur|7|27.532|80.899|0
+Lalpur|Sitapur|7|27.577|80.581|0
+Loknathpur|Sultanpur|7|26.272|82.473|0
+Lodhia|Almora|21|29.622|79.665|0
+Lweshal|Almora|21|29.811|79.614|0
+Lili|Bageshwar|21|30.105|79.853|0
+Lambagar|Chamoli|21|29.998|79.437|0
+Lwani|Chamoli|21|30.105|79.591|0
+Lakhwar|Dehradun|21|30.702|77.870|0
+Landaur Cantt|Dehradun|21|30.412|78.092|0
+Lohia Head|Udam Singh Nagar|21|28.924|80.024|0
+Lachhi|Pauri Garhwal|21|29.892|79.026|0
+Lakhatigaon|Pithoragarh|21|29.760|80.200|0
+Leelam|Pithoragarh|21|30.152|80.247|0
+Lachhima|Pithoragarh|21|29.594|79.406|0
+Lejam|Pithoragarh|21|29.840|80.166|0
+Lawani|Tehri Garhwal|21|30.512|78.360|0
+Lamkot|Tehri Garhwal|21|30.347|78.423|0
+Laxmipul|24 Paraganas North|3|22.791|88.588|0
+Lebukhali|24 Paraganas North|3|22.375|88.953|0
+Laldaha|Birbhum|3|23.730|87.723|0
+Lakshmi Narayan Pur|Birbhum|3|23.862|87.333|0
+Latbhabanipur|Birbhum|3|23.668|87.463|0
+Lohadaha|Murshidabad|3|23.522|88.313|0
+Laskarpur|Murshidabad|3|24.276|87.850|0
+Lalbazar|Nadia|3|23.810|88.580|0
+Luxbagan|24 Paraganas South|3|22.129|88.894|0
+Lalpur|24 Paraganas South|3|22.133|88.422|0
+Lakshmikantapur|24 Paraganas South|3|22.110|88.321|0
+Lava|Kalimpong|3|27.117|88.584|0
+Lankaparahat|Alipurduar|3|26.800|88.240|0
+Lakshmipur|Maldah|3|25.011|88.141|0
+Luthakalan|Varanasi|7|25.494|83.013|0
+Lerhaka|Chandauli|7|25.281|83.119|1
+Loharakhas|Bhadohi|7|25.280|82.460|0
+Lakhuwala|Bijnor|7|29.391|78.302|0
+Lal Dhang|Bijnor|7|29.851|78.315|0
+Lahara Nagla Shyam|Sambhal|7|27.620|78.040|0
+Lamkan|Hardoi|7|27.303|79.896|0
+Ludhauni|Kheri|7|27.850|81.010|0
+Laukiha|Kheri|7|28.080|80.830|0
+Lidhiyayi|Kheri|7|27.720|80.370|0
+Laloowala|Moradabad|7|28.950|78.830|0
+Lachera|Muzaffarnagar|7|29.408|77.664|0
+Lalpur|Shahjahanpur|7|27.884|79.912|0
+Lohara|Azamgarh|7|25.950|82.650|1
+Loniadeeh|Azamgarh|7|26.070|82.870|0
+Lahar Par|Azamgarh|7|25.950|82.650|1
+Lalanpur|Mau|7|26.120|83.140|0
+Lakhnaur|Mau|7|26.110|83.710|0
+Laxman Chapra|Ballia|7|25.750|84.560|0
+Lahasani|Ballia|7|26.000|83.850|0
+Loharsan|Sant Kabeer Nagar|7|26.999|83.042|0
+Lakhanahat|Basti|7|26.731|82.681|0
+Lapsi|Basti|7|26.929|82.715|0
+Labkani|Deoria|7|26.390|83.770|1
+Lehani|Kushi Nagar|7|26.730|83.290|0
+Langari|Kushi Nagar|7|26.730|83.290|0
+Laxmipur Baboo|Kushi Nagar|7|26.730|83.290|0
+Lai Budwa|Balrampur|7|27.444|82.716|0
+Lali Purwa|Gonda|7|27.101|81.041|0
+Lokiya Tahir|Balrampur|7|27.141|82.386|0
+Lahsari|Gorakhpur|7|26.704|83.402|0
+Lalpur Tikar|Gorakhpur|7|26.885|83.743|0
+Laxmipurdeurwa|Maharajganj|7|27.242|83.705|0
+Laxmipurektanga|Maharajganj|7|27.146|83.667|0
+Lachchipur|Gorakhpur|7|26.728|83.586|0
+Lakhima|Maharajganj|7|26.882|83.552|0
+Lumlingthyang|East District|34|27.530|88.510|0
+Latuk|Pakyong|34|27.280|88.700|0
+Lingzey|East District|34|27.301|88.475|0
+Lingdum|East District|34|27.330|88.570|0
+Laxmonia|Dinajpur Uttar|3|25.870|87.820|0
+Lalkuri|Dinajpur Uttar|3|26.016|88.017|0
+Lachhmanpur|Bankura|3|23.449|87.019|0
+Lego|Bankura|3|23.041|87.608|0
+Lalnagar|Medinipur West|3|22.069|87.364|0
+Lalat|Medinipur West|3|21.982|87.464|0
+Laupara|Jhargram|3|22.620|86.781|0
+Lakhibari|Medinipur West|3|22.241|87.672|0
+Lakshmanpur|Medinipur West|3|22.725|87.675|0
+Lohepar|Maharajganj|7|27.150|83.760|0
+Lama|Banda|7|25.582|80.386|0
+Luktara|Banda|7|25.616|80.320|0
+Lohda|Chitrakoot|7|25.344|80.943|0
+Lohangpur|Barabanki|7|26.617|81.380|0
+Lachhbar Bajaha|Barabanki|7|26.909|81.354|0
+Lohjhara|Ambedkar Nagar|7|26.480|82.408|0
+Lakshmipuram|Tuticorin|4|8.447|78.010|0
+Lalkurti Bazar|Jhansi|7|25.439|78.595|0
+Ladawra|Jhansi|7|25.863|79.129|0
+Lahar Gird|Jhansi|7|25.468|78.523|0
+Lidaupur|Jalaun|7|26.383|79.283|0
+Lohai|Jalaun|7|26.124|79.084|0
+Lalupur|Mainpuri|7|27.122|78.458|1
+Ladhpur|Mathura|7|27.470|77.690|0
+Lalpur|Pilibhit|7|28.524|79.976|0
+Lendiyari|Prayagraj|7|25.453|81.837|1
+Lalapur Bhatpura|Prayagraj|7|25.303|81.812|0
+Lakhnauti|Prayagraj|7|25.245|81.872|0
+Lediha|Ghazipur|7|25.576|83.573|1
+Lahuwar|Ghazipur|7|25.576|83.573|1
+Latifpur|Jaunpur|7|25.844|82.454|1
+Lahaura|Mirzapur|7|24.992|82.764|0
+Lahangpur|Mirzapur|7|25.051|82.445|0
+Lalapur|Mirzapur|7|24.983|82.347|0
+Ladhaua|Aligarh|7|27.806|78.271|0
+Luheta Khurd|Hathras|7|27.487|77.982|0
+Lad Pur|Bulandshahr|7|28.690|78.002|0
+Lalner|Bulandshahr|7|28.221|78.062|0
+Lohardaga Court|Lohardaga|18|23.453|84.704|0
+Lalpur SO Ranchi|Ranchi|18|23.370|85.344|0
+Lower Bazar|Ranchi|18|23.362|85.326|0
+Laggere|Bengaluru Urban|2|13.011|77.523|0
+Lingasugur Katchery|Raichur|2|16.140|76.520|0
+Lingasugur|Raichur|2|16.158|76.523|0
+Lakkidi|Palakkad|19|10.758|76.436|0
+Lohi|Yavatmal|0|20.105|78.119|1
+Lamsang|Imphal West|24|24.802|93.941|0
+Loktak Project|Bishnupur|24|24.633|93.770|0
+Lungdar|Serchhip|22|23.341|92.850|0
+Lumami|Zunheboto|27|26.163|94.542|0
+Longding|Longding|31|27.169|95.569|0
+Lohandiguda|Raipur|20|19.171|81.754|0
+Lakhanpur SO Surguja|Surguja|20|22.980|83.473|0
+Lawan|Baloda Bazar|20|21.643|82.341|0
+Laxmi Nagar Extension|East|1|28.692|77.304|0
+Lajpat Nagar South Delhi|South|1|28.538|77.215|0
+LAJPAT NAGAR NDC|South|1|28.568|77.241|0
+Laxmi Bai Nagar|New Delhi|1|28.578|77.209|0
+L. M. Nagar Indl. Area|West|1|28.654|77.136|0
+Lal Darwaja|Ahmadabad|5|23.026|72.580|0
+Lathi SO Amreli|Amreli|5|21.602|71.216|0
+Lushala|Junagadh|5|21.393|70.327|0
+Lakadia|Kachchh|5|23.347|70.583|0
+Limkheda|Dohad|5|22.836|73.994|0
+Ladraur|Hamirpur|26|31.584|76.637|0
+Lakhanpur SO Kathua|Kathua|15|32.385|75.593|0
+Lataharan|Puri|13|20.007|86.223|0
+Lanjigarh|Kalahandi|13|19.710|83.364|0
+Linepada|Kandhamal|13|20.357|84.363|0
+Langroya|Shahid Bhagat Singh Nagar|11|31.106|76.168|0
+Lajpat Nagar Jalandhar|Jalandhar|11|31.319|75.576|0
+Luharia|Banswara|8|23.762|74.221|0
+Lawain|Dausa|8|26.770|76.213|0
+Lalgarh Road|Bikaner|8|28.043|73.331|0
+Lalgarh Jatan|Ganganagar|8|29.904|73.880|0
+Loyola College|Chennai|4|13.109|80.394|0
+Laddhawala|Muzaffarnagar|7|29.477|77.688|0
+Laxman Nagar Bazar|Shravasti|7|27.679|81.807|0
+Lalganj Ballia|Ballia|7|25.434|84.283|0
+Lar Road|Deoria|7|26.210|83.260|0
+Lalbagh|Ayodhya|7|26.770|82.147|0
+Lower Mall Road|Almora|21|29.594|79.501|0
+Labpur Mastali|Birbhum|3|23.830|87.679|0
+Labony Estate|24 Paraganas North|3|22.346|88.243|0
+Lalbagh SO Murshidabad|Murshidabad|3|24.184|88.272|0
+Lalkuthi|24 Paraganas North|3|22.930|88.410|0
+Lopchu|Darjeeling|3|27.111|88.516|0
+Lake Town SO Darjiling|Jalpaiguri|3|26.693|88.500|0
+Lalbazar SO Bankura|Bankura|3|23.217|87.067|0
+Liluah|Howrah|3|22.617|88.333|0
+Laligam|Dharmapuri|4|12.044|78.149|0
+Lakshmipuram S.O (Tuticorin)|Tuticorin|4|9.160|77.835|0
+Lakshmipuram|Theni|4|10.122|77.540|0
+Lalapet|Karur|4|10.950|78.338|0
+Lakhana|Etawah|7|26.648|79.149|0
+Lalpura Etawah|Etawah|7|26.768|79.020|0
+Labour Collony Firozabad|Firozabad|7|24.458|78.334|1
+LAL FATAK|Bareilly|7|28.120|79.124|0
+Lawar|Meerut|7|29.102|77.918|0
+Lemalle|Palnadu|14|16.491|80.391|0
+Lakshmipuram S.O (Krishna)|Krishna|14|16.130|80.966|0
+Lakkavaram S.O (East Godavari)|Konaseema|14|16.420|81.841|0
+Lahdoigarh Chariali|Jorhat|17|26.474|94.191|0
+Lalpul Bazar|Darrang|17|26.652|92.173|0
+Lokra|Sonitpur|17|26.851|92.805|0
+Lakhminia|Begusarai|10|25.417|86.129|0
+Lal Bazar Bettiah|Pashchim Champaran|10|26.750|84.504|0
+Lauriya|Pashchim Champaran|10|25.970|85.272|0
+Lalbigha|Nawada|10|25.016|85.634|0
+Lipania|Purulia|3|23.332|86.365|0
+Loulara|Purulia|3|23.173|86.664|0
+Lakshyakuri|Medinipur East|3|22.459|87.775|0
+LOHIA NAGAR|Patna|10|25.598|85.155|0
+Lodi Road|South|1|28.590|77.219|0
+Luxettipet|Mancherial|6|18.887|79.207|0
+Laxmipur|Hanumakonda|6|17.973|79.726|0
+Lingagudem|Eluru|14|17.018|80.974|0
+Lakshminarasimhapuram|Krishna|14|16.570|81.080|0
+Lingavaram|Krishna|14|16.460|81.000|0
+Lankapalli Agraharam|Eluru|14|16.490|80.890|0
+Lakshmipuram|Krishna|14|17.050|80.580|0
+Latchannagudipudi|Guntur|14|16.456|80.392|0
+Lokya Thanda|Khammam|6|17.333|81.160|0
+Lalapuram|Khammam|6|17.219|80.328|0
+Lingannapalem|Khammam|6|17.110|80.406|0
+Laxmidevipally|Bhadradri Kothagudem|6|17.504|80.602|0
+L.K.Gunta|Krishna|14|16.403|80.915|1
+Lakkarajugarlapadu|Guntur|14|16.341|80.167|0
+Lingapuram|Palnadu|14|16.535|80.326|0
+Lemuabad|Patna|10|25.489|85.779|0
+Laranpur|Nalanda|10|25.090|85.310|0
+Lohdan|Kaimur (Bhabua)|10|25.047|83.440|0
+Lawapur Narain|Vaishali|10|25.614|85.494|0
+Lawa|Na|36|18.627|81.177|0
+Lendra|Na|36|18.957|81.905|0
+Lendra|Dantewada|20|18.879|81.329|0
+Latmarka|Kanker|20|20.098|80.853|0
+Lilejhar|Raipur|20|20.430|81.330|0
+Lanjoda|Kondagaon|20|19.283|81.131|0
+Lihagaon|Raipur|20|20.025|81.827|0
+Limbur|Kamareddy|6|18.537|77.685|0
+Lenkalagadda|Jayashankar Bhupalapally|6|18.667|80.047|0
+Lingapur|Medak|6|17.793|78.142|0
+Lingagiri|Suryapet|6|16.879|79.815|0
+Lemur|Ranga Reddy|6|17.138|78.515|0
+Lakshmampalli|Anantapur|14|14.570|77.740|0
+Lingareddipalli|Anantapur|14|14.980|78.260|0
+Lalmati Tumbagan|Kokrajhar|17|26.288|89.884|0
+Lahkarpara|Nalbari|17|26.242|91.264|1
+Lakhopur|Nalbari|17|26.224|91.175|0
+Longai|Karimganj|17|24.410|92.300|0
+Lathimara|Cachar|17|24.880|92.570|0
+Lailapur|Cachar|17|24.690|92.850|0
+Lallong T E|Cachar|17|24.812|93.021|0
+Lodikachari|Dima Hasao|17|24.540|92.690|0
+Laisang Bagan|Dima Hasao|17|25.180|93.110|0
+Labacpar PT III|Cachar|17|24.830|93.020|0
+Lathigram|Cachar|17|24.880|92.880|0
+Longkhu|Dima Hasao|17|24.985|92.833|0
+Lahorijan|Biswanath|17|26.711|93.172|0
+Lagar|Khagaria|10|25.511|86.477|0
+Ladour|Darbhanga|10|25.295|86.317|0
+Lalsahpur|Darbhanga|10|26.559|85.930|0
+Lahwar|Darbhanga|10|25.907|86.296|0
+LAGMA Rambhadrapur|Darbhanga|10|26.335|85.583|0
+Laxminarasapuram|East Godavari|14|16.960|81.980|0
+Loharijola|Parvathipuram Manyam|14|18.783|83.874|0
+Lakkivalasa|Srikakulam|14|18.577|83.894|0
+Laguaborah|Dhemaji|17|27.300|94.410|0
+Leku|Dhemaji|17|27.830|95.220|0
+Langhin Manikpur|Karbi Anglong|17|26.209|93.053|0
+Lochanabori|Marigaon|17|26.453|92.424|0
+Lakhibari Tiniali|Golaghat|17|26.500|93.969|1
+Lalimchiga|Sivasagar|17|26.812|94.521|0
+Laipuli|Tinsukia|17|27.490|95.250|0
+Limbuguri|Tinsukia|17|27.560|95.320|0
+Lainagaon|Tinsukia|17|27.480|95.350|0
+Lawdanga|Kokrajhar|17|26.483|90.148|0
+Lakkavaram|Prakasam|14|15.699|79.794|0
+Lingamgunta|Prakasam|14|15.556|80.037|0
+Lime Stone Town Ship|Ntr|14|16.874|80.089|0
+Lingalapadu|Ntr|14|16.766|80.239|0
+Lingala|Ntr|14|16.954|80.220|0
+Lother|Visakhapatanam|14|18.338|83.054|0
+Lalamkoduru|Anakapalli|14|17.492|82.961|0
+Lingareddipalli|Prakasam|14|15.435|79.526|0
+Lankelapalem|Anakapalli|14|17.688|83.096|0
+Lingeti|Alluri Sitharama Raju|14|18.168|82.475|0
+Lammasingi|Visakhapatanam|14|17.816|82.493|0
+Laxmipuram|Visakhapatanam|14|18.267|82.529|0
+Lakkavarapupeta|Alluri Sitharama Raju|14|17.803|82.245|0
+Lakshmipuram Agraharam|Parvathipuram Manyam|14|18.761|83.632|1
+Lakshminaiduvalasa|Parvathipuram Manyam|14|18.761|83.632|1
+Laloo Chapra|Muzaffarpur|10|26.154|85.047|0
+Lohargarha|Kishanganj|10|26.313|87.758|0
+LAXMIPUR|Katihar|10|25.783|87.443|0
+Latraha|Purnia|10|25.777|87.475|0
+Lakshminia|Supaul|10|26.132|86.611|0
+Laxmipur Bisharia|Purnia|10|25.929|86.791|0
+L Bhagwati|Madhepura|10|25.929|86.791|0
+Lalpur Sarropatti|Madhepura|10|25.929|86.791|0
+Laurh|Supaul|10|26.132|86.611|1
+Lagunia|Samastipur|10|25.863|85.781|0
+Lauwa|Saran|10|26.073|84.884|0
+Lohijara|Gopalganj|10|26.406|84.590|0
+Langarpura|Siwan|10|26.241|84.155|0
+Laxmiganj|Siwan|10|25.912|84.213|0
+Laxmiganj Sisai|Siwan|10|26.221|84.491|0
+Lakhanpur|Pashchim Champaran|10|26.982|84.439|0
+L.S.Farm|Chittoor|14|13.201|78.747|0
+Lakshmigari Palli|Y.S.R.|14|14.604|78.643|1
+Lalepalli|Sri Sathya Sai|14|14.117|77.671|1
+Lingadahalli|Kurnool|14|15.770|77.671|1
+Laddagiri|Kurnool|14|15.770|77.671|1
+Lingapuram|Nandyal|14|15.420|78.456|1
+Lakshminarasimhapuram|West Godavari|14|16.569|81.083|0
+Linganaboyinacherla|West Godavari|14|16.420|81.684|0
+Laukariya|Pashchim Champaran|10|26.726|84.425|0
+Lakhpura|Banka|10|24.855|86.324|1
+LAKHNOUDIH|Banka|10|25.648|86.916|0
+LAXMIPUR|Banka|10|25.896|86.874|0
+Lilatari|Banka|10|24.855|86.324|1
+LaTTIPUR|Bhagalpur|10|25.397|87.368|0
+Latra|Bhagalpur|10|25.223|86.733|1
+Lahang Dumaria|Bhojpur|10|25.612|84.504|0
+Lahritiwaridih|Bhojpur|10|25.306|84.411|0
+LABNA PATKHAULI|Na|36|19.268|80.991|1
+Laxmipur|Gaya|10|25.220|84.690|0
+Lakhaiy|Jamui|10|24.968|86.343|0
+Lai|Lakhisarai|10|25.217|86.074|1
+Loshghani|Lakhisarai|10|25.217|86.312|0
+Lingapur|Sangareddy|6|17.793|78.143|0
+Lingapur|Nirmal|6|19.049|78.717|0
+Lonavelli|Kumuram Bheem Asifabad|6|19.548|79.638|0
+LINGAMPALLI|Kamareddy|6|18.242|78.132|0
+Lingala Ghanpur|Jangoan|6|16.782|78.578|0
+Laxmidevipet|Jayashankar Bhupalapally|6|18.301|79.962|0
+Lingapur|Jagitial|6|18.747|79.056|0
+Linganvai|Jogulamba Gadwal|6|15.893|78.093|0
+Laxmipally|Mahabubnagar|6|16.633|77.848|0
+Lingampally|Narayanpet|6|16.563|77.516|0
+Laxminagar|Medak|6|18.024|78.095|0
+Lohbandha|Garhwa|18|24.390|83.946|0
+Lami Patra|Palamu|18|24.037|84.262|1
+Lapa|Khunti|18|22.996|84.958|0
+Lapung|Ranchi|18|23.108|84.943|0
+Landupdih|Ranchi|18|23.153|85.782|0
+Lachragarh|Simdega|18|22.641|84.866|0
+Luru|Gumla|18|23.028|84.412|0
+Landupsenha|Latehar|18|23.441|84.685|0
+Lowagain|Lohardaga|18|23.441|84.685|0
+Larango|Gumla|18|23.296|84.622|0
+Letabera|Simdega|18|22.453|84.286|0
+Latratu|Ranchi|18|23.300|85.019|0
+Lame Baragaon|Ranchi|18|23.441|84.685|0
+Lohbandha|Godda|18|24.826|87.173|0
+Ladhna|Jamtara|18|23.970|86.837|0
+Logain|Godda|18|25.026|87.319|0
+Lakarbank|Dumka|18|24.508|87.153|0
+Lakhipur|Sahebganj|18|24.818|87.670|0
+Lilatari|Dumka|18|24.580|87.010|0
+Latar Kundrijor|West Singhbhum|18|22.278|85.505|0
+Lakri|Saraikela Kharsawan|18|22.957|86.053|0
+Letemda|Saraikela Kharsawan|18|23.137|85.932|0
+Lokali|Belagavi|2|15.660|74.570|0
+Lakhanayakankoppa|Belagavi|2|15.880|75.330|0
+Ladha (A)|Bidar|2|17.907|77.343|1
+Loni BK|Vijayapura|2|17.314|75.780|0
+Lokur|Belagavi|2|16.717|74.792|0
+Loharsison|Bilaspur|20|21.774|82.339|0
+Lafa|Korba|20|22.453|82.285|0
+Lalpur|Gaurella Pendra Marwahi|20|22.822|81.896|0
+Lakhram|Bilaspur|20|22.236|82.199|0
+Lavsara|Janjgir-Champa|20|21.994|82.861|0
+Latabod|Balod|20|20.787|81.253|0
+Lawatara|Bemetara|20|21.586|81.499|0
+Lenjwara|Bemetara|20|21.563|81.521|0
+Lammeta|Rajnandgaon|20|21.101|81.035|0
+Lundra|Surguja|20|23.121|83.408|0
+Lanjit|Surajpur|20|23.516|82.896|0
+Lodhia|Raigarh|20|21.601|83.287|0
+Lukhi|Jashpur|20|23.077|84.117|0
+Lakholi|Raipur|20|19.600|81.510|1
+Lafinkhurd|Mahasamund|20|21.500|81.500|0
+Lachkera|Gariyaband|20|20.965|81.871|0
+Lado Sarai|South|1|28.520|77.180|0
+Lunva|Banas Kantha|5|24.234|72.062|1
+Lavara|Banas Kantha|5|24.612|71.924|0
+Lekawada|Gandhinagar|5|22.620|72.410|0
+Lhor|Mahesana|5|23.191|72.316|0
+Loteshwar|Patan|5|15.593|72.668|0
+Lodra|Patan|5|15.593|71.973|0
+Limda|Sabar Kantha|5|23.937|73.330|0
+Likhala|Amreli|5|21.264|71.449|0
+Lunsapur|Amreli|5|21.548|70.658|0
+Loinga|Bhavnagar|5|21.217|71.870|0
+Limbdiya|Botad|5|21.882|71.436|0
+Lakheni|Botad|5|22.050|71.801|0
+Lakadiya|Bhavnagar|5|21.459|72.074|0
+Lakhtar|Jamnagar|5|22.630|70.380|0
+Lingadahalli|Haveri|2|14.503|75.652|0
+Lingankhan Doddi|Raichur|2|16.100|77.470|0
+Lokanathapura|Chikkamagaluru|2|13.423|75.364|0
+Lokikere|Davangere|2|14.304|75.927|0
+Lalanakere|Mandya|2|12.535|76.870|1
+Lumbha|Gir Somnath|5|20.980|70.558|0
+Lakhapar|Kachchh|5|23.197|70.061|0
+Lathedi|Kachchh|5|22.993|69.024|0
+Lakhiyarvira|Kachchh|5|23.379|69.345|0
+Loya|Surendranagar|5|22.354|71.608|0
+Liya|Surendranagar|5|22.798|71.294|0
+Lakhanpor|Surat|5|21.083|72.987|0
+Limdi|Narmada|5|21.849|73.715|0
+Limodra|Bharuch|5|21.745|73.155|0
+Lambhvel|Anand|5|22.581|72.937|0
+Lusvada|Navsari|5|20.800|72.950|0
+Loharli|Una|26|31.698|76.345|0
+Ladoora|Baramulla|15|34.270|74.400|0
+Lahari|Kathua|15|32.022|74.969|0
+LAMSUSANDO|Kargil|33|34.477|76.277|1
+Lassana|Poonch|15|33.474|74.309|1
+Latani|Dhanbad|18|23.796|86.430|0
+Lalpur|Dhanbad|18|23.796|86.430|0
+Ledaharia|Dhanbad|18|23.732|86.669|0
+Lawalong|Chatra|18|24.314|85.237|0
+Lawalang|Ramgarh|18|23.660|85.468|1
+Latheya|Palamu|18|24.037|84.262|1
+Lapra|Ranchi|18|23.650|84.944|0
+Ladana Baba|Kaithal|12|29.800|76.417|0
+Lohara|Kurukshetra|12|29.987|77.041|0
+Luksar|Jhajjar|12|28.415|77.555|0
+LADRAWAN|Jhajjar|12|28.513|76.867|0
+Lahli|Rohtak|12|28.453|76.378|0
+Lohari|Jhajjar|12|28.736|76.511|0
+Larhoon|Kangra|26|32.147|75.903|0
+Lily|Kangra|26|32.086|76.321|0
+Lahat|Kangra|26|31.956|76.519|0
+Lower Averi|Kangra|26|32.073|76.601|0
+Lagmanwin|Hamirpur|26|31.672|76.521|1
+Loharda|Hamirpur|26|31.764|76.424|0
+Loharwin|Bilaspur|26|31.447|76.726|0
+Ladda|Bilaspur|26|31.501|76.724|0
+Lahar|Hamirpur|26|31.648|76.547|0
+Lag Devi|Hamirpur|26|31.757|76.599|0
+Leda|Mandi|26|31.560|76.931|0
+Lohara|Mandi|26|31.590|76.930|0
+Ladhagi|Na|36|19.268|80.991|1
+Larot|Shimla|26|31.212|77.606|0
+Lagdaghat|Solan|26|30.904|77.097|0
+Lamlehri|Una|26|31.477|76.313|0
+Limdi Timba|Mahisagar|5|23.344|73.606|0
+Limadia|Mahisagar|5|23.260|73.846|0
+Limodra|Surat|5|21.431|73.015|0
+Lavachha|Valsad|5|20.302|72.984|0
+Laha|Ambala|12|30.694|76.861|0
+Laharpur|Yamunanagar|12|30.378|76.776|0
+Lohari Jatu|Bhiwani|12|28.945|76.033|0
+Leghan|Bhiwani|12|28.700|75.871|0
+Lohani|Bhiwani|12|28.700|75.871|0
+Lakhnaula|Gurugram|12|28.414|76.993|0
+Lehraian|Fatehabad|12|29.675|75.730|0
+Lali|Fatehabad|12|29.685|75.576|0
+Lohgarh|Sirsa|12|29.546|74.975|1
+Lowan|Jind|12|29.475|76.191|1
+Lalupura|Karnal|12|29.529|76.961|1
+Lodhare|Nashik|0|20.257|74.924|0
+Laglud|Nanded|0|19.161|77.842|0
+Lakhamapur|Nanded|0|19.867|77.942|0
+Lahavit|Nashik|0|19.997|73.790|0
+Lamjana|Latur|0|18.073|76.593|0
+Lambota|Latur|0|18.116|76.753|0
+Lohara|Latur|0|18.371|77.135|0
+Loni|Osmanabad|0|18.289|75.438|0
+Likhit Pimpri|Jalna|0|19.420|76.279|0
+Lingasa|Jalna|0|19.446|76.268|0
+Libung|Chandel|24|24.188|94.149|0
+Larong|Chandel|24|24.454|94.079|0
+Lungsai|Churachandpur|24|23.501|92.701|0
+Langjing Achouba|Imphal West|24|24.779|93.877|0
+Longa Koireng|Kangpokpi|24|24.795|93.781|0
+Laikoiching|Kangpokpi|24|24.835|94.079|0
+Lairabokhong|Thoubal|24|24.705|93.925|0
+L Tangkhul|Kamjong|24|24.655|94.124|0
+Loushing|Imphal East|24|24.869|94.385|0
+Leimatak|Churachandpur|24|24.584|93.667|0
+Liklikhong Bazar|Imphal East|24|24.904|94.039|0
+Lungthul|Churachandpur|24|24.071|93.456|0
+Leison|Pherzawl|24|25.169|94.209|0
+Laiphrakom|Imphal West|24|24.754|93.892|0
+Lungmuat|Kolasib|22|23.965|92.779|0
+Lungrang S|Aizawl|22|22.729|92.649|0
+LUNGPHUN|Mamit|22|23.643|92.516|1
+Lungpher S|Lawngtlai|22|22.619|93.011|0
+Lungpher N|Saitual|22|23.786|92.976|0
+Luangmual|Aizawl|22|23.740|92.708|0
+Longching|Mon|27|26.520|94.935|0
+Lekha|Gadchiroli|0|20.358|80.193|0
+LONKHAIRI TUKUM|Chandrapur|0|20.200|79.710|0
+Lakhadkot|Chandrapur|0|19.679|79.335|0
+Ladai (Mal)|Nagpur|0|21.186|78.799|0
+Lohari Sawanga|Nagpur|0|21.257|78.400|0
+Ladgad|Wardha|0|20.990|78.481|0
+Ladkhed|Yavatmal|0|20.348|77.863|0
+Lohara Izara|Yavatmal|0|19.728|77.446|0
+Lewa|Yavatmal|0|19.909|77.572|0
+Lohara|Yavatmal|0|20.394|78.129|0
+Loni Masadpur|Ahmednagar|0|18.470|75.620|0
+Laxmi dahiwadi|Solapur|0|17.478|75.299|0
+Lendave Chinchali|Solapur|0|17.415|75.315|0
+Loni Bhapkar|Pune|0|18.155|74.425|0
+Lawale|Pune|0|18.537|73.733|0
+Lakkur|Chamarajanagara|2|12.047|77.110|1
+Lahai|Pathanamthitta|19|9.370|76.910|0
+Laua|Sidhi|9|24.480|82.140|0
+Lurghuti|Sidhi|9|24.370|81.730|1
+Lakhuli|Vidisha|9|23.485|78.097|0
+Lachayra|Vidisha|9|24.203|78.057|0
+Limboda|Dewas|9|22.833|76.350|1
+Lalgard|Dhar|9|22.505|75.054|0
+Luneherasadak|Dhar|9|22.235|75.087|0
+Lakhanpur|Jabalpur|9|23.180|79.954|1
+Lonara|Khargone|9|21.927|75.391|0
+Lotkhedi|Mandsaur|9|23.873|76.172|0
+Lodh|Mandsaur|9|23.425|76.021|0
+Lasudia|Mandsaur|9|24.325|75.654|0
+Laxmani|Alirajpur|9|22.000|74.000|0
+Lunera|Ratlam|9|23.330|75.030|0
+Lingnoor|Sangli|0|16.820|74.640|0
+Langarpeth|Sangli|0|17.070|74.950|0
+Lahe|Na|36|19.268|80.991|1
+Loni Arab|Washim|0|20.570|77.600|0
+Lonagra|Akola|0|20.840|76.910|0
+Lotwada|Amravati|0|20.900|77.180|0
+LASURA KD|Buldhana|0|20.348|76.113|0
+LONI|Buldhana|0|20.348|76.063|0
+Loni Gaoli|Buldhana|0|20.140|76.563|0
+Lagam|Gadchiroli|0|19.761|80.115|1
+LOHARA|Chandrapur|0|19.970|79.160|0
+Lohgaon|Ahmednagar|0|19.590|74.503|0
+Lavhali Otur|Ahmednagar|0|19.424|73.818|0
+Lonwadi|Aurangabad|0|20.300|75.650|0
+Lakhani|Aurangabad|0|20.084|75.005|0
+Lamangaon|Aurangabad|0|20.267|75.133|0
+Lasurgaon|Aurangabad|0|20.237|74.397|0
+Ladewadgaon|Beed|0|18.734|76.249|0
+Loni|Beed|0|19.058|75.367|0
+Loni|Jalgaon|0|20.882|75.250|1
+Lasur|Jalgaon|0|20.882|75.250|1
+Laling|Dhule|0|20.817|74.746|0
+Lonkheda|Dhule|0|21.086|74.519|0
+Lon Pirache|Jalgaon|0|20.623|75.142|0
+Lohara|Jalgaon|0|20.731|75.551|0
+Lohari Bk|Jalgaon|0|20.658|75.423|0
+Lon BK|Jalgaon|0|21.090|74.941|0
+LALPUR|Balaghat|9|21.780|80.214|1
+LOHARA|Balaghat|9|21.780|80.214|1
+Lawarmundia|Mandla|9|22.941|80.456|1
+Lamtara|Panna|9|24.019|80.214|0
+Lilajhir|Betul|9|22.126|78.268|0
+Lehgadua|Chhindwara|9|21.733|79.352|0
+Lotiya|Chhindwara|9|22.385|78.560|0
+Luchgaon|Hoshangabad|9|22.706|77.767|1
+Lodhidhana|Harda|9|22.330|77.090|1
+Lahi|Harda|9|22.330|77.090|1
+Lathgaon|Narsinghpur|9|22.946|79.188|1
+Ludhora|Damoh|9|23.934|79.743|0
+Lalpur|Shahdol|9|23.506|81.390|1
+Loraskhurd|Sehore|9|23.142|76.705|0
+Loharkheda|Shajapur|9|22.739|76.401|0
+Lohana|Ujjain|9|22.914|75.367|0
+Lokhari|Shivpuri|9|25.480|77.315|0
+Ladhwaya|Gwalior|9|25.993|78.228|0
+Lapwaha|Bhind|9|26.243|78.960|0
+Larol|Bhind|9|26.370|79.047|0
+Latwade|Kolhapur|0|16.685|74.251|1
+Lakudwadi|Kolhapur|0|16.685|74.251|1
+Lakkarwala|Sri Muktsar Sahib|11|30.189|74.505|0
+Lohara|Moga|11|30.861|75.191|0
+Ladha Mundha|Gurdaspur|11|31.710|75.340|0
+Lakhan Kalan|Gurdaspur|11|31.990|75.200|0
+LAKHAN KALAN|Kapurthala|11|31.383|75.327|0
+Lehroon|Pathankot|11|32.264|75.642|0
+Lakhanpal|Gurdaspur|11|32.040|75.470|0
+Lambra Kangri|Hoshiarpur|11|31.580|75.750|0
+Lalwan|Hoshiarpur|11|31.080|75.840|0
+Langeri|Hoshiarpur|11|31.120|75.460|0
+Lakhpur|Shahid Bhagat Singh Nagar|11|31.154|75.962|0
+Lassuri|Jalandhar|11|31.375|75.384|0
+Lawera|Ajmer|8|26.300|74.730|0
+Lasadia|Ajmer|8|26.090|75.220|0
+Lambia Kalan|Bhilwara|8|25.596|74.506|0
+Lambia Khurd|Bhilwara|8|25.593|74.646|0
+Lambia Station|Bhilwara|8|25.680|74.612|0
+Lodha|Banswara|8|23.551|74.413|0
+Loharia|Banswara|8|23.081|74.680|0
+Lapania|Dungarpur|8|23.835|74.068|0
+Laiphal|Jhalawar|8|24.723|76.263|0
+Lasudia Shaha|Jhalawar|8|24.271|76.679|0
+Lhas|Jhalawar|8|24.377|76.637|0
+Luharia|Jhalawar|8|23.979|75.904|0
+Luhawad|Kota|8|25.460|76.460|0
+Labaniya|Kota|8|24.900|76.430|0
+Lakkapuram|Erode|4|11.313|77.752|0
+LMPalapalayam|Erode|4|11.437|77.519|0
+Lalapettai|Tirupathur|4|12.536|78.714|0
+Lachman Khunta|Baleshwar|13|21.664|87.000|0
+Lunga|Bhadrak|13|21.075|86.693|0
+Lalbag|Jajapur|13|20.873|86.318|0
+Lunia|Mayurbhanj|13|21.948|86.910|0
+Lupung|Mayurbhanj|13|22.450|86.031|0
+Lenkudipada|Nayagarh|13|20.104|85.102|0
+Longwa|Mon|27|26.666|95.188|0
+Longchem|Mokokchung|27|26.615|94.500|0
+Luzaphuhu|Phek|27|25.635|94.487|0
+Lazami|Zunheboto|27|25.856|94.247|0
+Langnok|Tuensang|27|26.190|95.047|0
+Lilen|Peren|27|25.644|93.599|0
+Laifunga|West Tripura|25|23.833|91.287|1
+Lembucherra|West Tripura|25|23.833|91.287|1
+Lower Bhalukpong|West Kameng|31|27.043|92.384|0
+Lingbing|Upper Subansiri|31|28.266|93.134|0
+Lingi|Upper Subansiri|31|28.188|94.277|0
+Laigi|Upper Subansiri|31|27.504|94.222|0
+Lish|West Kameng|31|27.370|92.246|0
+Loiliang|Anjaw|31|27.579|96.423|0
+Liru|Lower Siang|31|27.408|94.413|0
+Lipin|Lower Siang|31|27.534|94.595|0
+Lawnu|Longding|31|27.422|95.185|0
+Longchong-I|Changlang|31|27.202|96.212|0
+Lowahapa|Kurung Kumey|31|27.493|93.316|0
+Longlefoth|Kurung Kumey|31|27.463|93.246|0
+Longding Koling H.Q.|Kurung Kumey|31|27.051|93.406|0
+Lekang|Lower Subansiri|31|27.309|93.325|0
+Laimoya|East Kameng|31|27.245|93.529|0
+Langdang|Papum Pare|31|27.131|93.221|0
+Latiapur|Unakoti|25|24.379|92.160|1
+LALCHHARA|Dhalai|25|23.946|92.024|0
+Longtharai|Dhalai|25|23.906|91.991|1
+Laitduh|East Khasi Hills|28|25.574|91.879|1
+Lyngkhat|East Khasi Hills|28|25.574|91.879|1
+Langtor|West Khasi Hills|28|25.600|91.028|1
+Lower Baljek Aduma|West Garo Hills|28|25.762|90.371|0
+Lower Chisikgre|West Garo Hills|28|25.810|90.156|0
+Luhasinga|Anugul|13|20.766|84.397|0
+Letheka|Dhenkanal|13|20.743|86.010|0
+Lakhanpur|Bargarh|13|21.640|83.521|0
+Lamti|Sundargarh|13|22.092|84.260|0
+Lachada|Sundargarh|13|21.780|84.724|0
+Limida|Sundargarh|13|22.361|84.953|0
+Lalsingh|Ganjam|13|19.947|84.572|0
+Langaleswar|Ganjam|13|19.663|85.161|0
+Luhagudi|Gajapati|13|19.457|84.361|0
+Laxmipur|Kalahandi|13|19.899|83.196|0
+Lawad|Karauli|8|26.622|76.899|1
+Lapawali|Karauli|8|26.783|76.899|0
+Lohara|Karauli|8|26.622|76.899|1
+Lakhoni Megwalon Ki Dhani|Barmer|8|25.527|71.716|0
+Lapundara Barthan|Barmer|8|26.049|72.076|0
+Lakhusar|Bikaner|8|28.330|73.194|0
+Lohsana Chhota|Churu|8|28.399|75.207|0
+Lakhu|Jhunjhunu|8|28.215|75.686|0
+Lambi Ahir|Jhunjhunu|8|28.157|75.879|0
+Loyal|Jhunjhunu|8|28.047|75.650|0
+Lalamandi|Jhunjhunu|8|28.229|75.974|0
+Lotia|Jhunjhunu|8|28.293|75.781|0
+Lootu|Jhunjhunu|8|28.216|75.251|0
+Ladusar|Jhunjhunu|8|28.229|75.302|0
+Lunar|Jaisalmer|8|26.916|70.908|1
+Loona|Jodhpur|8|26.436|73.024|1
+Laxmanpura|Jodhpur|8|26.436|73.024|1
+Lordi Panditji|Jodhpur|8|26.436|73.024|1
+Lorta Achalawatan|Jodhpur|8|26.920|72.390|0
+Lawaran|Jodhpur|8|26.607|72.283|0
+Langod|Nagaur|8|26.420|73.976|0
+Lalas|Nagaur|8|27.347|75.082|0
+Lalana Khurd|Nagaur|8|26.860|74.540|0
+Lalpura|Bundi|8|25.568|75.766|1
+Lawa|Tonk|8|26.353|75.563|0
+Laxmipura|Tonk|8|25.099|75.432|0
+Lambodi|Rajsamand|8|25.310|73.800|0
+Loyra|Udaipur|8|24.660|73.660|0
+Ladani|Udaipur|8|24.790|74.040|0
+Lopada|Udaipur|8|24.820|74.010|0
+Langerwas|Alwar|8|27.817|76.729|0
+Leeli|Alwar|8|27.407|76.648|0
+Lakkakanagal|Alwar|8|27.783|76.286|0
+Lajjakigarhi|Dholpur|8|26.807|77.697|0
+Ladana|Jaipur|8|26.660|75.582|0
+Lalasar|Jaipur|8|27.216|75.499|0
+Let Ka Bas|Jaipur|8|26.900|75.790|1
+Lalpur Umri|Sawai Madhopur|8|26.430|76.681|0
+Liwali|Sawai Madhopur|8|26.242|76.462|1
+Ledia|Karauli|8|26.622|76.899|1
+Lanjigarhroad|Kalahandi|13|19.900|82.952|1
+Lulla|Koraput|13|19.061|82.835|0
+Loisingi|Kandhamal|13|20.528|83.866|0
+Laxmanpur|Boudh|13|20.787|84.271|1
+Lokebadi|Kandhamal|13|20.076|84.169|0
+Luhuringia|Kandhamal|13|20.127|84.291|0
+Lamungia|Kandhamal|13|20.040|84.272|0
+Lankagada|Kandhamal|13|20.046|83.631|0
+Lapran|Ludhiana|11|30.754|75.933|0
+Ladhran|Ludhiana|11|31.131|75.430|0
+Lakhuwal|Amritsar|11|31.560|75.290|0
+Leharka|Amritsar|11|31.740|75.100|0
+Ladhewal|Amritsar|11|31.580|74.720|0
+Loharka Kalan|Amritsar|11|31.730|74.860|0
+Lidhar|Amritsar|11|31.500|75.210|0
+Lola|Amritsar|11|31.630|75.080|0
+Lalu Ghuman|Tarn Taran|11|31.490|74.840|0
+Lehra Dhur Kot|Bathinda|11|30.259|75.202|0
+Lehra Khanna|Bathinda|11|30.223|75.141|0
+Lambajatan|Nagaur|8|26.655|73.864|0
+Lalrai|Pali|8|25.196|73.291|0
+Lalasi|Sikar|8|27.782|75.102|0
+Losal Chhoti|Sikar|8|27.392|74.971|0
+Ladpur|Sikar|8|27.347|75.356|0
+Lorwara|Sikar|8|27.557|75.705|0
+Ledarmer|Jalore|8|25.056|72.347|0
+Lunol|Sirohi|8|24.608|72.583|0
+Lalana|Hanumangarh|8|29.288|74.636|1
+Lakhasar|Hanumangarh|8|29.288|74.636|1
+Longwala|Hanumangarh|8|29.288|74.636|1
+Lakhuwali Head|Hanumangarh|8|29.288|74.636|1
+L.Endathur|Chengalpattu|4|12.614|79.757|0
+Ladoli|Rudra Prayag|21|30.251|79.094|0
+Luntra|Chamoli|21|30.285|79.438|0
+Lamgondi|Rudra Prayag|21|30.497|79.084|0
+Lodla|Chamoli|21|30.238|79.367|0
+Langsi|Chamoli|21|30.499|79.451|0
+Langha|Dehradun|21|30.420|77.796|0
+Lawa|Tehri Garhwal|21|30.232|78.477|0
+Lakshminathpur|Murshidabad|3|23.938|87.618|0
+Lochanmati Dangapara|Murshidabad|3|23.680|88.115|0
+Landonpur Grant|Kheri|7|28.000|80.390|0
+Lalhaua|Kheri|7|27.780|80.460|0
+Ludhauri|Kheri|7|28.250|80.830|0
+Longi Kalan|Moradabad|7|29.194|78.861|0
+Loha|Rampur|7|28.610|79.160|0
+Loi Sarai|Muzaffarnagar|7|29.317|77.405|0
+Luhari Khurd|Muzaffarnagar|7|29.526|77.627|0
+Lisarh|Shamli|7|29.358|77.343|0
+Lilon|Shamli|7|29.426|77.293|0
+Lakhnauti|Saharanpur|7|29.786|77.215|0
+Lakhani Mubarakpur|Mau|7|25.290|83.080|0
+Lohiya Nagar|Bahraich|7|28.052|81.333|0
+Lakhai Kalan|Bahraich|7|27.854|81.522|0
+Laukahi|Bahraich|7|27.366|81.738|0
+Lutuhi|Sant Kabeer Nagar|7|26.633|82.991|0
+Lalpur|Basti|7|26.793|82.470|0
+Lalpur|Jaunpur|7|25.150|81.490|0
+Lapari|Jaunpur|7|25.844|82.454|1
+Lohadi|Sonbhadra|7|24.707|82.817|0
+Lorhi|Sonbhadra|7|24.662|83.049|0
+Lat Tara|Pratapgarh|7|21.255|81.647|0
+Labeda|Pratapgarh|7|21.455|81.365|0
+Lakhanpur|Varanasi|7|25.494|83.013|0
+Labhari|Budaun|7|27.852|79.431|0
+Lonar|Hardoi|7|27.100|80.100|0
+Lonhra|Hardoi|7|27.151|80.388|0
+Lakhperaganj|Kheri|7|27.940|80.890|0
+Lokesor|Kheri|7|27.940|80.720|0
+Laxmipur|Deoria|7|26.730|83.290|0
+Laxmipur Mishra|Kushi Nagar|7|26.730|83.290|0
+Laxmipur|Kushi Nagar|7|26.700|83.800|0
+Laxmi Nagar|Balrampur|7|27.465|82.441|0
+Lamti Ukaruhwa|Gonda|7|27.066|81.969|1
+Lauwa Beerpur|Gonda|7|26.845|82.126|0
+Lakhanapar|Gorakhpur|7|26.419|83.452|0
+Lvp Nagar|Maharajganj|7|27.118|83.507|0
+Lalpur|Maharajganj|7|27.307|83.324|0
+Lakhanpur|Banda|7|25.558|80.993|0
+Lohamarh|Kannauj|7|26.961|79.792|0
+Lateefpur|Fatehpur|7|26.147|80.594|0
+Lalpur SheorajPur|Kanpur Dehat|7|26.487|80.049|0
+Lalpur II|Kanpur Dehat|7|26.463|79.963|0
+Lalpur RS|Kanpur Dehat|7|26.461|79.963|0
+Laloo|Kanpur Dehat|7|26.747|79.842|0
+L.Venkateswarapuram|Tuticorin|4|8.928|77.569|0
+Lalapuram|Madurai|4|9.623|77.903|0
+Levingipuram|Tuticorin|4|8.726|77.995|1
+Lakshmipur Pabartak|24 Paraganas South|3|21.566|88.254|0
+Lapathy|Nicobars|29|8.097|93.518|1
+Lolay|Kalimpong|3|27.059|88.469|0
+Lower Soureni|Darjeeling|3|26.866|88.171|0
+Lachen|North District|34|27.710|88.550|0
+Legship|West District|34|27.270|88.270|0
+Lingchom|West District|34|27.530|88.510|0
+Lingdem|North District|34|27.540|88.450|0
+Lower Dzongu|North District|34|27.500|88.430|0
+Linkey|Pakyong|34|27.230|88.650|0
+Lingdok|North District|34|27.380|88.570|0
+Lingmoo|South District|34|27.335|88.477|0
+Larukhoa Gobindapur|Dinajpur Uttar|3|25.250|88.770|0
+Lodna|Bankura|3|23.145|87.204|0
+Lawani Kalan|Unnao|7|26.772|80.206|0
+Lawaiya Pratappur|Ambedkar Nagar|7|26.468|82.397|0
+Larpur|Ambedkar Nagar|7|26.391|82.640|0
+Lalpur|Ayodhya|7|26.672|82.097|1
+Laulai|Lucknow|7|26.874|81.038|0
+Lodhwamau|Rae Bareli|7|26.210|81.170|1
+Lahnga|Rae Bareli|7|26.210|81.170|1
+Lauli|Amethi|7|26.272|81.717|1
+Lalpuir|Sitapur|7|27.230|80.848|0
+Laharpur East|Sitapur|7|27.784|80.906|0
+Loharkhet|Bageshwar|21|29.946|79.903|0
+Lakhani|Bageshwar|21|29.782|79.604|0
+Laubanj|Bageshwar|21|29.782|79.604|0
+Lingamanaickenpatti|Karur|4|10.700|77.900|0
+L.N.Puram|Pudukkottai|4|10.510|78.750|0
+Lingathadimedu|Ariyalur|4|11.130|79.100|0
+Labour Colony|Agra|7|27.207|78.046|0
+Lalkuan|Bulandshahr|7|28.406|77.861|0
+Luhari Kherra|Etah|7|27.560|79.080|0
+Lahrapur|Auraiya|7|26.651|79.703|0
+Lavedi|Etawah|7|26.665|79.105|0
+Larkhaur|Etawah|7|26.933|78.933|0
+Labhera|Jhansi|7|25.732|79.104|0
+Lawan|Jhansi|7|25.362|79.063|0
+Luhari|Jhansi|7|25.251|79.062|0
+Lagaun|Lalitpur|7|24.580|78.420|1
+Lahchura|Jalaun|7|26.086|79.252|0
+Lohagarh|Jhansi|7|25.922|78.991|0
+Laxmi Nagar|Mathura|7|27.485|77.689|0
+Lohgara|Prayagraj|7|25.303|81.812|0
+Lutar|Prayagraj|7|25.181|82.082|0
+Lilapur|Ghazipur|7|25.576|83.573|1
+Lahna|Ghazipur|7|25.576|83.573|1
+Lassara|Shahid Bhagat Singh Nagar|11|31.250|75.536|0
+Lambra|Jalandhar|11|31.250|75.536|0
+Lohian|Jalandhar|11|31.162|75.204|0
+Laxman Garh|Alwar|8|27.362|76.855|0
+Lalkar|Bikaner|8|28.008|73.311|0
+Lathi SO Jaisalmer|Jaisalmer|8|27.036|71.517|0
+Lavera Baori|Jodhpur|8|26.618|73.175|0
+Lohawat|Jodhpur|8|26.984|72.591|0
+Latwan|Ratnagiri|0|17.939|73.347|0
+Lavel|Ratnagiri|0|17.651|73.463|0
+Lote S.O (Ratnagiri)|Ratnagiri|0|17.586|73.493|0
+L B S N E collage|Mumbai|0|18.943|72.837|0
+Lokmanyanagar|Pune|0|18.504|73.846|0
+Loni Dhamani|Pune|0|18.892|74.082|0
+Lonand|Satara|0|18.041|74.190|0
+Loni Bk|Ahmednagar|0|19.578|74.468|0
+Loni Kd|Ahmednagar|0|19.584|74.469|0
+Litan|Kamjong|24|25.090|94.363|0
+Lawngtlai|Lawngtlai|22|22.528|92.893|0
+Laban|East Khasi Hills|28|25.564|91.873|0
+Lumshnong|East Jaintia Hills|28|25.282|92.589|0
+Lower Chandmari|West Garo Hills|28|25.512|90.221|0
+Lakhananath|Baleshwar|13|21.347|86.661|0
+Loisingha|Balangir|13|20.860|83.518|0
+Laumunda|Bargarh|13|21.334|83.619|0
+Larambha|Bargarh|13|21.346|83.829|0
+Lephripara|Sundargarh|13|22.114|83.810|0
+Lachipeta|Malkangiri|13|17.981|81.581|0
+Laxmipur (Koraput)|Koraput|13|19.092|83.181|0
+Lohar Bazar|Bhiwani|12|28.775|75.993|0
+Lakhan Majra|Rohtak|12|29.043|76.477|0
+Lambagaon|Kangra|26|31.899|76.557|0
+Larenkelo|Kullu|26|32.090|77.146|0
+Leh City|Leh Ladakh|33|34.153|77.577|1
+Latehar Rsso|Latehar|18|23.682|84.740|0
+Lohardaga Bazar|Lohardaga|18|23.434|84.690|0
+Lingarajapuram|Bengaluru Urban|2|13.010|77.625|0
+Lakshmipura Sandur|Ballari|2|15.081|76.549|0
+Lolsur|Belagavi|2|16.184|74.830|0
+Lucknow Chowk|Lucknow|7|26.868|80.908|0
+Lucknow GPO|Lucknow|7|26.847|80.946|0
+Lalkot|Mahabubnagar|6|16.576|77.788|0
+Lawyer Pet (O)|Prakasam|14|15.513|80.042|0
+LIC Building|Visakhapatanam|14|17.723|83.304|0
+Lakhnadon|Seoni|9|22.973|78.657|0
+Lidhora|Tikamgarh|9|24.882|79.050|1
+Lokmanya Nagar Indore|Indore|9|22.688|75.820|0
+Loliem|South Goa|30|14.960|74.052|0
+Lalitpur Railway Station|Lalitpur|7|24.413|78.250|0
+Loi Bazar|Mathura|7|27.581|77.693|0
+Leader|Prayagraj|7|25.436|81.846|0
+Laldiggi|Mirzapur|7|25.141|82.563|0
+Lalganj Mirzapur|Mirzapur|7|25.157|82.585|0
+Lalganj|Pratapgarh|7|21.455|81.455|1
+Laxmanpur|Pratapgarh|7|21.455|81.455|1
+Lagucha|Kheri|7|27.910|80.785|0
+L L R M Medcollege|Meerut|7|28.960|77.753|0
+Labour Colony|Saharanpur|7|29.965|77.520|0
+Lalganj Basti|Basti|7|26.660|82.822|0
+Lalauli|Fatehpur|7|25.812|80.038|0
+LDA Colony|Lucknow|7|26.796|80.911|0
+Lakowah|Charaideo|17|26.989|94.632|1
+Lakwah R.S.|Charaideo|17|26.989|94.632|1
+Lakhipur S.O (Cachar|Cachar|17|24.824|92.802|0
+Link Road S.O (Cachar|Cachar|17|24.824|92.802|0
+Lohat|Madhubani|10|26.347|86.072|0
+Lakrinabiganj|Siwan|10|26.233|84.711|0
+Laxmipur Jamui|Jamui|10|24.929|86.226|0
+Lal Darwaza SO Munger|Munger|10|25.385|86.463|0
+LAI|Patna|10|25.518|84.821|0
+Ludeg|Jashpur|20|22.553|83.602|0
+Laxmi Nagar SO East Delhi|East|1|28.692|77.304|0
+Lodra|Gandhinagar|5|23.460|72.718|0
+Laxmipura Sabarkantha|Sabar Kantha|5|23.731|72.984|0
+Lodhika|Rajkot|5|22.135|70.635|0
+Lalbagh SO Lucknow|Lucknow|7|26.849|80.942|0
+Lambhua|Sultanpur|7|26.138|82.228|0
+Loco Colony|Sultanpur|7|26.256|82.122|1
+Laxmeshwar|Almora|21|29.610|79.664|0
+Lalkua|Nainital|21|29.149|79.516|0
+Lohapur|Birbhum|3|24.131|88.191|0
+Lake Gardens|Kolkata|3|22.506|88.357|0
+Lansdowne Market|Kolkata|3|22.517|88.349|0
+Little Russel Street|Kolkata|3|22.573|88.353|0
+Laskar Pur|24 Paraganas South|3|22.453|88.386|0
+Lakurdi|Purba Bardhaman|3|23.240|87.840|0
+Lalitapur|Medinipur West|3|21.976|87.329|0
+Lakshmanchak|Medinipur East|3|21.832|87.922|0
+Latibpur|Howrah|3|23.149|87.975|0
+Lengamara|Medinipur West|3|22.117|87.234|0
+Laudaha|Jhargram|3|22.181|87.160|0
+Lachipur|Jhargram|3|22.431|87.321|0
+Laxman Bigha|Gaya|10|24.624|84.944|0
+Lakhanipur|Arwal|10|25.233|84.666|0
+Lari|Arwal|10|25.124|85.023|0
+Lohanda|Na|36|19.268|80.991|1
+Loha|Jamui|10|24.735|86.306|0
+L Laxmipur|Munger|10|25.122|86.553|0
+Lahuar|Nalanda|10|25.040|85.440|0
+Lkhamohna|Nawada|10|24.834|85.562|0
+LALA BHADSARA|Patna|10|25.388|84.816|0
+Lakhmipur|Vaishali|10|25.667|85.407|0
+Lamker|Raipur|20|19.120|81.520|0
+Lothuvagu|Bhadradri Kothagudem|6|17.570|80.623|0
+Lingamguntla|Palnadu|14|16.441|80.277|0
+Lingala|Mulugu|6|18.191|80.169|0
+Lingagudem|Ntr|14|16.901|80.217|0
+L.Gannavaram|Konaseema|14|16.780|81.966|1
+Lutukurru|Konaseema|14|16.780|81.966|1
+Lolla|Konaseema|14|16.780|81.966|1
+Loddipalli|Kurnool|14|15.770|77.671|1
+L.Polur|Kurnool|14|15.770|77.671|1
+Lakshminagaram|Kurnool|14|15.770|77.671|1
+Lakshmipuram|Prakasam|14|15.890|79.390|0
+Lellapalle|Prakasam|14|15.990|79.410|0
+Lopatnuthala|Y.S.R.|14|14.499|78.094|0
+Losari gutlapadu|West Godavari|14|16.413|81.473|0
+Lingapalem|Eluru|14|16.948|80.991|0
+Lam Ars|Guntur|14|16.367|80.435|0
+Lachaguda|Khammam|6|17.331|80.440|0
+Laxmipuram|Khammam|6|17.097|80.267|0
+Lopudi|Anakapalli|14|17.822|82.847|0
+Lampakalova|Kakinada|14|17.265|82.190|0
+Latchayyapeta|Parvathipuram Manyam|14|18.761|83.632|1
+Locherla|Vizianagaram|14|18.151|83.375|1
+Lumbesu|Vizianagaram|14|18.151|83.375|1
+Lakshminarayanapuram|Parvathipuram Manyam|14|18.761|83.632|1
+LINGAPURAM|Alluri Sitharama Raju|14|17.577|81.211|0
+Lankam|Srikakulam|14|18.371|83.904|0
+Labara|Srikakulam|14|18.747|84.088|0
+Lolugu|Srikakulam|14|18.347|83.755|0
+Lakkidam|Vizianagaram|14|18.126|83.292|0
+Longuparthi|Visakhapatanam|14|18.144|82.976|0
+Lalmati Gaon|Dibrugarh|17|27.100|95.220|0
+Lukumai|Dibrugarh|17|27.270|94.890|0
+Langbangdingpi|Karbi Anglong|17|25.841|93.425|0
+Lachit Pathar|Hojai|17|26.349|92.701|0
+Lankeswarigrant|Hojai|17|26.349|92.701|0
+Lumding Bazar|Hojai|17|26.349|92.701|0
+Longnit|Karbi Anglong|17|25.839|93.438|0
+Lalunggaon|Nagaon|17|26.350|92.692|0
+Leteripar Bazar|Nagaon|17|26.413|92.743|0
+Loddiguda|Kumuram Bheem Asifabad|6|19.362|79.415|1
+Laxmakkapalli|Jangoan|6|17.569|79.422|0
+Lingapur|Siddipet|6|17.987|79.056|0
+Lavval|Mulugu|6|18.180|80.264|0
+Leegalamarri|Jagitial|6|18.707|79.122|0
+Laxmipur|Karimnagar|6|18.613|79.096|0
+Lankal|Narayanpet|6|16.375|77.775|0
+Lokurthy|Narayanpet|6|16.877|77.524|0
+Lachapet|Siddipet|6|18.173|78.649|0
+LACHAPET|Kamareddy|6|18.299|78.518|0
+Lingojigudem|Yadadri Bhuvanagiri|6|17.260|78.934|0
+Lohaypalli|Ranga Reddy|6|17.041|78.832|0
+Lachan|Kamareddy|6|18.446|77.704|0
+Lakshmikisan Farm|Nizamabad|6|18.794|77.978|0
+Lambadithanda|Peddapalli|6|18.489|79.448|0
+Ladnapur|Peddapalli|6|18.630|79.429|1
+LAKKEPUR|Peddapalli|6|18.628|79.641|0
+Lambadi Thanda (B)|Jagitial|6|18.680|79.189|0
+Lejuar|Saran|10|25.902|84.802|1
+Lahladpur|Saran|10|25.785|84.727|0
+Lachhi Kaituka|Saran|10|25.929|84.975|0
+Lagma Azamgarh|Sitamarhi|10|26.419|85.568|0
+Lalpur|Sitamarhi|10|26.387|85.507|0
+Lahuriya|Sitamarhi|10|26.526|85.324|0
+Lebhri|Siwan|10|26.335|84.808|0
+Lawa Rampur|Siwan|10|26.220|84.357|0
+Lal Saraiya|Pashchim Champaran|10|26.760|84.644|0
+Laxmipur Bherihari|Pashchim Champaran|10|27.405|83.900|0
+Lahasa|Aurangabad|10|19.876|75.343|0
+Lohari|Banka|10|24.855|86.324|1
+Lalapur Bhader|Bhagalpur|10|25.287|87.275|0
+Laxmipur|Bhagalpur|10|24.369|86.562|0
+Lingasanpalli|Nagarkurnool|6|16.443|78.360|1
+Laxmipally|Wanaparthy|6|16.375|77.957|1
+Lingagiri|Warangal|6|17.808|79.847|0
+Ladella|Hanumakonda|6|18.088|79.638|0
+Lohitha|Hanumakonda|6|17.837|79.657|0
+Liabarthy|Na|36|19.268|80.991|1
+Lingampally|Na|36|19.268|80.991|1
+Lakkasagaram|Kurnool|14|15.770|77.671|1
+Lakhanpur|Begusarai|10|25.417|86.129|0
+Laxmipur Kakorba|Darbhanga|10|25.910|86.169|0
+Lakhaura|Purbi Champaran|10|26.845|85.005|0
+Latihanawa|Purbi Champaran|10|26.827|85.006|0
+Laukhan|Purbi Champaran|10|26.691|85.169|0
+Laukaria|Purbi Champaran|10|26.300|84.878|0
+Loha|Madhubani|10|26.359|86.495|0
+Lalpur|Supaul|10|26.347|86.072|0
+Laukaha|Supaul|10|26.132|86.611|0
+Lagma Deorhi|Saharsa|10|25.879|86.593|0
+Lefera|Charaideo|17|27.086|95.170|0
+Ligiripukhuri|Sivasagar|17|26.989|94.632|0
+Lakhipather|Tinsukia|17|27.390|95.630|0
+Langkashi|Tinsukia|17|27.480|95.430|0
+Lalmati|Bongaigaon|17|26.430|90.605|1
+Latibari|Bongaigaon|17|26.430|90.605|1
+Lalabari|Goalpara|17|26.028|90.463|1
+Loharghat|Kamrup|17|26.080|91.560|0
+Lowkata|Baksa|17|26.329|91.010|0
+Larkuchi|Nalbari|17|26.180|91.084|0
+Lowpara|Nalbari|17|26.163|91.211|0
+Lowtola|Nalbari|17|26.163|91.211|0
+Lalamukh|Hailakandi|17|24.560|92.640|0
+Lakhinagar T E|Hailakandi|17|24.650|92.570|0
+Lala Deb Block|Hailakandi|17|24.650|92.570|0
+Lakhirbond PT II|Hailakandi|17|24.680|92.560|0
+Lamajuar|Karimganj|17|24.550|92.820|0
+Longaighat|Karimganj|17|24.880|92.340|0
+Lailcherra|Cachar|17|24.833|92.779|0
+Larsingpar|Cachar|17|24.840|92.810|0
+Leburbond|Cachar|17|24.840|92.810|0
+Lakhimpur|Udalguri|17|26.568|91.976|0
+Lohesra|Nirmal|6|19.033|78.094|0
+Lakkaram|Adilabad|6|19.382|78.799|0
+Lingapur|Mancherial|6|18.992|79.155|0
+Laxmipur|Warangal|6|18.018|79.765|0
+Laralutudag|Chatra|18|24.204|84.871|0
+Loram|Chatra|18|24.297|85.162|0
+Lupung|Hazaribagh|18|24.109|85.204|0
+Laiyo|Ramgarh|18|23.660|85.468|1
+Lohargara|Garhwa|18|24.491|83.701|0
+Ladhup|Latehar|18|23.744|84.504|1
+Lundi|Latehar|18|23.705|84.402|0
+Lowadag|Garhwa|18|24.188|83.808|1
+Larta|Khunti|18|23.062|85.091|0
+Lali|Ranchi|18|23.373|85.333|0
+Lasia|Simdega|18|22.763|84.788|0
+Lombai|Simdega|18|23.610|85.280|0
+Lotwa|Gumla|18|22.870|84.582|0
+Lukluki|Godda|18|24.828|87.211|0
+Lakarmara|Godda|18|24.602|87.022|0
+Latta|Godda|18|24.720|87.155|0
+Lotapahar|West Singhbhum|18|22.618|85.568|0
+Lodhasholi|East Singhbum|18|22.483|86.717|0
+Luabasa|East Singhbum|18|22.772|86.269|0
+Limet|Bharuch|5|21.598|73.151|0
+Lali|Kheda|5|22.700|72.988|1
+Laxmipura|Anand|5|22.489|72.658|0
+Lunej|Anand|5|22.313|72.619|0
+Limbhola|Mahisagar|5|23.272|73.804|0
+Lukhavada|Dohad|5|22.857|73.949|0
+Limdi Doli|Mahisagar|5|23.069|73.884|0
+Labadadhara|Panch Mahals|5|22.518|73.721|0
+Laskana|Surat|5|21.337|72.747|0
+Limbada|Surat|5|21.436|73.231|0
+Luharvad|Surat|5|21.061|72.835|0
+Ladod|Chhotaudepur|5|15.593|73.572|0
+Lakodara|Vadodara|5|15.590|73.160|0
+Latipura|Vadodara|5|15.590|72.920|0
+Lanchanpura|Vadodara|5|15.590|73.360|0
+Limda|Vadodara|5|15.590|73.340|0
+Lohgarh|Ambala|12|30.944|75.873|0
+Loharwara|Charki Dadri|12|28.674|76.371|0
+Laylan|East Singhbum|18|22.618|86.405|1
+Lakkur|Bengaluru Rural|2|13.240|77.240|0
+Lakhamapur|Bagalkot|2|15.915|75.677|0
+Layadgundi|Bagalkot|2|16.036|75.766|0
+Lingapur|Bagalkot|2|16.341|75.628|0
+Laxmipura|Ballari|2|15.347|76.784|0
+Lakhangaon|Bidar|2|17.907|77.343|1
+Lebgeri|Koppal|2|15.410|76.205|0
+Lakhanka|Bhavnagar|5|21.524|72.248|0
+Luvarvav|Bhavnagar|5|21.537|71.853|0
+Lilapur|Rajkot|5|22.930|71.832|0
+Laiyala|Jamnagar|5|22.510|70.490|0
+Lati|Gir Somnath|5|20.871|70.440|0
+Ladudi|Junagadh|5|21.107|70.453|0
+Lala|Kachchh|5|23.181|68.762|0
+Ludbay|Kachchh|5|23.596|69.166|0
+Laxmipar N|Kachchh|5|23.454|69.024|0
+Lakhania|Kachchh|5|23.328|68.965|0
+Limli|Surendranagar|5|22.672|71.572|0
+Lakhigam|Bharuch|5|21.690|72.552|0
+Longni|Mandi|26|31.790|76.730|0
+Lower Dhalara|Mandi|26|31.840|76.680|0
+Luhri|Kullu|26|31.473|77.753|0
+Lagouti|Kullu|26|31.428|77.695|0
+Losser|Lahul And Spiti|26|32.438|77.755|0
+Lippa|Kinnaur|26|31.601|78.450|0
+Labrang|Kinnaur|26|31.702|78.536|0
+Loza|Sirmaur|26|30.850|77.299|0
+Lodhimajra|Solan|26|30.911|77.087|0
+Lawaypora|Bandipora|15|34.443|74.627|0
+Lamayuru|Leh Ladakh|33|34.153|77.577|1
+Larnoo|Anantnag|15|34.077|74.629|0
+Lalpora|Budgam|15|34.077|74.670|1
+Lassipora|Budgam|15|34.077|74.670|1
+Ludhoo|Pulwama|15|33.870|74.890|1
+LOKBAD|Dhanbad|18|23.900|86.270|0
+Luppi|Giridih|18|24.220|86.250|0
+Lukapara|Raigarh|20|21.640|83.414|0
+Lohjhar|Gariyaband|20|21.500|81.500|0
+Lahod|Baloda Bazar|20|21.500|81.200|0
+Lambha|Ahmadabad|5|22.933|72.575|0
+Lorwada|Banas Kantha|5|24.496|71.616|0
+Lihoda|Gandhinagar|5|23.200|72.900|0
+Limbodra|Gandhinagar|5|23.390|72.670|0
+Lachhadi|Mahesana|5|23.606|72.552|0
+Lilchha|Arvalli|5|23.773|73.204|0
+Lavari|Sabar Kantha|5|23.366|73.012|0
+Limbhoi|Sabar Kantha|5|23.868|72.986|0
+Likhi|Sabar Kantha|5|23.707|73.023|0
+Lunki|Amreli|5|21.811|71.274|0
+Luvara|Amreli|5|21.234|71.390|0
+Lunghiya|Amreli|5|22.159|70.794|0
+Lad Mugali|Kalaburagi|2|17.620|76.880|0
+Laxmipur|Yadgir|2|16.540|76.800|0
+Lingampalli|Kalaburagi|2|17.090|77.420|0
+Lakkamdinni|Raichur|2|16.233|76.954|0
+Lakshmisagara|Chitradurga|2|14.280|76.285|0
+Lokasara|Mandya|2|12.535|76.870|1
+Lakhapuri|Kondagaon|20|20.256|81.154|0
+Lubha|Kondagaon|20|19.802|81.845|0
+Largaon Markatola|Raipur|20|20.335|81.567|0
+Lagra|Mungeli|20|22.192|81.554|0
+Lalbahadur Nagar|Rajnandgaon|20|21.279|80.907|0
+Larima|Balrampur|20|23.228|83.910|0
+Lahpatra|Surguja|20|23.039|83.087|0
+Lahsunpath|Balrampur|20|23.412|83.752|0
+Lurgi Sargawan|Balrampur|20|23.450|83.532|0
+Lodha|Balrampur|20|23.860|83.470|0
+Laxmangarh|Surguja|20|22.874|82.990|0
+Lodam|Jashpur|20|22.966|84.349|0
+Lohinga Kalan|Nuh|12|28.248|77.066|1
+Lula Ahir|Rewari|12|28.293|76.622|1
+Lawan|Mahendragarh|12|28.265|76.144|0
+Landhari|Hisar|12|29.188|75.784|1
+Ladwa|Hisar|12|29.112|75.818|0
+Lakarwali|Sirsa|12|29.546|74.975|1
+Ludana|Jind|12|29.475|76.191|1
+Lander Keema|Kaithal|12|29.800|76.417|0
+Ladpur|Jhajjar|12|28.597|76.784|0
+Ladout|Rohtak|12|28.504|76.599|0
+Lehrara|Sonipat|12|29.010|76.960|0
+Larsauli|Sonipat|12|29.020|77.060|0
+Leswin|Chamba|26|32.837|76.149|0
+Langera|Chamba|26|32.869|75.865|0
+Ligga|Chamba|26|32.684|76.032|0
+Lag|Kangra|26|31.850|76.195|0
+Lagroo Abrol|Kangra|26|31.830|76.278|0
+Lower Ghallour|Kangra|26|31.830|76.278|0
+Lartah|Kangra|26|32.100|76.269|0
+Luhna|Kangra|26|32.028|76.297|0
+Lapiana|Kangra|26|32.140|76.107|0
+Lafran|Hamirpur|26|31.686|76.521|0
+Lanjta|Bilaspur|26|31.538|76.667|0
+Lohardi|Kangra|26|31.708|76.931|0
+Langna|Mandi|26|31.708|76.931|0
+Lonwadi|Nashik|0|20.370|73.769|0
+Laghul|Nanded|0|18.741|77.722|0
+Loha|Nanded|0|19.311|77.589|0
+Lakhalgaon|Nashik|0|20.008|73.806|0
+Lonarwadi|Nashik|0|19.820|73.971|0
+Lasona|Latur|0|18.262|77.082|0
+Lodga|Latur|0|18.378|76.503|0
+Lakhangaon|Osmanabad|0|18.460|75.657|0
+Limbala Hudi|Hingoli|0|19.707|76.835|0
+Lakh|Hingoli|0|19.635|77.139|0
+Limba|Parbhani|0|19.100|76.443|0
+Liwasarai|Chandel|24|24.375|94.011|0
+Lailong|Churachandpur|24|24.668|93.948|0
+Lalkhal|Jiribam|24|24.681|93.105|0
+Lairouching|Senapati|24|25.387|94.091|0
+Lairen Sajik|Imphal West|24|24.851|93.822|0
+Lamdeng|Imphal West|24|24.838|93.876|0
+Lakhamei|Senapati|24|25.392|94.303|0
+Laphupat|Kakching|24|24.500|93.872|0
+Loukok Mayai Leikai|Kakching|24|24.606|93.899|0
+Leimapokpam|Bishnupur|24|24.691|93.844|0
+Lamlong Khunou|Tengnoupal|24|24.339|94.004|0
+Leibi|Tengnoupal|24|24.394|94.252|0
+Liyai|Senapati|24|25.470|94.296|0
+Lenglong|Tamenglong|24|25.241|93.704|0
+Lembakhul|Kangpokpi|24|24.687|94.060|0
+Lamlang Gate|Ukhrul|24|25.085|94.281|0
+Lamchhip|Aizawl|22|23.437|92.780|0
+LUNGSEL|Aizawl|22|23.726|92.719|1
+Leisenzo|Champhai|22|23.289|93.325|0
+Lungphunlian|Champhai|22|23.758|93.306|0
+Lungsum|Aizawl|22|24.153|92.942|0
+Lamzawl|Saitual|22|23.817|93.205|0
+Lallen|Mamit|22|23.622|92.462|0
+Lushaicherra|Aizawl|22|24.248|92.382|0
+Longtsung|Wokha|27|26.101|94.098|0
+Lotsu|Wokha|27|26.075|94.077|0
+Longjang|Mokokchung|27|26.458|94.553|0
+Longmatra|Kiphire|27|25.789|94.746|0
+Lalmati|Kohima|27|25.739|94.009|0
+Longkhum|Mokokchung|27|26.262|94.412|0
+Lalithadripura|Mysuru|2|12.308|76.637|1
+Lingadahalli|Davangere|2|14.100|75.870|0
+Lakkenahalli|Tumakuru|2|13.315|76.982|0
+Lakshmipura|Tumakuru|2|13.831|77.199|0
+Lonetree|Idukki|19|9.683|76.998|0
+Lokamaleswaram North|Thrissur|19|10.230|76.190|0
+Lode|Sangli|0|17.040|74.610|0
+Lonere|Raigad|0|18.157|73.314|0
+Lohare|Raigad|0|18.014|73.435|0
+Lohara|Akola|0|20.820|76.760|0
+Loni Takli|Amravati|0|20.790|77.680|0
+Lakhad|Amravati|0|20.720|77.160|0
+Lehegaon|Amravati|0|20.970|77.330|0
+LADAJ|Chandrapur|0|20.590|79.840|0
+Lakhampur|Chandrapur|0|19.985|79.275|0
+LOHARA (NAWTALA )|Chandrapur|0|20.520|79.510|0
+Lathi|Chandrapur|0|19.552|79.487|0
+LONWAHI|Chandrapur|0|20.300|79.670|0
+Lava|Nagpur|0|21.152|79.080|1
+Lobhi|Bhandara|0|21.582|79.709|0
+Lodhitola|Gondia|0|21.310|80.180|1
+Latori|Gondia|0|21.368|80.474|0
+Lohgad|Nagpur|0|21.416|78.699|0
+Lahan Arvi|Wardha|0|21.201|78.152|0
+Lakh Khind|Yavatmal|0|20.313|77.769|0
+Loni Vyanknath|Ahmednagar|0|18.710|74.590|0
+Ladjalgaon|Ahmednagar|0|19.120|75.190|0
+Lonvire|Solapur|0|17.318|75.169|0
+Lotewadi|Solapur|0|17.446|75.189|0
+Layra|Vidisha|9|24.168|78.094|0
+Loharda|Dewas|9|22.592|76.592|0
+Lasudia Kulmi|Dewas|9|23.211|76.262|0
+Labrawada|Dhar|9|22.600|75.300|0
+Longsari|Dhar|9|22.299|74.883|0
+Loni|Dhar|9|22.601|75.300|1
+Limbol|Dhar|9|22.175|74.892|0
+Labriya|Dhar|9|22.865|75.025|0
+Ledgaon|Dhar|9|22.681|75.079|0
+Lamkana|Jabalpur|9|23.180|79.954|1
+Loni|Burhanpur|9|21.275|76.141|0
+Laijhapi|Barwani|9|22.013|74.658|0
+Lehaku|Khargone|9|21.748|75.344|0
+Lakhangaon|Barwani|9|22.071|75.251|0
+Lawari|Mandsaur|9|23.577|76.534|0
+Lasudia|Neemuch|9|24.477|75.144|0
+Lasudia|Ratlam|9|23.640|75.120|0
+Luhari|Ratlam|9|23.640|75.120|0
+Ladegaon|Satara|0|17.453|74.329|0
+Loham|Satara|0|18.739|74.208|0
+Lohare Mirpur|Ahmednagar|0|19.636|74.389|0
+Lakh|Ahmednagar|0|19.508|74.681|0
+Ladgaon|Aurangabad|0|19.895|75.166|0
+Lahasar|Jalgaon|0|20.882|75.250|1
+Lihedigar|Jalgaon|0|20.882|75.250|1
+Lakhapur|Nandurbar|0|21.662|74.315|0
+Lakadkot|Nandurbar|0|21.704|74.490|0
+Londhare|Nandurbar|0|21.526|74.586|0
+Lonje|Jalgaon|0|20.386|75.094|0
+Londhave|Jalgaon|0|21.007|74.989|0
+Lourdepuram|Thiruvananthapuram|19|8.340|77.060|0
+Lakkidi|Wayanad|19|11.540|76.050|0
+LAHGAKANHAR|Balaghat|9|21.780|80.214|1
+Lood|Balaghat|9|21.780|80.214|1
+Lalpur|Mandla|9|22.241|79.495|0
+Lahsar|Dindori|9|23.008|80.937|1
+Lakhoni|Rajgarh|9|24.141|76.393|0
+Lasudliya Vijaysinh|Sehore|9|22.944|76.716|0
+Lasuldiya Gori|Shajapur|9|23.376|76.566|1
+Loharia|Agar Malwa|9|23.788|76.152|1
+Lekoda Anjana|Ujjain|9|23.316|75.479|0
+Ladera|Gwalior|9|26.681|78.333|0
+Lawan|Bhind|9|26.542|78.740|0
+Lalorkalan|Morena|9|26.533|77.994|0
+Laljeet ka pura|Morena|9|26.674|78.280|0
+Ludhawali|Morena|9|26.820|78.302|0
+Lugdara Mal.|Dindori|9|23.065|80.834|0
+Lakheri|Chhatarpur|9|24.724|79.100|0
+Lugasi|Chhatarpur|9|25.077|79.057|0
+Lakhapur|Betul|9|21.837|77.923|1
+Lokaldari|Betul|9|21.478|77.502|0
+Lendori|Chhindwara|9|21.685|78.586|0
+Langha|Chhindwara|9|21.506|78.594|0
+Linga|Chhindwara|9|22.330|78.753|0
+Lohangi Raiyat|Chhindwara|9|22.891|78.249|0
+Lasa|Rewa|9|24.537|81.304|0
+Lagargawan|Satna|9|24.579|80.832|0
+Lakhanwah|Satna|9|24.579|81.832|0
+Lakhni|Damoh|9|23.698|79.647|0
+Laloai|Sagar|9|24.142|78.515|0
+Lambabadi|Kandhamal|13|20.134|84.129|1
+Lalton Khurd|Ludhiana|11|30.854|75.759|0
+Lamme|Ludhiana|11|30.802|75.832|1
+Lubangarh|Ludhiana|11|30.955|76.195|0
+Lohsimbly|Patiala|11|30.360|76.360|0
+Lassoi|Malerkotla|11|30.585|76.013|0
+Lauka|Tarn Taran|11|31.333|74.867|0
+Lalbai|Sri Muktsar Sahib|11|30.198|74.659|0
+Ladhai Ke|Moga|11|30.705|75.037|0
+Langeana Kalan|Moga|11|30.720|75.017|0
+Langeana Khurd|Moga|11|30.720|75.017|0
+Lalwadi|Tonk|8|26.980|76.152|0
+Luhara|Tonk|8|26.206|75.688|1
+Loharwara|Tonk|8|26.206|75.688|1
+Lakha Guda|Rajsamand|8|25.630|73.920|0
+Lapsia|Rajsamand|8|25.110|74.110|0
+Lodiyana|Rajsamand|8|25.960|74.570|0
+Lasadia|Udaipur|8|24.261|74.242|0
+Lalpura|Alwar|8|27.264|76.164|0
+Lekri|Alwar|8|27.636|76.380|0
+Ludhawai|Bharatpur|8|27.178|77.416|0
+Lakhepura|Dholpur|8|26.676|77.693|0
+Lakhanpur|Bharatpur|8|26.981|77.182|0
+Lakhana|Jaipur|8|26.733|75.772|0
+Lalgarh|Jaipur|8|26.900|75.790|1
+Lotwara|Dausa|8|26.994|76.728|0
+Luhakna Khurd|Jaipur|8|26.739|76.124|0
+Lalwas|Jaipur|8|26.980|76.152|0
+Lakher|Jaipur|8|26.900|75.790|1
+Lahchoda|Karauli|8|26.622|76.899|1
+Lunukhurd|Barmer|8|25.839|71.327|0
+Lapundara Tarli|Barmer|8|26.047|72.053|0
+Loonkhan|Bikaner|8|28.673|72.948|0
+LENDURA|Cuttack|13|20.449|86.139|0
+Lankapada|Jagatsinghapur|13|20.358|86.307|0
+Labania|Mayurbhanj|13|21.812|86.714|1
+Luhasingha|Balangir|13|20.830|83.049|0
+Lingamarni|Sonepur|13|21.124|83.612|0
+Lunahandi|Anugul|13|20.763|84.402|0
+Luhamunda|Anugul|13|20.935|84.724|0
+Lakshmapuram|Dharmapuri|4|11.914|78.365|0
+Laddivadi|Namakkal|4|11.170|78.175|0
+Laddivadi|Salem|4|11.437|78.764|0
+Lidhar Kalan|Shahid Bhagat Singh Nagar|11|31.162|75.877|0
+Laroya|Shahid Bhagat Singh Nagar|11|31.119|75.956|0
+Ladhra|Jalandhar|11|31.326|75.577|0
+Loharan|Jalandhar|11|31.326|75.580|0
+Lakhan Ke Padde|Kapurthala|11|31.433|75.250|0
+Lodiyana|Ajmer|8|25.940|75.000|0
+Lamba Kund Ka|Ajmer|8|26.050|74.610|0
+Lakhola|Bhilwara|8|25.170|74.296|0
+Lulas|Bhilwara|8|25.499|74.845|0
+Leswa|Chittorgarh|8|24.754|74.391|0
+Lasdawn|Chittorgarh|8|24.664|74.578|0
+Lilwani|Banswara|8|23.344|74.244|0
+Lodawal|Dungarpur|8|23.904|74.200|0
+Laturi|Kota|8|24.890|76.420|0
+Lambakho|Bundi|8|25.052|75.476|0
+Loicha|Bundi|8|25.271|75.557|0
+Ladpura|Bundi|8|25.568|75.766|1
+Lebacherra|Gomati|25|23.541|91.492|1
+Lowgang|South Tripura|25|23.541|91.492|1
+Liromoba|West Siang|31|28.074|94.495|0
+Lepajaring|Upper Subansiri|31|27.979|94.217|0
+Loke|Upper Subansiri|31|28.242|93.462|0
+Lora - I & II|Papum Pare|31|27.166|93.582|0
+Liduk|Lower Siang|31|27.492|94.313|0
+Lungpang|Changlang|31|27.181|96.155|0
+Leel|Kurung Kumey|31|27.503|93.284|0
+Langbang|Kurung Kumey|31|27.571|93.322|0
+Lumdang|Kurung Kumey|31|27.583|93.322|0
+Lengdi|Kurung Kumey|31|27.495|93.472|0
+Lobi Dariya|Papum Pare|31|27.629|93.371|0
+Loklung|Dibang Valley|31|27.572|95.343|0
+Loffa|East Kameng|31|27.234|93.034|0
+Lada H.Q.|East Kameng|31|27.342|92.463|0
+Lower Liyak|East Kameng|31|27.312|92.491|0
+Lamrah|East Kameng|31|27.415|93.212|0
+Ladmawphlang|East Khasi Hills|28|25.574|91.879|1
+Laskein|West Jaintia Hills|28|25.585|91.400|1
+Lad Wahwapung|East Jaintia Hills|28|25.275|92.324|0
+Laitkor|East Khasi Hills|28|25.574|91.879|1
+Lawbyrtun|West Khasi Hills|28|25.600|91.028|1
+Lyngkhoi|East Khasi Hills|28|25.574|91.879|1
+Langja|West Jaintia Hills|28|25.687|91.194|0
+Laitphlang|West Jaintia Hills|28|25.498|91.417|0
+Lapangap|West Jaintia Hills|28|25.656|92.454|0
+Lalamdesar Bara|Bikaner|8|28.028|73.359|1
+Lambana Moolwan|Bikaner|8|27.635|72.932|0
+Lilaki|Churu|8|28.714|75.229|0
+Lunchh|Churu|8|28.032|74.661|0
+Luhara|Churu|8|28.495|74.912|1
+Lamba|Jhunjhunu|8|28.253|75.458|0
+Likhawa|Jhunjhunu|8|28.451|75.685|0
+Lohargal|Jhunjhunu|8|27.670|75.389|0
+Loona|Jhunjhunu|8|28.199|75.340|0
+Lumbaniya|Jaisalmer|8|26.916|70.908|1
+Lawan|Jaisalmer|8|26.916|70.908|0
+Lodi Daijran|Jodhpur|8|26.436|73.024|1
+Lavera Kallan|Jodhpur|8|26.436|73.024|1
+Lohawat Jatabas|Jodhpur|8|27.049|72.562|0
+Loonawas Kallan|Jodhpur|8|26.297|72.977|0
+Lichana|Nagaur|8|27.101|74.949|0
+Liliya|Nagaur|8|26.651|74.026|0
+Lampolai|Nagaur|8|26.641|74.193|0
+Latara|Pali|8|25.214|73.374|0
+Lakhani|Sikar|8|27.383|75.520|0
+Leta|Jalore|8|25.079|72.288|1
+Lauloi|Dhenkanal|13|20.740|85.966|0
+Lachida|Bargarh|13|21.797|83.592|0
+Larasara|Bargarh|13|21.797|83.592|0
+LOHARPALI|Bargarh|13|21.265|83.521|1
+Lamptibahal|Jharsuguda|13|21.827|83.919|0
+Lad|Sambalpur|13|21.713|84.368|0
+Laimura|Deogarh|13|21.695|84.669|0
+Lahanda|Bargarh|13|21.413|83.847|0
+Luakera|Sundargarh|13|22.268|84.819|0
+Laikera|Sundargarh|13|22.210|83.774|0
+Lulkidihi|Sundargarh|13|22.513|84.017|0
+Laing Colony|Sundargarh|13|22.266|84.629|0
+Lathi|Ganjam|13|19.315|84.794|0
+Lalusahi|Gajapati|13|18.868|84.219|0
+Lakhanapada|Kalahandi|13|19.900|82.952|1
+Laitara|Kalahandi|13|20.147|83.208|0
+Ladugaon|Kalahandi|13|19.900|82.952|1
+Lahadi|Kalahandi|13|19.900|82.952|1
+Lima|Koraput|13|18.858|82.559|0
+Luniyasar|Jalore|8|24.732|71.844|0
+Lass|Sirohi|8|24.790|73.042|0
+Lotana|Sirohi|8|24.766|72.918|0
+Likhmisar|Hanumangarh|8|29.288|74.636|1
+Lakshmipuram|Chennai|4|13.073|80.238|1
+Laha|Birbhum|3|24.109|87.863|0
+Laghosa|Birbhum|3|23.887|87.794|0
+Langulia|Birbhum|3|23.965|87.448|0
+Lokenathpur|Murshidabad|3|24.354|87.898|0
+Lochanpur|Murshidabad|3|24.204|88.155|0
+Lalkhandiar|Murshidabad|3|24.564|88.025|0
+Lahiri Pur|24 Paraganas South|3|22.109|88.907|0
+Little Nicobar|Nicobars|29|8.097|93.518|1
+Lingia|Darjeeling|3|27.001|88.244|0
+Lower Chongtong|Darjeeling|3|27.087|88.210|0
+Lamahatta|Darjeeling|3|27.047|88.345|0
+Lensipokhari|Darjeeling|3|27.036|88.263|0
+Latpanchar|Darjeeling|3|26.708|88.427|0
+Lotapata|Coochbehar|3|26.490|89.240|0
+Laskarpur|Maldah|3|25.011|88.141|0
+Lachung|North District|34|27.680|88.740|0
+Lingthem|North District|34|27.520|88.500|0
+Lungchuk|South District|34|27.390|88.600|0
+Lachhipur|Rae Bareli|7|26.210|81.170|1
+Lohiyanagar|Sitapur|7|27.532|80.837|1
+Lohra Mau|Sultanpur|7|26.210|82.097|0
+Lahauta|Sultanpur|7|26.136|82.565|0
+Lahur|Bageshwar|21|29.946|79.903|0
+Lathi|Bageshwar|21|29.946|79.903|0
+Lod|Almora|21|29.790|79.528|0
+Lob|Bageshwar|21|29.839|79.776|0
+Lasiyari|Chamoli|21|30.294|79.572|0
+Lata|Chamoli|21|30.277|79.382|1
+Lakhamandal|Dehradun|21|30.731|78.067|0
+Lohari|Dehradun|21|30.723|77.843|0
+Lachhiwala|Dehradun|21|30.173|78.125|0
+Libberheri|Haridwar|21|29.766|77.864|0
+Lamakhera|Udam Singh Nagar|21|29.580|79.350|0
+Lohali|Nainital|21|29.504|79.513|0
+Lokmanipur|Pauri Garhwal|21|29.752|78.527|0
+Lohathal|Pithoragarh|21|29.857|80.035|0
+Lumti|Pithoragarh|21|29.755|79.422|0
+Laloorikhal|Tehri Garhwal|21|30.258|78.640|0
+Ludhiani|Etawah|7|26.693|79.210|0
+Lakhanpura|Lalitpur|7|24.580|78.420|1
+Lamsar|Jalaun|7|26.315|79.261|0
+Lakhanmau|Mainpuri|7|27.122|78.458|1
+Lahara|Mainpuri|7|27.122|78.458|1
+Lalpur|Mathura|7|27.470|77.690|0
+Lokipur|Kaushambi|7|25.453|81.812|1
+Leelapur Kala|Prayagraj|7|25.453|81.827|0
+LATTHUDIH|Ghazipur|7|25.576|83.573|1
+Lawa|Ghazipur|7|25.576|83.573|1
+Lilasikala|Sonbhadra|7|24.089|83.157|0
+Leela Deva|Sonbhadra|7|23.990|82.937|0
+Lohara|Sonbhadra|7|24.885|83.057|0
+Lakhapur|Pratapgarh|7|21.455|81.365|0
+Launda|Chandauli|7|25.281|83.258|0
+Lakkinayakkanpatti|Kallakurichi|4|11.990|78.880|0
+Lahra|Agra|7|26.984|78.210|0
+Lakhurani|Agra|7|27.026|78.079|0
+Lehra|Aligarh|7|27.952|78.468|0
+Lakhnu|Hathras|7|27.533|78.119|0
+Luharaly Ludhiyana|Bulandshahr|7|28.490|77.867|0
+Lalgarhi|Etah|7|27.520|78.690|1
+Lothra|Etah|7|27.370|78.780|0
+Lakshmipuram|Madurai|4|10.030|78.220|0
+Lakshmimanagaram|Tuticorin|4|8.496|78.119|0
+Lakshminarayanapuram|Cuddalore|4|11.790|79.560|0
+Lauri|Chitrakoot|7|25.186|81.242|0
+Lodipur Newada|Hamirpur|7|25.782|79.959|0
+Ladpur|Mahoba|7|25.315|79.706|0
+Lamehata|Fatehpur|7|25.926|80.814|0
+Lodhaura|Barabanki|7|26.933|81.398|0
+Lahi|Barabanki|7|26.927|81.191|0
+Loharpur|Barabanki|7|26.909|81.354|0
+Lalpur Karauta|Barabanki|7|27.237|81.358|0
+Loni Katra|Barabanki|7|26.612|81.254|0
+Lakhanpur|Ambedkar Nagar|7|26.452|82.781|0
+Lakhnipatti|Ambedkar Nagar|7|26.418|82.892|0
+Lalganj Bazar|Rae Bareli|7|26.160|80.970|0
+Lalumau|Rae Bareli|7|26.100|80.920|0
+Lakhnaur|Shahjahanpur|7|27.884|79.912|0
+Lilapatti Bankatia|Azamgarh|7|25.950|82.650|1
+Lapsipur|Azamgarh|7|25.950|82.650|1
+Luchui|Azamgarh|7|25.950|82.650|1
+Laxmanpur Bazar|Shravasti|7|27.656|82.069|0
+Lakkharampur|Bahraich|7|27.583|81.600|0
+Laxmanpur Semrahniya|Shravasti|7|27.656|82.069|0
+Lalpur|Bahraich|7|27.583|81.600|0
+Lilkar|Ballia|7|26.070|84.060|0
+Lauki Lala|Sant Kabeer Nagar|7|27.336|82.944|0
+Lal Nagar Sipahia|Balrampur|7|27.596|82.334|0
+Laukahwa|Balrampur|7|27.493|82.344|0
+Lakhuapakar|Gorakhpur|7|26.703|83.383|0
+Laxmipurshiwala|Maharajganj|7|27.115|83.637|0
+Loharpurwa|Gorakhpur|7|27.040|83.265|0
+Laxmipur Khurd|Maharajganj|7|27.402|83.748|0
+Langura|Bareilly|7|28.365|79.436|0
+Laungpur|Bareilly|7|28.889|79.599|0
+Labhari|Bareilly|7|28.306|79.206|0
+Lilaur|Bareilly|7|28.307|79.151|0
+Luhicha|Pilibhit|7|28.260|79.781|0
+Lahi Faridpur|Budaun|7|28.122|79.152|0
+Lakhanpur|Budaun|7|28.032|79.180|0
+Laxmipur|Budaun|7|28.384|79.002|0
+Lilwan|Budaun|7|27.764|79.268|0
+Lakhun|Kheri|7|27.820|81.110|0
+Laukahi Isanagar|Kheri|7|27.930|81.180|0
+Lohadda|Baghpat|7|29.105|77.291|0
+Lohiya|Meerut|7|29.155|77.727|0
+Latifpur|Meerut|7|29.180|78.040|0
+Lalyaana|Meerut|7|28.860|77.390|0
+Ladawali|Moradabad|7|28.830|78.770|0
+Lambakhera|Rampur|7|28.971|78.940|0
+Lakhnaur|Saharanpur|7|29.896|77.601|0
+Laxmitola|Dinajpur Dakshin|3|25.390|88.510|0
+Lohanda|Dinajpur Uttar|3|25.600|88.120|0
+Laskarhat|Dinajpur Dakshin|3|25.300|88.570|0
+Lalganj|Paschim Bardhaman|3|23.723|86.895|0
+Layekpara|Bankura|3|22.896|87.116|0
+Ladda Brahmandiha|Bankura|3|23.017|87.108|0
+Lokabati|Hooghly|3|22.210|88.100|0
+Lateri|Vidisha|9|23.524|77.806|0
+Lal Baug|Mumbai|0|18.991|72.838|0
+Lonavala|Pune|0|18.752|73.406|0
+Lasur Station|Aurangabad|0|19.930|75.009|0
+Lakhamapur|Nashik|0|20.554|74.512|0
+Labour Colony Latur|Latur|0|18.426|76.574|0
+Latur RS|Latur|0|18.426|76.574|0
+Lohara|Osmanabad|0|17.988|76.324|0
+Lilong|Thoubal|24|24.670|93.997|0
+Likabali|Lower Siang|31|28.173|94.765|0
+Ladrymbai|East Jaintia Hills|28|25.282|92.589|0
+Lajapathiroya Peta|West Godavari|14|16.522|81.727|0
+L.W.Works(Guntur)|Guntur|14|16.320|80.430|0
+Lakshminagar|Ntr|14|16.502|80.632|0
+Lakkavaram S.O (Visakhapatnam)|Anakapalli|14|17.506|82.574|0
+L Kota|Vizianagaram|14|18.022|83.183|0
+Lahoal|Dibrugarh|17|27.453|94.998|0
+Lepetkata|Dibrugarh|17|27.294|94.573|0
+Lanka S.O (Nagaon)|Hojai|17|26.349|92.701|0
+Lahorighat|Marigaon|17|26.419|92.343|0
+Ledo|Tinsukia|17|27.291|95.744|0
+Lachitnagar|Kamrup Metro|17|26.171|91.769|0
+Ladania|Madhubani|10|26.599|86.315|0
+Lakhisarai Court|Lakhisarai|10|25.149|86.091|0
+Lalganj Vaishali|Vaishali|10|25.692|85.211|0
+Lemalo|Cuttack|13|20.430|86.175|0
+Lachhipur|Sonepur|13|20.936|83.682|0
+Laida|Sambalpur|13|21.459|83.975|0
+Lakhanpur S.O Jharsuguda|Jharsuguda|13|21.856|84.013|0
+Loco Colony Bandomunda|Sundargarh|13|22.230|84.907|0
+Lanjipalli|Ganjam|13|19.300|84.804|0
+Law Court|Patiala|11|30.338|76.398|0
+Ladda|Sangrur|11|30.314|75.821|0
+Lehragaga|Sangrur|11|29.939|75.811|0
+Lawrence Road|Amritsar|11|31.640|74.877|0
+Lotiyana|Ajmer|8|25.979|74.425|0
+Lakheri Gaon|Bundi|8|26.119|75.719|0
+Lambaharisingh|Tonk|8|26.374|75.157|0
+Langra|Karauli|8|26.043|76.582|0
+Lunkaransar|Bikaner|8|28.494|73.749|0
+Lalgarh S.O (Churu)|Churu|8|28.290|74.961|0
+Ladariya|Nagaur|8|27.453|73.718|0
+Lachhmangarh Bazar|Sikar|8|27.817|75.028|0
+Lachhmangarh|Sikar|8|27.825|75.026|0
+Little Kanchipuram|Kanchipuram|4|12.704|79.751|0
+Lalmatia Colliery|Godda|18|24.490|86.691|0
+Lingadahalli|Chikkamagaluru|2|13.596|75.844|0
+Lakshmipuram S.O (Mysuru)|Mysuru|2|12.297|76.645|0
+Lalbarra|Balaghat|9|21.937|80.050|0
+Langasu|Chamoli|21|30.290|79.276|0
+Laxmanjhula B|Pauri Garhwal|21|30.124|78.330|0
+Lambgaon|Tehri Garhwal|21|30.041|78.687|0
+Lake Market|Kolkata|3|22.517|88.348|0
+Lily Biscuit|Kolkata|3|22.591|88.388|0
+Linton Street|Kolkata|3|22.326|88.222|0
+Laldighi|Murshidabad|3|23.000|88.001|0
+Lalpur SO Nadia|Nadia|3|23.079|88.538|0
+Long Island|North And Middle Andaman|29|12.368|92.920|0
+Lalgarh SO West Midnapore|Jhargram|3|22.454|86.999|0
+Lutunia|Medinipur West|3|22.722|88.473|0
+Latteri|Vellore|4|12.940|79.908|0
+Lawley Road|Coimbatore|4|11.011|76.935|0
+Ledhupur|Varanasi|7|25.358|83.045|0
+Luxa|Varanasi|7|25.309|82.999|0
+Lady Harding Medical College|New Delhi|1|28.635|77.215|0
+Ladol|Mahesana|5|23.622|72.735|0
+Langhnaj|Mahesana|5|23.447|72.496|0
+Linch|Mahesana|5|23.495|72.375|0
+Liliya|Amreli|5|21.537|71.360|0
+Limbasi|Kheda|5|22.611|72.591|0
+Lunawada|Mahisagar|5|23.128|73.607|0
+Lajpore|Surat|5|21.198|72.834|0
+Lanj|Kangra|26|32.098|76.145|0
+Lahru|Kangra|26|31.853|76.470|0
+Liyo|Kinnaur|26|31.886|78.597|0
+Lathiani|Una|26|31.543|76.413|0
+Lesliganj|Palamu|18|24.035|84.276|0
+Lokepith Bishnupur|Medinipur West|3|22.384|87.745|0
+Lagda|Purulia|3|23.366|86.322|0
+Lower Manair Dam Colony|Karimnagar|6|18.375|79.156|0
+Lingala|Nagarkurnool|6|16.749|77.994|0
+Lunger House|Hyderabad|6|17.376|78.420|0
+Lalugardens|Chittoor|14|13.223|79.100|0
+Lakkaram|Peddapalli|6|18.630|79.429|1
+Lingala|Suryapet|6|16.964|79.713|0
+Lakkavaram|Suryapet|6|16.865|79.847|0
+Latpally|Nagarkurnool|6|16.443|78.360|1
+Lingapuram|Mahabubabad|6|17.906|79.807|0
+Lalgadi Malakpet|Medchal Malkajgiri|6|17.635|78.483|0
+Lathavaram|Anantapur|14|14.721|77.400|1
+Lnd Peta|Eluru|14|17.208|81.511|0
+Lingamguntlapalem|Guntur|14|16.338|80.441|1
+Laxmi Polavaram|Konaseema|14|16.780|81.966|1
+LAXMIPURAM|Anakapalli|14|17.827|82.898|0
+Lingarajupalem|Anakapalli|14|17.443|82.811|0
+Luvvasingi|Alluri Sitharama Raju|14|18.040|82.473|0
+LINGAREDDY|Kamareddy|6|18.210|78.010|0
+Lavidam Agraharam|Vizianagaram|14|18.151|83.375|1
+Lakkaguda|Vizianagaram|14|18.151|83.375|1
+LALBENGWA|Patna|10|25.594|85.138|0
+Londa|Kaimur (Bhabua)|10|24.696|83.725|0
+Lingagiri|Raipur|20|18.547|80.742|0
+Lanka|Bijapur|20|19.240|80.760|0
+Lingapur|Raipur|20|18.892|80.319|0
+Loded|Na|36|18.779|80.533|0
+Labha|Kondagaon|20|19.741|81.806|0
+Lamer|Bilaspur|20|22.215|82.071|0
+Lofandi|Bilaspur|20|22.194|82.094|0
+Lauda|Mungeli|20|21.924|81.958|0
+Lainga|Korba|20|22.760|82.264|0
+Lemroo|Korba|20|22.600|82.835|0
+Litia Semaria|Durg|20|21.343|81.205|0
+Lukka|Aurangabad|10|19.876|75.343|0
+Lokmanpur|Bhagalpur|10|25.223|86.733|1
+Lahthan|Bhojpur|10|25.367|84.331|0
+Lahrabad|Bhojpur|10|25.331|84.388|0
+LKDera|Bhojpur|10|25.125|84.119|0
+Lodipur|Gaya|10|24.687|84.944|0
+Lakhaipur|Gaya|10|24.624|84.944|0
+Law|Gaya|10|24.624|84.944|0
+Lachhuar|Na|36|19.268|80.991|1
+L Kalyanpur|Lakhisarai|10|25.243|86.074|0
+Lond|Nawada|10|24.774|85.429|0
+L KACHUARA|Patna|10|25.366|85.265|0
+Lachigudem|Alluri Sitharama Raju|14|17.793|81.004|0
+Lingalavalasa|Vizianagaram|14|18.504|84.067|0
+Lilapur|Dibrugarh|17|27.350|95.320|0
+Lotakigaon|Dhemaji|17|27.430|94.310|0
+Laimekuri|Dhemaji|17|27.830|95.220|0
+Laharijan|Karbi Anglong|17|26.024|93.772|0
+Langhin Tiniali|Karbi Anglong|17|26.209|93.053|0
+Langlakso|Karbi Anglong|17|26.209|93.053|0
+Laskarpathar|Hojai|17|26.349|92.701|0
+Langcholiet|Karbi Anglong|17|26.349|92.701|0
+Lailuri|Nagaon|17|26.350|92.692|0
+Laopani|Nagaon|17|26.121|92.306|0
+L Longidong|Na|36|19.268|80.991|1
+Ledo Tikok|Tinsukia|17|27.280|95.680|0
+Long Gaon|Tinsukia|17|27.280|95.680|0
+Laika|Tinsukia|17|27.560|95.320|0
+Lengtisinga|Bongaigaon|17|26.430|90.605|1
+Lakhimari|Dhubri|17|26.098|89.808|0
+Lodidalanka|Eluru|14|16.460|81.300|0
+Lingala|Eluru|14|16.470|81.150|0
+Lingasamudram|Spsr Nellore|14|14.107|79.551|0
+Lam|Guntur|14|16.383|80.434|0
+Laxmipuram|East Godavari|14|17.067|81.845|1
+Lankapalli|Khammam|6|17.201|80.730|0
+Latchambhavi|Palnadu|14|16.437|79.309|0
+Lakshmipuram B.O-D|Spsr Nellore|14|14.520|79.825|1
+Lingaraju Agraharam|Spsr Nellore|14|14.923|79.916|0
+Lingamgunta B.O-A|Spsr Nellore|14|14.520|79.825|1
+Loch|Kamrup|17|26.346|91.728|0
+Lower Lumpi|Kamrup|17|26.068|91.393|0
+Langla|Barpeta|17|26.213|90.522|0
+Loharkatha|Nalbari|17|26.163|91.211|0
+Latibari|Baksa|17|26.431|91.445|0
+Lachima|Nalbari|17|26.445|91.438|0
+Laisang|Dima Hasao|17|25.180|93.110|0
+Lallong Pt II|Cachar|17|24.830|93.020|0
+Lohitmukh|Biswanath|17|26.711|92.901|0
+Lakho|Begusarai|10|25.417|86.129|0
+Laxmipur|Purbi Champaran|10|26.670|85.138|0
+Lakhnour|Madhubani|10|26.398|86.160|0
+Laxamipur|Madhubani|10|26.359|86.495|0
+Lohsari|Muzaffarpur|10|26.149|85.492|0
+Ladaura Pakari|Muzaffarpur|10|26.121|85.365|0
+Laua Lagam|Madhepura|10|25.929|86.791|0
+Lc Ashthan|Madhepura|10|25.929|86.791|0
+Lalganj|Supaul|10|26.243|87.024|0
+Laskari|Madhepura|10|25.929|86.791|0
+LBPura|Samastipur|10|25.863|85.781|0
+Lagunia Raghukanth|Samastipur|10|25.863|85.781|0
+LMPatti|Samastipur|10|25.863|85.781|0
+Lakri Dargah|Gopalganj|10|26.370|84.336|0
+Line Bazar|Gopalganj|10|26.360|84.330|0
+Lagunaha|Pashchim Champaran|10|27.017|84.231|0
+Lakkanapalle|Chittoor|14|13.206|78.746|0
+Lakkasamudram|Sri Sathya Sai|14|14.117|77.671|1
+Lingala|Nandyal|14|15.420|78.456|1
+Lakshmipeta|Y.S.R.|14|14.755|78.745|0
+Lingamanaidupalle|Chittoor|14|13.354|79.022|1
+Lakshminarayanapuram|West Godavari|14|16.602|81.589|0
+Lingapur|Kumuram Bheem Asifabad|6|19.267|79.025|0
+Limba|Nirmal|6|19.181|78.043|0
+Laxmipur|Jagitial|6|18.807|78.980|0
+Laxmipur|Mahabubabad|6|17.667|80.010|0
+Lingampally|Sangareddy|6|17.670|77.782|0
+Lingampalli|Jangoan|6|17.938|79.251|0
+Ladnoor|Siddipet|6|16.965|78.654|0
+Lingal|Jayashankar Bhupalapally|6|18.274|79.752|0
+Lingampet|Jagitial|6|18.715|78.748|0
+Laxmipuram|Rajanna Sircilla|6|18.362|78.842|0
+Laxmapur|Medak|6|18.129|78.364|0
+Lawabar|Gumla|18|22.972|85.669|0
+Lathatoli|Gumla|18|23.234|84.119|0
+Laykapur|Jamtara|18|23.958|87.199|0
+Lahati|Godda|18|24.939|87.348|0
+Labri|Sahebganj|18|24.890|87.608|0
+Litipara|Pakur|18|24.692|87.616|0
+Lonjo|West Singhbhum|18|22.634|85.494|0
+Lachhipur|East Singhbum|18|22.872|86.432|0
+Laojora|East Singhbum|18|22.950|86.330|0
+Letoteril|East Singhbum|18|22.569|86.014|0
+Lalaghatta|Ramanagara|2|12.640|77.220|0
+Lakshmipura|Ramanagara|2|12.830|77.290|0
+Lakhond|Kachchh|5|23.255|69.776|0
+Lodrani|Kachchh|5|23.890|70.631|0
+Limbuda|Junagadh|5|21.572|70.088|0
+Lilapar|Morbi|5|23.084|70.396|0
+Lunsar|Morbi|5|22.662|71.102|0
+Laliyad|Surendranagar|5|22.514|71.720|0
+Linga|Dang|5|20.763|73.792|0
+Lasanpor|Surat|5|20.831|73.247|0
+Limbarda|Tapi|5|21.110|73.397|0
+Ladvi|Surat|5|21.270|72.962|0
+Luvara|Bharuch|5|21.767|73.032|0
+Letar|Kheda|5|22.700|72.988|1
+Ladvel|Kheda|5|22.700|72.988|1
+Laval|Kheda|5|22.751|72.685|0
+Limzar|Navsari|5|20.730|73.300|0
+Lakhanpur|Dohad|5|23.145|74.094|0
+Lakdi Poyada|Mahisagar|5|23.103|73.422|0
+Lamu|Chamba|26|32.331|76.550|0
+Ladwara|Kangra|26|32.178|76.220|0
+Lodhwan|Kangra|26|32.265|75.736|0
+Lakhanpur|Bilaspur|26|31.328|76.764|0
+Labana|Shimla|26|31.471|77.684|0
+Lara|Lahul And Spiti|26|32.163|78.129|0
+Loharghat|Solan|26|31.188|76.839|0
+Lalpora Bangil|Baramulla|15|34.103|74.545|0
+Lalpora|Kupwara|15|34.070|74.720|0
+Langotian|Jammu|15|32.586|74.785|0
+Lowang|Kathua|15|32.708|75.816|0
+Lohagaon|Vijayapura|2|16.880|75.612|0
+Lingadahalli|Vijayapura|2|16.466|76.210|0
+Lakamapur|Koppal|2|15.368|76.044|0
+Ladlapur|Kalaburagi|2|16.980|77.040|0
+Lakkur|Hassan|2|12.590|76.160|0
+Lakshmipura|Kolar|2|13.448|78.300|0
+Linganamakki|Shivamogga|2|14.170|74.850|0
+Lavarpur|Gandhinagar|5|22.650|72.470|0
+Lakhvad|Mahesana|5|23.589|72.422|0
+Limb|Arvalli|5|23.256|73.023|0
+Lalavadar|Amreli|5|21.584|71.273|0
+Lathidad|Botad|5|22.104|71.767|0
+Limda H|Bhavnagar|5|21.800|71.640|0
+Luvara|Bhavnagar|5|21.463|71.564|0
+Lokshala|Bhavnagar|5|21.421|72.189|0
+Loliyana|Bhavnagar|5|21.942|71.791|0
+Lundhara|Bhavnagar|5|22.089|71.910|0
+Lunivav|Rajkot|5|22.031|70.698|0
+Lath|Rajkot|5|21.733|70.283|0
+Lalparda|Devbhumi Dwarka|5|22.010|69.610|0
+Lamba|Devbhumi Dwarka|5|21.890|69.310|0
+Lakhpat|Kachchh|5|23.814|68.769|0
+Lavachha|Surat|5|21.255|72.933|0
+Lachharas|Chhotaudepur|5|15.593|73.545|0
+Lavakui|Chhotaudepur|5|15.593|73.415|0
+Lilora|Vadodara|5|15.590|73.520|0
+Limdi|Vadodara|5|15.590|74.150|0
+Lakhnaura|Ambala|12|30.694|76.861|0
+Lilas|Bhiwani|12|28.908|75.612|0
+Lohana|Rewari|12|28.293|76.622|1
+Ladwi|Hisar|12|29.188|75.784|1
+Lohari Ragho|Hisar|12|29.225|76.139|0
+Limtara|Durg|20|21.286|81.469|0
+Lalutola|Rajnandgaon|20|21.069|80.673|0
+Laxman Bharda|Rajnandgaon|20|20.980|80.801|0
+Limtara|Rajnandgaon|20|21.428|81.033|0
+Latori|Surajpur|20|23.229|83.098|0
+Lilouti|Balrampur|20|23.522|83.462|0
+Lokhandi|Jashpur|20|22.904|84.254|0
+Lodhma|Jashpur|20|22.784|83.998|0
+Latuwa|Baloda Bazar|20|21.500|81.500|0
+Loharsi|Dhamtari|20|21.500|81.500|0
+Lachhanpur|Baloda Bazar|20|21.500|81.200|0
+Lad Pur|North West|1|28.735|77.006|0
+Limbadia|Ahmadabad|5|23.125|72.684|0
+Lalawada|Banas Kantha|5|24.141|72.458|0
+Lavana|Banas Kantha|5|24.287|71.764|0
+Lalpur|Banas Kantha|5|24.234|72.062|1
+Loliya|Ahmadabad|5|22.520|72.170|0
+LAKHRI|Kathua|15|32.644|75.392|0
+Lochum|Kargil|33|34.477|76.277|1
+Laripora|Anantnag|15|33.805|75.134|1
+Lower Mundah|Anantnag|15|33.805|75.134|1
+Lalgam|Budgam|15|34.077|74.670|1
+Larh|Reasi|15|33.088|74.793|1
+Lokai|Giridih|18|24.280|85.360|0
+Loriatanr|Giridih|18|24.691|85.922|0
+Lat|Latehar|18|23.744|84.504|0
+Lawagara|Latehar|18|23.885|84.559|0
+Labarpur|Latehar|18|23.744|84.504|0
+Ledhpa|Latehar|18|23.744|84.504|0
+Lalgarh|Palamu|18|23.129|85.165|0
+Landup|Khunti|18|23.034|85.450|0
+Linga|Balaghat|9|21.780|80.214|1
+Ladsa|Balaghat|9|21.780|80.214|1
+LILAMETA|Balaghat|9|21.780|80.214|1
+Limarua|Mandla|9|22.503|80.307|0
+Lopa|Seoni|9|22.371|79.552|1
+Lalpur|Chhatarpur|9|23.872|80.020|0
+Lakhanguwan|Chhatarpur|9|24.911|79.588|0
+Ladwari|Niwari|9|25.263|78.752|0
+Lalawadi|Betul|9|21.913|78.181|0
+Lohajhiri|Chhindwara|9|22.598|78.784|0
+Lenad Khurd|Thane|0|19.510|73.347|0
+LAKHANWADA|Buldhana|0|20.348|76.113|0
+Ladnapur|Buldhana|0|21.166|76.693|0
+Laheri|Gadchiroli|0|19.390|80.292|0
+Lihigaon|Nagpur|0|21.146|79.162|0
+Lakhori|Bhandara|0|21.090|79.849|0
+Lakhegaon|Gondia|0|21.348|79.933|0
+Ladgaon|Nagpur|0|21.152|79.080|1
+Lonkhairi|Nagpur|0|21.277|79.062|0
+Lebadchowki|Dhar|9|23.412|75.087|0
+Lunherabujurg|Dhar|9|22.208|75.229|0
+Lingwa|Dhar|9|21.932|75.251|0
+Lohari|Khargone|9|22.401|75.468|0
+Luhkari|Jabalpur|9|23.175|80.112|0
+Lahsar|Jabalpur|9|23.275|80.288|0
+Limbi|Barwani|9|21.950|74.701|0
+Limbavas|Mandsaur|9|24.283|74.991|0
+Lasudia Rathor|Mandsaur|9|24.284|75.405|0
+Lunaheda|Mandsaur|9|24.283|74.991|0
+Limboda|Rajgarh|9|22.802|76.315|0
+Ladkui|Sehore|9|22.811|77.223|0
+Lala|Agar Malwa|9|23.788|76.152|1
+Lotiyajunarda|Ujjain|9|23.653|75.740|0
+Lekoda|Ujjain|9|23.055|75.720|0
+Ludhaya|Ashoknagar|9|24.554|78.230|0
+Lakhari|Shivpuri|9|24.853|78.011|0
+Labheda|Shivpuri|9|25.170|78.150|0
+Lahar Haveli|Datia|9|25.819|78.867|0
+Lanch|Datia|9|25.923|78.477|0
+Lamlanghupi|Kangpokpi|24|24.610|93.752|0
+Lungshung|Churachandpur|24|24.324|93.510|0
+Longpi|Jiribam|24|24.621|93.341|0
+Leiting|Kamjong|24|24.928|94.299|0
+Litan Sareikhong|Imphal East|24|24.957|94.236|0
+Langthabal|Imphal West|24|24.752|93.916|0
+Loitang Leikinthabi|Imphal West|24|24.894|93.868|0
+Langpok|Bishnupur|24|24.715|93.859|0
+Leimaram|Bishnupur|24|24.710|93.786|0
+Laiching Khongsang|Tengnoupal|24|24.469|94.038|0
+Luwangsangol|Kangpokpi|24|24.835|93.963|1
+Lama Camp|Churachandpur|24|24.147|93.589|0
+Lungchin|Churachandpur|24|24.044|93.446|0
+Laiphrok Maring|Imphal East|24|24.738|94.000|0
+Longja|Chandel|24|24.137|93.811|0
+Laii|Senapati|24|25.497|94.387|0
+Leijangphai|Pherzawl|24|24.266|93.282|0
+Langathel|Imphal West|24|24.545|94.046|0
+Leite|Hnahthial|22|22.902|92.911|0
+Lungtan|Khawzawl|22|23.384|93.101|0
+Leng|Serchhip|22|23.158|93.119|0
+Lungsen|Aizawl|22|22.867|92.767|0
+Lungdar W|Mamit|22|23.643|92.595|0
+Leithum|Champhai|22|23.241|93.267|0
+LUNGPUK|Lawngtlai|22|22.509|92.881|1
+Luangpawn|Saitual|22|23.661|92.965|0
+Lungchhuan|Serchhip|22|23.149|93.014|0
+Lungkawlh|Serchhip|22|23.081|93.086|0
+Laruri|Phek|27|25.699|94.840|0
+Lengrijan|Dimapur|27|25.910|93.694|0
+Luthsumi|Zunheboto|27|26.042|94.586|0
+Luvishe New|Zunheboto|27|25.986|94.598|0
+Lakshmandhepa|Sepahijala|25|23.492|91.279|1
+Ludhua|South Tripura|25|23.541|91.492|1
+Lakshipati|Gomati|25|23.541|91.492|1
+Legi|West Siang|31|28.400|94.280|0
+Lipu Yomcha|West Siang|31|28.722|94.343|0
+Lower Tubung|Papum Pare|31|26.564|93.293|0
+Lallung|Changlang|31|27.514|95.932|0
+Leriak|Upper Subansiri|31|28.732|94.424|0
+Leya|Upper Subansiri|31|28.652|94.457|0
+Lute|Upper Subansiri|31|28.813|94.222|0
+Lazu|Tirap|31|26.900|95.577|0
+Longkhojan|Longding|31|27.623|95.215|0
+Leel Camp|Kurung Kumey|31|27.503|93.284|0
+Lungchi|Kurung Kumey|31|27.471|93.521|0
+Leya|Kurung Kumey|31|27.435|93.175|0
+Lumte Tacha-(Sepente)|Kurung Kumey|31|28.370|93.325|0
+Lower Taraso|Papum Pare|31|26.556|93.196|0
+Lichlit|Lower Subansiri|31|27.273|93.395|0
+Loni|Yavatmal|0|20.385|78.119|0
+Limpangaon|Ahmednagar|0|18.450|74.540|0
+Lavang|Solapur|0|17.887|75.126|0
+Lakhangaon|Pune|0|18.966|74.017|0
+Late|Pune|0|18.150|74.583|0
+Lalgun|Satara|0|17.654|74.368|0
+Lamboti|Solapur|0|17.822|75.653|0
+Limbichincholi|Solapur|0|17.598|76.088|0
+Lakhegaon|Aurangabad|0|19.673|75.381|0
+Lakkattoor|Kottayam|19|9.616|76.645|0
+Lakshmi Coil|Idukki|19|9.593|77.024|0
+Lawaghoghari|Chhindwara|9|21.917|78.644|0
+Lakhadeh|Harda|9|22.330|77.090|1
+Lalgaon|Rewa|9|24.537|81.304|0
+Laulachh|Satna|9|24.537|81.304|0
+Loharaura|Satna|9|24.579|80.832|0
+Lakhaha|Satna|9|24.579|81.832|0
+Luhari|Damoh|9|24.077|79.555|0
+Lodi|Shahdol|9|23.630|81.490|0
+Lafda|Shahdol|9|23.380|81.560|0
+Lamatola|Anuppur|9|23.220|82.090|0
+Lamsarai|Singrauli|9|24.020|82.490|1
+Lakauda|Sidhi|9|24.450|81.840|0
+Lilgawan|Raisen|9|23.296|78.068|0
+Lidhora|Vidisha|9|24.013|77.719|0
+Lasudia|Indore|9|22.909|76.100|0
+Laxminagar|Dewas|9|22.508|76.380|0
+Lokhandi Sawargaon|Beed|0|18.693|76.317|0
+Limbaganesh|Beed|0|18.797|75.648|0
+Lahan shahada|Nandurbar|0|21.460|74.296|0
+Lonkhedi|Dhule|0|20.899|74.533|0
+Lauki|Dhule|0|21.413|74.944|0
+Lohoner|Nashik|0|20.591|74.199|0
+Loni|Nanded|0|19.275|77.421|0
+Lohgaon|Nanded|0|18.880|76.959|0
+Lingi|Nanded|0|19.834|78.269|0
+Limbgaon|Nanded|0|19.182|77.195|0
+Lakadjawalga|Latur|0|18.371|76.750|1
+Loni|Jalna|0|19.336|76.193|0
+Lahroli|Bhind|9|26.459|78.951|0
+Lahrra|Morena|9|26.235|77.619|0
+Lat|Kolhapur|0|16.685|74.251|1
+Lingnur Dumala|Kolhapur|0|16.685|74.251|1
+Lehal|Ludhiana|11|31.154|75.874|0
+Lubana|Patiala|11|30.420|76.200|0
+Lohar Majra Kalan|Fatehgarh Sahib|11|30.690|76.330|0
+Lachru Kalan|Patiala|11|30.150|76.630|0
+Loha Khera|Sangrur|11|30.132|75.884|1
+Lopoke|Amritsar|11|31.720|74.630|0
+Lakhna|Tarn Taran|11|31.250|74.570|0
+Lakhewali|Sri Muktsar Sahib|11|30.468|74.517|0
+Lubanianwali|Sri Muktsar Sahib|11|30.543|74.452|0
+Lopon|Moga|11|30.816|75.172|0
+Landeke|Moga|11|30.863|75.195|0
+Lohgarh|Moga|11|30.929|75.262|0
+Ladhuka|Fazilka|11|30.687|74.317|0
+Lamochar Kalan|Fazilka|11|30.600|74.250|0
+Longodeva|Moga|11|30.969|74.991|0
+Lahri Gujran|Pathankot|11|32.190|75.490|0
+Lamin Pandori|Hoshiarpur|11|31.740|75.230|0
+Lehli Kalan|Hoshiarpur|11|31.020|75.460|0
+Langeri Jagirdaran|Shahid Bhagat Singh Nagar|11|31.272|75.843|0
+Landhran|Jalandhar|11|31.053|75.863|0
+Lehal|Jalandhar|11|31.164|75.867|0
+Laroya|Jalandhar|11|31.326|75.577|0
+Lallian|Jalandhar|11|31.352|75.617|0
+Lohar Partapura|Jalandhar|11|31.352|75.617|0
+Lamba|Ajmer|8|26.387|75.003|0
+Leswa|Ajmer|8|26.100|74.317|0
+Lamana|Ajmer|8|26.240|74.480|0
+Laget Khera|Rajsamand|8|25.960|74.310|0
+Lamagra|Ajmer|8|26.420|74.620|0
+Lachura|Bhilwara|8|25.607|74.363|0
+Leswa|Bhilwara|8|25.405|74.366|0
+Laduwas|Bhilwara|8|25.476|74.338|0
+Lalgarh|Pratapgarh|8|23.868|74.796|0
+Laxmipura|Chittorgarh|8|24.536|74.284|0
+Lothiyana|Chittorgarh|8|24.967|75.449|0
+Lipinda|Sambalpur|13|21.213|84.128|0
+Laing|Sundargarh|13|22.238|84.649|0
+Luaram|Sundargarh|13|22.457|85.023|0
+Ladigam|Ganjam|13|19.216|84.832|0
+Laxmipur|Ganjam|13|19.353|84.886|0
+Laduru|Gajapati|13|19.455|84.327|0
+Laxmipur|Gajapati|13|18.949|84.280|0
+Loba|Gajapati|13|19.023|84.287|0
+Lakhbahali|Kalahandi|13|19.900|82.952|1
+Lanji|Kalahandi|13|19.900|82.952|1
+Leter|Kalahandi|13|19.900|82.952|1
+Limalori|Malkangiri|13|18.230|82.058|1
+Langalabeda|Koraput|13|18.610|82.675|0
+Likitipadar|Rayagada|13|19.258|83.978|0
+Lokapada|Boudh|13|20.787|84.271|1
+Lunibahal|Boudh|13|20.663|84.410|0
+Laxmiprasad|Boudh|13|20.864|84.201|0
+Lingagarh|Kandhamal|13|20.068|84.323|0
+Lodhowal|Ludhiana|11|30.980|75.790|0
+Lakha|Ludhiana|11|30.640|75.449|0
+Lohat baddi|Ludhiana|11|30.620|75.707|0
+Leelan|Ludhiana|11|30.875|75.474|0
+Libra|Ludhiana|11|30.802|75.832|1
+Ligwa Gyadi|East Kameng|31|27.303|93.732|0
+Loto Yangfo|East Kameng|31|27.446|93.442|0
+Langbutse|Tawang|31|27.360|91.533|0
+Lohitpur|Lohit|31|28.005|96.207|0
+Liago|Lohit|31|27.545|96.141|0
+Laljuri East|Unakoti|25|24.379|92.160|1
+Laljuri|North Tripura|25|24.379|92.165|1
+Lamin|West Jaintia Hills|28|25.214|92.028|0
+Langshonthiang|West Jaintia Hills|28|25.599|91.057|0
+Langkyrdem|East Khasi Hills|28|25.574|91.879|1
+Langudi|Bhadrak|13|21.011|86.510|0
+Lunia|Bhadrak|13|20.972|86.538|0
+Laxminagar|Jajapur|13|20.900|86.138|0
+Laxminarayanpur|Kendrapara|13|20.553|86.312|0
+Lingavadi|Dindigul|4|10.150|78.180|0
+Landakottai|Dindigul|4|10.810|78.160|0
+Leepuram|Kanniyakumari|4|8.100|77.570|0
+Lekshmipuram|Kanniyakumari|4|8.180|77.280|0
+Lakshmipuram|Sivaganga|4|10.184|78.804|0
+Lathur|Chengalpattu|4|12.349|80.003|0
+Lingareddipalayam|Pondicherry|23|11.920|79.630|0
+Ladavaram|Tiruvannamalai|4|12.435|79.098|0
+Lilothi Jhala|Dholpur|8|26.620|77.434|0
+Lalpura|Dausa|8|26.991|75.545|0
+Lakhanpur|Sawai Madhopur|8|26.315|76.193|0
+Lakkarda|Sawai Madhopur|8|26.061|76.500|0
+Lopali|Barmer|8|26.013|71.828|0
+Lakhwara|Barmer|8|25.484|71.071|0
+Leelma|Barmer|8|25.935|70.525|0
+Lasuwa|Barmer|8|25.678|70.972|0
+Lolawa|Barmer|8|25.568|71.956|0
+Lalasar|Bikaner|8|28.028|73.359|1
+Likhmadesar|Bikaner|8|27.899|73.873|0
+Ladhriya|Bikaner|8|28.297|74.065|0
+Lakhasar|Bikaner|8|27.976|72.716|0
+Lalmdesar|Bikaner|8|27.823|73.170|0
+Ladria|Churu|8|28.384|75.087|0
+Lakhlan|Churu|8|28.668|75.305|0
+Lachharsar|Churu|8|28.100|74.356|0
+Lodsar|Churu|8|28.495|74.912|1
+Lamba Gothra|Jhunjhunu|8|28.240|75.558|0
+Ladunda|Jhunjhunu|8|28.448|75.767|0
+Lanela|Jaisalmer|8|27.074|70.776|0
+Lathipara|Nayagarh|13|20.110|85.150|1
+Lalitapahandi|Puri|13|19.970|85.932|0
+Lupursingha|Sonepur|13|21.289|83.809|0
+Laudidhara|Bargarh|13|21.153|82.851|0
+Loisingh|Jharsuguda|13|21.855|83.920|0
+Lakhmana|Jaisalmer|8|26.916|70.908|1
+Loharki|Jaisalmer|8|27.109|71.874|0
+Longewala|Jaisalmer|8|26.916|70.908|1
+Langtala|Jaisalmer|8|26.916|70.908|1
+Liloi|Jaisalmer|8|26.916|70.908|1
+Loona Kallan|Jaisalmer|8|26.916|70.908|1
+Lavera Khurd|Jodhpur|8|26.436|73.024|1
+Lordiyan|Jodhpur|8|26.436|73.024|1
+Lachhari|Nagaur|8|27.202|73.754|0
+Lunwa|Nagaur|8|27.035|75.195|0
+Loroli|Nagaur|8|27.093|74.607|0
+Ladpura|Nagaur|8|27.143|74.400|1
+Leelamba|Pali|8|26.203|73.936|0
+Lisariya|Sikar|8|27.401|75.730|0
+Lalania|Hanumangarh|8|29.010|74.730|0
+Lakhahakam|Ganganagar|8|29.579|73.335|0
+Ladhuwala|Ganganagar|8|29.659|73.737|1
+Langach|Chittorgarh|8|24.964|74.421|0
+Lasada|Banswara|8|23.785|74.168|0
+Leemri|Dungarpur|8|23.632|74.036|0
+Lawasal|Jhalawar|8|24.493|76.347|0
+Laxmi Pura|Kota|8|25.160|76.850|0
+Lisadia|Baran|8|25.130|76.540|0
+Luharpura|Bundi|8|25.544|75.910|0
+Laban|Bundi|8|25.549|76.226|0
+Laxmipura|Bundi|8|25.539|76.378|0
+Lamba|Tonk|8|26.206|75.688|1
+Liki|Rajsamand|8|25.310|73.960|0
+Lal Madri|Rajsamand|8|24.870|73.780|0
+Lakhawali|Udaipur|8|24.670|73.690|0
+Laku Ka Lewa|Udaipur|8|24.321|74.331|0
+Larathi|Udaipur|8|24.050|73.590|0
+Lowa Singhan Khera|Unnao|7|26.483|80.966|0
+Laglesra|Unnao|7|26.715|80.474|0
+Lakhandih|Ambedkar Nagar|7|26.419|82.926|0
+Lakhmipur|Ambedkar Nagar|7|26.236|83.062|0
+Lorpur|Ambedkar Nagar|7|26.388|82.559|0
+Lakhauri|Ayodhya|7|26.767|81.970|0
+Luhari|Hapur|7|28.734|78.053|0
+Luharli|Gautam Buddha Nagar|7|28.491|77.624|0
+Laxmiganj|Rae Bareli|7|26.235|81.240|0
+Lakhuwabehar|Sitapur|7|27.577|80.581|0
+La Gudalur|Kallakurichi|4|11.800|79.120|0
+Ladhu Khera|Agra|7|26.910|77.980|0
+Ladpur|Hathras|7|27.565|78.122|0
+Lohgarh|Aligarh|7|27.914|78.079|1
+Lutsan|Hathras|7|27.586|78.289|0
+Lodana|Gautam Buddha Nagar|7|28.123|77.726|0
+Loya Badshapur|Etah|7|27.570|78.740|0
+Lodhamai|Etah|7|27.700|78.660|0
+Lakhaura|Mainpuri|7|27.125|78.455|0
+Lohban|Mathura|7|27.470|77.690|0
+Lankhi|Chamoli|21|30.231|79.451|0
+Laksyar|Dehradun|21|30.316|78.032|0
+Ludhera|Dehradun|21|30.723|77.843|0
+Lamachaur|Nainital|21|29.227|79.420|0
+Lalpur|Udam Singh Nagar|21|28.937|79.462|0
+Lauhati|24 Paraganas North|3|22.610|88.516|0
+Loba|Birbhum|3|23.715|87.393|0
+Lauberia|Birbhum|3|24.028|87.319|0
+Laujore|Birbhum|3|23.940|87.359|0
+LANGALHATA|Birbhum|3|23.831|87.919|0
+Lalpur|Murshidabad|3|24.676|87.966|0
+Loharpur|Murshidabad|3|24.642|87.987|0
+Lalpalpur|Hardoi|7|27.322|80.186|0
+Lakhmapur|Hardoi|7|27.489|79.892|0
+Laukahi Mallapur|Kheri|7|27.920|81.180|0
+Lauki Khera|Kheri|7|28.120|80.270|0
+Lisari|Meerut|7|28.941|77.699|0
+Lakarhat|Amroha|7|29.061|78.627|0
+Lohari Bhoor|Amroha|7|28.900|78.460|0
+Lakri Fazalpur|Moradabad|7|28.830|78.770|0
+Lalpur Kalan|Rampur|7|28.610|79.160|0
+Luhsana|Muzaffarnagar|7|29.309|77.460|0
+Lank|Shamli|7|29.382|77.382|0
+Laxmipur|Shahjahanpur|7|27.884|79.912|0
+Ladhaula|Shahjahanpur|7|27.884|79.912|0
+Lahuwan|Azamgarh|7|25.950|82.650|1
+Lasara Khurd|Azamgarh|7|25.950|82.650|1
+Lilari Bharauli|Mau|7|25.940|83.470|0
+Laxmanpur Kothi|Shravasti|7|27.589|81.604|0
+Lakshmipur|Purba Bardhaman|3|23.510|88.330|0
+Lalua|Medinipur East|3|21.995|87.655|0
+Laudangri|Medinipur West|3|22.692|87.772|0
+Lohabaranchak|Medinipur West|3|22.190|87.406|0
+Lakshmanpur|Hooghly|3|22.738|88.055|0
+Lurka|Bankura|3|22.504|86.991|0
+Lodhasuli|Jhargram|3|22.371|87.125|0
+Lakhanpur|Purulia|3|23.344|86.575|0
+Lahara|Siddharth Nagar|7|27.070|82.962|0
+Lahilpar|Deoria|7|25.630|84.710|0
+Lachhia|Kushi Nagar|7|26.730|83.290|0
+Lala Chhapara|Kushi Nagar|7|26.730|83.290|0
+Laliya|Balrampur|7|27.560|82.152|0
+Lale Mau|Gonda|7|27.084|81.664|0
+Liloi Kala|Gonda|7|26.949|81.898|0
+Lakar Mandi|Gonda|7|27.066|81.969|1
+Lezar Mahdewa|Maharajganj|7|27.130|83.292|0
+Lehrabazar|Maharajganj|7|27.199|83.197|0
+Luhasi|Gorakhpur|7|26.800|83.586|0
+Lahureta|Banda|7|25.148|80.406|0
+Lalpur|Fatehpur|7|26.021|80.550|0
+Laugaon|Fatehpur|7|25.926|80.814|0
+Lohari|Prayagraj|7|25.438|81.844|0
+Lokmanpur|Prayagraj|7|25.453|81.837|1
+Loharpur|Ghazipur|7|25.576|83.573|1
+Lauwadih|Ghazipur|7|25.576|83.573|1
+Lagdharpur|Jaunpur|7|25.844|82.454|1
+Lahangpur|Jaunpur|7|25.844|82.454|1
+Lalpur Naudiha|Mirzapur|7|24.204|82.575|0
+Leduki|Mirzapur|7|24.822|82.486|0
+Lauwar|Pratapgarh|7|21.255|81.547|0
+Lachchhipur|Pratapgarh|7|21.519|81.653|0
+Laxmikant Ganj|Pratapgarh|7|21.455|81.365|0
+Lawana Bhawaniganj|Pratapgarh|7|21.255|81.365|0
+Lauaarikala|Chandauli|7|25.281|83.119|1
+Lamahi|Varanasi|7|25.388|83.013|0
+Lalauri Khera|Pilibhit|7|28.630|79.841|0
+Lodhipur Milak|Bijnor|7|29.164|78.375|1
+Laxmipur|North And Middle Andaman|29|12.615|92.909|1
+Lodhomahat|Darjeeling|3|27.036|88.263|0
+Lakshmikantapara|Jalpaiguri|3|26.700|88.930|0
+Lalbathani|Maldah|3|25.163|88.340|0
+Lunsing|South District|34|27.530|88.510|0
+Lalganj|Dinajpur Uttar|3|25.890|87.840|0
+Lakshipur|Dinajpur Uttar|3|26.310|88.280|0
+Laugram|Bankura|3|23.041|87.608|0
+Letchumanapatti|Pudukkottai|4|10.630|78.780|0
+Ladapuram|Perambalur|4|11.240|78.740|0
+Lashkar|Gwalior|9|26.199|78.148|0
+Lalganj Raebareli|Rae Bareli|7|26.235|81.241|0
+Lashkar Bazar|Hanumakonda|6|18.010|79.564|0
+Lallaguda|Hyderabad|6|17.439|78.531|0
+Lallapet|Hyderabad|6|17.434|78.540|0
+Lepakshi|Sri Sathya Sai|14|13.803|77.609|0
+Lingala S.O (Cuddapah)|Y.S.R.|14|14.498|78.115|0
+Linga Samudram|Prakasam|14|15.095|79.701|0
+Lakshmana Nagar|Krishna|14|16.355|80.843|0
+L.N.Peta|Srikakulam|14|18.619|83.962|0
+Laidam|Srikakulam|14|18.347|83.755|0
+Lakshmisahar|Hailakandi|17|24.080|92.150|0
+Laxmisagar SO Darbhanga|Darbhanga|10|26.191|85.742|0
+Laheriasarai Court|Darbhanga|10|26.133|85.907|0
+Lohna Road|Darbhanga|10|26.149|85.891|0
+Laukaha|Madhubani|10|26.544|86.462|0
+Lakhisarai|Lakhisarai|10|25.170|86.095|0
+LBS Nagar|Patna|10|25.590|85.149|0
+Lailunga|Raigarh|20|22.396|83.573|0
+Lawakera|Jashpur|20|22.384|83.980|0
+LAKHANI|Banas Kantha|5|24.312|71.822|0
+Lavad|Gandhinagar|5|23.152|72.881|0
+Lunidhar|Amreli|5|21.602|71.216|0
+LBChakla|Bharuch|5|21.695|72.987|0
+Limbayat|Surat|5|21.198|72.834|0
+Ladori|Kangra|26|32.359|75.948|0
+Lehri Sarail|Bilaspur|26|31.539|76.667|0
+Lamberi|Rajouri|15|33.123|74.357|0
+Lal Chowk|Srinagar|15|34.072|74.811|0
+Latehar Hsgii|Latehar|18|23.744|84.508|0
+Lokapur|Bagalkot|2|16.900|75.210|0
+Leewell|Dakshina Kannada|2|12.847|74.843|0
+Lalariya|Bhopal|9|23.650|77.560|0
+Laxmanpur S.O (Rewa)|Rewa|9|24.544|81.302|0
+Lengare|Sangli|0|17.333|74.643|0
+Laxmi Nagar S.O (Nagpur)|Nagpur|0|21.152|79.080|1
+Lakhandur|Bhandara|0|20.758|79.883|0
+Lonavala Bazar|Pune|0|18.745|73.417|0
+Loni Kalbhor|Pune|0|18.484|74.027|0
+Lamphelpat|Imphal West|24|24.819|93.926|0
+Longkhim|Tuensang|27|26.227|94.809|1
+Lumla|Tawang|31|27.632|92.103|0
+Laitkor Peak|East Khasi Hills|28|25.574|91.885|0
+Laxmisagar S.O (Khorda)|Khordha|13|20.271|85.858|0
+Laikera|Jharsuguda|13|21.886|84.211|0
+Lanjiberna|Sundargarh|13|22.250|84.519|0
+Lathikata|Sundargarh|13|22.132|84.883|0
+Lamtaput|Koraput|13|18.581|82.609|0
+Lalru|S.A.S Nagar|11|30.490|76.801|0
+Latala|Ludhiana|11|30.683|75.750|0
+Ladhewali|Jalandhar|11|31.326|75.627|0
+Lawa Sardargarh|Rajsamand|8|24.775|73.746|0
+Luni|Jodhpur|8|26.002|73.005|0
+Lawspet|Pondicherry|23|11.954|79.821|0
+Lower Anicut|Thanjavur|4|10.570|79.230|0
+Lodha|Aligarh|7|27.902|77.979|0
+Lakeviewcamp|Lalitpur|7|24.692|78.420|0
+Leorua|Jaunpur|7|25.716|83.013|0
+Lanka|Varanasi|7|25.319|83.013|0
+Lohta|Varanasi|7|25.275|82.938|0
+Lucknow Road|Hardoi|7|27.379|80.141|0
+LALGANJ|Azamgarh|7|25.790|82.990|0
+LATGHAT|Azamgarh|7|26.220|83.380|0
+Loco Workshop LSG|Gorakhpur|7|26.765|83.377|0
+Lindsayganj|Farrukhabad|7|27.559|79.085|0
+Lala Bazar|Almora|21|29.591|79.652|0
+Lamgara|Almora|21|29.541|79.752|0
+Landaur|Dehradun|21|30.457|78.099|0
+Lwali|Pauri Garhwal|21|30.123|78.735|0
+Lake Town SO North 24 Parganas|24 Paraganas North|3|22.607|88.401|0
+Lalbazar|Kolkata|3|22.343|88.212|0
+Lebong|Darjeeling|3|27.059|88.281|0
+Lataguri|Jalpaiguri|3|26.700|88.700|0
+Lakshmisagar|Bankura|3|23.113|87.211|0
+Lokepur|Bankura|3|23.359|87.245|0
+Lakshya|Medinipur East|3|22.090|88.010|0
+Lankalpalli|Nalgonda|6|16.988|78.950|0
+Laxmipuram|Karimnagar|6|18.451|79.283|0
+Lingampalli|Medak|6|17.942|77.823|0
+Laxmi Naik Thanda|Na|36|19.268|80.991|1
+Lingampally|Suryapet|6|17.330|79.697|0
+Lingasanipally|Nagarkurnool|6|16.443|78.360|1
+Laknepalli|Warangal|6|17.944|79.832|0
+Leguntapadu|Spsr Nellore|14|14.514|80.024|0
+Lakshminarasapuram|Prakasam|14|15.074|79.485|0
+Lothugedda|Alluri Sitharama Raju|14|18.311|83.149|0
+Luthugedda Jn.|Alluri Sitharama Raju|14|17.856|82.435|0
+L Ponnavolu|Anakapalli|14|17.862|82.732|0
+Laxmipeta|Visakhapatanam|14|18.252|82.545|0
+Lakshminarasapuram|Kakinada|14|16.951|81.979|0
+Labbarthi|Alluri Sitharama Raju|14|17.530|82.170|0
+Lagarayi|Alluri Sitharama Raju|14|17.557|82.199|0
+Lingamparthi|Kakinada|14|17.270|82.128|0
+Lakhanapuram|Parvathipuram Manyam|14|18.761|83.632|1
+Laheri|Rohtas|10|24.629|83.920|0
+Lakhani|Vaishali|10|25.686|85.312|0
+Lawapur Mahnar|Vaishali|10|25.614|85.494|0
+Laxmanpur|Vaishali|10|25.827|85.391|0
+Lawagaon|Kondagaon|20|19.155|81.914|0
+Lakhanpur|Kanker|20|20.033|81.625|0
+Laxmipur|Kanker|20|20.022|81.639|0
+Lohattar|Kanker|20|20.340|80.870|0
+Loharsi|Janjgir-Champa|20|21.776|82.336|0
+Laad|Korba|20|22.381|82.253|0
+Lakkupuram|Srikakulam|14|18.519|83.799|0
+Labba|Srikakulam|14|18.671|83.950|0
+Laveru|Srikakulam|14|18.205|83.690|0
+Lakshmipuram|Srikakulam|14|18.184|83.781|0
+Lingampeta|Vizianagaram|14|17.986|83.139|0
+Lothugedda|Vizianagaram|14|18.333|83.210|0
+Lengeri Bazar|Dibrugarh|17|27.240|94.980|0
+Lachit Nagar|Dibrugarh|17|27.180|95.110|0
+Lengrai|Dibrugarh|17|27.380|95.170|0
+Likhakchapori|Lakhimpur|17|27.230|94.090|0
+Lakhanabari|Lakhimpur|17|27.120|93.930|0
+Lurulangso|Karbi Anglong|17|25.839|93.438|0
+Lakhowjaan Tiniali|Golaghat|17|26.641|93.601|0
+Lahinggaon|Jorhat|17|26.708|94.396|0
+Lakhibari|Jorhat|17|26.708|94.396|0
+Lakhimi Jan|Sivasagar|17|26.989|94.632|0
+Longpotia|Charaideo|17|27.064|95.094|0
+Lahowal|Jorhat|17|26.531|94.280|0
+Laklapathar|Tinsukia|17|27.380|95.890|0
+Lekhapani|Tinsukia|17|27.680|95.680|0
+Lohari|Tinsukia|17|27.390|95.557|1
+Lela|Goalpara|17|26.028|90.463|1
+Lachhnauta|Pashchim Champaran|10|27.242|84.384|0
+Lutua|Gaya|10|24.535|84.705|0
+Latta|Aurangabad|10|19.876|75.343|0
+Lakra|Banka|10|24.855|86.324|1
+Laskari|Banka|10|24.855|86.324|1
+Lagma|Bhagalpur|10|25.223|86.733|1
+Laxmipurgirdhar|Purnia|10|25.777|87.475|1
+Laxmipur Chiraya|Banka|10|24.855|86.324|1
+Logain|Banka|10|24.762|86.913|0
+Lasari|Bhojpur|10|25.365|84.597|0
+Lodhway|Gaya|10|24.624|84.944|0
+Lakhawar|Jehanabad|10|25.169|85.105|0
+Lahauta Ghatwari|Munger|10|25.375|86.474|0
+Lohra|Patna|10|25.436|85.215|1
+LAKHANPAR|Patna|10|25.233|85.252|0
+LAKHANPURA|Patna|10|25.443|85.393|0
+Loharband|Cachar|17|24.650|92.690|0
+Longai Road|Karimganj|17|24.880|92.340|0
+Lalarchak|Karimganj|17|24.870|92.350|0
+Lakhibazar|Karimganj|17|24.870|92.350|0
+Lileanpur|Cachar|17|24.833|92.779|0
+Leiri|Dima Hasao|17|24.540|92.730|0
+Langlacherra|Cachar|17|24.540|92.730|0
+Langting Hasin|Dima Hasao|17|25.500|93.110|0
+Lasang|Dima Hasao|17|25.180|93.110|0
+Lehugaon|Biswanath|17|26.711|93.172|0
+Labhgaon|Khagaria|10|25.511|86.477|0
+Laxmanpur|Darbhanga|10|25.990|86.035|0
+Laxman Nagar|Darbhanga|10|25.295|86.317|0
+Lakhanpur|Muzaffarpur|10|25.556|85.971|0
+Ladaho|Darbhanga|10|25.910|86.035|1
+Lauriya|Purbi Champaran|10|26.256|85.257|0
+Lorika|Madhubani|10|26.359|86.136|1
+Lawani|Madhubani|10|26.359|86.495|0
+Lopudi|Eluru|14|16.920|80.950|0
+Lingasamudram|Tirupati|14|14.107|79.551|0
+Lingapuram|Mulugu|6|17.919|80.969|0
+Laxminagaram|Bhadradri Kothagudem|6|17.857|80.928|0
+Lachigudem|Bhadradri Kothagudem|6|17.791|81.001|0
+Lanka Mallaram|Bhadradri Kothagudem|6|17.931|80.826|0
+Lachagudem|Khammam|6|17.137|80.214|0
+Laxmipuram|Bhadradri Kothagudem|6|17.776|80.609|0
+Lingagudem|Bhadradri Kothagudem|6|17.599|80.343|0
+Lankapalli|Krishna|14|16.403|80.915|1
+Lingamukkapalle|Palnadu|14|15.999|79.605|0
+Lingaraopalem|Palnadu|14|16.207|80.212|0
+Lingamguntla Agraharam|Palnadu|14|16.221|80.031|0
+Lingalapadu|Spsr Nellore|14|14.701|79.867|0
+Lakshmipuram B.O-S|Spsr Nellore|14|14.520|79.825|1
+Lebur|Spsr Nellore|14|14.477|80.070|0
+Lautan|Sitamarhi|10|26.269|85.429|0
+Laukahi Sukhasan|Purnia|10|25.777|87.475|0
+Lalganj|Purnia|10|25.730|87.485|0
+Laxmipur Lalchand|Madhepura|10|25.929|86.791|0
+Lalkuria|Madhepura|10|25.929|86.791|0
+Laxmipur|Supaul|10|26.157|86.796|0
+Laharnia|Supaul|10|26.129|86.890|0
+Lilhaul|Samastipur|10|25.863|85.781|0
+Lattipur|Sitamarhi|10|26.522|85.524|1
+Lamichaur|Gopalganj|10|26.449|84.109|0
+Lachhwar|Gopalganj|10|26.370|84.336|0
+Lalgarh|Pashchim Champaran|10|26.804|84.538|0
+Laxmipur|Pashchim Champaran|10|26.893|84.488|0
+Lakshmipuram|Chittoor|14|12.748|78.342|0
+Lingampalli|Y.S.R.|14|14.520|78.880|0
+Lingapuram|Prakasam|14|15.580|79.030|0
+Lingaladinne|Y.S.R.|14|14.723|78.334|0
+Letapalle|Y.S.R.|14|14.519|78.599|0
+Lomada|Y.S.R.|14|14.600|78.223|0
+Lakshmaneswaram|West Godavari|14|16.403|81.688|0
+Lachampur|Adilabad|6|19.695|78.668|0
+Laxmanchanda|Nirmal|6|19.017|78.465|0
+LINGAPUR|Kamareddy|6|18.317|78.308|0
+Lingapur|Karimnagar|6|18.438|79.226|0
+Lingi|Adilabad|6|19.698|78.376|0
+Laknavaram|Mulugu|6|18.187|80.151|0
+Lingannapet|Rajanna Sircilla|6|18.290|78.603|0
+Lingampet|Rajanna Sircilla|6|18.583|78.741|0
+Latra|Gumla|18|22.985|84.914|0
+Lamgarh|Simdega|18|22.622|84.979|0
+Latakel|Simdega|18|22.654|85.042|0
+Longa|Gumla|18|22.850|85.450|0
+Lungtu|Gumla|18|23.950|84.740|0
+Lathakhaman|Simdega|18|22.615|84.496|0
+Latauna|Godda|18|24.826|87.173|0
+Laximipur|Dumka|18|24.348|87.149|0
+Lagdum|Pakur|18|24.348|87.700|0
+Lakhanpur|Dumka|18|24.563|87.250|0
+Lattabar|Dumka|18|24.580|87.010|0
+Landupada|West Singhbhum|18|22.668|85.626|0
+Lawa|East Singhbum|18|22.906|86.386|0
+Linganur|Bagalkot|2|16.504|75.292|0
+Lingadahalli|Ballari|2|15.114|76.655|0
+Ladha (B)|Bidar|2|17.907|77.343|1
+Lakhagadh|Kachchh|5|23.254|69.633|1
+Ludva|Kachchh|5|23.101|69.409|0
+Loharia|Kachchh|5|23.254|69.633|1
+Laliyana|Kachchh|5|23.265|70.538|0
+Loej|Junagadh|5|21.168|70.067|0
+Lunsariya|Morbi|5|22.599|70.996|0
+Limbarwada|Mahisagar|5|23.180|73.430|0
+Lotarva|Tapi|5|20.823|73.276|0
+Lakhali|Tapi|5|21.048|73.383|0
+Lakhawadi|Navsari|5|20.790|73.260|0
+Ladpur|Mahisagar|5|23.229|73.787|0
+Ladvel|Mahisagar|5|23.542|73.511|0
+Limbodara|Mahisagar|5|23.143|73.674|0
+Ladwanti|Bidar|2|17.907|77.343|1
+Lakhanapur|Belagavi|2|16.465|74.428|0
+Lokur|Dharwad|2|15.600|74.973|0
+Lingdhal|Gadag|2|15.516|75.557|0
+Lakshmeshwar Court|Gadag|2|15.131|75.469|0
+Lingadhalli|Koppal|2|15.674|76.342|0
+Lukkeri|Uttara Kannada|2|14.467|74.395|0
+Ladain|Jhajjar|12|28.681|76.511|0
+Lath|Sonipat|12|29.130|76.690|0
+Luddu|Chamba|26|32.553|76.126|1
+Lag Baliana|Kangra|26|31.823|76.212|0
+Lower Tipri|Kangra|26|31.862|76.094|0
+Lohara|Kangra|26|32.086|75.960|0
+Loharli|Hamirpur|26|31.434|76.573|0
+Lehri|Bilaspur|26|31.369|76.448|0
+Lakhnoo|Bilaspur|26|31.226|76.612|0
+Ludder Mahadev|Hamirpur|26|31.634|76.663|0
+Lower Koti|Shimla|26|30.910|77.487|0
+Lanacheta|Sirmaur|26|30.696|77.426|0
+Lohara|Una|26|31.771|76.198|0
+Lalri|Una|26|31.349|76.268|0
+Laridora|Baramulla|15|34.140|74.020|0
+Lakkihally|Chitradurga|2|13.929|76.447|0
+Lakkur|Kolar|2|13.003|77.942|0
+Lakkikuppe|Mysuru|2|12.308|76.637|1
+Lokkanahalli|Chamarajanagara|2|12.047|77.110|1
+Loretto|Dakshina Kannada|2|12.925|75.037|0
+Laila|Dakshina Kannada|2|12.993|75.289|0
+Lakholi|Rajnandgaon|20|21.094|81.054|0
+Lamgaon|Surguja|20|23.044|83.353|0
+Lurgikala|Balrampur|20|23.590|83.435|0
+Loharsingh|Raigarh|20|21.836|83.352|0
+Lamdand|Jashpur|20|22.227|83.630|0
+Litipara|Gariyaband|20|21.500|81.500|1
+Limdarha|Mahasamund|20|21.500|81.500|0
+Lahangar|Mahasamund|20|21.500|81.500|0
+Loharsi|Gariyaband|20|21.500|81.500|0
+Lal Kuan|South|1|28.530|77.210|0
+Ludra|Banas Kantha|5|24.100|71.735|0
+Laxmipura|Banas Kantha|5|24.234|72.062|1
+Lodrani|Banas Kantha|5|24.429|71.383|0
+LINGSHED|Leh Ladakh|33|34.153|77.577|1
+Lankarchey|Kargil|33|34.477|76.277|1
+Laroka|Rajouri|15|33.323|74.418|1
+Loran|Poonch|15|33.474|74.309|1
+Logripora|Anantnag|15|34.338|74.439|0
+Later Chadoora|Budgam|15|34.077|74.670|1
+Lasjan|Srinagar|15|34.126|74.609|0
+Lakrakhanda|Bokaro|18|23.644|86.116|0
+Lakarka|Dhanbad|18|23.784|86.295|0
+Laxmantunda|Giridih|18|23.590|86.200|0
+Leda|Giridih|18|24.240|86.130|1
+Lengwa|Chatra|18|24.206|84.871|0
+Lohandi|Hazaribagh|18|23.994|85.369|1
+Lapanga Colliery|Ramgarh|18|23.628|85.520|0
+Lari|Ramgarh|18|23.660|85.468|1
+Latu|Latehar|18|23.943|84.718|0
+Latdag|Garhwa|18|24.188|83.808|1
+Lawahikalan|Garhwa|18|24.188|83.808|1
+Lamarikala|Garhwa|18|24.188|83.808|1
+Latpauri|Palamu|18|24.453|83.886|0
+Loharsi|Palamu|18|23.429|85.236|0
+Loinga|Palamu|18|24.037|84.262|1
+Lowahatu|Ranchi|18|23.368|85.313|1
+Lagam|Ranchi|18|23.362|85.865|0
+Leyangi|West Singhbhum|18|22.532|85.819|0
+Lingad|Surat|5|21.337|72.747|0
+Lavet|Surat|5|21.337|72.747|0
+Luvara|Surat|5|21.450|73.321|0
+Lotia|Chhotaudepur|5|15.593|73.173|0
+Lingsthali|Vadodara|5|15.590|73.180|0
+Luna|Vadodara|5|15.590|73.060|0
+Lamdapura|Vadodara|5|15.590|73.350|0
+Landa|Ambala|12|30.224|76.881|0
+Likhi|Palwal|12|28.041|77.282|1
+Laduwas|Fatehabad|12|29.685|75.576|0
+Lalauda|Fatehabad|12|29.721|75.903|0
+Litani|Hisar|12|29.507|76.338|0
+Lehangewala|Sirsa|12|29.546|74.975|1
+Lodhar|Jind|12|29.475|76.191|1
+Lohari|Panipat|12|29.393|76.900|1
+Lukhi|Kurukshetra|12|29.956|76.813|0
+Landi|Kurukshetra|12|29.973|76.830|0
+Lapkaman|Ahmadabad|5|23.129|72.498|0
+Lunva|Mahesana|5|23.605|72.447|1
+Laxmipura|Mahesana|5|23.605|72.447|1
+Lalpur|Sabar Kantha|5|23.791|73.023|1
+Laloda|Sabar Kantha|5|23.822|73.015|0
+Lalpur|Arvalli|5|23.486|73.300|1
+Lonhtpur|Amreli|5|20.587|71.231|0
+Longdi|Bhavnagar|5|21.212|71.888|0
+Lusdi|Bhavnagar|5|21.106|71.636|0
+Lakhavad Moti|Rajkot|5|22.265|71.320|0
+Limbuda|Jamnagar|5|22.610|70.290|0
+Lakhabaval|Jamnagar|5|22.410|69.990|0
+Lamdangmei|Kangpokpi|24|24.719|93.633|0
+Lamphou Charu|Chandel|24|24.265|94.008|0
+Latingkhal|Jiribam|24|24.735|93.105|0
+Langmeidong|Kakching|24|24.383|93.651|0
+Leingangching|Chandel|24|24.649|93.993|0
+Lamlai|Imphal East|24|24.865|94.045|0
+Langol Housing Complex|Imphal West|24|24.824|93.902|0
+Lungphu|Kamjong|24|24.995|94.429|0
+Lukhambi|Noney|24|24.863|93.557|0
+Lamkang Khunou|Tengnoupal|24|24.409|94.060|0
+Lamlong Khullen|Tengnoupal|24|24.508|94.112|0
+Liyai Khunou|Senapati|24|25.489|94.291|0
+Leisan|Pherzawl|24|25.498|94.126|0
+Lourembam|Kangpokpi|24|24.732|93.810|0
+Lungthar|Kangpokpi|24|25.172|94.433|0
+Lungdai|Kolasib|22|23.882|92.741|0
+Laisawral|Lunglei|22|23.265|92.476|0
+Lungbun|Saiha|22|22.471|93.101|0
+Latawh|Saiha|22|22.346|92.964|0
+LENCHIM|Serchhip|22|23.341|92.943|1
+Longkong|Mokokchung|27|26.390|94.617|0
+Lephori|Phek|27|25.612|94.623|0
+Longnak|Mokokchung|27|26.499|94.439|0
+Longtokur|Tuensang|27|26.137|94.697|0
+Lukhuyimi|Zunheboto|27|26.031|94.587|0
+Ludhua Tea Estate|South Tripura|25|23.541|91.492|1
+Laxmicherra|South Tripura|25|23.541|91.492|1
+Ligok Kayi|West Siang|31|28.883|94.272|0
+Lirum|West Siang|31|28.338|94.291|0
+Longran Village|Changlang|31|27.125|95.423|0
+Lemiking|Upper Subansiri|31|28.343|93.595|0
+Lingbuk Riamukh|Upper Subansiri|31|28.163|94.921|0
+Lengdam|Upper Subansiri|31|28.103|93.583|0
+Linko|Upper Subansiri|31|27.494|93.373|0
+Lamdik|Upper Subansiri|31|28.137|94.828|0
+Laa|Upper Subansiri|31|27.514|94.125|0
+Lebri|Upper Subansiri|31|27.512|94.236|0
+Lokpeng|East Siang|31|28.134|94.552|0
+Longfong|Longding|31|26.779|95.290|0
+Longkhaw|Longding|31|26.461|95.141|0
+Longliang|Longding|31|26.520|95.300|0
+Lumla H.Q.|Tawang|31|27.324|91.434|0
+Lungte|Shi Yomi|31|28.361|94.236|0
+Longchong - II|Changlang|31|27.202|96.223|0
+Longvi|Changlang|31|27.166|96.354|0
+Lathao|Namsai|31|27.737|95.912|0
+Lodokore|Kurung Kumey|31|27.566|93.454|0
+LAGMA|Balaghat|9|21.780|80.214|1
+Ladsada|Balaghat|9|21.780|80.214|1
+LINGMARA|Balaghat|9|21.780|80.214|1
+Lapti|Mandla|9|22.941|80.456|1
+Lalpur|Dindori|9|23.008|80.937|1
+Laloi|Bhopal|9|23.640|77.330|0
+Laxmipur|Panna|9|24.744|80.277|0
+Lakhpuri|Akola|0|20.840|77.360|0
+Lehani|Washim|0|20.110|76.930|0
+Linga Kotwal|Washim|0|20.070|76.830|0
+Lohgaon|Amravati|0|20.600|77.680|0
+Ladki|Amravati|0|21.250|77.940|0
+Lahegaon|Amravati|0|21.210|77.960|0
+Linga|Amravati|0|21.520|78.420|0
+Loni|Amravati|0|21.470|78.210|0
+Lanjud|Buldhana|0|20.794|76.695|0
+Lawhala|Buldhana|0|20.151|76.568|0
+LAMBORI|Chandrapur|0|19.650|79.000|0
+Likhatwada|Gadchiroli|0|20.081|80.463|0
+Lendaritola|Gadchiroli|0|19.761|80.115|1
+Londholi|Chandrapur|0|20.062|79.884|0
+Ladbori|Chandrapur|0|20.312|79.631|0
+Lowa S|Gadchiroli|0|18.970|80.150|0
+Lendezari|Bhandara|0|21.491|79.580|0
+Lonara|Gondia|0|21.270|79.880|0
+Lamheta Ghat|Jabalpur|9|23.109|79.828|0
+Lonsara Khurd|Barwani|9|22.011|74.976|0
+Likhi|Khargone|9|22.060|75.410|0
+Ladusa|Mandsaur|9|23.879|76.198|0
+Lasudia Ila|Mandsaur|9|24.082|76.517|0
+Lasudiya Surajmal|Ratlam|9|23.610|75.740|0
+Lakhanvaas|Rajgarh|9|23.800|77.166|0
+Lotiakrishna|Agar Malwa|9|24.936|76.141|0
+Lasuldiya Malak|Shajapur|9|23.249|76.835|0
+Ladavad|Shajapur|9|23.376|76.566|1
+Laturi Gehlot|Agar Malwa|9|23.929|76.216|0
+Lakhanwas|Guna|9|24.150|77.100|0
+Lukwasa|Shivpuri|9|25.100|77.590|0
+Lewa|Shivpuri|9|25.170|77.460|0
+Lalpur|Shivpuri|9|25.520|78.070|0
+Larayata|Datia|9|25.627|78.504|0
+Laxmiganj Mandi|Gwalior|9|26.200|78.151|0
+Lingadahalli|Tumakuru|2|13.888|76.899|0
+Lakshmisagara|Tumakuru|2|13.775|76.819|0
+Lonbehel|Yavatmal|0|20.063|77.951|0
+Lakh Rayachi|Yavatmal|0|20.105|77.714|0
+Lasina|Yavatmal|0|20.394|78.129|0
+Lonand|Solapur|0|17.799|75.514|1
+Lakhewadi|Pune|0|17.949|74.989|0
+Landewadi|Pune|0|18.988|73.924|0
+Loni Deokar|Pune|0|18.210|74.927|0
+Lasurna|Pune|0|18.110|75.020|0
+Laxmiwadi|Ahmednagar|0|19.787|74.471|0
+Londewadi|Solapur|0|17.806|75.641|0
+Lohgaon|Aurangabad|0|19.602|75.268|0
+Loni KH|Aurangabad|0|19.578|74.470|0
+Ladsawangi|Aurangabad|0|19.876|75.343|0
+Lohangi|Chhindwara|9|21.685|78.932|0
+Lingajatlapur|Chhindwara|9|21.626|78.458|0
+Luharia|Hoshangabad|9|22.706|77.767|1
+Lanjhi|Hoshangabad|9|22.706|77.767|1
+Lilwani|Narsinghpur|9|22.946|79.188|1
+Lalitpur|Satna|9|24.233|80.772|0
+Lakhroni|Damoh|9|23.923|79.206|0
+Lorha|Umaria|9|23.520|80.770|0
+Laharpur|Anuppur|9|23.600|81.810|0
+Lamsarai|Anuppur|9|22.870|81.460|0
+Lila Tola|Anuppur|9|22.944|81.392|0
+Lapta|Anuppur|9|22.970|81.870|0
+Looti|Singrauli|9|24.020|82.490|1
+Lagdha|Vidisha|9|23.758|78.190|0
+Lohari|Dhar|9|22.601|75.300|1
+Liha Khedi|Aurangabad|0|20.273|75.618|0
+Longaon|Jalna|0|19.839|75.887|0
+Lonighat|Beed|0|18.698|75.611|0
+Lahuri|Beed|0|18.782|76.017|0
+Laul|Beed|0|19.096|76.190|0
+Lamkani|Dhule|0|21.086|74.569|0
+Lakdya Hanuman|Dhule|0|21.395|75.038|0
+Lahan|Nanded|0|19.281|77.464|0
+Loni|Latur|0|18.371|77.135|0
+Lanjeshwar|Osmanabad|0|18.625|75.600|0
+Lohata (East)|Osmanabad|0|18.572|76.018|0
+Lohgaon|Osmanabad|0|17.805|76.216|0
+Lohara BK|Hingoli|0|19.523|77.148|0
+Lohgaon|Hingoli|0|19.693|77.045|0
+Ladghar|Ratnagiri|0|17.763|73.199|0
+Lonarwadi|Sangli|0|16.940|74.950|0
+Landgewadi|Sangli|0|16.660|74.550|0
+Limb|Sangli|0|17.040|74.610|0
+Ladegaon|Sangli|0|16.960|74.220|0
+Lore i|Sindhudurg|0|16.396|73.736|0
+Lore II|Sindhudurg|0|16.412|73.764|0
+Lonshi|Raigad|0|18.212|73.280|0
+Lohar Majra Khurd|Fatehgarh Sahib|11|30.760|76.400|0
+Lataur|Fatehgarh Sahib|11|30.550|76.400|0
+Lehal Kalan|Sangrur|11|29.878|75.856|0
+Ludhar|Amritsar|11|31.710|74.980|0
+Lakhmir Wala|Mansa|11|29.860|75.393|0
+Laleana|Bathinda|11|29.995|75.022|0
+Lohara|Sri Muktsar Sahib|11|30.061|74.613|0
+Ladhuwala Uttar|Fazilka|11|30.567|74.246|0
+Lakho Ke Behram|Firozepur|11|30.843|74.397|0
+Loham|Firozepur|11|30.918|74.616|0
+Lachowal|Hoshiarpur|11|31.460|75.480|0
+Lakhpur|Kapurthala|11|31.224|75.771|0
+Laroi|Jalandhar|11|31.326|75.577|0
+Littran|Jalandhar|11|31.218|75.769|0
+Leeri|Ajmer|8|26.220|74.530|0
+Lulwa|Ajmer|8|26.100|74.316|0
+Lalai|Ajmer|8|26.040|75.100|0
+Luharikala|Bhilwara|8|25.620|75.345|0
+Lasadia|Bhilwara|8|25.338|74.421|0
+Luhapank|Sambalpur|13|21.075|84.408|0
+Lahandabud|Sundargarh|13|22.173|84.538|1
+Ledhimong|Sundargarh|13|22.173|84.538|1
+Lipaspali|Sundargarh|13|21.843|83.617|0
+Lankahuda|Sundargarh|13|22.173|84.538|1
+Lalei|Sundargarh|13|21.774|84.954|0
+Lembhai|Ganjam|13|19.954|84.622|0
+Lochapada|Ganjam|13|19.353|84.784|0
+L.N.Pur|Ganjam|13|19.221|84.514|0
+Labanyagada|Gajapati|13|18.815|84.323|0
+Lanji|Nuapada|13|20.267|82.672|0
+Lodra|Nuapada|13|20.441|82.642|1
+Londonpada|Boudh|13|20.787|84.271|1
+Lamapadar|Kandhamal|13|20.134|84.129|1
+Landabali|Kandhamal|13|20.134|84.129|1
+Litter|Ludhiana|11|30.802|75.832|1
+Lodhiwal|Ludhiana|11|31.214|75.115|0
+Lohgarh|Ludhiana|11|30.802|75.832|1
+Lumberdung|Tawang|31|27.568|91.846|0
+Lebrang|Tawang|31|27.366|91.502|0
+Leporiang H.Q.|Papum Pare|31|27.136|93.202|0
+Laldingabari|Dhalai|25|23.906|91.991|1
+Lymphuid|Ri Bhoi|28|26.013|92.254|0
+Laitkynsew|East Khasi Hills|28|25.574|91.879|1
+Lyngiong|East Khasi Hills|28|25.574|91.879|1
+Lawbah|East Khasi Hills|28|25.574|91.879|1
+Laitkseh|West Khasi Hills|28|25.600|91.028|1
+Laitlyngkot|East Khasi Hills|28|25.574|91.879|1
+Lower Nekora|South Garo Hills|28|25.187|90.971|0
+Laskarpara (Hajong)|West Garo Hills|28|25.892|90.346|0
+Laskarpara (Garo)|West Garo Hills|28|25.892|90.346|0
+Lakhananath Road|Baleshwar|13|21.841|87.219|0
+Laxminarayanpur|Puri|13|20.120|85.802|0
+Lakkinaickenpatti|Tirupathur|4|12.461|78.504|0
+Lakkamanaickenpatti|Tiruppur|4|10.872|77.644|0
+Lingampatti|Tuticorin|4|9.179|77.912|0
+Ladanendal|Sivaganga|4|9.810|78.290|0
+Lakshminayakanpatti|Theni|4|9.904|77.311|0
+Levinjipuram|Tirunelveli|4|8.165|77.579|0
+Ladi Ka Bas|Dausa|8|27.671|75.978|0
+Lanka|Dausa|8|26.827|76.323|1
+Ladera|Jaipur|8|26.900|75.790|1
+Lasadiya|Jaipur|8|26.900|75.790|1
+Loharwada|Jaipur|8|26.797|74.952|0
+Luloj|Karauli|8|26.349|76.752|0
+Lorwara|Sawai Madhopur|8|26.144|76.312|0
+Langera|Barmer|8|25.724|71.360|0
+Legon Ki Dhani|Barmer|8|26.131|71.931|0
+Lukhu|Barmer|8|25.158|71.394|0
+Lapla|Barmer|8|25.882|71.617|0
+Leelsar|Barmer|8|25.496|71.412|0
+Lakhau|Churu|8|28.359|75.086|0
+Lohsana Bara|Churu|8|28.430|75.188|0
+Laseri|Churu|8|28.708|75.483|0
+Loha|Churu|8|28.004|74.613|0
+Lalpur|Jhunjhunu|8|28.246|75.423|0
+Lumawas|Jhunjhunu|8|28.062|75.227|0
+LIC Colony|Chengalpattu|4|12.905|80.091|0
+Lauriston|The Nilgiris|4|11.570|76.500|0
+Lakha|Jaisalmer|8|26.916|70.908|1
+Laxmansar|Jaisalmer|8|26.528|71.295|0
+Laxman Nagar|Jodhpur|8|27.151|73.038|0
+Lodta Haridasot|Jodhpur|8|26.730|72.423|0
+Ledi|Nagaur|8|27.650|74.400|0
+Ladawa|Nagaur|8|26.470|74.061|0
+Lunsara|Nagaur|8|27.143|74.400|1
+Lototi|Pali|8|26.235|73.906|0
+Lampuwa|Sikar|8|27.371|75.483|0
+Ladavaram|Ranipet|4|12.851|79.354|0
+Luhasila|Mayurbhanj|13|21.812|86.714|1
+Lodhachua|Nayagarh|13|20.110|85.392|0
+Luthurpank|Sonepur|13|20.968|84.070|0
+Landapathar|Balangir|13|20.541|83.309|0
+Lenjha|Balangir|13|20.293|83.091|0
+Luthurbandh|Balangir|13|20.182|83.214|0
+Lodhani|Dhenkanal|13|20.875|85.315|0
+Lungajhar|Kendujhar|13|21.564|85.747|1
+Lupursingha|Bargarh|13|21.265|83.762|0
+Laigura|Sambalpur|13|21.829|84.433|0
+Laidaguma|Sambalpur|13|21.745|84.441|0
+Lapanga|Sambalpur|13|21.725|84.013|0
+Lasadiaya Kalan|Chittorgarh|8|25.163|74.400|0
+Lankai|Banswara|8|23.218|74.203|0
+Limthan|Banswara|8|23.459|74.409|0
+Lilwasa|Dungarpur|8|23.859|74.007|0
+Likhatiya|Dungarpur|8|23.534|73.898|0
+Lawadar|Tonk|8|26.051|75.836|0
+Lohagarh|Pratapgarh|8|23.986|74.258|0
+Lakadwas|Udaipur|8|24.550|73.810|0
+Luhesor|Bharatpur|8|27.637|77.220|0
+Luhasa|Bharatpur|8|27.241|77.205|0
+Ladamka|Bharatpur|8|27.178|77.289|1
+Laxmanpur Pilakh|Kanpur Dehat|7|26.571|79.737|0
+Lohari|Kanpur Dehat|7|26.330|80.129|0
+Lotna|Unnao|7|26.467|80.943|0
+Laxmanpur|Barabanki|7|26.835|81.151|0
+Lalmanpur|Ambedkar Nagar|7|26.301|83.044|0
+Lodipur|Ambedkar Nagar|7|26.495|82.593|0
+Lodhaura|Ayodhya|7|26.689|81.671|0
+Lodipur Utrawan|Rae Bareli|7|26.320|80.900|0
+Lauli|Sitapur|7|27.328|80.563|0
+Lashkarpur|Sitapur|7|27.494|80.997|0
+Lama Bankata|Sultanpur|7|26.256|82.077|0
+Liti|Bageshwar|21|29.946|79.903|0
+Lorli|Dehradun|21|30.702|77.870|0
+Langwalyun Bagar|Pauri Garhwal|21|30.197|78.804|0
+Leti|Champawat|21|29.390|80.260|0
+Latasera|Uttar Kashi|21|30.781|78.616|0
+Lokpur|Birbhum|3|23.867|87.284|0
+Labanchoa|Murshidabad|3|24.075|88.037|0
+Lakshmipur|Nadia|3|23.510|88.590|0
+Lohai|Mathura|7|27.470|77.690|0
+Leondi|Prayagraj|7|25.303|81.817|0
+Lotarh|Prayagraj|7|25.453|81.827|0
+Lakshagrih|Prayagraj|7|25.453|81.827|0
+Lohinda|Jaunpur|7|25.860|81.860|0
+Leduka|Jaunpur|7|25.844|82.454|1
+Lusa|Mirzapur|7|24.889|82.813|0
+Lala Bazar|Pratapgarh|7|21.778|81.878|0
+Laroo|Pratapgarh|7|21.455|81.365|0
+Laxmaneshwar Nath Dham|Pratapgarh|7|21.455|81.365|0
+Lakhipur Kapsa|Pratapgarh|7|21.455|81.545|0
+Laskarpur|Varanasi|7|25.494|83.013|0
+Laxmangarh|Chandauli|7|25.281|83.119|0
+Laxamanpatti|Bhadohi|7|25.360|82.510|0
+Lilwal|Hardoi|7|27.470|80.206|0
+Loomamau|Hardoi|7|27.135|80.530|0
+Lakhaha|Kheri|7|27.910|80.610|0
+Lahabari|Kheri|7|28.060|81.120|0
+Luhari|Baghpat|7|29.070|77.190|0
+Lalyana|Baghpat|7|28.859|77.391|0
+Lumb|Baghpat|7|29.260|77.220|0
+Ladanpur|Amroha|7|28.954|78.259|0
+Lakhauri Jalalpur|Sambhal|7|29.043|78.751|0
+Lashkarpur|Saharanpur|7|30.001|77.708|0
+Laxmanpur|Shahjahanpur|7|27.884|79.912|0
+Lalitpur|Mau|7|25.290|83.080|0
+Lakkha Baundi|Bahraich|7|27.555|81.486|0
+Laluhi|Bahraich|7|27.571|81.598|0
+Lakshmi Janardanpur|24 Paraganas South|3|21.864|88.427|0
+Lalchandpur|Alipurduar|3|26.980|88.680|0
+Lalbazar PartII|Coochbehar|3|26.110|89.270|0
+Langalgram|Coochbehar|3|26.300|89.680|0
+Lama Goan|Darjeeling|3|27.061|88.144|0
+Lohapool|Kalimpong|3|26.969|88.419|0
+Luing|East District|34|27.360|88.590|0
+Lingtam|Pakyong|34|27.230|88.750|0
+Lingee|East District|34|27.370|88.440|0
+Lalbazar|Paschim Bardhaman|3|23.737|86.837|0
+Latbeliara|Bankura|3|23.080|87.329|0
+Layekbandh|Bankura|3|23.188|87.300|0
+Lokhesole|Bankura|3|23.080|87.329|0
+Louda|Bankura|3|23.145|87.204|0
+Lakhuria|Purba Bardhaman|3|23.550|87.820|0
+Lohar|Purba Bardhaman|3|23.450|88.100|0
+Lakhi|Medinipur East|3|21.992|87.821|0
+Laluka|Hooghly|3|22.650|88.380|0
+Lakshmanpur|Howrah|3|22.634|88.272|0
+Lakhichak|Medinipur West|3|22.346|87.232|0
+Laxmipur|Medinipur West|3|22.823|87.614|0
+Lata|Purulia|3|22.809|86.488|0
+Lara|Purulia|3|23.352|86.764|0
+Lodhurka|Purulia|3|23.355|86.534|0
+Lakhra|Purulia|3|23.146|86.712|0
+Lalpur|Medinipur East|3|22.059|87.804|1
+Laheriasarai|Darbhanga|10|26.119|85.904|0
+Lakkur|Cuddalore|4|11.470|79.010|0
+L C Hathras|Hathras|7|27.606|78.054|0
+Luhiapur|Auraiya|7|26.471|79.571|0
+Ladhwari|Lalitpur|7|24.580|78.420|1
+Lotan|Siddharth Nagar|7|27.374|83.153|0
+Labnapar|Basti|7|26.920|82.736|0
+Langra Bazar|Deoria|7|26.350|83.770|0
+Lerha|Deoria|7|26.390|83.770|1
+Ledi|Maharajganj|7|27.331|83.762|0
+Lohra|Banda|7|25.550|80.949|0
+Lodhwara|Chitrakoot|7|25.249|80.916|0
+Lokpur|Kannauj|7|27.124|79.438|0
+Lakh|Kannauj|7|26.952|79.645|0
+Lahra|Farrukhabad|7|27.551|79.344|0
+Lakhanpur|Farrukhabad|7|27.551|79.344|0
+Ladigaon|Fatehpur|7|25.926|80.814|0
+Lakshmipuram|Virudhunagar|4|9.350|77.690|0
+Lalpuram|Cuddalore|4|11.430|79.730|0
+Lembalakudi|Pudukkottai|4|10.290|78.760|0
+Lingampet|Kamareddy|6|18.242|78.132|0
+Lal Bahadurnagar|Ranga Reddy|6|17.344|78.555|0
+Lakkireddy Palli|Y.S.R.|14|14.185|78.698|0
+Lavanur|Y.S.R.|14|14.706|78.151|0
+Lankalakoderu|West Godavari|14|16.528|81.686|0
+Lakkavaram S.O (West Godavari)|Eluru|14|17.348|81.172|0
+Lakshmipuram|Spsr Nellore|14|14.460|79.997|0
+L B Colony|Visakhapatanam|14|17.734|83.339|0
+Laluk|Lakhimpur|17|27.119|93.930|0
+Lilabari AF|Lakhimpur|17|27.174|94.055|0
+Lumding|Hojai|17|26.349|92.701|0
+Letekujaan|Golaghat|17|26.583|93.800|0
+Lakhipur S.O (Goalpara)|Goalpara|17|26.035|90.308|0
+Langting|Dima Hasao|17|24.824|92.802|0
+Lakhanpuri|Raipur|20|20.395|81.427|0
+Loni Road|Shahdara|1|28.692|77.304|0
+Lothal Bhurkhi RS|Ahmadabad|5|22.520|72.245|0
+Lanva|Patan|5|15.593|72.329|1
+Limbhoi|Arvalli|5|23.853|72.953|0
+Lusadia|Arvalli|5|23.690|73.465|0
+Lal Bunglow|Jamnagar|5|22.470|70.066|0
+Lalpur SO Jamnagar|Jamnagar|5|22.486|70.135|0
+Latipur|Jamnagar|5|22.596|70.540|0
+Laija|Kachchh|5|22.890|69.216|0
+Lachharas|Narmada|5|21.905|73.545|0
+Lasundra|Kheda|5|22.753|72.684|0
+Limdi|Dohad|5|23.009|74.157|0
+Line Par Bahadurgarh|Jhajjar|12|28.681|76.903|0
+Lambloo|Hamirpur|26|31.669|76.586|0
+Lote SO Lahul Spiti|Lahul And Spiti|26|32.602|76.938|0
+Ladbharole|Mandi|26|31.928|76.705|0
+Langate|Kupwara|15|34.376|74.305|0
+Lal Bazar|Srinagar|15|34.061|74.817|0
+Lodna SO Dhanbad|Dhanbad|18|23.797|86.434|0
+Legislators Home|Bengaluru Urban|2|12.984|77.590|0
+Lachyan|Vijayapura|2|17.275|75.969|0
+Lakkundi|Gadag|2|15.389|75.719|0
+Lakkavalli|Chikkamagaluru|2|13.703|75.656|0
+Lalanakere|Hassan|2|12.935|76.626|0
+Lamta|Balaghat|9|22.113|80.136|0
+Lanji|Balaghat|9|21.506|80.548|0
+Laundi|Chhatarpur|9|24.900|79.600|0
+Lordganj|Jabalpur|9|23.176|79.934|0
+Laduna|Mandsaur|9|24.082|75.606|1
+Lashkar City|Gwalior|9|26.203|78.162|0
+Loutolim|South Goa|30|15.341|73.980|0
+Liberty Garden|Mumbai Suburban|0|19.187|72.848|0
+Lakhni|Bhandara|0|21.069|79.834|0
+Limbgove|Satara|0|17.791|74.009|0
+Latur Bazar|Latur|0|18.426|76.574|0
+Lamlong|Imphal East|24|24.822|93.961|0
+Lengpui Airport|Aizawl|22|23.726|92.719|0
+Lunglei M.D.G|Aizawl|22|22.890|92.744|0
+Laitumkhrah|East Khasi Hills|28|25.572|91.899|0
+Laxmiposi|Mayurbhanj|13|21.921|86.423|0
+Labanikhiachhak|Puri|13|19.813|85.831|0
+Lahunipara|Sundargarh|13|21.881|84.936|0
+Landran|S.A.S Nagar|11|30.695|76.665|0
+Lutheri|Rupnagar|11|30.838|76.432|0
+Labour Colony SO Ludhiana|Ludhiana|11|30.890|75.860|0
+Lohora|Ludhiana|11|30.848|75.891|0
+Ludhiana Kty|Ludhiana|11|30.916|75.845|0
+Lalton Kalan|Ludhiana|11|30.844|75.780|0
+Longowal|Barnala|11|30.196|75.682|0
+Lambi|Sri Muktsar Sahib|11|30.058|74.610|0
+Ladhana Jhikka|Shahid Bhagat Singh Nagar|11|31.215|76.024|0
+Legislative Assembly|Jaipur|8|26.892|75.798|0
+Ladnun Lsg|Nagaur|8|27.644|74.406|0
+Ladnuncity|Nagaur|8|27.649|74.400|0
+Lunawa|Pali|8|25.133|73.319|0
+Losal Bazar|Sikar|8|27.400|74.917|0
+Lloyds Estate|Chennai|4|12.937|80.939|0
+Lovedale|The Nilgiris|4|11.349|76.803|0
+Leigh Bazaar|Salem|4|11.656|78.141|0
+Lalpet|Cuddalore|4|11.290|79.570|0
+Labbaikudikadu|Perambalur|4|11.390|79.200|0
+Lakshmangudi|Thiruvarur|4|10.717|79.518|0
+LOHAMANDI|Agra|7|27.190|77.992|0
+Lakhaoti|Bulandshahr|7|28.274|77.555|0
+Lal Darwaza SO Mathura|Mathura|7|27.470|77.690|0
+Leela Dham|Mathura|7|27.293|77.402|0
+Lalgopal Ganj|Prayagraj|7|25.637|81.624|0
+Lisari Gate|Meerut|7|28.968|77.712|0
+Lakhi Gate|Saharanpur|7|29.975|77.540|0
+Laxmiganj|Kushi Nagar|7|26.210|83.260|0
+Labour Camp|Gorakhpur|7|26.757|83.376|0
+Laxmipur Maharajganj|Maharajganj|7|27.264|83.406|0
+LOCOMOTIVE WORKSHOP|Lucknow|7|26.831|80.926|0
+Loni Katra|Lucknow|7|26.889|81.002|0
+Lohar Bagh|Sitapur|7|27.564|80.680|0
+Landhaura|Haridwar|21|29.795|77.908|0
+Labpur|Birbhum|3|23.818|87.802|0
+LRSarani|Kolkata|3|22.538|88.349|0
+Laudoha|Paschim Bardhaman|3|23.663|87.307|0
+Lalbandh|Bankura|3|23.319|87.462|0
+Lowada|Medinipur West|3|22.448|87.630|0
+Lashkar Gah||39|31.594|64.372|0
+Lushnje||41|40.942|19.705|0
+Lac||41|41.636|19.713|0
+Lucapa||43|-8.419|20.745|0
+Luanda||43|-8.837|13.234|0
+Luena||43|-11.783|19.917|0
+Lubango||43|-14.917|13.492|0
+Longonjo||43|-12.907|15.253|0
+Lobito||43|-12.364|13.536|0
+Lujan||44|-34.570|-59.105|0
+Los Polvorines||44|-34.503|-58.706|0
+La Plata||44|-34.921|-57.955|0
+La Paz||44|-30.742|-59.645|0
+Lincoln||44|-34.866|-61.530|0
+Libertador General San Martin||44|-23.806|-64.788|0
+Las Brenas||44|-27.090|-61.082|0
+La Rioja||44|-29.411|-66.851|0
+La Calera||44|-31.344|-64.335|0
+Lustenau||45|47.426|9.659|0
+Linz||45|48.306|14.286|0
+Lend||45|47.083|15.416|0
+Liverpool||46|-33.919|150.926|0
+Launceston||46|-41.439|147.135|0
+Langwarrin||46|-38.167|145.167|0
+Lalor||46|-37.667|145.017|0
+Logan City||46|-27.639|153.109|0
+Lankaran||48|38.754|48.851|0
+Lokbatan||48|40.326|49.734|0
+Lalmonirhat||51|25.917|89.446|0
+Laksham||51|23.240|91.121|0
+Lalmohan||51|22.338|90.737|0
+Lakshmipur||51|22.944|90.830|0
+Louvain-la-Neuve||52|50.668|4.614|0
+Lommel||52|51.231|5.313|0
+Lokeren||52|51.104|3.993|0
+Lier||52|51.131|4.570|0
+Liege||52|50.634|5.567|0
+Leuven||52|50.880|4.701|0
+Lanaken||52|50.893|5.647|0
+La Louviere||52|50.487|4.188|0
+Leo||53|11.100|-2.107|0
+Lovech||54|43.133|24.717|0
+Lom||54|43.821|23.237|0
+Lokossa||57|6.639|1.717|0
+Llallagua||59|-18.424|-66.584|0
+La Paz||59|-16.500|-68.150|0
+Limoeiro do Norte||60|-5.146|-38.098|0
+Limoeiro||60|-7.875|-35.450|0
+Lajedo||60|-8.664|-36.320|0
+Lago da Pedra||60|-4.287|-45.238|0
+Luziania||60|-16.253|-47.950|0
+Lucas||60|-16.333|-55.933|0
+Louveira||60|-23.086|-46.951|0
+Lorena||60|-22.731|-45.125|0
+Londrina||60|-23.310|-51.163|0
+Lins||60|-21.679|-49.742|0
+Linhares||60|-19.391|-40.072|0
+Limeira||60|-22.565|-47.402|0
+Leopoldina||60|-21.532|-42.643|0
+Lencois Paulista||60|-22.599|-48.800|0
+Leme||60|-22.186|-47.390|0
+Lavras||60|-21.245|-45.000|0
+Laranjeiras||60|-10.806|-37.170|0
+Laranjal Paulista||60|-23.050|-47.837|0
+Lapa||60|-25.770|-49.716|0
+Lages||60|-27.816|-50.326|0
+Lajeado||60|-29.467|-51.961|0
+Laguna||60|-28.483|-48.781|0
+Lagoa Vermelha||60|-28.209|-51.526|0
+Lagoa Santa||60|-19.630|-43.901|0
+Lagoa da Prata||60|-20.023|-45.544|0
+Lagarto||60|-10.917|-37.650|0
+Lauro de Freitas||60|-12.894|-38.327|0
+Lucaya||61|26.533|-78.667|0
+Lobatse||63|-25.224|25.677|0
+Luninyets||64|52.247|26.805|0
+Lida||64|53.883|25.300|0
+Langford||66|48.450|-123.503|0
+Langley||66|49.101|-122.659|0
+La Prairie||66|45.417|-73.499|0
+Laval||66|45.570|-73.692|0
+Leamington||66|42.050|-82.600|0
+Lethbridge||66|49.700|-112.819|0
+Lindsay||66|44.350|-78.733|0
+Lloydminster||66|53.272|-110.023|0
+London||66|42.983|-81.233|0
+Longueuil||66|45.531|-73.518|0
+Levis||66|46.803|-71.178|0
+Ladner||66|49.089|-123.082|0
+Lower Sackville||66|44.776|-63.679|0
+La Haute-Saint-Charles||66|46.890|-71.372|0
+Lusambo||67|-4.975|23.444|0
+Luebo||67|-5.352|21.422|0
+Lubao||67|-5.388|25.749|0
+Lodja||67|-3.521|23.601|0
+Lisala||67|2.151|21.517|0
+Lubumbashi||67|-11.661|27.479|0
+Likasi||67|-10.983|26.738|0
+Libenge||67|3.653|18.636|0
+Loandjili||69|-4.756|11.858|0
+Luzern||70|47.050|8.306|0
+Lugano||70|46.010|8.960|0
+Lausanne||70|46.516|6.633|0
+La Chaux-de-Fonds||70|47.100|6.826|0
+Lancy||70|46.190|6.114|0
+Lakota||71|5.848|-5.682|0
+Lota||72|-37.090|-73.158|0
+Los Angeles||72|-37.470|-72.354|0
+Los Andes||72|-32.834|-70.598|0
+Linares||72|-35.847|-71.593|0
+Limache||72|-33.017|-71.267|0
+Lebu||72|-37.608|-73.654|0
+Lautaro||72|-38.531|-72.437|0
+La Union||72|-40.293|-73.082|0
+La Serena||72|-29.905|-71.249|0
+Lampa||72|-33.286|-70.876|0
+La Ligua||72|-32.452|-71.231|0
+Las Animas||72|-39.809|-73.218|0
+La Pintana||72|-33.583|-70.634|0
+Lo Prado||72|-33.444|-70.726|0
+Loum||73|4.718|9.735|0
+Lolodorf||73|3.233|10.733|0
+Limbe||73|4.024|9.206|0
+Lagdo||73|9.058|13.666|0
+Lhasa||74|29.650|91.100|0
+Laojunmiao||74|39.833|97.733|0
+Loushanguan||74|28.137|106.822|0
+Laixi||74|36.859|120.527|0
+Lushun||74|38.800|121.267|0
+Luqiao||74|28.580|121.375|0
+Luoyang||74|34.684|112.454|0
+Luorong||74|24.406|109.609|0
+Luohe||74|33.564|114.043|0
+Luocheng||74|29.385|104.029|0
+Lucheng||74|31.234|117.281|0
+Lubu||74|23.172|112.283|0
+Luancheng||74|37.879|114.652|0
+Loudi||74|27.734|111.994|0
+Longquan||74|24.672|102.161|0
+Longgang||74|37.652|120.331|0
+Licheng||74|31.428|119.484|0
+Lishui||74|28.460|119.910|0
+Lintong||74|34.378|109.209|0
+Linyi||74|35.063|118.343|0
+Linxia Chengguanzhen||74|35.600|103.206|0
+Linxi||74|39.712|118.450|0
+Linshui||74|36.425|114.205|0
+Linqu||74|36.516|118.540|0
+Linqiong||74|30.416|103.461|0
+Linping||74|30.422|120.297|0
+Linhai||74|28.855|121.145|0
+Lingcheng||74|22.707|110.349|0
+Lincheng||74|19.908|109.686|0
+Linfen||74|36.089|111.519|0
+Lichuan||74|30.300|108.850|0
+Liaocheng||74|36.456|115.978|0
+Lianzhou||74|24.782|112.371|0
+Lianran||74|24.923|102.485|0
+Liangxiang||74|39.736|116.133|0
+Lianjiang||74|21.647|110.282|0
+Leshan||74|29.562|103.764|0
+Lengshuitan||74|26.411|111.596|0
+Lengshuijiang||74|27.688|111.429|0
+Leiyang||74|26.402|112.859|0
+Lecheng||74|25.128|113.350|0
+Laohekou||74|32.386|111.668|0
+Lanzhou||74|36.057|103.840|0
+Lanxi||74|29.216|119.472|0
+Lianyuan||74|27.688|111.664|0
+Langfang||74|39.510|116.695|0
+Laizhou||74|37.181|119.942|0
+Laiyang||74|36.976|120.714|0
+Laiwu||74|36.193|117.657|0
+Laibin||74|23.700|109.267|0
+Lijiang||74|26.869|100.221|0
+Langzhong||74|31.550|105.994|0
+Lianghu||74|29.992|120.898|0
+Lianhe||74|47.133|129.274|0
+Longjing||74|42.771|129.423|0
+Longjiang||74|47.331|123.178|0
+Longfeng||74|46.532|125.104|0
+Liuhe||74|42.240|125.717|0
+Lishu||74|43.305|124.328|0
+Linkou||74|45.286|130.262|0
+Linjiang||74|41.807|126.908|0
+Lingyuan||74|41.240|119.401|0
+Lingdong||74|46.567|131.145|0
+Liaozhong||74|41.506|122.724|0
+Liaoyuan||74|42.904|125.136|0
+Liaoyang||74|41.272|123.173|0
+Langxiang||74|46.950|128.868|0
+Langtoucun||74|40.041|124.335|0
+Lianshan||74|40.764|120.853|0
+Linghai||74|41.165|121.367|0
+Liupanshui||74|26.594|104.833|0
+Los Patios||75|7.838|-72.504|0
+Lorica||75|9.236|-75.814|0
+Libano||75|4.922|-75.062|0
+Leticia||75|-4.215|-69.941|0
+Lerida||75|4.862|-74.910|0
+La Virginia||75|4.900|-75.882|0
+La Union||75|4.533|-76.103|0
+La Tebaida||75|4.453|-75.787|0
+La Mesa||75|5.267|-73.917|0
+La Estrella||75|6.158|-75.643|0
+La Dorada||75|5.448|-74.663|0
+La Ceja||75|6.031|-75.433|0
+Limon||76|9.991|-83.036|0
+Liberia||76|10.635|-85.438|0
+Los Palacios||77|22.589|-83.247|0
+Limonar||77|22.950|-81.411|0
+Las Tunas||77|20.962|-76.951|0
+La Salud||77|22.872|-82.423|0
+Lajas||77|22.415|-80.293|0
+La Habana Vieja||77|23.130|-82.353|0
+Limassol||80|34.684|33.038|0
+Larnaca||80|34.923|33.623|0
+Litvinov||81|50.604|13.618|0
+Litomerice||81|50.533|14.132|0
+Liberec||81|50.767|15.056|0
+Liben||81|50.108|14.475|0
+Langenhorn||82|53.667|10.017|0
+Lurup||82|53.593|9.877|0
+Lunen||82|51.616|7.529|0
+Luneburg||82|53.251|10.414|0
+Ludwigshafen am Rhein||82|49.481|8.446|0
+Ludwigsfelde||82|52.303|13.254|0
+Ludwigsburg||82|48.897|9.192|0
+Ludinghausen||82|51.768|7.444|0
+Ludenscheid||82|51.220|7.627|0
+Luckenwalde||82|52.090|13.168|0
+Lubeck||82|53.869|10.687|0
+Lubbecke||82|52.307|8.614|0
+Lorrach||82|47.615|7.665|0
+Lohne||82|52.666|8.238|0
+Lohmar||82|50.839|7.214|0
+Lippstadt||82|51.674|8.345|0
+Lingen||82|52.521|7.318|0
+Lindlar||82|51.020|7.378|0
+Lindau||82|47.546|9.684|0
+Limburg an der Lahn||82|50.384|8.050|0
+Limbach-Oberfrohna||82|50.859|12.762|0
+Lichterfelde||82|52.433|13.308|0
+Lichtenrade||82|52.398|13.406|0
+Lichtenfels||82|50.146|11.059|0
+Lichtenberg||82|52.514|13.500|0
+Leverkusen||82|51.030|6.984|0
+Leutkirch||82|47.827|10.021|0
+Leonberg||82|48.800|9.017|0
+Lennestadt||82|51.117|8.067|0
+Lengerich||82|52.187|7.860|0
+Lemgo||82|52.028|8.899|0
+Leipzig||82|51.340|12.371|0
+Leinfelden-Echterdingen||82|48.694|9.168|0
+Leimen||82|49.347|8.687|0
+Leichlingen||82|51.106|7.019|0
+Lehrte||82|52.372|9.979|0
+Leer||82|53.232|7.461|0
+Lebach||82|49.411|6.910|0
+Lauf an der Pegnitz||82|49.514|11.282|0
+Lankwitz||82|52.436|13.346|0
+Langenhagen||82|52.448|9.737|0
+Langenfeld||82|51.108|6.948|0
+Langen||82|49.990|8.669|0
+Landshut||82|48.530|12.162|0
+Landsberg am Lech||82|48.048|10.883|0
+Landau in der Pfalz||82|49.198|8.117|0
+Lampertheim||82|49.598|8.473|0
+Lahr||82|48.340|7.869|0
+Lage||82|51.992|8.793|0
+Laatzen||82|52.315|9.797|0
+Las Matas de Farfan||85|18.873|-71.517|0
+La Romana||85|18.427|-68.973|0
+Lardjem||86|35.749|1.548|0
+L’Arbaa Nait Irathen||86|36.631|4.199|0
+Larbaa||86|36.565|3.154|0
+Lakhdaria||86|36.565|3.593|0
+Laghouat||86|33.800|2.865|0
+Loja||87|-3.993|-79.204|0
+La Troncal||87|-2.424|-79.340|0
+Latacunga||87|-0.935|-78.616|0
+La Libertad||87|-2.233|-80.910|0
+Luxor||89|25.699|32.642|0
+Laayoune||90|27.142|-13.188|0
+La Laguna||92|28.485|-16.320|0
+La Pobla de Vallbona||92|39.597|-0.555|0
+Lucena||92|37.409|-4.485|0
+Los Palacios y Villafranca||92|37.162|-5.924|0
+Los Llanos de Aridane||92|28.659|-17.918|0
+Los Barrios||92|36.185|-5.492|0
+Lorca||92|37.671|-1.702|0
+Loja||92|37.169|-4.151|0
+Llucmajor||92|39.491|2.891|0
+Lliria||92|39.629|-0.598|0
+Linares||92|38.095|-3.636|0
+Lepe||92|37.255|-7.204|0
+Lebrija||92|36.921|-6.075|0
+Las Torres de Cotillas||92|38.028|-1.242|0
+Las Palmas de Gran Canaria||92|28.100|-15.413|0
+La Rinconada||92|37.486|-5.981|0
+La Orotava||92|28.391|-16.523|0
+La Oliva||92|28.611|-13.929|0
+La Linea de la Concepcion||92|36.168|-5.348|0
+Lugo||92|43.010|-7.556|0
+Logrono||92|42.467|-2.450|0
+Lloret de Mar||92|41.700|2.846|0
+Lleida||92|41.617|0.622|0
+Leon||92|42.600|-5.570|0
+Leioa||92|43.327|-2.989|0
+Leganes||92|40.327|-3.764|0
+Las Rozas de Madrid||92|40.493|-3.874|0
+La Sagrera||92|41.423|2.186|0
+Lalin||92|42.661|-8.113|0
+Laguna de Duero||92|41.582|-4.723|0
+L'Hospitalet de Llobregat||92|41.360|2.100|0
+Les Corts||92|41.387|2.130|0
+Latina||92|40.389|-3.746|0
+La Bonanova||92|41.406|2.132|0
+l'Alfas del Pi||92|38.581|-0.103|0
+Los Realejos||92|28.385|-16.583|0
+Llefia||92|41.438|2.220|0
+l'Antiga Esquerra de l'Eixample||92|41.389|2.155|0
+la Prosperitat||92|41.443|2.182|0
+la Vila de Gracia||92|41.403|2.157|0
+la Nova Esquerra de l'Eixample||92|41.383|2.149|0
+la Maternitat i Sant Ramon||92|41.381|2.117|0
+la Marina de Port||92|41.360|2.140|0
+la Verneda i la Pau||92|41.424|2.203|0
+Lohja||94|60.249|24.065|0
+Lauttasaari||94|60.159|24.868|0
+Lappeenranta||94|61.059|28.189|0
+Lahti||94|60.983|25.662|0
+Lautoka||95|-17.617|177.450|0
+Labasa||95|-16.433|179.365|0
+Lyon||96|45.748|4.847|0
+Luneville||96|48.593|6.494|0
+Lunel||96|43.678|4.136|0
+Lormont||96|44.877|-0.519|0
+Lorient||96|47.746|-3.366|0
+Loos||96|50.610|3.019|0
+Lons-le-Saunier||96|46.675|5.556|0
+Longjumeau||96|48.695|2.307|0
+Lomme||96|50.644|2.987|0
+Livry-Gargan||96|48.919|2.543|0
+Lisieux||96|49.147|0.229|0
+Limoges||96|45.834|1.248|0
+Lille||96|50.633|3.059|0
+Lievin||96|50.420|2.781|0
+Libourne||96|44.914|-0.242|0
+L'Hay-les-Roses||96|48.779|2.337|0
+Levallois-Perret||96|48.894|2.289|0
+Les Mureaux||96|48.992|1.910|0
+Les Lilas||96|48.880|2.421|0
+Le Puy-en-Velay||96|45.044|3.885|0
+Le Plessis-Robinson||96|48.789|2.271|0
+Le Petit-Quevilly||96|49.413|1.062|0
+Le Perreux-sur-Marne||96|48.850|2.500|0
+Lens||96|50.433|2.828|0
+Le Mee-sur-Seine||96|48.532|2.628|0
+Le Mans||96|48.000|0.205|0
+Le Kremlin-Bicetre||96|48.815|2.361|0
+Le Havre||96|49.494|0.108|0
+Le Grand-Quevilly||96|49.401|1.046|0
+Le Creusot||96|46.807|4.416|0
+Le Chesnay||96|48.822|2.122|0
+Le Cannet||96|43.577|7.019|0
+Le Bouscat||96|44.865|-0.599|0
+Le Blanc-Mesnil||96|48.939|2.461|0
+La Valette-du-Var||96|43.138|5.983|0
+Laval||96|48.073|-0.763|0
+La Teste-de-Buch||96|44.633|-1.145|0
+La Seyne-sur-Mer||96|43.103|5.878|0
+La Roche-sur-Yon||96|46.667|-1.433|0
+La Rochelle||96|46.163|-1.152|0
+Laon||96|49.563|3.627|0
+Lannion||96|48.733|-3.455|0
+Lanester||96|47.761|-3.340|0
+Lambersart||96|50.650|3.033|0
+La Madeleine||96|50.646|3.076|0
+Lagny-sur-Marne||96|48.867|2.717|0
+La Garenne-Colombes||96|48.905|2.247|0
+La Garde||96|43.125|6.010|0
+La Courneuve||96|48.928|2.396|0
+La Ciotat||96|43.175|5.604|0
+La Celle-Saint-Cloud||96|48.850|2.145|0
+Les Ulis||96|48.682|2.169|0
+La Defense||96|48.892|2.239|0
+Libreville||97|0.392|9.454|0
+Lambarene||97|-0.700|10.241|0
+Luton||98|51.880|-0.417|0
+Lowestoft||98|52.475|1.752|0
+Loughborough||98|52.767|-1.200|0
+Long Eaton||98|52.899|-1.271|0
+Londonderry County Borough||98|54.997|-7.309|0
+London||98|51.509|-0.126|0
+Lofthouse||98|53.729|-1.497|0
+Llanelli||98|51.682|-4.162|0
+Livingston||98|55.903|-3.523|0
+Liverpool||98|53.411|-2.978|0
+Littlehampton||98|50.811|-0.541|0
+Litherland||98|53.470|-2.998|0
+Lisburn||98|54.523|-6.035|0
+Lincoln||98|53.227|-0.538|0
+Lichfield||98|52.682|-1.825|0
+Leyland||98|53.698|-2.688|0
+Leighton Buzzard||98|51.917|-0.658|0
+Leigh||98|53.496|-2.520|0
+Leicester||98|52.639|-1.132|0
+Leeds||98|53.796|-1.548|0
+Leatherhead||98|51.297|-0.334|0
+Lancaster||98|54.046|-2.800|0
+Lytham St Annes||98|53.743|-2.997|0
+Lower Earley||98|51.427|-0.920|0
+Letchworth Garden City||98|51.979|-0.227|0
+Lamin||103|13.352|-16.434|0
+Labe||104|11.318|-12.283|0
+Les Abymes||105|16.273|-61.505|0
+Le Moule||105|16.332|-61.347|0
+Le Gosier||105|16.206|-61.493|0
+Livadeia||107|38.436|22.877|0
+Larisa||107|39.637|22.418|0
+Lamia||107|38.900|22.433|0
+La Gomera||108|14.082|-91.054|0
+Linden||111|6.008|-58.307|0
+La Lima||113|15.433|-87.917|0
+La Ceiba||113|15.760|-86.782|0
+Lenbe||115|19.706|-72.403|0
+Leogane||115|18.511|-72.633|0
+Les Cayes||115|18.193|-73.746|0
+Lhokseumawe||117|5.180|97.151|0
+Langsa||117|4.468|97.968|0
+Labuhan Deli||117|3.728|98.674|0
+Luwuk||117|-0.952|122.787|0
+Lumajang||117|-8.133|113.225|0
+Lubuklinggau||117|-3.295|102.861|0
+Loa Janan||117|-0.583|117.095|0
+Lembang||117|-6.812|107.618|0
+Lebaksiu||117|-7.050|109.144|0
+Lawang||117|-7.835|112.695|0
+Lasem||117|-6.692|111.453|0
+Lamongan||117|-7.117|112.417|0
+Lahat||117|-3.785|103.543|0
+Labuan Bajo||117|-8.496|119.888|0
+Labuan||117|-6.378|105.830|0
+Luimneach||118|52.665|-8.623|0
+Lod||119|31.947|34.890|0
+Langarud||122|37.195|50.153|0
+Licata||124|37.103|13.940|0
+Lentini||124|37.286|14.997|0
+Lugo||124|44.421|11.911|0
+Lucera||124|41.505|15.339|0
+Lucca||124|43.844|10.504|0
+Lodi||124|45.310|9.501|0
+Livorno||124|43.544|10.326|0
+Lissone||124|45.612|9.240|0
+Limbiate||124|45.600|9.125|0
+Lido di Ostia||124|41.732|12.277|0
+Legnano||124|45.598|8.915|0
+Legnago||124|45.194|11.302|0
+Lecco||124|45.856|9.397|0
+Lecce||124|40.355|18.172|0
+Latina||124|41.466|12.904|0
+La Spezia||124|44.103|9.824|0
+L'Aquila||124|42.351|13.400|0
+Lanciano||124|42.227|14.390|0
+Lainate||124|45.572|9.027|0
+Ladispoli||124|41.951|12.075|0
+Lumezzane||124|45.648|10.265|0
+Lamezia Terme||124|38.963|16.309|0
+Linstead||126|18.137|-77.032|0
+Lugulu||129|0.393|34.304|0
+Lodwar||129|3.120|35.596|0
+Lamu||129|-2.272|40.902|0
+Lisakovsk||138|52.547|62.500|0
+Lenger||138|42.182|69.886|0
+Luang Prabang||139|19.886|102.135|0
+Leribe||144|-28.872|28.045|0
+Lazdynai||145|54.668|25.207|0
+Luxembourg||146|49.612|6.130|0
+Liepaja||147|56.505|21.011|0
+Larache||149|35.193|-6.156|0
+Lipkovo||155|42.156|21.585|0
+Letpandan||157|17.787|95.751|0
+Lashio||157|22.936|97.750|0
+Le Robert||161|14.678|-60.942|0
+Le Lamentin||161|14.613|-61.000|0
+Liwonde||166|-15.067|35.225|0
+Lilongwe||166|-13.967|33.787|0
+Los Reyes Acaquilpan||167|19.364|-98.977|0
+Linares||167|24.858|-99.568|0
+Lerma de Villada||167|19.289|-99.512|0
+Las Margaritas||167|16.313|-91.981|0
+Las Choapas||167|17.912|-94.096|0
+La Isla||167|18.600|-96.150|0
+Loma Bonita||167|18.107|-95.879|0
+Leyva Solano||167|25.662|-108.637|0
+Los Reyes de Salgado||167|19.590|-102.472|0
+Los Mochis||167|25.793|-108.998|0
+Loreto||167|22.272|-101.989|0
+Leon de los Aldama||167|21.129|-101.674|0
+Las Pintas de Arriba||167|20.574|-103.323|0
+La Piedad||167|20.342|-102.031|0
+La Paz||167|24.144|-110.300|0
+La Orilla||167|17.996|-102.227|0
+Lagos de Moreno||167|21.357|-101.938|0
+La Barca||167|20.288|-102.545|0
+Las Pintitas||167|20.564|-103.302|0
+Licenciado Benito Juarez (Campo Gobierno)||167|24.657|-107.545|0
+Labis||168|2.385|103.021|0
+Labuan||168|5.280|115.248|0
+Lahad Datu||168|5.023|118.329|0
+Lumut||168|4.232|100.630|0
+Lawas||168|4.860|115.409|0
+Limbang||168|4.750|115.000|0
+Ladang Seri Kundang||168|3.286|101.519|0
+Lichinga||169|-13.313|35.241|0
+Lokoja||173|7.797|6.740|0
+Lere||173|10.386|8.573|0
+Lekki||173|6.409|4.092|0
+Lalupon||173|7.468|4.066|0
+Lagos||173|6.454|3.395|0
+Lafiagi||173|8.853|5.416|0
+Lafia||173|8.494|8.515|0
+Leon||174|12.438|-86.878|0
+La Paz Centro||174|12.340|-86.675|0
+Losser||175|52.261|7.004|0
+Loon op Zand||175|51.627|5.075|0
+Lisse||175|52.260|4.557|0
+Leusden||175|52.133|5.432|0
+Lelystad||175|52.508|5.475|0
+Leiderdorp||175|52.158|4.529|0
+Leiden||175|52.158|4.493|0
+Leeuwarden||175|53.201|5.809|0
+Leerdam||175|51.893|5.092|0
+Larvik||176|59.053|10.035|0
+Lahan||177|26.720|86.483|0
+Lower Hutt||178|-41.217|174.917|0
+Liwa||179|24.531|56.563|0
+Las Cumbres||180|9.089|-79.528|0
+La Chorrera||180|8.880|-79.783|0
+La Union||181|-5.402|-80.742|0
+Laredo||181|-8.090|-78.960|0
+La Peca||181|-5.611|-78.435|0
+Lambayeque||181|-6.701|-79.906|0
+Lima||181|-12.043|-77.028|0
+La Oroya||181|-11.519|-75.899|0
+La Rinconada||181|-14.631|-69.446|0
+Lae||183|-6.723|146.996|0
+Lake Sebu||184|6.225|124.710|0
+Lupon||184|6.898|126.010|0
+Lumbang||184|14.297|121.460|0
+Lucena||184|13.931|121.617|0
+Lucban||184|14.114|121.556|0
+Lubao||184|14.941|120.601|0
+Los Banos||184|14.170|121.242|0
+Lopez||184|13.884|122.260|0
+Loma de Gato||184|14.789|120.999|0
+Lipa City||184|13.941|121.163|0
+Lingayen||184|16.022|120.232|0
+Limay||184|14.562|120.598|0
+Liloan||184|10.399|123.999|0
+Libon||184|13.300|123.439|0
+Libertad||184|8.944|125.502|0
+Legaspi||184|13.141|123.741|0
+La Trinidad||184|16.455|120.588|0
+Las Pinas||184|14.451|120.983|0
+Lapu-Lapu City||184|10.310|123.949|0
+La Paz||184|15.441|120.729|0
+Laoag||184|18.198|120.596|0
+La Castellana||184|10.324|123.022|0
+La Carlota||184|10.424|122.921|0
+Loralai||185|30.371|68.598|0
+Lodhran||185|29.534|71.632|0
+Layyah||185|30.961|70.939|0
+Larkana||185|27.559|68.212|0
+Lalian||185|31.825|72.801|0
+Lala Musa||185|32.701|73.957|0
+Lakki||185|32.607|70.912|0
+Lahore||185|31.558|74.351|0
+Ladhewala Waraich||185|32.157|74.116|0
+Lublin||186|51.250|22.567|0
+Lubartow||186|51.460|22.610|0
+Legionowo||186|52.401|20.927|0
+Lubon||186|52.347|16.893|0
+Lubliniec||186|50.669|18.684|0
+Lubin||186|51.401|16.201|0
+Luban||186|51.120|15.288|0
+Leszno||186|51.840|16.575|0
+Legnica||186|51.210|16.162|0
+Lebork||186|54.539|17.750|0
+Levittown||187|18.450|-66.182|0
+Loures||189|38.831|-9.168|0
+Loule||189|37.138|-8.020|0
+Lisbon||189|38.717|-9.133|0
+Linda-a-Velha||189|38.714|-9.242|0
+Leiria||189|39.744|-8.807|0
+Lavradio||189|38.668|-9.052|0
+Laranjeiro||189|37.068|-7.808|0
+Laranjeira||189|38.656|-9.154|0
+Limpio||190|-25.166|-57.486|0
+Lambare||190|-25.347|-57.606|0
+Le Tampon||192|-21.277|55.518|0
+Le Port||192|-20.938|55.294|0
+La Possession||192|-20.929|55.335|0
+Lupeni||193|45.360|23.238|0
+Lugoj||193|45.689|21.903|0
+Leskovac||194|42.998|21.946|0
+Lazarevac||194|44.385|20.256|0
+Lyudinovo||195|53.866|34.448|0
+Lyublino||195|55.677|37.760|0
+Lyubertsy||195|55.677|37.893|0
+Lytkarino||195|55.583|37.905|0
+Lys’va||195|58.109|57.805|0
+Lyskovo||195|56.033|45.042|0
+Luzhniki||195|55.716|37.554|0
+Lukhovitsy||195|54.977|39.044|0
+Luga||195|58.737|29.845|0
+Losino-Petrovskiy||195|55.870|38.201|0
+Lomonosov||195|59.906|29.773|0
+Lodeynoye Pole||195|60.726|33.553|0
+Lobnya||195|56.010|37.482|0
+Livny||195|52.425|37.607|0
+Liski||195|50.984|39.515|0
+Lipetsk||195|52.603|39.571|0
+Likino-Dulevo||195|55.708|38.954|0
+Likhobory||195|55.850|37.567|0
+Lianozovo||195|55.898|37.587|0
+L’govskiy||195|51.631|35.278|0
+Lermontov||195|44.107|42.973|0
+Leonovo||195|55.850|37.650|0
+Leninskiye Gory||195|55.700|37.567|0
+Leninogorsk||195|54.603|52.461|0
+Leningradskaya||195|46.321|39.388|0
+Lefortovo||195|55.767|37.700|0
+Lebedyan’||195|53.019|39.166|0
+Lazarevskoye||195|43.909|39.331|0
+Labinsk||195|44.634|40.736|0
+Levoberezhnyy||195|55.850|37.483|0
+Lesnoy||195|58.637|59.802|0
+Linevo||195|54.459|83.376|0
+Lesosibirsk||195|58.236|92.483|0
+Leninsk-Kuznetsky||195|54.657|86.174|0
+Labytnangi||195|66.657|66.418|0
+Lyantor||195|61.619|72.155|0
+Luchegorsk||195|46.477|134.195|0
+Lesozavodsk||195|45.479|133.428|0
+Lensk||195|60.725|114.928|0
+Langepas||195|61.254|75.212|0
+Lulea||201|65.584|22.155|0
+Lund||201|55.706|13.193|0
+Linkoping||201|58.411|15.622|0
+Lidkoping||201|58.505|13.158|0
+Lidingo||201|59.367|18.133|0
+Lerum||201|57.771|12.269|0
+Landskrona||201|55.871|12.830|0
+Ljubljana||203|46.051|14.505|0
+Lucenec||204|48.332|19.667|0
+Liptovsky Mikulas||204|49.081|19.622|0
+Levice||204|48.216|18.607|0
+Lunsar||205|8.684|-12.535|0
+Louga||206|15.619|-16.224|0
+Luuq||207|3.803|42.544|0
+Laascaanood||207|8.477|47.360|0
+La Union||211|13.337|-87.844|0
+Latakia||212|35.532|35.790|0
+Lome||215|6.129|1.222|0
+Lamphun||216|18.581|99.007|0
+Lampang||216|18.292|99.493|0
+Lop Buri||216|14.798|100.654|0
+Loei||216|17.491|101.727|0
+La Sebala du Mornag||220|36.679|10.292|0
+La Goulette||220|36.818|10.305|0
+La Mohammedia||220|36.674|10.156|0
+Luleburgaz||222|41.404|27.359|0
+Laventille||223|10.649|-61.499|0
+Lushoto||225|-4.783|38.283|0
+Lalago||225|-3.450|33.950|0
+Lukuledi||225|-10.567|38.800|0
+Luchingu||225|-10.900|39.333|0
+Lindi||225|-9.997|39.716|0
+Lebedyn||226|50.585|34.485|0
+Lyubotyn||226|49.947|35.929|0
+Lviv||226|49.838|24.023|0
+Lutsk||226|50.759|25.342|0
+Luhansk||226|48.567|39.317|0
+Lubny||226|50.016|32.997|0
+Lozova||226|48.889|36.318|0
+Lysychans’k||226|48.905|38.442|0
+Ladyzhyn||226|48.685|29.237|0
+Lyman||226|48.986|37.803|0
+Luwero||227|0.849|32.473|0
+Lugazi||227|0.368|32.938|0
+Lira||227|2.250|32.900|0
+Little Rock||228|34.746|-92.290|0
+Lake Magdalene||228|28.074|-82.472|0
+Lake Worth||228|26.617|-80.072|0
+Lake Worth Corridor||228|26.616|-80.101|0
+Lakeland||228|28.039|-81.950|0
+Lakeside||228|30.130|-81.768|0
+Land O' Lakes||228|28.219|-82.458|0
+Largo||228|27.910|-82.788|0
+Lauderdale Lakes||228|26.166|-80.208|0
+Lauderhill||228|26.140|-80.213|0
+Leesburg||228|28.811|-81.878|0
+Lehigh Acres||228|26.625|-81.625|0
+Leisure City||228|25.495|-80.429|0
+Lynn Haven||228|30.245|-85.648|0
+LaGrange||228|33.039|-85.031|0
+Lawrenceville||228|33.956|-83.988|0
+Lawrence||228|39.839|-86.025|0
+Leavenworth||228|39.311|-94.922|0
+Leawood||228|38.967|-94.617|0
+Lenexa||228|38.954|-94.734|0
+Lexington||228|37.989|-84.478|0
+Lexington-Fayette||228|38.050|-84.459|0
+Louisville||228|38.254|-85.759|0
+Lafayette||228|30.224|-92.020|0
+Lake Charles||228|30.213|-93.204|0
+Laplace||228|30.067|-90.481|0
+Landover||228|38.934|-76.897|0
+Laurel||228|39.099|-76.848|0
+Lochearn||228|39.341|-76.722|0
+Lee's Summit||228|38.911|-94.382|0
+Liberty||228|39.246|-94.419|0
+Lumberton||228|34.618|-79.010|0
+Lancaster||228|39.714|-82.599|0
+Lebanon||228|39.435|-84.203|0
+Lawton||228|34.609|-98.390|0
+La Vergne||228|36.016|-86.582|0
+La Porte||228|29.666|-95.019|0
+Lake Jackson||228|29.034|-95.434|0
+Laredo||228|27.506|-99.508|0
+League City||228|29.507|-95.095|0
+Leander||228|30.579|-97.853|0
+Lewisville||228|33.046|-96.994|0
+Little Elm||228|33.163|-96.938|0
+Longview||228|32.501|-94.740|0
+Lufkin||228|31.338|-94.729|0
+Lake Ridge||228|38.688|-77.298|0
+Lincolnia||228|38.818|-77.143|0
+Linton Hall||228|38.760|-77.575|0
+Lynchburg||228|37.414|-79.142|0
+Lake in the Hills||228|42.182|-88.330|0
+Lansing||228|41.565|-87.539|0
+Libertyville||228|42.283|-87.953|0
+Lincoln Park||228|41.922|-87.648|0
+Lincoln Square||228|41.976|-87.689|0
+Lisle||228|41.801|-88.075|0
+Lockport||228|41.589|-88.058|0
+Logan Square||228|41.923|-87.699|0
+Lombard||228|41.880|-88.008|0
+Loves Park||228|42.320|-89.058|0
+Lower West Side||228|41.854|-87.666|0
+LaPorte||228|41.611|-86.723|0
+Leominster||228|42.525|-71.760|0
+Lowell||228|42.633|-71.316|0
+Ludlow||228|42.160|-72.476|0
+Lynn||228|42.467|-70.949|0
+Lewiston||228|44.100|-70.215|0
+Livonia||228|42.368|-83.353|0
+Lakeville||228|44.650|-93.243|0
+Lino Lakes||228|45.160|-93.089|0
+Lincoln||228|40.800|-96.667|0
+Lakewood||228|40.098|-74.218|0
+Linden||228|40.622|-74.245|0
+Livingston||228|40.796|-74.315|0
+Lodi||228|40.882|-74.083|0
+Long Branch||228|40.304|-73.992|0
+Lake Ronkonkoma||228|40.835|-73.131|0
+Latham||228|42.747|-73.759|0
+Laurelton||228|40.670|-73.747|0
+Levittown||228|40.726|-73.514|0
+Lindenhurst||228|40.687|-73.373|0
+Long Beach||228|40.588|-73.658|0
+Long Island City||228|40.745|-73.949|0
+Lima||228|40.743|-84.105|0
+Lorain||228|41.453|-82.182|0
+La Crosse||228|43.801|-91.240|0
+Lake Havasu City||228|34.484|-114.322|0
+La Canada Flintridge||228|34.199|-118.188|0
+La Habra||228|33.932|-117.946|0
+La Jolla||228|32.847|-117.274|0
+La Mesa||228|32.768|-117.023|0
+La Mirada||228|33.917|-118.012|0
+La Presa||228|32.708|-116.997|0
+La Puente||228|34.020|-117.950|0
+La Quinta||228|33.663|-116.310|0
+La Verne||228|34.101|-117.768|0
+Ladera Ranch||228|33.571|-117.636|0
+Laguna||228|38.421|-121.424|0
+Laguna Beach||228|33.542|-117.783|0
+Laguna Hills||228|33.613|-117.713|0
+Laguna Niguel||228|33.523|-117.708|0
+Lake Elsinore||228|33.668|-117.327|0
+Lake Forest||228|33.647|-117.689|0
+Lathrop||228|37.823|-121.277|0
+Lawndale||228|33.887|-118.353|0
+Lemon Grove||228|32.743|-117.031|0
+Lemoore||228|36.301|-119.783|0
+Lennox||228|33.938|-118.353|0
+Livermore||228|37.682|-121.768|0
+Loma Linda||228|34.048|-117.261|0
+Lomita||228|33.792|-118.315|0
+Lompoc||228|34.639|-120.458|0
+Los Altos||228|37.385|-122.114|0
+Los Angeles||228|34.052|-118.244|0
+Los Banos||228|37.058|-120.850|0
+Los Gatos||228|37.227|-121.975|0
+Lynwood||228|33.930|-118.211|0
+Littleton||228|39.613|-105.017|0
+Liberal||228|37.043|-100.921|0
+Las Cruces||228|32.312|-106.778|0
+Las Vegas||228|36.175|-115.137|0
+Lubbock||228|33.578|-101.855|0
+Longmont||228|40.167|-105.102|0
+Loveland||228|40.398|-105.075|0
+Lewiston Orchards||228|46.380|-116.975|0
+Lake Oswego||228|45.421|-122.671|0
+Lents||228|45.480|-122.567|0
+Layton||228|41.060|-111.971|0
+Lehi||228|40.392|-111.851|0
+Logan||228|41.735|-111.834|0
+Lacey||228|47.034|-122.823|0
+Lake Stevens||228|48.015|-122.064|0
+Lynnwood||228|47.821|-122.315|0
+Laramie||228|41.311|-105.591|0
+Las Piedras||229|-34.730|-56.219|0
+La Asuncion||232|11.033|-63.863|0
+La Villa del Rosario||232|10.326|-72.313|0
+Los Teques||232|10.344|-67.043|0
+Los Rastrojos||232|10.026|-69.242|0
+Los Dos Caminos||232|10.494|-66.829|0
+La Victoria||232|10.227|-67.331|0
+Las Tejerias||232|10.254|-67.173|0
+Lagunillas||232|10.130|-71.259|0
+La Guaira||232|10.602|-66.933|0
+La Fria||232|8.215|-72.249|0
+La Dolorita||232|10.488|-66.786|0
+Long Xuyen||234|10.386|105.435|0
+Lao Cai||234|22.486|103.971|0
+Lang Son||234|21.853|106.761|0
+La Gi||234|10.660|107.772|0
+Lahij||238|13.057|44.882|0
+Lydenburg||240|-25.096|30.444|0
+Louis Trichardt||240|-23.044|29.903|0
+Lichtenburg||240|-26.152|26.160|0
+Lebowakgomo||240|-24.200|29.500|0
+Lady Frere||240|-31.703|27.233|0
+Lusaka||241|-15.407|28.287|0
+Luanshya||241|-13.137|28.417|0
+Livingstone||241|-17.842|25.854|0

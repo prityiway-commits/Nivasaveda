@@ -1,0 +1,175 @@
+Quthbullapur|Medchal Malkajgiri|6|17.501|78.458|0
+Qadian|Gurdaspur|11|31.822|75.377|0
+Quepem|South Goa|30|15.213|74.077|0
+Queula|South Goa|30|15.390|73.986|0
+Qazigund|Anantnag|15|33.638|75.143|0
+Qilla Darhal|Rajouri|15|33.323|74.418|1
+Qasbiyar|Pulwama|15|33.809|74.810|0
+Qumroo|Budgam|15|34.077|74.670|1
+Qasbalar|Ganderbal|15|33.890|74.240|0
+Quitarh|Pithoragarh|21|29.500|80.280|0
+Qadrabad|Bijnor|7|29.164|78.375|1
+Quadirabad|Siddharth Nagar|7|27.196|82.648|0
+Qutubsher|Saharanpur|7|29.965|77.540|0
+Qanoongopura|Bahraich|7|27.573|81.600|0
+Qutbullahpur|Ranga Reddy|6|17.378|78.641|0
+Quazipur|South West|1|28.575|77.052|1
+Qawi|Panipat|12|29.393|76.900|1
+Quela|South Goa|30|15.292|73.971|1
+Querim|South Goa|30|15.292|73.971|1
+Querim|North Goa|30|15.528|73.834|1
+Qadarwala|Moga|11|30.952|75.137|0
+Qadarganj|Bareilly|7|28.965|79.699|0
+Qadarchawk|Budaun|7|28.043|79.116|0
+Qazi Mohalla|Budaun|7|28.038|79.129|0
+Qusba Ichauli|Barabanki|7|26.979|81.590|0
+Quarsi|Aligarh|7|27.906|78.109|0
+Quilandibazar|Kozhikode|19|11.438|75.695|0
+Quilashapur|Jangoan|6|17.729|79.167|1
+Qaimoh|Kulgam|15|33.740|75.135|0
+Qutabagarh|North West|1|28.800|77.038|0
+Qumaspur|Sonipat|12|28.960|77.080|0
+Quiranpani|North Goa|30|15.528|73.834|1
+Qilla Kavi Santokh|Tarn Taran|11|31.470|74.870|0
+Quibang|Anjaw|31|27.580|96.404|0
+Queralla|Almora|21|29.643|79.432|0
+Qasimpur|Sambhal|7|29.044|78.751|0
+Qusba Kotla|Kangra|26|31.881|76.999|0
+Qutabpur|Hisar|12|29.129|75.784|0
+Quirlapale|South Goa|30|15.292|73.971|1
+Qabar Wala|Sri Muktsar Sahib|11|30.296|74.369|0
+Quila Nau|Faridkot|11|30.645|74.737|0
+Qila Lal Singh|Gurdaspur|11|31.880|75.170|0
+Queralli|Bageshwar|21|29.839|79.776|0
+Queelakhal|Rudra Prayag|21|30.408|78.932|0
+Quiti GDS|Pithoragarh|21|29.991|80.143|0
+Qadrabad|Sambhal|7|28.069|78.760|0
+Qazipura|Moradabad|7|28.830|78.770|0
+Qutubpur|Saharanpur|7|30.028|77.327|0
+Qaziwala|Bijnor|7|29.419|78.104|0
+Qilla Bahu|Jammu|15|32.726|74.880|0
+Qadirabad|Darbhanga|10|25.910|86.035|1
+Quinal|Shimla|26|31.215|77.407|0
+Quilmuqam|Bandipora|15|34.444|74.572|0
+Qanmar|Anantnag|15|33.805|75.134|1
+Qila Hakima|Sangrur|11|30.318|75.725|0
+Qutba|Barnala|11|31.034|74.358|0
+Qadian Wali|Jalandhar|11|31.241|75.627|0
+Qyampur|Barabanki|7|26.870|81.677|0
+Qutubnagar|Sitapur|7|27.429|80.530|0
+Qazi Sarai Urf Kankar Sarai|Amroha|7|28.904|78.467|0
+Qutub Vihar|South West|1|28.575|77.628|0
+Quafala Bazar Tonk|Tonk|8|26.176|75.788|0
+Qila|Unnao|7|26.542|80.489|0
+Qumaresh|Howrah|3|22.608|88.349|0
+Qarawul||39|37.220|68.780|0
+Quilmes||44|-34.729|-58.264|0
+Quitilipi||44|-26.869|-60.217|0
+Quakers Hill||46|-33.733|150.883|0
+Qaracuxur||48|40.397|49.974|0
+Quba||48|41.361|48.513|0
+Quillacollo||59|-17.392|-66.278|0
+Quixeramobim||60|-5.199|-39.293|0
+Quixada||60|-4.971|-39.015|0
+Quirinopolis||60|-18.448|-50.452|0
+Queimados||60|-22.716|-43.555|0
+Quarai||60|-30.387|-56.451|0
+Quinte West||66|44.183|-77.566|0
+Quebec||66|46.812|-71.215|0
+Quilpue||72|-33.048|-71.442|0
+Quillota||72|-32.883|-71.249|0
+Quellon||72|-43.118|-73.617|0
+Qamdo||74|31.130|97.180|0
+Qapqal||74|43.802|81.087|0
+Qianjiang||74|30.421|112.892|0
+Qingzhou||74|36.697|118.480|0
+Quzhou||74|28.959|118.869|0
+Qujing||74|25.483|103.783|0
+Qufu||74|35.597|116.991|0
+Quanzhou||74|24.914|118.586|0
+Qiongshan||74|20.006|110.354|0
+Qionghu||74|28.841|112.374|0
+Qinzhou||74|21.973|108.626|0
+Qinnan||74|33.253|119.913|0
+Qinhuangdao||74|39.932|119.588|0
+Qingshuping||74|27.381|112.021|0
+Qingquan||74|30.451|115.256|0
+Qingdao||74|36.065|120.380|0
+Qingyuan||74|23.700|113.033|0
+Qingnian||74|36.840|115.712|0
+Qianzhou||74|28.319|109.733|0
+Qionghai||74|19.242|110.464|0
+Qingyang||74|37.496|121.258|0
+Qiqihar||74|47.341|123.960|0
+Qinggang||74|46.685|126.106|0
+Quimbaya||75|4.623|-75.763|0
+Quibdo||75|5.692|-76.658|0
+Quesada||76|10.324|-84.427|0
+Quickborn||82|53.728|9.909|0
+Quedlinburg||82|51.788|11.150|0
+Quito||87|-0.230|-78.525|0
+Quevedo||87|-1.029|-79.464|0
+Quwaysina||89|30.565|31.158|0
+Qutur||89|30.972|30.956|0
+Qina||89|26.164|32.727|0
+Qalyub||89|30.179|31.206|0
+Quart de Poblet||92|39.481|-0.439|0
+Quimper||96|48.000|-4.100|0
+Quetzaltenango||108|14.835|-91.518|0
+Qiryat Yam||119|32.850|35.070|0
+Qiryat Shemona||119|33.207|35.572|0
+Qiryat Mozqin||119|32.837|35.078|0
+Qiryat Bialik||119|32.828|35.086|0
+Qiryat Ata||119|32.811|35.113|0
+Qarchak||122|35.429|51.575|0
+Quchan||122|37.106|58.510|0
+Qorveh||122|35.166|47.806|0
+Qom||122|34.640|50.876|0
+Qeshm||122|26.949|56.269|0
+Qazvin||122|36.269|50.004|0
+Qarah Zia’ od Din||122|38.892|45.026|0
+Qa’en||122|33.727|59.184|0
+Qahderijan||122|32.577|51.454|0
+Qasr-e Qand||122|26.248|60.752|0
+Quattromiglia||124|39.345|16.238|0
+Quartu Sant'Elena||124|39.229|9.250|0
+Qualiano||124|40.919|14.154|0
+Quarto||124|40.878|14.144|0
+Qir Moav||127|31.182|35.700|0
+Qulsary||138|46.953|54.020|0
+Quthing||144|-30.400|27.700|0
+Qacha’s Nek||144|-30.115|28.689|0
+Quatre Bornes||164|-20.264|57.479|0
+Quelimane||169|-17.879|36.888|0
+Querecotillo||181|-4.838|-80.646|0
+Quiapo||184|14.600|120.983|0
+Quezon City||184|14.649|121.051|0
+Quezon||184|7.730|125.099|0
+Quetta||185|30.184|67.001|0
+Qadirpur Ran||185|30.292|71.672|0
+Qalqilyah||188|32.190|34.971|0
+Queluz||189|38.757|-9.255|0
+Quinta Do Conde||189|38.565|-9.043|0
+Qal‘at Bishah||197|20.001|42.605|0
+Qurayyat||197|31.332|37.343|0
+Qaisumah||197|28.311|46.127|0
+Qoryooley||207|1.788|44.530|0
+Quezaltepeque||211|13.831|-89.272|0
+Qarah||212|34.156|36.743|0
+Qurghonteppa||217|37.834|68.782|0
+Quincy||228|39.936|-91.410|0
+Queens Village||228|40.727|-73.742|0
+Queens||228|40.681|-73.837|0
+Queensbury||228|43.377|-73.613|0
+Queen Creek||228|33.249|-111.634|0
+Qarshi||230|38.861|65.789|0
+Qo‘qon||230|40.529|70.942|0
+Quvasoy||230|40.297|71.980|0
+Qo‘rg‘ontepa||230|40.732|72.762|0
+Qibray||230|41.390|69.465|0
+Quva||230|40.522|72.073|0
+Quibor||232|9.929|-69.620|0
+Qui Nhon||234|13.776|109.224|0
+Quang Ngai||234|15.120|108.792|0
+Queenstown||240|-31.898|26.875|0
+Queensdale||240|-31.871|26.979|0

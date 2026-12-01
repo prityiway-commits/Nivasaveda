@@ -1,0 +1,987 @@
+Yamunanagar|Yamunanagar|12|30.128|77.284|0
+Yavatmal|Yavatmal|0|20.393|78.132|0
+Yelahanka|Bengaluru Urban|2|13.101|77.596|0
+Yadgir|Yadgir|2|16.770|77.138|0
+Yeola|Nashik|0|20.042|74.489|0
+Yellandu|Bhadradri Kothagudem|6|17.591|80.321|0
+Yanam|Kakinada|14|16.733|82.214|0
+Yaval|Jalgaon|0|21.168|75.698|0
+Yanamalakuduru|Ntr|14|16.485|80.667|0
+Yellapur|Uttara Kannada|2|14.964|74.709|0
+Yelbarga|Koppal|2|15.615|76.012|0
+Yol|Kangra|26|32.164|76.196|0
+Yelandur|Chamarajanagara|2|12.046|77.030|0
+Yairipok|Kangpokpi|24|24.678|94.048|0
+Yarada|Visakhapatanam|14|17.659|83.274|0
+Yellapur|Hanumakonda|6|18.081|79.499|0
+Yellapur|Jagitial|6|18.685|79.111|0
+Yapadinne|Jogulamba Gadwal|6|15.982|77.744|0
+Yelkatta|Nalgonda|6|17.163|79.104|0
+Yalamala Manda|Nalgonda|6|16.930|79.226|1
+Yellareddypalli|Kamareddy|6|18.169|78.265|0
+Yellareddypalli|Nizamabad|6|18.721|78.192|1
+Yadaram|Kamareddy|6|18.320|78.336|0
+Yerrapalli|Hanumakonda|6|18.027|79.351|0
+Yendlapally|Suryapet|6|17.203|79.540|0
+Yanamadala|Kakinada|14|16.346|82.265|0
+Yenduva|Srikakulam|14|18.782|83.427|0
+Yegulavada|Vizianagaram|14|18.151|83.375|1
+Yendada|Visakhapatanam|14|17.777|83.362|0
+Yellapuvanipalem|Visakhapatanam|14|17.738|83.216|0
+Yadlavanipalem|Krishna|14|16.403|80.915|1
+Yellayapalem|Spsr Nellore|14|14.537|79.951|0
+Yerrapalem|Bapatla|14|15.728|80.215|0
+Yenikepalli|Eluru|14|16.797|81.158|1
+Yadavuru|Bapatla|14|15.912|80.212|1
+Yerravaram|Anakapalli|14|17.599|82.962|0
+Yellupalle|Prakasam|14|15.420|78.890|0
+Yellavathula|Nandyal|14|15.340|78.610|0
+Yamavaram|Y.S.R.|14|14.697|78.365|0
+Yerramalapalle|Y.S.R.|14|14.479|78.461|0
+Yenugondapalem|Annamayya|14|13.656|78.350|1
+Yerraguntapally|Eluru|14|16.775|81.492|0
+Yetur|Spsr Nellore|14|14.384|79.732|0
+Yamarru|Guntur|14|16.185|80.390|0
+Yanambilel|Bhadradri Kothagudem|6|17.609|80.705|0
+Yedutla|Wanaparthy|6|16.375|77.957|1
+Yelkacherla|Mahabubnagar|6|16.754|77.919|1
+Yellampet|Mahabubabad|6|17.565|79.978|1
+Yelkatte|Hanumakonda|6|17.604|79.627|0
+Yelvawthy|Ranga Reddy|6|17.420|78.129|0
+Yerraguntla|Anantapur|14|14.830|77.520|0
+Yerrepalle|Chittoor|14|14.220|77.929|0
+Yembai|Nandyal|14|15.420|78.456|1
+Yellapalli|Nirmal|6|19.096|78.343|0
+Yadavanahalli|Bengaluru Urban|2|12.790|77.750|0
+Yankanchi|Bagalkot|2|15.915|75.677|0
+Yallatti|Bagalkot|2|16.504|75.292|0
+Yadahalli|Bagalkot|2|16.333|75.287|0
+Yakatpur|Bidar|2|17.907|77.343|1
+Yalgur|Vijayapura|2|16.328|75.925|0
+Yargal (TGD)|Vijayapura|2|16.247|76.186|0
+Yatanhalli|Gadag|2|15.251|75.433|0
+Yelisirur|Gadag|2|15.275|75.599|0
+Yerdoni|Koppal|2|15.562|76.682|0
+Yediapur|Koppal|2|15.510|76.065|0
+Yeddoni|Koppal|2|15.691|76.237|0
+Yelwar|Kalaburagi|2|16.890|76.750|0
+Yenniwadgera|Yadgir|2|16.300|76.320|0
+Yelvadikavur|Uttara Kannada|2|13.968|74.574|0
+Yedalli|Uttara Kannada|2|14.492|74.463|1
+Y. Mallapura|Chikkamagaluru|2|13.540|76.119|0
+Yelladakere|Chitradurga|2|13.787|76.567|0
+Yelagunda|Hassan|2|13.150|76.110|0
+Yemmemadu|Kodagu|2|12.319|75.649|0
+Yallampalli|Chikkaballapura|2|13.744|77.842|0
+Yelagondahalli|Kolar|2|13.097|78.301|0
+Yadaganahalli|Mandya|2|12.535|76.870|1
+Yurnath|Lahul And Spiti|26|32.568|77.043|0
+Yelvi|Sangli|0|17.130|75.220|0
+Yawali Dongar|Amravati|0|21.410|78.040|0
+Yerla|Amravati|0|21.320|78.000|0
+Yenas|Amravati|0|21.130|77.679|1
+Yeoti|Amravati|0|21.130|77.679|1
+Yeraganahlli|Chamarajanagara|2|12.047|77.110|1
+Yedehalli|Shivamogga|2|13.990|75.770|0
+Yedjigalamane|Shivamogga|2|14.140|74.990|0
+Yelagere|Shivamogga|2|14.490|75.250|0
+Yadavanne|Tumakuru|2|12.922|76.933|0
+Yedthare|Udupi|2|13.852|74.630|0
+Yerola|Latur|0|18.371|76.750|1
+Yelki|Hingoli|0|19.583|77.390|0
+Yurembam|Imphal West|24|24.758|93.896|0
+Yellaram|Gadchiroli|0|19.020|80.230|0
+Yergawhan (Dewada)|Chandrapur|0|19.859|79.405|0
+Yerli|Bhandara|0|21.418|79.768|0
+Yekodi (Gondia)|Gondia|0|21.453|80.021|0
+Yenere|Pune|0|19.169|73.821|0
+Yeralwadi|Satara|0|17.549|74.501|0
+Yelgaon|Satara|0|17.287|74.181|0
+Yevateshwar|Satara|0|17.728|73.792|0
+Yalgud|Kolhapur|0|16.685|74.251|1
+Yusufpur Darewal|Jalandhar|11|31.044|75.713|0
+Yikhum|Wokha|27|26.148|94.220|0
+Yoji Yora|West Siang|31|28.156|94.803|0
+Yazali|Lower Subansiri|31|27.346|93.794|0
+Yaarlipura|Jaipur|8|26.978|75.764|0
+Yamunapul|Tehri Garhwal|21|30.516|77.835|0
+Yangmakum Pambu|Kalimpong|3|27.059|88.469|0
+Yaqoobganj|Bareilly|7|28.778|79.495|0
+Yaqubpur|Amroha|7|28.838|78.373|0
+Yangthang|West District|34|27.280|88.230|0
+Yuksom|West District|34|27.370|88.220|0
+Yangyang|South District|34|27.292|88.418|0
+Yauhan|Fatehpur|7|25.926|80.814|0
+Yadavpur|Ambedkar Nagar|7|26.563|82.400|0
+Yakubpur|Auraiya|7|26.765|79.716|0
+Yakootganj|Kasganj|7|27.830|78.800|0
+Yeswanthpura|Bengaluru Urban|2|13.028|77.541|0
+Yaksamba|Belagavi|2|16.526|74.602|0
+Yekkambi|Uttara Kannada|2|14.492|74.463|1
+Yantrapura Harihara|Davangere|2|14.284|75.920|1
+Yediyur S.O (Tumakuru)|Tumakuru|2|13.317|77.109|0
+Yeoda|Amravati|0|20.997|77.237|0
+YAC Wardha|Wardha|0|20.743|78.615|0
+Yerwada|Pune|0|18.560|73.892|0
+Yeola Kutcheri Road|Nashik|0|20.554|74.512|0
+Yusufpur|Vaishali|10|25.691|85.241|0
+Yamuna Vihar|North East|1|28.701|77.278|0
+Yol Camp|Kangra|26|32.174|76.385|0
+Yaripora|Kulgam|15|33.722|75.017|0
+Yashoda Nagar|Kanpur Nagar|7|26.412|80.327|0
+Yembal|Pudukkottai|4|10.020|78.960|0
+Yerraguntla S.O (Cuddapah)|Y.S.R.|14|14.643|78.537|0
+Y.C. Roads|Khammam|6|17.209|80.303|1
+Yerrupalem|Khammam|6|16.823|80.473|0
+Y .Ramavaram|Alluri Sitharama Raju|14|17.678|81.958|0
+Yousufpet|Medak|6|18.048|78.137|0
+Yellammagutta|Nizamabad|6|18.721|78.192|1
+Yellore|Tirupati|14|13.983|80.116|0
+Yakasiri|Spsr Nellore|14|14.169|79.852|0
+Yathalur|Tirupati|14|13.992|79.523|0
+Yerrabalem|Guntur|14|16.456|80.567|0
+Yatapaka|East Godavari|14|17.067|81.845|1
+Yerraboinapalli|Khammam|6|17.200|80.550|0
+Yerugatla|Khammam|6|17.237|80.733|0
+Yarlagadda|Krishna|14|16.403|80.915|1
+Yerraguntlapadu|Guntur|14|16.338|80.190|0
+Yerikollu|Spsr Nellore|14|14.838|79.584|0
+Yerramvaripalem|Bapatla|14|15.921|80.244|0
+Yerraobanapalem|Prakasam|14|15.402|79.507|0
+Yerraram|Nalgonda|6|16.597|78.843|0
+Yellareddiguda|Nalgonda|6|17.164|79.208|0
+Yanampalli|Nizamabad|6|18.633|78.252|0
+Yellamkunta|Nizamabad|6|18.496|78.164|0
+Yemmajipur|Mahabubnagar|6|16.754|77.919|1
+Yettam|Nagarkurnool|6|16.443|78.360|1
+Yapatla|Nagarkurnool|6|16.443|78.360|1
+Yerrabelligudem|Mahabubabad|6|17.641|79.725|0
+Y Rama Puram|Anantapur|14|14.720|77.190|0
+Yerragudi|Anantapur|14|14.980|78.210|0
+Yerraguntapalli|Anantapur|14|14.721|77.400|1
+Yeruvada|Alluri Sitharama Raju|14|17.674|81.824|0
+Yelgoi|Sangareddy|6|17.769|77.641|0
+Yeddanapudi|Bapatla|14|15.995|80.173|0
+Y.Laxmipuram|Prakasam|14|15.606|79.939|0
+Yerramalla|West Godavari|14|16.837|81.433|0
+Yeletipalem|Bapatla|14|15.912|80.212|1
+Yenugulamahal|Konaseema|14|16.780|81.966|1
+Yandamuru|Kakinada|14|16.840|82.120|0
+Yellavaram|Alluri Sitharama Raju|14|17.420|82.030|0
+Yellampalle Santhagate|Chittoor|14|14.220|77.929|0
+Yerragatlavandlapalli|Y.S.R.|14|14.604|78.643|1
+Yellayapalli|Y.S.R.|14|14.604|78.643|1
+Yelloti|Anantapur|14|14.721|77.400|1
+Yerragunta|Sri Sathya Sai|14|14.117|77.671|1
+Yelamakur|Kurnool|14|15.770|77.671|1
+Yenugumarri|Nandyal|14|15.420|78.456|1
+Yerramsettyvaripalle|Prakasam|14|15.280|79.000|0
+Yerragudipadu|Y.S.R.|14|14.617|78.608|0
+Yeraih Cheruvu|West Godavari|14|16.705|81.696|0
+Yogipur|Nawada|10|24.834|85.532|1
+Yapalguda|Adilabad|6|19.651|78.606|0
+Yenda|Prakasam|14|15.513|79.511|1
+Yedbid|Nirmal|6|19.015|78.002|0
+Yellaram|Kumuram Bheem Asifabad|6|19.375|79.273|0
+Yelkurthy|Hanumakonda|6|17.973|79.439|0
+Yousufnagar|Jagitial|6|18.865|78.672|0
+Yengal|Rajanna Sircilla|6|18.524|78.773|0
+Yelkur|Jogulamba Gadwal|6|16.097|77.761|0
+Yedira|Mahabubnagar|6|16.743|78.063|0
+Yenkipalli|Vikarabad|6|17.153|77.635|0
+Yenagurthy|Siddipet|6|18.154|78.598|0
+Yellareddypet|Siddipet|6|18.034|78.758|0
+Yeliyur|Bengaluru Rural|2|13.270|77.770|0
+Yelethotadahalli|Ramanagara|2|12.510|77.190|0
+Yardal|Belagavi|2|15.780|74.800|0
+Yakkundi|Belagavi|2|15.860|75.020|0
+Yelubenchi|Ballari|2|15.254|76.731|0
+Yernalli|Bidar|2|17.907|77.343|1
+Yakkundi|Vijayapura|2|15.814|75.042|0
+Yelihadalgi|Belagavi|2|16.768|75.196|0
+Yabaratti|Belagavi|2|16.532|74.974|0
+Yadrav|Belagavi|2|16.518|74.730|0
+Yeraguppi|Dharwad|2|15.309|75.313|0
+Yamanur|Dharwad|2|15.538|75.312|0
+Yerebudhihal|Dharwad|2|15.204|75.382|0
+Yergera|Koppal|2|15.840|76.011|0
+Yelmamidi|Kalaburagi|2|17.560|77.270|0
+Yelgod|Kalaburagi|2|16.850|76.630|0
+Yelgi|Yadgir|2|16.690|76.500|0
+Yemmedoddi|Chikkamagaluru|2|13.516|75.894|0
+Yamasandhi|Hassan|2|13.220|75.820|0
+Yeraganalu|Hassan|2|13.100|76.340|0
+Y.Hosakote|Kolar|2|13.320|78.131|0
+Yekkar|Dakshina Kannada|2|13.022|74.869|0
+Yaroo|Kupwara|15|34.270|74.300|0
+Yuljuk|Kargil|33|34.157|75.920|0
+Yara|Kurukshetra|12|29.973|76.830|0
+Yoljharer|Kangra|26|32.165|76.196|0
+Yesgaon|Nashik|0|20.550|74.529|0
+Yeoti|Nanded|0|18.620|77.406|0
+Yelegaon Gawali|Hingoli|0|19.554|77.290|0
+Yumnam Khunou|Imphal East|24|24.900|93.984|0
+Yumnam Huidrom|Imphal West|24|24.651|93.898|0
+Yamhon|Wokha|27|26.123|94.050|0
+Yeoli|Gadchiroli|0|20.055|79.989|0
+YENOLI MAL|Chandrapur|0|20.520|79.560|0
+Yekodi (Sakoli)|Bhandara|0|21.093|80.001|0
+Yermada|Gondia|0|21.462|80.221|0
+Yegaon|Gondia|0|20.730|80.020|0
+Yerla (Dhote)|Nagpur|0|21.097|79.107|0
+Yelapane|Ahmednagar|0|18.650|74.680|0
+Yedgaon|Pune|0|19.165|73.987|0
+Yelekadakalu|Tumakuru|2|12.825|77.035|0
+Yeliyur|Tumakuru|2|13.749|76.898|0
+Yelkur|Tumakuru|2|13.819|77.455|0
+Yedamoge|Udupi|2|13.725|74.936|0
+Yordhanapuram|Ernakulam|19|10.194|76.431|0
+Yerandoli|Sangli|0|17.060|74.580|1
+Yedemachindra|Sangli|0|17.140|74.280|0
+Yetgaon|Sangli|0|17.290|74.330|0
+Yeoti|Washim|0|20.020|77.000|0
+Yerad|Amravati|0|21.130|77.679|1
+Yelgaon|Buldhana|0|20.483|76.202|0
+Yechali|Gadchiroli|0|19.390|80.292|0
+Yedanur|Gadchiroli|0|19.761|80.115|1
+Yenke|Satara|0|17.271|74.092|0
+Yerphale|Satara|0|17.377|73.901|0
+Yerad|Satara|0|17.375|73.904|0
+Yeliv|Satara|0|17.654|74.368|0
+Yethadka|Kasaragod|19|12.603|75.124|0
+Yenkheda|Betul|9|21.632|77.968|0
+Yadrav|Kolhapur|0|16.685|74.251|1
+Yelvan Jugai|Kolhapur|0|16.685|74.251|1
+Yellamalai|The Nilgiris|4|11.440|76.451|0
+Yangli|Tuensang|27|26.209|94.655|0
+Yachem|Longleng|27|26.520|94.722|0
+Yongyak|Longleng|27|26.587|94.806|0
+Yogong|West Siang|31|28.214|94.521|0
+Yollongripam|West Kameng|31|26.573|92.103|0
+Yibuk|East Siang|31|28.266|94.511|0
+Yumlam|Kurung Kumey|31|27.532|93.272|0
+Yapak-II|Kurung Kumey|31|27.541|93.223|0
+Yealing|Lohit|31|27.512|95.539|0
+Yachuli|Lower Subansiri|31|27.509|93.786|0
+Yorkum|Lower Subansiri|31|27.485|93.563|0
+Yusufpur Naglia|Moradabad|7|28.842|78.770|1
+Youdhisthirpatti|Azamgarh|7|26.180|82.910|0
+Yogichaura|Sonbhadra|7|24.118|82.729|0
+Yelagiri Hills|Tirupathur|4|12.586|78.632|0
+Yangtey|West District|34|27.290|88.270|0
+Yelurpatti|Tiruchirappalli|4|11.030|78.280|0
+Yugrajpur|Kaushambi|7|25.378|81.509|0
+Yeshwantnagar S.O (Solapur)|Solapur|0|17.870|75.006|0
+Yashvantnagar|Satara|0|17.360|74.160|0
+Ycm Open Univesity|Nashik|0|19.962|73.868|0
+Yedshi|Osmanabad|0|18.319|75.964|0
+Yingkiong|Upper Siang|31|28.998|94.815|0
+Yelahanka Satellite Town|Bengaluru Urban|2|13.085|77.569|0
+Yelburga|Koppal|2|15.622|75.996|0
+Yedrami|Kalaburagi|2|17.341|76.834|0
+Yergera|Raichur|2|16.203|77.349|0
+Yadgarpalli|Yadadri Bhuvanagiri|6|17.607|78.886|0
+Yousufguda|Hyderabad|6|17.442|78.425|0
+Yalal|Vikarabad|6|17.214|77.648|0
+Yadiki|Anantapur|14|15.049|77.874|0
+Yemmiganur|Kurnool|14|15.770|77.469|0
+Yallur|Nandyal|14|15.306|78.456|0
+Yelurupadu|West Godavari|14|16.520|81.348|0
+Yandagandi|West Godavari|14|16.639|81.532|0
+Yellamanchili|Anakapalli|14|17.325|82.512|0
+Yanam|Yanam|23|17.321|82.041|0
+Yermal|Udupi|2|13.171|74.763|0
+Yelumalai|Madurai|4|9.520|77.420|0
+Yatalakunta|Khammam|6|17.209|80.303|1
+Yerraigudem|Bhadradri Kothagudem|6|17.639|80.437|0
+Yerazerla|Prakasam|14|15.453|80.005|0
+Yendluru|Prakasam|14|15.557|79.968|0
+Yedugundlapadu|Prakasam|14|15.564|80.052|0
+Yarnagudem|West Godavari|14|17.000|81.502|0
+Yadavole|West Godavari|14|17.061|81.467|0
+Yazali|Bapatla|14|15.912|80.212|1
+Yenugupalli|Konaseema|14|16.780|81.966|1
+Yadavalli|Prakasam|14|15.910|79.070|0
+Y Kothapalle|Y.S.R.|14|14.706|78.151|0
+Yenamalachintala|Y.S.R.|14|14.189|77.815|0
+Yendapalli|Eluru|14|17.058|81.093|0
+Yerrampeta|Eluru|14|17.099|81.562|0
+Yerrampally|Eluru|14|17.018|81.052|0
+Y G Peta|Visakhapatanam|14|17.734|82.581|0
+Yendapalli|Alluri Sitharama Raju|14|17.100|82.320|0
+Yendapalli|Kakinada|14|17.101|82.326|0
+Yeluru|Kakinada|14|17.248|82.152|0
+Yellayyapeta|East Godavari|14|17.067|81.845|1
+Yenkiryal|Jangoan|6|17.117|79.121|0
+Yeswantapur|Jangoan|6|17.728|79.196|0
+Yamapur|Jagitial|6|18.941|78.616|0
+Yenugonda|Mahabubnagar|6|16.757|78.038|0
+Yeldurthy|Medak|6|17.906|78.373|0
+Yacharam|Nalgonda|6|16.830|79.256|0
+Yergandlapalli|Nalgonda|6|17.023|78.134|0
+Yethonda|Nizamabad|6|18.617|77.821|0
+Yellabotharam|Karimnagar|6|18.207|79.368|0
+Yaradpalli|Karimnagar|6|18.352|79.309|0
+Yelbak|Karimnagar|6|18.408|79.328|0
+Yadgarpally|Nalgonda|6|16.889|79.568|0
+Yerrapahad|Suryapet|6|17.367|79.721|0
+Yelikatta|Ranga Reddy|6|17.295|78.486|1
+Yakmai|Vikarabad|6|17.179|77.374|0
+Yenumuladoddi|Anantapur|14|14.450|77.240|0
+Yenumulachennampalli|Anantapur|14|14.620|77.310|0
+Yetteri|Chittoor|14|13.233|79.182|0
+Yerrabommanahalli|Sri Sathya Sai|14|14.117|77.671|1
+Yeruru|Kurnool|14|15.770|77.671|1
+Yentiganahalli|Bengaluru Rural|2|13.060|77.350|0
+Yaragoppa|Bagalkot|2|15.893|75.657|0
+Yadhalli|Bagalkot|2|16.185|75.620|0
+Yellur|Belagavi|2|15.780|74.520|0
+Yedlapur|Bidar|2|17.907|77.343|1
+Yerandi|Bidar|2|17.907|77.343|1
+Yarzeri|Vijayapura|2|16.309|76.069|0
+Yambatnal|Vijayapura|2|16.824|75.923|0
+Yankanchi|Vijayapura|2|16.865|76.347|0
+Yelparhatti|Belagavi|2|16.571|74.948|0
+Yamagarni|Belagavi|2|16.449|74.357|0
+Yeribeleri|Gadag|2|15.588|75.609|0
+Yerigonal|Koppal|2|15.998|76.009|0
+Yarnal|Belagavi|2|16.182|74.608|0
+Yadgud|Belagavi|2|16.323|74.605|0
+Yulla|Kinnaur|26|31.558|77.947|0
+Yangoora|Ganderbal|15|34.221|74.731|0
+Yelsetti|Yadgir|2|16.690|77.360|0
+Yagapur|Kalaburagi|2|16.920|77.110|0
+Yergol|Kalaburagi|2|16.900|77.070|0
+Yempad|Yadgir|2|16.850|77.280|0
+Yettinahalli|Haveri|2|14.514|75.385|0
+Yeddaldoddi|Raichur|2|15.809|76.909|0
+Yellambalase|Chikkamagaluru|2|13.572|76.109|0
+Yelahanka|Hassan|2|13.160|75.970|0
+Yenigadale|Chikkaballapura|2|13.621|78.077|0
+Yagavakote|Chikkaballapura|2|13.490|78.157|0
+Yarramavaripalli|Kolar|2|13.534|78.308|0
+Yelechakanahalli|Mandya|2|12.535|76.870|1
+Yenegur|Osmanabad|0|17.864|76.479|0
+Yeoti|Osmanabad|0|18.193|76.055|0
+Yarrow Meitram|Imphal West|24|24.727|93.844|0
+Yorubami|Phek|27|25.739|94.338|0
+Yampha|Wokha|27|25.983|93.963|0
+Yongshei|Longleng|27|26.562|94.777|0
+Yongphang|Longleng|27|26.450|94.842|0
+Yeriyur|Chamarajanagara|2|12.047|77.110|1
+Yennekoppa|Shivamogga|2|14.540|75.210|0
+Yakkanahalli|Davangere|2|14.300|75.770|0
+Yaraganahalu|Davangere|2|14.170|75.540|0
+Yelanadu|Tumakuru|2|13.330|76.388|0
+Yeradakatte|Tumakuru|2|13.721|77.235|0
+Yenjalagere|Tumakuru|2|13.888|76.919|0
+Yaguvapalli|Tumakuru|2|14.334|77.397|0
+Yelachigere|Tumakuru|2|13.343|77.231|0
+Yedabettu|Udupi|2|13.478|74.713|0
+Yellur|Udupi|2|13.182|74.798|0
+Yamgarwadi|Sangli|0|17.190|74.760|0
+Yelavi|Sangli|0|17.040|74.510|0
+Yedenipani|Sangli|0|17.550|74.140|0
+Yelapur|Sangli|0|17.060|74.580|1
+Yeranda|Akola|0|20.610|77.140|0
+Yawardi|Washim|0|20.530|77.610|0
+Yeota|Washim|0|20.090|76.930|0
+Yerandgaon|Amravati|0|20.770|77.870|0
+Yesurna|Amravati|0|21.100|77.500|0
+Yevti|Buldhana|0|19.930|76.440|0
+Yenapur|Gadchiroli|0|19.806|79.825|0
+YERGAON|Chandrapur|0|19.950|79.680|0
+Yermana|Gadchiroli|0|19.390|80.292|0
+Yellapur|Chandrapur|0|19.662|78.968|0
+Yerkad|Gadchiroli|0|19.761|80.115|1
+Yergavhan|Chandrapur|0|19.691|79.048|0
+Yenikoni|Nagpur|0|21.437|78.583|0
+Yerala|Wardha|0|20.439|78.746|0
+Yerandgaon|Yavatmal|0|20.119|78.005|0
+Yawali|Yavatmal|0|20.394|78.129|0
+Yeli|Ahmednagar|0|19.320|75.540|0
+Yelmarmangewadi|Solapur|0|17.400|75.107|0
+Yenkul|Satara|0|17.559|74.581|0
+Yeoti|Satara|0|17.198|74.070|0
+Yeravale|Satara|0|18.116|73.889|0
+Yesgaon|Ahmednagar|0|19.939|74.487|0
+YESGAON|Aurangabad|0|20.050|75.183|0
+Yelda|Beed|0|18.808|76.347|0
+Yellambghat|Beed|0|18.794|75.826|0
+Yar Nagar|Sehore|9|22.884|77.582|0
+Yerandol|Kolhapur|0|16.685|74.251|1
+Yabab|Tawang|31|27.326|91.416|0
+Yorda|Kurung Kumey|31|27.574|93.431|0
+Yagrung|East Siang|31|28.024|95.231|0
+Yangsey|East Kameng|31|27.171|92.512|0
+Yangfo|East Kameng|31|27.448|93.840|0
+Yorteng|Upper Siang|31|28.534|95.349|0
+Yalang|West Jaintia Hills|28|25.585|91.400|1
+Yusufpur|Ghazipur|7|25.576|83.573|1
+Yadhavapuram|Nagapattinam|4|10.410|79.840|0
+Yagapuram|Tiruchirappalli|4|10.420|78.430|0
+Yavatmal Town|Yavatmal|0|20.383|78.137|0
+Yamunanagar|Pune|0|18.665|73.733|0
+Yavat|Pune|0|18.477|74.268|0
+Yadogopal Peth|Satara|0|17.679|73.989|0
+Yerraguntla West|Y.S.R.|14|14.639|78.530|0
+YMR Colony|Y.S.R.|14|14.759|78.550|0
+Yellasiri|Tirupati|14|13.931|80.041|0
+Yeleswaram|Kakinada|14|17.289|82.106|0
+Yeditha|Konaseema|14|16.864|81.893|0
+Yeshwanthpur Bazar|Bengaluru Urban|2|13.020|77.556|0
+Yadwad|Belagavi|2|16.243|75.181|0
+Yamakanmardi|Belagavi|2|16.130|74.526|0
+Yadgiri Town|Yadgir|2|17.400|76.210|0
+Yeramarus Camp|Raichur|2|16.272|77.350|0
+Yethapur|Salem|4|11.445|78.156|0
+Yercaud|Salem|4|11.777|78.209|0
+Yesanai|Perambalur|4|11.300|78.830|0
+Yozna Vihar|East|1|28.692|77.304|0
+Yadgiri|Yadgir|2|16.762|77.135|0
+Yellareddy|Kamareddy|6|18.195|78.015|0
+Yerrapahad|Kamareddy|6|18.293|78.220|0
+Yellapur|Medak|6|18.029|78.197|0
+Yenagandla|Medak|6|17.920|78.090|0
+Yelapgonda|Medak|6|18.032|78.001|0
+Yergatla|Nizamabad|6|18.835|78.511|0
+Yellutla|Kamareddy|6|18.195|78.015|0
+Yethnaram|Jayashankar Bhupalapally|6|18.575|80.151|0
+Yerkaram|Suryapet|6|17.232|79.571|0
+Yellikal|Nagarkurnool|6|16.443|78.360|1
+Yedula|Wanaparthy|6|16.375|77.957|1
+Yenmanbetla|Nagarkurnool|6|16.443|78.360|1
+Yerjerla|Mahabubabad|6|17.459|79.951|0
+Yellanda|Na|36|19.268|80.991|1
+Yadgarpalli|Medchal Malkajgiri|6|17.503|78.538|1
+Yenkepalle|Vikarabad|6|17.320|78.312|0
+Yatakal|Anantapur|14|14.550|77.030|0
+Y.T.Cheruvu|Anantapur|14|15.100|77.450|0
+Yerragunta|Anantapur|14|15.060|76.590|0
+Yanalapalli|West Godavari|14|16.760|81.502|0
+Yerukalapudi|Guntur|14|16.338|80.441|1
+Yangada|Vizianagaram|14|18.349|82.880|0
+Y B Agraharam|Visakhapatanam|14|17.490|82.451|0
+Yerakannapalem|Visakhapatanam|14|17.585|82.610|0
+Yedurulanka|Konaseema|14|16.711|82.213|0
+Yerramreddypalem|Alluri Sitharama Raju|14|17.510|81.890|0
+Yadika|Vizianagaram|14|18.151|83.375|1
+Yampur|Na|36|18.182|80.956|0
+Yashwantnagar|Kanker|20|20.166|80.245|0
+Yalamanchili|Srikakulam|14|18.544|84.013|0
+Yeragam|Srikakulam|14|18.296|83.894|0
+Yerramukkam|Srikakulam|14|18.883|84.583|0
+Yachavaram|Tirupati|14|13.789|79.922|0
+Yerur|Tirupati|14|14.131|79.865|0
+Yerraboduthanda|Khammam|6|17.375|80.357|0
+Yepilagunta|Spsr Nellore|14|14.778|79.316|0
+Yeddulavaripalle|Annamayya|14|13.656|78.350|1
+Yenumulapalli|Sri Sathya Sai|14|14.117|77.671|1
+Yatakallu|Kurnool|14|15.770|77.671|1
+Yagantipalle|Nandyal|14|15.420|78.456|1
+Yerragudi|Nandyal|14|15.420|78.456|1
+Yerraguntlapalle|Y.S.R.|14|14.738|78.594|0
+Yelavedu|Tirupati|14|13.958|79.865|1
+Yerramsettivaripalem|Na|36|19.268|80.991|1
+Yelmal|Nirmal|6|19.045|78.408|0
+Yerragolla Pahad|Jangoan|6|17.612|79.117|0
+Yanmangandla|Mahabubnagar|6|16.840|78.152|0
+Yennegere|Ramanagara|2|13.090|77.300|0
+Yarzarvi|Belagavi|2|15.960|74.950|0
+Yedihalli|Vijaynagar|2|14.697|75.838|0
+Yunis Wahipora|Kupwara|15|34.270|74.300|0
+Yal|Baramulla|15|34.119|74.519|0
+Yalgod|Vijayapura|2|16.741|76.312|0
+Yarnal|Vijayapura|2|16.633|75.830|0
+Yargal|Vijayapura|2|16.959|76.375|0
+Yadur|Belagavi|2|16.573|74.651|0
+Yadwad|Dharwad|2|15.560|74.996|0
+Yaliwal|Dharwad|2|15.174|75.192|0
+Yavagal|Gadag|2|15.703|75.520|0
+Yelavatti|Gadag|2|15.254|75.487|0
+Yelbunchi|Koppal|2|15.793|76.027|0
+Yedga|Kalaburagi|2|17.230|77.270|0
+Yewoor|Yadgir|2|16.730|76.610|0
+Yanagundi|Kalaburagi|2|16.900|77.450|0
+Yalagach|Haveri|2|14.866|75.511|0
+Yettinbail|Uttara Kannada|2|14.503|74.422|0
+Yelagatta|Raichur|2|16.260|76.730|0
+Yerdona|Raichur|2|16.220|76.560|0
+Yeachnal|Raichur|2|16.180|76.440|0
+Yapaladinni|Raichur|2|16.294|77.521|0
+Yeganur|Raichur|2|16.261|77.353|0
+Yelagodu|Chitradurga|2|14.378|76.288|0
+Yadalaghatta|Chitradurga|2|14.152|76.400|1
+Yadapura|Hassan|2|13.260|76.130|0
+Yeliyur|Hassan|2|12.990|76.330|0
+Yidagur|Chikkaballapura|2|13.643|77.452|0
+Yelesandra|Kolar|2|12.901|78.155|0
+Yenumalapadi|Chikkaballapura|2|13.610|78.188|0
+Yeshvanthapura|Kolar|2|13.016|77.902|0
+Yedaruru|Kolar|2|13.252|78.275|0
+Yeliyur|Mandya|2|12.535|76.870|1
+Yadakola|Mysuru|2|12.308|76.637|1
+Yeragamballi|Chamarajanagara|2|12.047|77.110|1
+Yedur|Shivamogga|2|13.680|75.090|0
+Yakubpur|Jhajjar|12|28.641|76.639|0
+Yurbaltik|Kargil|33|34.837|76.277|0
+Yadavpur|Dhanbad|18|23.796|86.430|0
+Yakkara|Palakkad|19|10.864|76.487|1
+Yeranjad|Thane|0|19.245|73.129|1
+Yeota|Amravati|0|21.140|77.490|0
+Yerli|Buldhana|0|20.827|76.459|0
+Yedampalli|Gadchiroli|0|19.120|80.190|0
+Yengalkheda|Gadchiroli|0|20.544|80.296|0
+YERUR|Chandrapur|0|19.980|79.180|0
+Yerandi Dev|Gondia|0|20.870|80.070|0
+Yerandi Tidka|Gondia|0|20.870|80.070|0
+Yenwa|Nagpur|0|21.344|78.597|0
+Yangkhullen|Senapati|24|25.352|94.196|0
+Yangangpokpi|Imphal East|24|24.911|94.120|0
+Yentem|Imphal East|24|24.969|94.432|0
+Yangoulen|Tengnoupal|24|24.252|93.899|0
+Yaongyimsen|Mokokchung|27|26.571|94.691|0
+Yannu|Mon|27|26.875|95.171|0
+Yehemi|Zunheboto|27|26.147|94.609|0
+Yevishe|Zunheboto|27|26.128|94.661|0
+Yomcha H.Q.|West Siang|31|28.747|94.342|0
+Yangkang|Changlang|31|27.124|95.686|0
+Yatong|Anjaw|31|28.059|96.629|0
+Yingku|East Siang|31|28.262|94.534|0
+Yaba|Kurung Kumey|31|27.492|93.372|0
+Yerba|Kurung Kumey|31|27.575|93.335|0
+Yarik|Kurung Kumey|31|28.024|93.350|0
+Yelabara|Yavatmal|0|20.141|78.313|0
+Yenpe|Satara|0|17.287|74.181|0
+Yawali|Solapur|0|17.822|75.653|0
+Yeoti|Solapur|0|17.806|75.641|0
+Yendayar|Kottayam|19|9.619|76.887|0
+Yeota|Beed|0|18.805|75.990|0
+Yergi|Na|36|19.268|80.991|1
+Yetala|Nanded|0|18.941|77.796|0
+Yelnoor|Latur|0|18.129|76.750|0
+Yehlegaon Solanke|Hingoli|0|19.603|77.078|0
+Yenechavandi|Kolhapur|0|16.685|74.251|1
+Yelvan|Ratnagiri|0|16.689|73.757|0
+Yooksi|West Jaintia Hills|28|25.585|91.400|1
+Yeluvanampatti|Dindigul|4|10.130|77.680|0
+Yelangalpatti|Dharmapuri|4|12.317|78.010|0
+Yedakadu|The Nilgiris|4|11.296|76.638|0
+Yalsar|Sikar|8|27.787|75.128|0
+Yakootganj|Barabanki|7|26.932|81.202|0
+Yamkeshwar|Pauri Garhwal|21|29.893|78.670|0
+Yuvrajpur|Ghazipur|7|25.576|83.573|1
+Yadamari|Chittoor|14|13.159|79.040|0
+Yerramukkapalli|Y.S.R.|14|14.467|78.824|0
+Yogi Vemana University|Y.S.R.|14|14.480|78.710|0
+Yerraguntla S.O (Kurnool)|Nandyal|14|15.512|78.476|0
+Yerpedu|Tirupati|14|13.692|79.594|0
+Yamuna Nagar Railway Station|Yamunanagar|12|30.244|77.190|1
+Yallammahill|Belagavi|2|15.852|74.511|0
+Yeshwantnagar S.O(Ballari)|Ballari|2|15.044|76.498|0
+Yadgiri Station|Yadgir|2|16.751|77.136|0
+Yeramarus|Raichur|2|16.203|77.349|0
+Yadavagiri|Mysuru|2|12.322|76.637|0
+Y N Hoskote|Tumakuru|2|14.280|77.176|0
+YCC Ambajogai|Beed|0|18.735|76.404|0
+Yawal|Jalgaon|0|21.167|75.696|0
+Yeshwantnagar Nanded|Nanded|0|19.171|77.297|0
+Yellanhalli|The Nilgiris|4|11.378|76.743|0
+YAMUNA BRIDGE|Agra|7|27.000|78.000|0
+YAMUNA KINARA|Agra|7|27.000|78.000|0
+Yusufpur Bazar|Ghazipur|7|25.639|83.758|0
+Yogayog Bhawan|Kolkata|3|22.569|88.358|0
+Yerraballi|Siddipet|6|18.048|78.858|1
+Yellunki|Yadadri Bhuvanagiri|6|17.293|79.024|0
+Yennaram|Yadadri Bhuvanagiri|6|17.295|79.166|0
+Yadagirigutta|Yadadri Bhuvanagiri|6|17.590|78.944|0
+Yellappagonda|Kamareddy|6|18.325|78.336|0
+Yamcha|Nizamabad|6|18.856|77.967|0
+Yedlapalli|Jayashankar Bhupalapally|6|18.616|79.852|0
+Yeddumailaram|Sangareddy|6|17.490|78.125|0
+Yelmakanna|Medak|6|17.915|78.234|0
+Yedakulapalli|Sangareddy|6|17.709|77.777|0
+Yenkemuri|Sangareddy|6|18.143|77.627|0
+Yathavakilla|Suryapet|6|16.813|79.790|0
+Yepalasingaram|Suryapet|6|16.894|79.873|0
+Yerrabally|Nalgonda|6|16.897|79.386|0
+Yeljal|Ranga Reddy|6|17.295|78.486|1
+Yellur|Nagarkurnool|6|16.443|78.360|1
+Yadireddipalli|Nagarkurnool|6|16.443|78.360|1
+Yendabetla|Nagarkurnool|6|16.443|78.360|1
+Yaparla|Wanaparthy|6|16.375|77.957|1
+Yellaigudem|Mahabubabad|6|17.832|79.884|0
+Yennaram|Vikarabad|6|17.428|77.752|0
+Yellakonda|Vikarabad|6|17.440|78.037|0
+Yelagalavanka|Anantapur|14|14.531|77.071|0
+Yerrampalli|Anantapur|14|14.560|77.030|0
+Yellutla|Anantapur|14|14.620|77.630|0
+Yanamadala|Bapatla|14|16.006|80.140|0
+Yakamuru|Krishna|14|16.361|80.830|0
+Yerrabommalu|Alluri Sitharama Raju|14|17.828|82.440|0
+Yerravaram|Kakinada|14|17.220|82.120|0
+YELMAL|Nizamabad|6|18.826|78.161|0
+Yandagandi|Konaseema|14|16.770|81.980|0
+Yetturallapadu|Srikakulam|14|18.474|84.109|0
+Y S R Puram|Visakhapatanam|14|18.226|83.097|0
+Yepur|Spsr Nellore|14|14.289|79.471|0
+Y.S.Banzar|Khammam|6|17.138|80.731|0
+Yadavpur Dukhharan|Gopalganj|10|26.570|84.346|0
+Yetavakili|Chittoor|14|14.506|77.898|0
+Yerraguntlakota|Annamayya|14|13.656|78.350|1
+Yerraguntapalle|Sri Sathya Sai|14|14.117|77.671|1
+Yerrabalem|Prakasam|14|15.560|79.020|0
+Yanakandla|Nandyal|14|15.420|78.456|1
+Yegavuru|Tirupati|14|13.958|79.865|1
+Yerravaripalem|Tirupati|14|13.958|79.865|1
+Yellutla|Annamayya|14|13.656|78.350|1
+Yenuguvanilanka|West Godavari|14|16.419|81.691|0
+Yellamula|Jangoan|6|17.729|79.167|1
+Yamki|Narayanpet|6|16.375|77.775|0
+Yelekyathanahalli|Bengaluru Rural|2|13.300|77.270|0
+Yadamaranahalli|Ramanagara|2|12.430|77.380|0
+Yerehalli|Ramanagara|2|12.800|77.260|0
+Yandigeri|Bagalkot|2|16.039|75.536|0
+Yettinabudihal|Ballari|2|15.240|76.898|0
+Y.Kaggallu|Ballari|2|15.123|77.057|0
+Yalpi|Ballari|2|15.092|77.057|0
+Yaradammanahalli|Ballari|2|14.964|76.633|0
+Yarabalu|Vijaynagar|2|14.665|75.915|0
+Yengunda|Bidar|2|17.907|77.343|1
+Yenkura|Bidar|2|17.907|77.343|1
+Yelladgundi|Bidar|2|17.907|77.343|1
+Yeklera|Bidar|2|17.907|77.343|1
+Yerbagh|Bidar|2|17.907|77.343|1
+Yalwar|Vijayapura|2|16.695|76.152|0
+Yatnal|Vijayapura|2|16.990|75.580|0
+Yerikoppa|Dharwad|2|15.398|75.003|0
+Y S Hadagali|Gadag|2|15.722|75.527|0
+Yaklaspur|Gadag|2|15.305|75.881|0
+Yerihanchinal|Koppal|2|15.475|75.848|0
+Yelimanoli|Belagavi|2|16.273|74.578|0
+Yaragudri|Belagavi|2|16.276|75.131|0
+Yelsangi|Kalaburagi|2|17.390|76.460|0
+Yergal|Kalaburagi|2|17.130|77.040|0
+Yadlapur|Yadgir|2|16.880|77.310|0
+Yelhar|Yadgir|2|16.710|77.320|0
+Yalawatti|Haveri|2|14.865|75.136|0
+Yalivigi|Haveri|2|15.037|75.404|0
+Yapalparvi|Raichur|2|15.900|76.890|0
+Yadlapur|Raichur|2|16.358|77.353|0
+Yedoga|Uttara Kannada|2|14.492|74.463|1
+Yalanadu|Chitradurga|2|13.605|76.474|0
+Yelehole|Davangere|2|14.459|75.675|0
+Yadavanahalli|Hassan|2|13.220|76.360|0
+Yelechaganahalli|Hassan|2|12.730|76.220|0
+Yavakapady|Kodagu|2|12.241|75.655|0
+Yelegere|Chikkaballapura|2|13.600|77.727|0
+Yadaganahalli|Kolar|2|13.541|78.262|0
+Yathambadi|Mandya|2|12.535|76.870|1
+Yenneholekoppal|Mandya|2|12.535|76.870|1
+Yachenahalli|Mysuru|2|12.308|76.637|1
+Yanaganahalli|Chamarajanagara|2|12.047|77.110|1
+Yelandur Balepete|Chamarajanagara|2|12.047|77.110|1
+Yechagalli|Mysuru|2|12.308|76.637|1
+Yennehole|Udupi|2|13.296|74.986|0
+Yerlapady|Udupi|2|13.262|74.892|0
+Yedamangala|Dakshina Kannada|2|12.717|75.441|0
+Yenmur|Dakshina Kannada|2|12.679|75.427|0
+Yenekal|Dakshina Kannada|2|12.654|75.584|0
+Yarkhoshipora|Anantnag|15|33.805|75.134|1
+Yadavnagar|Chatra|18|24.296|84.638|0
+Yelegaon (T)|Hingoli|0|19.589|77.452|0
+Yourbung|Imphal East|24|24.869|94.033|0
+Yarou Bomdiar|Imphal West|24|24.753|93.855|0
+Yairipok Tulihal|Kangpokpi|24|24.680|94.041|0
+Yambem Laxmi Bazar|Kangpokpi|24|24.690|94.068|0
+Yisemyong|Mokokchung|27|26.396|94.596|0
+Yajang C|Mokokchung|27|26.658|94.506|0
+Yimpang|Tuensang|27|26.272|94.958|0
+Yomcha|West Siang|31|28.131|94.571|0
+Yuron|Dibang Valley|31|28.440|95.501|0
+Yuthumbu|Tawang|31|27.346|91.585|0
+Yupia|Papum Pare|31|27.142|93.719|0
+Yangte (Proper)(H.Q.)|Kurung Kumey|31|27.492|93.374|0
+YERWAGHAT|Balaghat|9|21.780|80.214|1
+Yenus|Betul|9|21.755|78.190|0
+Yekamba|Washim|0|20.210|76.950|0
+Yeranda|Washim|0|20.290|77.170|0
+Yedamakot|Gondia|0|21.340|79.840|0
+Yelakeli|Wardha|0|20.837|78.709|0
+Yalagalawadi|Tumakuru|2|12.954|77.102|0
+Yelerampura|Tumakuru|2|13.655|77.456|0
+Yadaladaku|Tumakuru|2|13.888|76.919|0
+Yelajith|Udupi|2|13.843|74.704|0
+Yadyadimathyadi|Udupi|2|13.582|74.796|0
+Yedthadi|Udupi|2|13.499|74.768|0
+Yeniye BK|Pune|0|18.978|73.680|0
+Yavali|Solapur|0|17.935|75.297|0
+Yeshwant Nagar|Indore|9|22.718|75.836|1
+Yusuf Wadgaon|Beed|0|18.633|76.111|0
+Yellamb Bhrahmanath|Beed|0|19.100|75.481|0
+Yedsi|Hingoli|0|19.465|77.372|0
+Yavluj|Kolhapur|0|16.759|74.056|0
+Yamage|Kolhapur|0|16.685|74.251|1
+Yegaon|Ratnagiri|0|17.533|73.517|0
+Yerdav|Ratnagiri|0|16.747|73.777|0
+Yakli Sullung|East Kameng|31|27.455|93.116|0
+Yom|Lower Subansiri|31|27.464|93.551|0
+Yunus Nagar|Kendrapara|13|20.660|86.849|0
+Yedappalli|The Nilgiris|4|11.380|76.810|0
+Yarkee|Ambedkar Nagar|7|26.468|82.692|0
+Yakubpur|Mau|7|25.949|83.550|1
+Yelkathurthi|Hanumakonda|6|18.088|79.482|0
+Yakutpura|Hyderabad|6|17.362|78.486|0
+Yacharam|Ranga Reddy|6|17.042|78.665|0
+Yellanur|Anantapur|14|14.701|78.072|0
+Yemmiganur bazar|Kurnool|14|15.780|77.469|0
+Yellandu Colls|Bhadradri Kothagudem|6|17.588|80.324|0
+Yelachenahalli|Bengaluru Urban|2|12.900|77.571|0
+Yargatti|Belagavi|2|15.852|74.511|0
+Yellapur Bazar|Uttara Kannada|2|14.492|74.463|1
+Yagati|Chikkamagaluru|2|13.614|76.150|0
+Yerabally|Chitradurga|2|14.222|76.397|0
+Yeslur|Hassan|2|12.780|75.857|0
+Yeldur|Kolar|2|13.136|78.134|0
+Yelwal|Mysuru|2|12.360|76.541|0
+Yelur|Sangli|0|16.940|74.264|0
+Yawali|Amravati|0|21.110|77.850|0
+Yermala|Osmanabad|0|18.391|75.870|0
+Yeldari|Parbhani|0|19.716|76.725|0
+Yaqutganj|Farrukhabad|7|27.327|79.614|0
+Yahiaganj|Lucknow|7|26.855|80.916|0
+Yerevan||42|40.181|44.514|0
+Yerba Buena||44|-26.817|-65.317|0
+Yevlakh||48|40.618|47.150|0
+Yako||53|12.959|-2.261|0
+Yambol||54|42.483|26.500|0
+Yacuiba||59|-22.016|-63.678|0
+Yangambi||67|0.768|24.440|0
+Yverdon-les-Bains||70|46.779|6.641|0
+Yamoussoukro||71|6.821|-5.277|0
+Yaounde||73|3.867|11.517|0
+Yagoua||73|10.341|15.233|0
+Yanjiang||74|30.121|104.648|0
+Yuxi||74|24.355|102.542|0
+Yuyao||74|30.050|121.149|0
+Yingchuan||74|34.163|113.464|0
+Yuxia||74|34.062|108.629|0
+Yunyang||74|33.447|112.714|0
+Yunmeng Chengguanzhen||74|31.063|113.765|0
+Yunfu||74|22.928|112.040|0
+Yuncheng||74|35.023|110.993|0
+Yulinshi||74|38.292|109.738|0
+Yulin||74|22.633|110.150|0
+Yudong||74|29.385|106.519|0
+Yuci||74|37.680|112.732|0
+Yucheng||74|34.929|116.465|0
+Yuanping||74|38.715|112.757|0
+Yongfeng||74|27.455|112.169|0
+Yongchuan||74|29.354|105.894|0
+Yishui||74|35.785|118.628|0
+Yingshang Chengguanzhen||74|32.629|116.270|0
+Yinchuan||74|38.468|106.273|0
+Yima||74|34.738|111.884|0
+Yigou||74|35.811|114.317|0
+Yichun||74|27.833|114.400|0
+Yicheng||74|31.705|112.256|0
+Yichang||74|30.714|111.285|0
+Yibin||74|28.759|104.640|0
+Yatou||74|37.157|122.438|0
+Yashan||74|22.198|109.942|0
+Yanzhou||74|35.553|116.829|0
+Yantai||74|37.476|121.441|0
+Yanliang||74|34.659|109.229|0
+Yangzhou||74|32.397|119.436|0
+Yangshuo||74|24.781|110.490|0
+Yangquan||74|37.858|113.563|0
+Yangliuqing||74|39.138|117.000|0
+Yanggu||74|36.111|115.775|0
+Yangcun||74|39.364|117.060|0
+Yancheng||74|33.358|120.157|0
+Yinzhu||74|35.879|119.975|0
+Yanta||74|36.241|115.667|0
+Yutan||74|28.258|112.560|0
+Yangjiang||74|21.856|111.963|0
+Yiyang||74|28.589|112.328|0
+Yangchun||74|22.167|111.783|0
+Yiwu||74|29.315|120.077|0
+Yueyang||74|29.375|113.095|0
+Yushu||74|44.800|126.533|0
+Youhao||74|47.853|128.836|0
+Yingkou||74|40.665|122.228|0
+Yilan||74|46.316|129.555|0
+Yebaishou||74|41.398|119.641|0
+Yantongshan||74|43.292|126.009|0
+Yanji||74|42.907|129.508|0
+Yakeshi||74|49.283|120.733|0
+Yumbo||75|3.582|-76.491|0
+Yopal||75|5.338|-72.396|0
+Yarumal||75|6.963|-75.417|0
+Yara||77|20.275|-76.951|0
+Yaguajay||77|22.327|-79.236|0
+Yaguachi Nuevo||87|-2.097|-79.695|0
+Yecla||92|38.614|-1.115|0
+Yirga ‘Alem||93|6.750|38.417|0
+Ylojarvi||94|61.556|23.596|0
+Yerres||96|48.718|2.493|0
+York||98|53.958|-1.083|0
+Yeovil||98|50.942|-2.632|0
+Yeadon||98|53.864|-1.687|0
+Yate||98|51.541|-2.418|0
+Yateley||98|51.343|-0.830|0
+Yendi||101|9.443|-0.010|0
+Yigo Village||109|13.536|144.889|0
+Yuen Long Kau Hui||112|22.450|114.033|0
+Yogyakarta||117|-7.801|110.365|0
+Yehud||119|32.033|34.891|0
+Yavne||119|31.878|34.740|0
+Yehud-Monosson||119|32.028|34.880|0
+Yasuj||122|30.668|51.588|0
+Yazd||122|31.897|54.367|0
+Yukuhashi||128|33.729|130.983|0
+Yuki||128|36.300|139.883|0
+Yugawara||128|35.150|139.067|0
+Yoshikawa||128|35.892|139.842|0
+Yoshii||128|36.250|138.983|0
+Yoshida-kasugacho||128|37.683|138.883|0
+Yorii||128|36.116|139.194|0
+Yono||128|35.883|139.633|0
+Yonago||128|35.433|133.333|0
+Yokosuka||128|35.284|139.667|0
+Yokohama||128|35.433|139.650|0
+Yokkaichi||128|34.967|136.617|0
+Youkaichi||128|35.116|136.198|0
+Yawata||128|34.870|135.703|0
+Yatsuomachi-higashikumisaka||128|36.567|137.133|0
+Yasugicho||128|35.421|133.242|0
+Yashiro||128|34.917|134.967|0
+Yashio||128|35.823|139.839|0
+Yao||128|34.617|135.600|0
+Yanai||128|33.967|132.117|0
+Yanagawa||128|33.167|130.400|0
+Yamazakicho-nakabirose||128|35.000|134.550|0
+Yamaguchi||128|34.183|131.467|0
+Yamaga||128|33.017|130.689|0
+Yaizu||128|34.869|138.320|0
+Yaita||128|36.800|139.933|0
+Yuzawa||128|39.167|140.500|0
+Yotsukaido||128|35.650|140.167|0
+Yonezawa||128|37.910|140.117|0
+Yokote||128|39.317|140.550|0
+Yokaichiba||128|35.700|140.550|0
+Yanagawamachi-saiwaicho||128|37.850|140.600|0
+Yamoto||128|38.427|141.215|0
+Yamagata||128|38.233|140.367|0
+Yamada||128|39.467|141.950|0
+Yachimata||128|35.650|140.317|0
+Yoichi||128|43.204|140.770|0
+Yonan-up||134|37.909|126.161|0
+Yuktae-dong||134|40.025|128.160|0
+Yonggwang-up||134|40.018|127.455|0
+Yeonil||135|35.995|129.352|0
+Yeongdong||135|36.175|127.776|0
+Yeoju||135|37.296|127.634|0
+Yesan||135|36.678|126.843|0
+Yangsan||135|35.342|129.034|0
+Yangp'yong||135|37.490|127.491|0
+Yangju||135|37.833|127.062|0
+Yanggu||135|38.106|127.989|0
+Yeosu||135|34.761|127.662|0
+Yonmu||135|36.129|127.100|0
+Yeongam||135|34.801|126.697|0
+Yanykurgan||138|43.907|67.246|0
+Yafran||148|32.063|12.529|0
+Youssoufia||149|32.246|-8.529|0
+Yenangyaung||157|20.465|94.871|0
+Yamethin||157|20.432|96.139|0
+Yangon||157|16.805|96.156|0
+Yautepec||167|18.882|-99.067|0
+Yuriria||167|20.211|-101.132|0
+Yurecuaro||167|20.336|-102.284|0
+Yong Peng||168|2.014|103.066|0
+Yola||173|9.208|12.481|0
+Yenagoa||173|4.927|6.268|0
+Ypenburg||175|52.041|4.370|0
+Ytrebygda||176|60.305|5.282|0
+Yurimaguas||181|-5.902|-76.122|0
+Yanacancha||181|-10.241|-76.646|0
+Yazman||185|29.121|71.745|0
+Yauco||187|18.035|-66.850|0
+Yuta||188|31.446|35.094|0
+Yoshkar-Ola||195|56.639|47.891|0
+Yeysk||195|46.706|38.274|0
+Yessentuki||195|44.044|42.861|0
+Yershov||195|51.351|48.277|0
+Yelets||195|52.624|38.502|0
+Yelabuga||195|55.761|52.065|0
+Yegor’yevsk||195|55.383|39.032|0
+Yefremov||195|53.148|38.099|0
+Yasenevo||195|55.607|37.520|0
+Yartsevo||195|55.067|32.696|0
+Yaroslavl||195|57.630|39.874|0
+Yanaul||195|56.275|54.934|0
+Yagry||195|64.594|39.810|0
+Yablonovskiy||195|44.989|38.943|0
+Yaroslavskiy||195|55.883|37.717|0
+Yubileyny||195|55.933|37.833|0
+Yuzhnoural’sk||195|54.442|61.254|0
+Yurga||195|55.723|84.886|0
+Yemanzhelinsk||195|54.755|61.321|0
+Yekaterinburg||195|56.852|60.612|0
+Yarovoye||195|52.927|78.580|0
+Yalutorovsk||195|56.654|66.301|0
+Yugorsk||195|61.312|63.331|0
+Yakutsk||195|62.034|129.733|0
+Yuzhno-Sakhalinsk||195|46.954|142.736|0
+Yelizovo||195|53.189|158.381|0
+Yanbu||197|24.090|38.062|0
+Yei||209|4.094|30.676|0
+Yambio||209|4.571|28.394|0
+Yabrud||212|33.969|36.657|0
+Yasothon||216|15.794|104.145|0
+Yaring||216|6.866|101.369|0
+Yala||216|6.540|101.281|0
+Yylanly||219|41.833|59.650|0
+Yoloten||219|37.299|62.360|0
+Yuksekova||222|37.574|44.287|0
+Yozgat||222|39.820|34.804|0
+Yesilli||222|37.338|40.817|0
+Yerkoy||222|39.638|34.467|0
+Yalvac||222|38.296|31.178|0
+Yahyalı||222|38.102|35.357|0
+Yenisehir||222|40.264|29.653|0
+Yalova||222|40.655|29.277|0
+Yakuplu||222|40.989|28.676|0
+Yuanlin||224|23.957|120.576|0
+Yilan||224|24.757|121.753|0
+Yuzhne||226|46.622|31.101|0
+Yevpatoriya||226|45.201|33.367|0
+Yenakiyeve||226|48.233|38.211|0
+Yasynuvata||226|48.130|37.859|0
+Yalta||226|44.502|34.166|0
+Yahotyn||226|50.280|31.762|0
+Yany Kapu||226|45.957|33.794|0
+Yuzhnoukrains'k||226|47.818|31.183|0
+Yumbe||227|3.465|31.247|0
+Yukon||228|35.507|-97.763|0
+York||228|39.963|-76.728|0
+Yarmouth||228|41.706|-70.229|0
+Yonkers||228|40.931|-73.899|0
+Youngstown||228|41.100|-80.650|0
+Yuma||228|32.725|-114.624|0
+Yorba Linda||228|33.889|-117.813|0
+Yuba City||228|39.140|-121.617|0
+Yucaipa||228|34.034|-117.043|0
+Yucca Valley||228|34.114|-116.432|0
+Yakima||228|46.602|-120.506|0
+Yaypan||230|40.376|70.816|0
+Yangiyul||230|41.112|69.047|0
+Yangiyer||230|40.275|68.823|0
+Yangirabot||230|40.025|65.961|0
+Yangiqo‘rg‘on||230|41.195|71.724|0
+Yangiobod||230|41.119|70.094|0
+Yaritagua||232|10.081|-69.124|0
+Yen Vinh||234|18.667|105.667|0
+Yen Bai||234|21.723|104.911|0
+Yarim||238|14.298|44.378|0

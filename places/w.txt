@@ -1,0 +1,1249 @@
+Warangal|Hanumakonda|6|18.000|79.583|0
+Wardha|Wardha|0|20.739|78.598|0
+Washim|Washim|0|20.111|77.133|0
+Wani|Yavatmal|0|20.055|78.953|0
+Wanparti|Wanaparthy|6|16.367|78.069|0
+Wokha|Wokha|27|26.097|94.258|0
+Warud|Amravati|0|21.471|78.270|0
+Wankaner|Morbi|5|22.612|70.944|0
+Warora|Chandrapur|0|20.229|79.003|0
+Waris Aliganj|Nawada|10|25.017|85.640|0
+Wai|Satara|0|17.953|73.891|0
+Wadi|Kalaburagi|2|17.052|76.990|0
+Walajapet|Ranipet|4|12.925|79.366|0
+Waraseoni|Balaghat|9|21.762|80.043|0
+Wellington|The Nilgiris|4|11.366|76.784|0
+Wazirganj|Budaun|7|28.211|79.057|0
+Wer|Bharatpur|8|27.019|77.176|0
+Wadgaon|Pune|0|18.739|73.639|0
+Wallajahbad|Tiruvannamalai|4|12.790|79.824|0
+Wangjing|Thoubal|24|24.589|94.064|0
+Waghai|Navsari|5|20.770|73.501|0
+Williamnagar|East Garo Hills|28|25.495|90.617|0
+Wanaparthy|Jangoan|6|17.729|79.167|1
+Wathugundla|Narayanpet|6|16.813|77.560|0
+Wadwat|Narayanpet|6|16.446|77.478|0
+Wadiaram|Medak|6|17.959|78.464|0
+Waddepalli|Siddipet|6|17.526|78.344|0
+Wadakapur|Peddapalli|6|18.618|79.285|0
+West Veerayapalem|Prakasam|14|15.925|79.605|0
+Wambay Colony|Ntr|14|16.539|80.651|0
+Wazeedu Nagaram|Mulugu|6|17.862|80.340|0
+Warsabad|Banka|10|25.080|86.730|0
+Warmawsaw|Ri Bhoi|28|26.189|91.746|0
+West Harinagar|Karimganj|17|24.549|92.428|0
+Waghapur|Adilabad|6|19.567|78.462|0
+Wadegaon|Prakasam|14|15.513|79.511|1
+Waddial|Nirmal|6|19.096|78.343|0
+Wanjarkhed|Bidar|2|17.907|77.343|1
+Wadwadgi|Vijayapura|2|16.571|76.174|0
+Wadder Nichama|Kupwara|15|34.400|74.720|0
+Wadipora|Kupwara|15|34.400|74.720|0
+Wadoora|Baramulla|15|34.344|74.401|0
+Wasoora|Pulwama|15|33.870|74.890|1
+Waghama|Anantnag|15|33.805|75.134|1
+Wanpoh|Anantnag|15|33.730|75.109|0
+Wanpora|Budgam|15|34.077|74.670|1
+Wakura|Ganderbal|15|34.209|74.694|0
+Wailwada|Uttara Kannada|2|14.864|74.256|0
+Watgal|Raichur|2|16.100|76.750|0
+Waingane|Ratnagiri|0|17.094|73.658|0
+Washi Tarf Devrukh|Ratnagiri|0|17.094|73.658|0
+Walye|Ratnagiri|0|16.622|73.543|0
+Wairy Bhutnath|Sindhudurg|0|16.040|73.482|0
+Waniwade|Sindhudurg|0|16.137|73.675|1
+Wargaon|Sindhudurg|0|16.503|73.627|0
+Wagheri|Raigad|0|18.236|73.447|0
+Washi|Raigad|0|18.755|73.029|0
+Waki|Palghar|0|19.992|72.744|0
+Wehelpada|Palghar|0|19.862|73.118|0
+Waroli|Washim|0|20.210|77.640|0
+Wakad|Washim|0|20.040|76.690|0
+Warud|Akola|0|21.040|76.910|0
+Waigaon|Amravati|0|21.020|77.640|0
+Wani|Amravati|0|21.130|77.679|1
+Wastapur|Amravati|0|21.360|77.350|0
+Wadnergangai|Amravati|0|21.050|77.180|0
+Warkhed|Buldhana|0|20.800|76.294|0
+Wasadi BK|Buldhana|0|20.303|76.526|0
+WARNA|Buldhana|0|20.348|76.113|0
+WAZAR|Buldhana|0|20.348|76.063|0
+Warwand|Buldhana|0|20.533|76.184|0
+Wadgaon Tejan|Buldhana|0|19.964|76.546|0
+Wasala|Gadchiroli|0|20.143|79.374|0
+WARWAT|Chandrapur|0|20.040|79.330|0
+WADGAON|Chandrapur|0|19.740|79.120|0
+Wazar|Nanded|0|18.326|77.396|0
+Wadoli|Nanded|0|19.755|78.142|0
+Wadepuri|Nanded|0|19.048|77.256|0
+Waigaon|Latur|0|18.371|76.750|1
+Wasangaon|Latur|0|18.378|76.503|0
+Wanewadi|Osmanabad|0|18.193|76.055|0
+Wadgaon Deo.|Osmanabad|0|18.020|76.065|0
+Wapti|Hingoli|0|19.518|77.248|0
+Waghi Bobde|Parbhani|0|19.425|76.725|0
+Waghi|Parbhani|0|19.715|76.508|0
+Watur|Jalna|0|19.681|76.278|0
+Wazar|Parbhani|0|19.810|76.548|0
+Wanglee|Imphal East|24|24.511|94.432|0
+Wakdi|Gadchiroli|0|20.254|79.657|0
+WATRANA|Chandrapur|0|19.660|79.670|0
+Warsawada|Gadchiroli|0|19.660|79.990|0
+Wadegaon Bandya|Gondia|0|21.320|79.930|0
+Walni|Nagpur|0|21.215|78.522|0
+Wakodi|Nagpur|0|21.390|79.003|0
+Waifad|Wardha|0|20.745|78.602|0
+Wadhona|Wardha|0|20.949|78.217|0
+Watkhed|Wardha|0|20.647|78.486|0
+Waigaon Gond|Wardha|0|20.640|78.613|0
+Watfali|Yavatmal|0|20.490|77.869|0
+Wadgaon|Ahmednagar|0|18.980|74.990|0
+Wadshivane|Solapur|0|18.177|75.230|0
+Waki(Sangola)|Solapur|0|17.546|75.142|0
+Watambre|Solapur|0|17.381|75.109|0
+Waki BK|Pune|0|18.801|73.892|0
+Washere|Pune|0|18.935|73.735|0
+Walki|Pune|0|18.463|74.579|0
+Wing (Shirwal)|Satara|0|18.157|73.915|0
+Wari|Ahmednagar|0|19.817|74.569|0
+Wahegaon|Aurangabad|0|19.708|74.904|0
+Wadali|Aurangabad|0|20.257|75.054|0
+Wanegaon|Aurangabad|0|19.467|76.527|0
+Walsa Wadala|Jalna|0|20.303|75.752|0
+Warud Tangde|Jalna|0|20.531|75.825|0
+Wadhona|Jalna|0|19.839|75.785|1
+Wangi|Beed|0|18.999|76.321|0
+Wahira|Beed|0|18.862|74.964|0
+Waghora|Beed|0|19.251|76.120|0
+Waghoda B K|Jalgaon|0|20.882|75.250|1
+Waghoda K H|Jalgaon|0|20.882|75.250|1
+Wadel|Dhule|0|20.988|74.726|0
+Walkheda|Dhule|0|21.107|74.868|0
+Waghave|Kolhapur|0|16.685|74.251|1
+Watangi|Kolhapur|0|16.685|74.251|1
+Wadala Banger|Gurdaspur|11|31.950|75.160|0
+Wadala Kalan|Kapurthala|11|31.383|75.327|0
+West Laxmibill|Sepahijala|25|23.492|91.279|1
+Wallong|Anjaw|31|28.133|97.021|0
+Walla|Anjaw|31|27.543|96.483|0
+Wingko|Namsai|31|27.632|95.953|0
+Wada Bagang|East Kameng|31|27.422|93.102|0
+West Nalkata|Dhalai|25|24.066|91.993|0
+Weiloi|East Khasi Hills|28|25.574|91.879|1
+Wahshiarkhmut|East Khasi Hills|28|25.574|91.879|1
+Wandar|Pali|8|25.528|73.542|0
+Warpal|Amritsar|11|31.630|74.870|0
+Wadala Viram|Amritsar|11|31.780|74.950|0
+Wahabwala|Fazilka|11|30.155|74.203|0
+Waini|Sultanpur|7|26.151|82.185|0
+Wajyula|Bageshwar|21|29.896|79.619|0
+WhtII|Dehradun|21|30.468|77.775|0
+Wasadargah|Siddharth Nagar|7|26.818|82.236|0
+West Pendam|East District|34|27.218|88.511|0
+Wadipur|Howrah|3|22.616|88.175|0
+Watia|Barabanki|7|27.201|81.208|0
+West Orathai|Karur|4|11.040|78.030|0
+Waoli|Jalaun|7|26.561|79.483|0
+War|Sonbhadra|7|24.638|83.128|0
+Wadderhatti|Koppal|2|15.450|76.504|0
+Wandoor|Malappuram|19|11.195|76.235|0
+Waidhan|Singrauli|9|24.091|82.656|0
+Warnavati Vasahat|Sangli|0|17.112|73.873|0
+Worli Naka|Mumbai|0|19.016|72.818|0
+Worli Police Camp|Mumbai|0|19.017|72.817|0
+Wada|Palghar|0|19.654|73.149|0
+Wholesale Kirana Market Sub Post Office Akola|Akola|0|20.697|76.976|0
+Wadi S.O (Nagpur)|Nagpur|0|21.152|79.069|0
+Wadner|Wardha|0|20.435|78.739|0
+Wardha Market|Wardha|0|20.737|78.602|0
+Walchandnagar|Pune|0|18.039|74.787|0
+Wagadari|Solapur|0|17.615|76.359|0
+Wadwal Nagnath|Latur|0|18.533|76.805|0
+West Chirimiri|Korea|20|23.352|82.352|0
+Wazirabad Village|Central|1|28.722|77.222|0
+Wanakbara|Diu|32|20.717|70.874|0
+Wanakbori TPS|Kheda|5|22.869|73.353|0
+Winterpet|Ranipet|4|13.000|79.619|0
+Washermanpet East|Chennai|4|13.119|80.285|0
+West Bengal Assembly|Kolkata|3|22.341|88.204|0
+Woriur Bazaar|Tiruchirappalli|4|10.830|78.676|0
+White Ganj|Hardoi|7|27.391|80.121|0
+Woollapalem|Prakasam|14|15.238|80.071|0
+Waddepalli|Hanumakonda|6|17.999|79.534|0
+Warispur|Vaishali|10|25.860|85.300|0
+Waddiyat|Nizamabad|6|18.804|78.495|0
+WADDAMAN|Nagarkurnool|6|16.443|78.360|1
+Wadlakonda|Warangal|6|17.777|79.683|0
+Wattinagulapalli|Ranga Reddy|6|17.418|78.292|0
+Wootpalli|Vikarabad|6|17.134|77.838|0
+Watijor|Hojai|17|26.349|92.701|0
+Waina Jamuni Pur|Bhojpur|10|25.422|84.361|0
+Waina|Buxar|10|25.430|84.286|0
+Wargal|Siddipet|6|17.773|78.615|0
+Walkhindi|Bidar|2|17.907|77.343|1
+Wadgaon (D)|Bidar|2|17.907|77.343|1
+Wanadurga|Yadgir|2|16.630|76.700|0
+Wagingera|Yadgir|2|16.670|77.010|1
+Waddepalli|Raichur|2|16.323|77.458|0
+West Nemmale|Kodagu|2|12.031|75.947|0
+Wanghroli|Kheda|5|22.798|73.216|0
+WAVOORA|Kupwara|15|34.538|74.379|0
+Waibugh|Pulwama|15|33.870|74.890|0
+Watterhail|Budgam|15|34.077|74.670|1
+Watakala|Budgam|15|34.077|74.670|1
+Wayil|Ganderbal|15|34.275|74.808|0
+Wakad|Nanded|0|19.241|77.573|0
+Walki|Nanded|0|19.200|77.400|0
+Wadgaon|Nanded|0|18.526|77.357|0
+Wannali|Nanded|0|18.624|77.594|0
+Walkhed|Nashik|0|20.204|73.827|0
+Ware|Nashik|0|20.244|73.817|0
+Waghdad Dam|Nashik|0|20.068|73.786|0
+Waki|Nashik|0|19.686|73.658|0
+Wadmurambi|Latur|0|18.262|77.082|0
+Wanjarwada|Latur|0|18.371|76.750|1
+Waruda|Osmanabad|0|18.191|76.033|0
+Wanjarwadi|Osmanabad|0|18.450|75.676|0
+Wadgaon|Parbhani|0|18.935|76.654|0
+Wakodi|Hingoli|0|19.674|77.314|0
+Wadi|Parbhani|0|19.275|76.348|0
+Waghala|Parbhani|0|19.146|76.480|0
+Warud Chakrapani|Hingoli|0|19.805|76.847|0
+Waikhong|Kakching|24|24.417|93.935|0
+Willong|Senapati|24|25.471|93.971|0
+Waiton|Imphal East|24|24.870|93.987|0
+Wakhen Phai|Imphal East|24|24.872|93.978|0
+Wairengba|Tamenglong|24|24.966|93.565|0
+Wadholi|Chandrapur|0|19.762|79.704|0
+Warud Road|Chandrapur|0|19.705|79.338|0
+Wadegaon R.S.|Gondia|0|20.767|79.972|0
+Wadegaon|Gondia|0|21.320|79.930|0
+Wagh|Nagpur|0|21.152|79.080|1
+Wadala|Wardha|0|21.208|78.196|0
+Waghar Takli|Yavatmal|0|19.991|78.339|0
+Wanwarla|Yavatmal|0|19.909|77.572|0
+Wadgaon Road|Yavatmal|0|20.394|78.129|0
+Watephal|Ahmednagar|0|19.080|74.800|0
+Waki|Solapur|0|17.336|75.277|0
+Wangi IIi|Solapur|0|18.262|75.163|0
+Washimbe|Solapur|0|18.280|75.000|0
+Watluj|Pune|0|18.463|74.579|0
+Wangani|Pune|0|18.296|73.637|0
+Wajhar|Barwani|9|21.734|74.935|0
+Warla|Barwani|9|21.688|75.102|0
+Wadavali|Ratnagiri|0|16.656|73.518|0
+Watad|Ratnagiri|0|17.294|73.308|0
+Washi Tarf Sangmeshwar|Ratnagiri|0|17.168|73.546|0
+Wakurde BK|Sangli|0|17.040|74.040|0
+Waingani|Sindhudurg|0|16.174|73.456|0
+Waghivare|Sindhudurg|0|16.449|73.573|0
+Wainganiwadi|Sindhudurg|0|15.881|73.601|0
+Walan Budruk|Raigad|0|18.225|73.488|0
+Walan Khurd|Raigad|0|18.131|73.392|0
+Wali|Raigad|0|18.744|72.430|0
+Wadi|Thane|0|19.413|73.365|0
+Wadali Deshmukh|Akola|0|21.100|77.150|0
+Warud Jaulka|Akola|0|21.000|77.080|0
+Warala|Washim|0|20.000|77.260|0
+Wai Pargane Mangrulpir|Washim|0|20.440|77.380|0
+Wadura|Amravati|0|20.720|77.620|0
+Wathoda Naya|Amravati|0|21.230|78.000|0
+Werkhed|Amravati|0|21.070|78.130|0
+Wadaji|Buldhana|0|20.882|76.180|0
+Wadgaon Mali|Buldhana|0|20.212|76.371|0
+Wardadi BK|Buldhana|0|20.484|76.292|1
+Warwat Bakal|Buldhana|0|20.484|76.292|1
+Welgurtola|Gadchiroli|0|19.510|80.100|0
+Wakdijuni|Gadchiroli|0|19.761|80.115|1
+Wadhe|Satara|0|17.724|74.027|0
+Wafale|Solapur|0|17.897|75.580|0
+Wadwal|Solapur|0|17.792|75.688|0
+Waladgaon|Aurangabad|0|20.474|75.544|0
+Wadwali|Aurangabad|0|19.483|75.383|0
+Waregaon|Aurangabad|0|19.467|76.527|0
+Wakla|Aurangabad|0|19.929|74.718|0
+Wanjargaon|Aurangabad|0|19.873|74.696|0
+Warkheda (Firangi )|Jalna|0|20.121|76.033|0
+Warwati|Beed|0|18.770|76.457|0
+Waghebabhulgaon|Beed|0|18.733|75.835|0
+Wadgaon Daula|Beed|0|19.052|74.933|0
+Warni|Beed|0|19.059|75.404|0
+Wahegaon Amla|Beed|0|19.151|75.939|0
+Warola|Beed|0|19.220|76.046|0
+Waghzira|Jalgaon|0|20.882|75.250|1
+Wakvad|Dhule|0|21.544|74.985|0
+Waghale|Nandurbar|0|21.295|74.184|0
+Waypur|Dhule|0|21.140|74.780|0
+West Hill Chungam|Kozhikode|19|11.290|75.780|0
+West Eleri|Kasaragod|19|12.349|75.331|0
+Willa|Chhatarpur|9|24.454|80.478|0
+wadegaon|Chhindwara|9|21.485|78.971|0
+Wahangikhurd|Gwalior|9|26.162|78.334|0
+Wadi Ratnagiri|Kolhapur|0|16.685|74.251|1
+Waghapur|Kolhapur|0|16.685|74.251|1
+Walope|Ratnagiri|0|17.514|73.520|0
+Waghivare|Ratnagiri|0|17.533|73.517|0
+Wandar|Moga|11|30.529|74.931|0
+Waryam Khera|Fazilka|11|30.404|74.246|1
+Wara Waryam Singh|Firozepur|11|30.855|74.941|0
+Wada|Baleshwar|13|21.321|86.651|0
+Waunching|Mon|27|26.660|94.847|0
+Wokha Village|Wokha|27|26.110|94.252|0
+Wozhuro|Wokha|27|25.997|94.159|0
+Wakro|Lohit|31|27.783|96.349|0
+Walong H.Q.|Anjaw|31|27.581|96.474|1
+Walong BRTF Camp|Anjaw|31|28.082|97.124|0
+Wamliang|Anjaw|31|27.573|96.433|0
+Wakka|Longding|31|26.790|95.436|0
+Wakpangram A|West Khasi Hills|28|25.449|90.812|0
+Warimagiri|South Garo Hills|28|25.245|90.614|0
+Wadala Johal|Amritsar|11|31.644|75.010|0
+Waryam Nangal|Amritsar|11|31.725|74.990|0
+Weby|North And Middle Andaman|29|12.615|92.909|1
+Wok|South District|34|27.320|88.610|0
+Westsanabandh|Bankura|3|23.284|86.993|0
+Wazidpur|Unnao|7|26.548|80.584|1
+Wailana|Gautam Buddha Nagar|7|28.308|77.638|0
+West Mambalam|Chennai|4|13.035|80.221|0
+Welneshwar|Ratnagiri|0|17.377|73.213|0
+Walwa|Sangli|0|17.023|74.369|0
+Willingdon College Sangli|Sangli|0|16.846|74.603|0
+Worli Colony|Mumbai|0|19.006|72.821|0
+Wakadi|Jalgaon|0|20.672|75.819|0
+West of Chord Road II stage|Bengaluru Urban|2|13.003|77.546|0
+Wadi S.O (Kalaburagi)|Kalaburagi|2|17.341|76.834|0
+Wankidi|Kumuram Bheem Asifabad|6|19.482|79.322|0
+Wangapalli|Yadadri Bhuvanagiri|6|17.574|78.981|0
+Wnchipet|Ntr|14|16.523|80.616|0
+Weavers Colony|East Godavari|14|17.023|81.794|0
+WadakkancheriThrissur RS|Thrissur|19|10.651|76.241|0
+West Hill Beach|Kozhikode|19|11.287|75.760|0
+Walayar Dam|Palakkad|19|10.800|76.642|0
+W Pudupatti|Virudhunagar|4|9.616|77.637|0
+Woriur|Tiruchirappalli|4|10.821|78.674|0
+Waini|Samastipur|10|25.863|85.781|0
+Wimberlygunj|South Andamans|29|11.440|92.420|0
+Walidad|Arwal|10|24.750|84.950|0
+WAZIRPUR|Patna|10|25.556|85.646|0
+West Varathur|Chittoor|14|13.354|79.022|1
+West Lokaram|Khammam|6|17.237|80.506|0
+Wirwar|Karbi Anglong|17|26.209|93.053|0
+Waddepalli|Jogulamba Gadwal|6|15.891|77.826|0
+Wadcherla|Vikarabad|6|17.170|77.666|0
+Watipally|Siddipet|6|17.824|78.850|0
+Wasar|Sangareddy|6|18.140|77.666|0
+Waliganj|Bhojpur|10|25.569|84.685|0
+Walmidi|Jangoan|6|17.617|79.456|0
+Wardendisha|Dima Hasao|17|25.300|93.130|0
+Wajar|Adilabad|6|19.423|78.213|0
+Wankidi|Adilabad|6|19.206|78.381|0
+Waghva|Chhotaudepur|5|15.593|73.586|0
+Walki|Belagavi|2|16.379|74.449|0
+Waderhatti|Belagavi|2|16.253|74.920|0
+Wanakbori|Mahisagar|5|22.876|73.359|0
+Wasni|Sirmaur|26|30.753|77.299|1
+Wagat|Kupwara|15|34.400|74.720|0
+Watlab|Baramulla|15|34.369|74.562|0
+Wallarhama|Anantnag|15|33.805|75.134|1
+Wathura|Budgam|15|34.077|74.670|1
+Wastari|Kalaburagi|2|16.941|76.583|0
+Workanhalli|Yadgir|2|16.750|77.190|0
+Wardi|Haveri|2|14.795|75.290|0
+Wajgod|Uttara Kannada|2|14.492|74.463|1
+Ward No. 14|Gurugram|12|28.493|77.012|0
+Wakhari|Nashik|0|20.462|74.181|0
+Waghamba|Nashik|0|20.591|74.199|0
+Wanola|Nanded|0|19.748|78.017|0
+Wadsa|Nanded|0|19.886|77.999|0
+Waka|Nanded|0|18.996|77.433|0
+Wanjarkheda|Latur|0|18.510|76.846|0
+Wagholi|Osmanabad|0|18.193|76.055|0
+Walsangi|Latur|0|18.371|76.750|1
+Ware Wadgaon|Osmanabad|0|18.450|75.676|0
+Wadgaon (G)|Osmanabad|0|18.185|75.450|0
+Wadgaon Kati|Osmanabad|0|17.881|75.942|0
+Wagdari (NLD)|Osmanabad|0|17.805|76.216|0
+Wangi Bk.|Osmanabad|0|18.289|75.438|0
+Watephal|Osmanabad|0|18.228|76.057|0
+Wadgaon Lakh|Osmanabad|0|18.020|76.065|0
+Waranga|Hingoli|0|19.436|77.422|0
+Wazur|Parbhani|0|19.067|76.840|0
+Wabagai|Kakching|24|24.533|93.897|0
+Wangoo Laipham|Kakching|24|24.384|93.846|0
+Wangoo|Bishnupur|24|24.385|93.801|0
+WEST BUNGHMUN|Aizawl|22|23.726|92.719|1
+Wakching|Mon|27|26.698|94.888|0
+West Veliyathunad|Ernakulam|19|10.134|76.311|0
+Waingavde|Sindhudurg|0|16.142|73.602|0
+Wavarle|Raigad|0|18.900|73.320|0
+Wawanje|Raigad|0|19.033|73.085|0
+Wadvali|Raigad|0|18.069|73.434|0
+Wakanfata|Raigad|0|18.566|73.148|0
+Wighawali|Raigad|0|18.283|73.236|0
+Wanoja|Washim|0|20.400|77.230|0
+Wadad|Akola|0|20.860|77.130|0
+Wadi Adampur|Akola|0|20.980|76.800|0
+Warud|Buldhana|0|20.387|76.020|0
+Wadhao|Buldhana|0|19.977|76.524|0
+Warwat Khanderao|Buldhana|0|20.967|76.735|0
+Wangepalli|Gadchiroli|0|19.761|80.115|1
+Waigaon|Chandrapur|0|20.383|79.210|0
+WADA|Chandrapur|0|19.920|79.160|0
+WEDGAON|Chandrapur|0|19.540|79.570|0
+Wadsi|Chandrapur|0|21.081|79.062|0
+Wahangaon|Chandrapur|0|20.486|79.231|0
+Wadhona|Chandrapur|0|20.400|79.680|0
+Waghnakh|Chandrapur|0|20.365|78.853|0
+Wadad|Bhandara|0|21.031|80.003|0
+Walni Colliery|Nagpur|0|21.215|78.522|0
+Waghoda|Nagpur|0|21.199|78.400|0
+Waigaon Nipani|Wardha|0|20.640|78.613|0
+Wabgaon|Wardha|0|20.630|78.470|0
+Waigaon Haldya|Wardha|0|20.640|78.613|0
+Wadgaon Gadhwe|Yavatmal|0|20.348|77.863|0
+Wardh|Yavatmal|0|20.105|78.119|1
+Wai|Yavatmal|0|20.023|78.546|0
+Wadgaon P.S.|Yavatmal|0|20.394|78.129|0
+Wagholi(E)|Solapur|0|17.911|75.160|0
+Warwade|Solapur|0|17.968|75.316|0
+Wardha|Vidisha|9|23.927|77.806|1
+Walwai|Alirajpur|9|22.760|74.590|0
+Wakeshwar|Satara|0|17.603|74.423|0
+Wakadi|Ahmednagar|0|19.518|75.119|0
+Warkheda|Aurangabad|0|19.929|75.337|1
+Warzadi|Aurangabad|0|19.876|75.343|0
+Wadi Ramasgaon|Jalna|0|19.523|75.987|0
+Warud KH|Jalna|0|20.271|76.022|0
+Wakhari|Jalna|0|20.333|75.714|0
+Warapgoan|Beed|0|18.646|75.969|0
+Waghira|Beed|0|18.813|75.613|0
+War|Dhule|0|20.914|74.689|0
+Wanzale|Nandurbar|0|21.227|74.138|0
+Wavad|Nandurbar|0|21.354|74.318|0
+Wasardi|Dhule|0|21.476|74.840|0
+Wathode|Dhule|0|21.266|74.915|0
+Waghadu|Jalgaon|0|20.449|75.052|0
+Waghra-Waghri|Na|36|19.268|80.991|1
+Warwandi|Nashik|0|20.506|74.046|0
+Wadali|Betul|9|20.920|77.769|0
+Wazidpur|Patiala|11|30.440|76.130|0
+Wazid Ke Khurd|Barnala|11|30.460|75.573|0
+Warrian|Tarn Taran|11|32.138|75.323|0
+Wara Bhai Ka|Faridkot|11|30.437|74.997|0
+Wander Jatana|Faridkot|11|30.619|74.749|0
+Wadala Granthia|Gurdaspur|11|31.820|75.290|0
+Wali|Udaipur|8|24.400|73.930|0
+Welbeck Estate|The Nilgiris|4|11.380|76.730|0
+Waverly|Coimbatore|4|11.018|76.983|1
+West Rajapalayam|Salem|4|11.616|78.431|0
+Wadala|Jalandhar|11|31.338|75.353|0
+Wajuha Khurd|Jalandhar|11|31.322|75.617|1
+Wakinagar|West Tripura|25|23.833|91.287|1
+West Nalchar|Sepahijala|25|23.492|91.279|1
+Wahal|Anjaw|31|27.553|96.454|0
+Wotte Cheda|East Kameng|31|27.331|93.108|0
+Waii|East Kameng|31|27.355|92.565|0
+West Panisagar|North Tripura|25|24.379|92.165|1
+Wapung|East Jaintia Hills|28|25.280|92.435|1
+Wahkaji|West Khasi Hills|28|25.600|91.028|1
+Wazirnagar|Sitapur|7|27.654|80.476|0
+Waidaha|Sultanpur|7|26.770|81.110|0
+Wazidpur|Jaunpur|7|26.150|82.170|0
+Wari Kalan|Pratapgarh|7|21.255|81.255|0
+Waira Firozpur|Bulandshahr|7|28.661|78.039|0
+Wair|Gautam Buddha Nagar|7|28.345|77.699|0
+Wsaina|Unnao|7|26.450|80.545|0
+Wait|Hapur|7|28.762|77.987|0
+Wasipur|Amroha|7|28.954|78.259|0
+Wadala|Mumbai|0|19.014|72.853|0
+Worli Sea Face|Mumbai|0|19.018|72.817|0
+Walgaon Road Tso Amravati|Amravati|0|20.970|77.743|0
+Warje|Pune|0|18.476|73.798|0
+Wing|Satara|0|17.242|74.119|0
+Wai City|Satara|0|17.956|73.885|0
+Wadhona|Latur|0|18.522|77.097|0
+Westren Street|Eluru|14|16.707|81.110|0
+West Vipparru|West Godavari|14|16.745|81.473|0
+War|Aurangabad|10|19.876|75.343|0
+Warisaliganj|Nawada|10|25.013|85.634|0
+West Jhagrakhand Colly|Korea|20|23.198|82.160|0
+Whitefield|Bengaluru Urban|2|12.968|77.749|0
+Wazeerganj|Gonda|7|26.965|82.118|0
+West Bengal Governors Camp|Kolkata|3|22.305|88.206|0
+West Congress Para|Jalpaiguri|3|26.520|88.710|0
+Wellesly Ganj|Mirzapur|7|25.157|83.085|0
+Wazirganj SO Budaun|Budaun|7|28.212|79.056|0
+WAGOORA|Baramulla|15|34.174|74.433|0
+Wuyan|Pulwama|15|34.026|74.967|0
+Waddicherla Nawabpet|Jangoan|6|17.671|79.240|0
+Wadapally|Nalgonda|6|16.692|79.662|0
+Waddekothapally|Mahabubabad|6|17.517|79.565|0
+Wajidnagar|Kamareddy|6|18.386|77.795|0
+Wajrakhandi|Kamareddy|6|18.314|77.615|0
+Waddepalli|Sangareddy|6|17.669|78.228|0
+Waddi|Sangareddy|6|17.855|77.594|0
+Wardhamankota|Suryapet|6|17.376|79.442|0
+Watwarlapalli|Nagarkurnool|6|16.443|78.360|1
+WAZITPUR|Patna|10|25.594|85.138|0
+Wala|Na|36|19.982|80.902|0
+Waina|Jehanabad|10|25.214|84.990|1
+Walipur|Lakhisarai|10|25.217|86.074|1
+Waipet|Adilabad|6|19.335|78.625|0
+Weagaon|Mancherial|6|19.667|78.533|0
+Wadageri|Bagalkot|2|15.913|75.932|0
+Wali|Bharuch|5|21.781|73.333|0
+Watapora|Bandipora|15|34.421|74.611|0
+Watergam|Baramulla|15|34.310|74.320|0
+Warpora|Baramulla|15|34.337|74.484|0
+Warsun|Kupwara|15|34.515|74.173|0
+Wadgera|Kalaburagi|2|16.590|77.100|0
+Waddanhalli|Yadgir|2|16.860|77.060|0
+Watehalli|Hassan|2|13.030|75.790|0
+Wadhwana|Vadodara|5|15.593|73.593|0
+Wagach|Chhotaudepur|5|15.593|73.298|0
+Wazipur|Gurugram|12|28.422|76.914|0
+Wazirabad|Gurugram|12|28.447|77.074|0
+Waisor|Panipat|12|29.393|76.900|1
+Wanla|Leh Ladakh|33|34.153|77.577|1
+Wakha|Kargil|33|34.477|76.277|1
+Wangund|Anantnag|15|33.805|75.134|1
+Wangat|Ganderbal|15|34.301|75.158|0
+Wandli|Betul|9|21.639|78.191|0
+Wakan|Raigad|0|17.964|73.526|0
+Wavediwali|Raigad|0|18.345|73.204|0
+Walang|Raigad|0|18.391|72.872|0
+Waklan|Thane|0|19.173|73.048|0
+Wara Jahangir|Washim|0|20.110|77.310|0
+Wadhavi|Washim|0|20.486|77.341|0
+Wai Pargane Mana|Akola|0|20.680|77.460|0
+Wairat Rajapur|Akola|0|20.880|76.960|0
+Wadhona Ramnath|Amravati|0|20.580|77.650|0
+Wathoda Sh.|Amravati|0|21.000|77.540|0
+Waki Raipur|Amravati|0|21.020|77.570|0
+Wadhona|Amravati|0|20.730|78.110|0
+Wasni Bzk|Amravati|0|21.290|77.570|0
+Wadgaon Fatepur|Amravati|0|21.280|77.440|0
+Warwand B.O (Chaitanya Wadi S.O)|Buldhana|0|20.355|76.635|0
+Wadshingi|Buldhana|0|20.016|76.181|0
+Wadner Bholaji|Buldhana|0|20.841|76.320|0
+Wankhed|Buldhana|0|20.967|76.735|0
+Wagholi|Gadchiroli|0|19.903|79.081|0
+Walsara|Gadchiroli|0|19.911|79.950|0
+Wadegaon|Gadchiroli|0|19.761|80.115|1
+Wadadha|Gadchiroli|0|19.761|80.115|1
+WEJGAON|Chandrapur|0|19.510|79.570|0
+Wasera|Chandrapur|0|20.278|79.580|0
+Waneri|Chandrapur|0|20.281|79.619|0
+WALANI|Chandrapur|0|20.500|79.590|0
+Wanadongri|Nagpur|0|21.099|78.984|0
+Walni|Bhandara|0|20.794|79.637|0
+Walad|Gondia|0|21.460|80.195|0
+Wadamba|Nagpur|0|21.597|79.383|0
+Wadoda|Nagpur|0|21.130|79.323|0
+Waki|Nagpur|0|21.152|79.080|1
+Warud|Parbhani|0|19.609|76.647|0
+Warphal|Jalna|0|19.573|76.261|0
+Wangoo Tera|Bishnupur|24|24.387|93.848|0
+Wangbal|Thoubal|24|24.610|94.027|0
+Wahong|Ukhrul|24|25.464|94.564|0
+Wazhiho|Phek|27|25.666|94.717|0
+Wamaken|Mokokchung|27|26.709|94.649|0
+Wanli|Dibang Valley|31|28.332|95.493|0
+West Dekorai|Pakke Kessang|31|26.562|92.584|0
+Wadad|Yavatmal|0|20.385|78.119|0
+Wadhona Bazar|Yavatmal|0|20.420|78.516|0
+Warud JR|Yavatmal|0|20.420|78.516|0
+Wanzari|Yavatmal|0|20.056|78.952|0
+Wadali|Ahmednagar|0|20.220|74.600|0
+Walki|Ahmednagar|0|19.100|74.860|0
+Wadhegaon|Solapur|0|17.432|75.246|0
+Wakad|Pune|0|18.514|73.907|1
+Winzer|Pune|0|18.296|73.637|0
+Waghapur|Pune|0|18.397|74.126|0
+Wagheri|Satara|0|17.831|73.746|0
+Wagholi|Satara|0|17.742|74.158|0
+Warwandi|Ahmednagar|0|19.423|74.381|0
+Waghapur|Ahmednagar|0|19.413|74.027|0
+Waranghushi|Ahmednagar|0|19.602|73.770|0
+Wakod|Aurangabad|0|20.267|75.133|0
+Wakulni|Jalna|0|19.467|76.527|0
+Wadgaon Tigji|Aurangabad|0|20.517|75.345|0
+Warud BK|Jalna|0|20.303|75.752|0
+Wallardie|Idukki|19|9.604|77.112|0
+West Kodikulam|Idukki|19|9.936|76.757|0
+West Fort|Thrissur|19|10.400|76.213|1
+Waghrul|Jalna|0|20.333|75.714|0
+Walsawangi|Jalna|0|20.531|75.825|0
+Warud KH|Aurangabad|0|20.373|75.618|0
+Waghluj|Beed|0|18.951|74.976|0
+Walaki|Jalgaon|0|20.882|75.250|1
+Waghadi Bk|Dhule|0|21.106|74.826|0
+Wajgaon|Nashik|0|20.462|74.181|0
+Wakad|Nashik|0|20.000|74.308|0
+Warwant|Nanded|0|18.815|77.321|0
+Waghi|Nanded|0|19.159|77.238|0
+Wajegaon|Nanded|0|19.142|77.344|0
+Waipana|Nanded|0|19.341|77.687|0
+Wadi BK|Nanded|0|19.185|77.271|0
+Waghalwada|Nanded|0|18.951|77.689|0
+Wadgaon|Nashik|0|19.272|74.150|0
+Wagholi|Latur|0|18.510|76.846|0
+Wathoda|Osmanabad|0|18.398|76.581|0
+Wangdhari|Latur|0|18.107|75.777|0
+Walwad|Osmanabad|0|18.450|75.676|0
+Wakadi|Osmanabad|0|18.289|75.438|0
+Wadgaon Jahagir|Osmanabad|0|18.186|76.042|0
+Waghotre|Kolhapur|0|15.840|74.118|0
+Warul|Kolhapur|0|16.685|74.251|1
+Waghrat|Ratnagiri|0|16.862|73.549|0
+Wanke|Ratnagiri|0|17.014|73.507|0
+Waked|Ratnagiri|0|16.862|73.549|0
+Washan|Sangli|0|16.440|73.840|0
+Wakurde Khurd|Sangli|0|17.040|74.040|0
+Waghotan|Sindhudurg|0|16.503|73.433|0
+Wadkhol|Sindhudurg|0|15.825|73.678|0
+Wagholi|Raigad|0|18.207|73.463|0
+Wadala Khurd|Amritsar|11|31.590|75.230|0
+Wadala Bhittewad|Amritsar|11|31.660|74.770|0
+Wan Tara Singh|Tarn Taran|11|31.320|74.550|0
+Wakilanwali|Firozepur|11|30.947|74.939|0
+Wandergada|Koraput|13|18.394|82.684|0
+Wahlong|East Khasi Hills|28|25.574|91.879|1
+Wahkdait|East Khasi Hills|28|25.574|91.879|1
+Wahthre|West Khasi Hills|28|25.523|90.900|0
+Wachal Chiring|South Garo Hills|28|25.197|90.791|0
+Wagachi|East Garo Hills|28|25.810|90.436|0
+Wahidpura|Jhunjhunu|8|28.068|75.207|0
+Wazirpura|Tonk|8|26.206|75.688|1
+Water Works|Ayodhya|7|26.776|82.131|0
+Wazitpur|Agra|7|27.056|78.222|0
+WhtI|Dehradun|21|30.484|77.756|0
+Wandoor|South Andamans|29|11.666|92.741|1
+WadakancheryTC|Thrissur|19|10.658|76.246|0
+Wardhannapet|Hanumakonda|6|17.774|79.572|0
+Wyra|Khammam|6|17.192|80.358|0
+Wahabchowk tenali|Guntur|14|16.237|80.647|0
+Warish Nagar|Samastipur|10|25.863|85.781|0
+Wazirganj SO Gaya|Gaya|10|24.794|85.008|0
+Wadrafnagar|Balrampur|20|23.764|83.197|0
+Watgan|Baloda Bazar|20|21.037|82.236|0
+Wazir Pur III|North|1|28.680|77.172|0
+Wadhwancity Ind Estate|Surendranagar|5|22.721|71.666|0
+Wadhwancity|Surendranagar|5|22.705|71.675|0
+Waghai|Dang|5|20.948|72.920|0
+Wadi SN Road|Vadodara|5|15.593|73.260|1
+Waknaghat|Solan|26|31.009|77.090|0
+Wilson Garden|Bengaluru Urban|2|12.949|77.598|0
+Wadgera|Yadgir|2|16.762|77.135|0
+West Kallada|Kollam|19|9.010|76.610|0
+West Hill|Kozhikode|19|11.282|75.770|0
+Wategaon|Sangli|0|17.102|74.160|0
+Wadala Rs|Mumbai|0|19.017|72.858|0
+Worli|Mumbai|0|18.996|72.816|0
+Wagle I.E.|Thane|0|19.186|72.958|0
+Wanowarie|Pune|0|18.501|73.886|0
+Wadigodri|Jalna|0|19.454|75.707|0
+Wadwani|Beed|0|18.989|76.039|0
+Wai Bazar|Nanded|0|19.843|78.034|0
+Wavi|Nashik|0|19.845|74.002|0
+Wangoi|Imphal West|24|24.802|93.941|0
+Wagon Repair Colony Kota|Kota|8|25.223|75.888|0
+Weir|Bharatpur|8|27.019|77.174|0
+Watika|Jaipur|8|26.710|75.895|0
+Wazirpur|Sawai Madhopur|8|26.560|76.887|0
+World University Service Centre|Chennai|4|13.073|80.252|0
+Wellington Bazaar|The Nilgiris|4|11.355|76.785|0
+Wyndhamganj|Sonbhadra|7|25.157|82.585|0
+West Colony|Varanasi|7|25.180|82.580|0
+Wallipur|Sultanpur|7|26.429|81.935|0
+Watgunge|Kolkata|3|22.542|88.326|0
+Waddeman|Mahabubnagar|6|16.540|77.803|0
+Warkur|Narayanpet|6|16.499|77.442|0
+Wariguntham|Medak|6|17.943|78.171|0
+Wadaparthi|Yadadri Bhuvanagiri|6|17.559|78.831|0
+Wardhapuram|Suryapet|6|16.785|79.798|0
+Wangamarthy|Nalgonda|6|17.316|79.473|0
+Wadiyala|Mahabubnagar|6|16.754|77.919|1
+Wanapatla|Nagarkurnool|6|16.443|78.360|1
+West Gangavaram|Prakasam|14|15.828|79.532|0
+Walteru|Srikakulam|14|18.347|83.755|0
+Wasilpur|Arwal|10|25.239|84.669|0
+Waiyao|Nalanda|10|25.260|85.640|0
+Wari|Samastipur|10|25.863|85.781|0
+Waddadi|Adilabad|6|19.489|78.526|1
+Wellal|Mancherial|6|18.849|79.584|0
+Waddicherla|Jangoan|6|17.729|79.167|1
+Wagawade RC|Belagavi|2|15.850|74.660|0
+Warwatti (B)|Bidar|2|17.907|77.343|1
+Wangal|Chamba|26|32.608|75.983|0
+Wangtoo|Kinnaur|26|31.558|77.947|0
+Wampora|Bandipora|15|34.643|74.920|0
+Wanigam|Baramulla|15|34.185|74.481|0
+Wasadi|Rajnandgaon|20|20.513|80.813|0
+Wachi|Shopian|15|33.824|74.853|1
+Wussan|Ganderbal|15|34.291|74.844|0
+Wailoo Kralpora|Baramulla|15|34.084|74.502|0
+Wai|Hingoli|0|19.691|77.367|0
+Wozhu Old|Wokha|27|26.394|94.228|0
+Waromung|Mokokchung|27|26.559|94.531|0
+Watong|Anjaw|31|27.526|96.482|0
+Wanu|Longding|31|26.555|95.153|0
+Wintong|Changlang|31|27.214|96.122|0
+Wagen Pathar No.II|Namsai|31|27.372|95.572|0
+Waru|Kurung Kumey|31|27.537|93.257|0
+Walke|Raigad|0|18.484|72.972|0
+Walhivare|Thane|0|19.378|73.739|0
+Wari|Akola|0|21.170|76.780|0
+Wagha|Akola|0|20.460|77.170|0
+Waigaul|Washim|0|20.130|77.650|0
+Wasari|Washim|0|20.120|76.910|0
+Wadgaon Mahore|Amravati|0|20.990|77.770|0
+Wadgaon Rajdi|Amravati|0|20.800|78.070|0
+Warud Bk|Amravati|0|21.200|77.190|0
+Wadi|Buldhana|0|20.845|76.456|0
+Waghala|Buldhana|0|20.212|76.371|0
+Wadali|Buldhana|0|20.393|76.588|0
+WANDRA|Chandrapur|0|20.510|79.820|0
+Wasa|Gadchiroli|0|19.768|80.737|0
+Wadkuli|Chandrapur|0|19.771|79.659|0
+Wadadha|Chandrapur|0|20.720|79.489|0
+Waigaon Tukum|Chandrapur|0|20.241|79.254|0
+Waddhamna|Nagpur|0|21.147|78.968|0
+Wahani|Bhandara|0|21.460|79.838|0
+Walpur|Alirajpur|9|22.110|74.370|0
+West Kadungalloor|Ernakulam|19|10.106|76.319|0
+Wembly|Idukki|19|9.597|76.895|0
+Wardhamaneri|Wardha|0|20.996|78.233|0
+Wagholi|Wardha|0|20.591|78.804|0
+Washi|Wardha|0|20.554|78.836|0
+Watkhed|Yavatmal|0|20.646|78.147|0
+Wegaon|Yavatmal|0|20.099|78.832|0
+Waghapur|Yavatmal|0|20.394|78.129|0
+Wakhari|Solapur|0|17.799|75.514|1
+Wangi i|Solapur|0|18.223|75.130|0
+Walunj|Pune|0|18.273|74.151|0
+Waki|Pune|0|18.165|74.322|0
+Waki|Ahmednagar|0|19.563|73.774|0
+Wakav|Solapur|0|17.806|75.641|0
+Wangi|Solapur|0|17.517|75.717|0
+Wadner|Aurangabad|0|20.267|75.133|0
+Warudkazi|Aurangabad|0|19.876|75.343|0
+Wangi Khurd|Aurangabad|0|20.779|75.667|0
+Wadi BK|Jalna|0|20.303|75.752|0
+Walsa Khalsa|Jalna|0|20.303|75.752|0
+Welturi|Beed|0|19.063|75.056|0
+Waghod|Jalgaon|0|20.882|75.250|1
+Wakod|Jalgaon|0|20.882|75.250|1
+Waghari|Jalgaon|0|20.882|75.250|1
+Warsa|Dhule|0|20.914|73.984|0
+Wadi|Dhule|0|21.448|74.850|0
+Waghadi|Dhule|0|21.377|74.857|0
+Wadi|Jalgaon|0|20.598|75.425|0
+Waghali|Jalgaon|0|20.509|75.106|0
+Wartala|Nanded|0|18.716|77.264|0
+Walag|Nanded|0|18.470|77.457|0
+Wasur|Nanded|0|18.568|77.409|0
+Waghera|Nashik|0|19.917|73.539|0
+Wadali Nazik|Nashik|0|20.096|73.884|0
+Wasali|Nashik|0|19.697|73.561|0
+Wadivarhe|Nashik|0|19.697|73.561|0
+Waghare|Nashik|0|19.636|73.571|0
+Wavi Harsh|Nashik|0|19.885|73.534|0
+Walandi|Latur|0|18.262|77.082|0
+Wadgaon (S)|Osmanabad|0|18.191|76.033|0
+Wagholi (YDS)|Osmanabad|0|18.186|76.042|0
+Warkheda|Hingoli|0|19.938|76.921|0
+Washi|Kolhapur|0|16.685|74.251|1
+Wakare|Kolhapur|0|16.685|74.251|1
+Walwa KH|Kolhapur|0|16.685|74.251|1
+Wave|Ratnagiri|0|17.587|73.661|0
+Waghambe|Ratnagiri|0|17.338|73.248|0
+Wavghar|Ratnagiri|0|17.993|73.311|0
+Waghangaon|Ratnagiri|0|16.759|73.603|0
+Walekhindi|Sangli|0|17.230|75.120|0
+Waiphale|Sangli|0|17.190|74.760|0
+Wagheri|Sindhudurg|0|16.388|73.733|0
+Wafoli|Sindhudurg|0|15.847|73.854|0
+Wavandhal|Raigad|0|18.900|73.320|0
+Waki Budruk|Raigad|0|18.154|73.508|0
+Wadwali|Raigad|0|18.200|72.996|0
+Wadalkalan|Amritsar|11|31.636|75.039|0
+Wadali Guru|Amritsar|11|31.620|74.800|0
+Wara Daraka|Faridkot|11|30.619|74.749|0
+Wara Bhai Ka|Firozepur|11|30.925|75.307|0
+Wallampali|Malkangiri|13|18.041|81.549|0
+Weikut|East Khasi Hills|28|25.251|91.001|0
+Wahiajer|West Jaintia Hills|28|25.585|91.400|1
+Wamisenggre|South Garo Hills|28|25.255|90.616|0
+Wer|Nagaur|8|27.143|74.400|1
+Wanri|Udaipur|8|24.700|73.740|0
+Walthi|Pithoragarh|21|30.058|80.322|0
+Wanaparthy|Wanaparthy|6|16.365|78.065|0
+Waltair R S|Visakhapatanam|14|17.721|83.291|0
+Waha|Agra|7|27.032|77.811|0
+Wazirpur|Kasganj|7|27.770|78.690|0
+WEST LOHIA NAGAR|Patna|10|25.600|85.147|0
+Wcl Gevra Project|Korba|20|22.347|82.554|0
+WRSColony|Raipur|20|19.600|81.510|1
+Wagdod|Patan|5|15.593|72.329|1
+Waghodia Road|Vadodara|5|15.593|73.260|1
+Western Extn|Tumakuru|2|13.340|77.108|0
+Willingdon Island|Ernakulam|19|9.950|76.277|0
+Wright Town|Jabalpur|9|23.164|79.921|0
+Warnanagar|Kolhapur|0|16.861|74.202|0
+Walwa Bk|Kolhapur|0|16.480|74.155|0
+Watul|Ratnagiri|0|16.455|73.346|0
+Walaval|Sindhudurg|0|16.002|73.632|0
+Wadala Truck Terminal|Mumbai|0|18.063|73.279|0
+Walwati|Raigad|0|18.096|73.008|0
+Washim City|Washim|0|20.114|77.136|0
+Walgaon|Amravati|0|21.010|77.703|0
+Wadki|Yavatmal|0|20.276|78.718|0
+Waluj|Aurangabad|0|19.798|75.225|0
+Walajapet Bazaar|Ranipet|4|12.940|79.366|0
+Washermanpet|Chennai|4|13.119|80.285|0
+Walajabad|Kanchipuram|4|12.791|79.817|0
+Water Falls Estate|Coimbatore|4|10.414|76.996|0
+Watrap|Virudhunagar|4|9.634|77.638|0
+W K Road|Meerut|7|28.990|77.710|0
+Walid Pur|Mau|7|26.063|83.378|0
+Walterganj|Basti|7|26.851|82.726|0
+Wazirganj SO Lucknow|Lucknow|7|26.851|80.925|0
+Wahabganj|Amethi|7|26.263|81.546|0
+Wadda|Pithoragarh|21|29.565|80.278|0
+Writers Building|Kolkata|3|22.344|88.210|0
+Wiener Neustadt||45|47.805|16.232|0
+Weinzierl bei Krems||45|48.400|15.600|0
+Werribee||46|-37.900|144.667|0
+Warrnambool||46|-38.382|142.488|0
+Wollongong||46|-34.424|150.893|0
+Wyndham Vale||46|-37.891|144.624|0
+Willebroek||52|51.060|4.360|0
+Wevelgem||52|50.800|3.167|0
+Wetteren||52|51.005|3.883|0
+Westerlo||52|51.090|4.915|0
+Wavre||52|50.717|4.601|0
+Waterloo||52|50.715|4.399|0
+Waregem||52|50.889|3.428|0
+Warnes||59|-17.516|-63.168|0
+Waterloo||66|43.467|-80.516|0
+Welland||66|42.983|-79.250|0
+West End||66|49.283|-123.133|0
+Westmount||66|45.483|-73.599|0
+Whitehorse||66|60.716|-135.054|0
+White Rock||66|49.016|-122.803|0
+Windsor||66|42.300|-83.017|0
+Winnipeg||66|49.884|-97.147|0
+Woodstock||66|43.133|-80.750|0
+West Kelowna||66|49.862|-119.583|0
+Walnut Grove||66|49.165|-122.640|0
+West Vancouver||66|49.367|-123.167|0
+Willowdale||66|43.767|-79.399|0
+Watsa||67|3.037|29.536|0
+Winterthur||70|47.506|8.724|0
+Wum||73|6.383|10.067|0
+Wulingyuan||74|29.349|110.544|0
+Wacheng||74|33.783|114.517|0
+Wenxing||74|28.682|112.879|0
+Wuzhou||74|23.483|111.317|0
+Wuzhen||74|30.745|120.485|0
+Wuyang||74|31.992|116.247|0
+Wuxue||74|29.851|115.552|0
+Wuxi||74|31.569|120.289|0
+Wuhu||74|31.337|118.374|0
+Wuhan||74|30.583|114.267|0
+Wuhai||74|39.684|106.816|0
+Wuda||74|39.499|106.712|0
+Wucheng||74|29.601|118.175|0
+Wenzhou||74|27.999|120.667|0
+Wenshang||74|35.727|116.496|0
+Wenling||74|28.375|121.384|0
+Wenchang||74|19.616|110.749|0
+Weinan||74|34.504|109.509|0
+Weihai||74|37.509|122.114|0
+Weifang||74|36.710|119.102|0
+Wanxian||74|30.815|108.371|0
+Wanning||74|18.799|110.384|0
+Wafangdian||74|39.618|122.008|0
+Wusong||74|30.950|117.783|0
+Wuchuan||74|21.457|110.766|0
+Wuwei||74|37.927|102.632|0
+Weining||74|26.850|104.233|0
+Wuyishan||74|27.760|118.031|0
+Wuchang||74|44.914|127.150|0
+Wangqing||74|43.322|129.763|0
+Wangkui||74|46.833|126.478|0
+Wenshan City||74|23.363|104.250|0
+Willemstad||79|12.108|-68.934|0
+Wurzburg||82|49.794|9.951|0
+Wurselen||82|50.818|6.135|0
+Wuppertal||82|51.256|7.148|0
+Wunstorf||82|52.424|9.436|0
+Wulfrath||82|51.282|7.038|0
+Worms||82|49.633|8.359|0
+Wolfsburg||82|52.425|10.781|0
+Wolfenbuttel||82|52.164|10.541|0
+Wolfen||82|51.661|12.269|0
+Wittmund||82|53.577|7.778|0
+Wittenberge||82|53.005|11.750|0
+Wittenau||82|52.593|13.321|0
+Witten||82|51.444|7.353|0
+Wismar||82|53.893|11.453|0
+Wipperfurth||82|51.116|7.399|0
+Winterhude||82|53.600|10.000|0
+Winsen||82|53.358|10.213|0
+Winnenden||82|48.876|9.398|0
+Wilnsdorf||82|50.817|8.100|0
+Wilmersdorf||82|52.483|13.317|0
+Willich||82|51.264|6.547|0
+Wilhelmstadt||82|52.525|13.177|0
+Wilhelmshaven||82|53.530|8.113|0
+Wiesloch||82|49.295|8.698|0
+Wiesbaden||82|50.083|8.249|0
+Wiehl||82|50.950|7.551|0
+Wetzlar||82|50.561|8.505|0
+Wetter (Ruhr)||82|51.387|7.393|0
+Westerstede||82|53.257|7.927|0
+Westend||82|52.517|13.276|0
+Wesseling||82|50.827|6.975|0
+Wesel||82|51.667|6.620|0
+Wertheim||82|49.759|9.509|0
+Wernigerode||82|51.837|10.782|0
+Werne||82|51.664|7.634|0
+Wermelskirchen||82|51.140|7.216|0
+Werl||82|51.555|7.914|0
+Werdohl||82|51.260|7.766|0
+Werder||82|52.379|12.934|0
+Werdau||82|50.736|12.375|0
+Weiterstadt||82|49.904|8.589|0
+Weißwasser||82|51.504|14.640|0
+Weißenfels||82|51.201|11.968|0
+Weinstadt-Endersbach||82|48.813|9.364|0
+Weinheim||82|49.549|8.667|0
+Weingarten||82|47.810|9.639|0
+Weimar||82|50.980|11.329|0
+Weilheim||82|47.841|11.155|0
+Weil am Rhein||82|47.593|7.621|0
+Weiden||82|49.677|12.156|0
+Weißensee||82|52.556|13.466|0
+Wegberg||82|51.142|6.284|0
+Wedel||82|53.584|9.698|0
+Wedding||82|52.547|13.356|0
+Warstein||82|51.445|8.349|0
+Warendorf||82|51.951|7.988|0
+Waren||82|53.520|12.680|0
+Warburg||82|51.490|9.146|0
+Wangen||82|47.690|9.832|0
+Waltrop||82|51.621|7.402|0
+Walsrode||82|52.861|9.593|0
+Wallenhorst||82|52.350|8.017|0
+Waldshut-Tiengen||82|47.623|8.217|0
+Waldkraiburg||82|48.209|12.399|0
+Waldkirch||82|48.096|7.964|0
+Waiblingen||82|48.832|9.316|0
+Waghausel||82|49.250|8.513|0
+Wachtberg||82|50.633|7.100|0
+Wandsbek||82|53.583|10.083|0
+Wittenberg||82|51.866|12.650|0
+Werota||93|11.917|37.700|0
+Waliso||93|8.534|37.965|0
+Wattrelos||96|50.701|3.218|0
+Wrexham||98|53.047|-2.991|0
+Worthing||98|50.818|-0.375|0
+Worksop||98|53.302|-1.124|0
+Workington||98|54.642|-3.544|0
+Worcester||98|52.189|-2.220|0
+Woodford Green||98|51.609|0.023|0
+Wolverhampton||98|52.585|-2.123|0
+Wokingham||98|51.411|-0.836|0
+Woking||98|51.319|-0.559|0
+Witney||98|51.784|-1.485|0
+Witham||98|51.800|0.640|0
+Wishaw||98|55.767|-3.917|0
+Wisbech||98|52.666|0.159|0
+Winsford||98|53.191|-2.524|0
+Windsor||98|51.483|-0.600|0
+Winchester||98|51.065|-1.319|0
+Wilmslow||98|53.328|-2.231|0
+Willenhall||98|52.585|-2.059|0
+Wigston Magna||98|52.581|-1.092|0
+Wigan||98|53.543|-2.637|0
+Widnes||98|53.362|-2.734|0
+Wickford||98|51.611|0.523|0
+Whitstable||98|51.361|1.026|0
+Whitley Bay||98|55.040|-1.447|0
+Whitehaven||98|54.549|-3.584|0
+Whitefield||98|53.550|-2.300|0
+Weymouth||98|50.614|-2.460|0
+Weston-super-Mare||98|51.346|-2.977|0
+Westhoughton||98|53.549|-2.525|0
+West Bromwich||98|52.519|-1.994|0
+West Bridgford||98|52.930|-1.125|0
+Wembley||98|51.552|-0.297|0
+Welwyn Garden City||98|51.802|-0.207|0
+Wellington||98|52.700|-2.517|0
+Wellingborough||98|52.303|-0.694|0
+Welling||98|51.462|0.108|0
+Wednesfield||98|52.596|-2.085|0
+Wednesbury||98|52.551|-2.024|0
+Watford||98|51.655|-0.396|0
+Waterlooville||98|50.881|-1.030|0
+Washington||98|54.900|-1.517|0
+Warwick||98|52.283|-1.583|0
+Warrington||98|53.393|-2.580|0
+Walton-on-Thames||98|51.387|-0.413|0
+Walsall||98|52.585|-1.984|0
+Wallsend||98|54.991|-1.534|0
+Wallasey||98|53.423|-3.065|0
+Walkden||98|53.517|-2.400|0
+Wakefield||98|53.683|-1.498|0
+Washwood Heath||98|52.501|-1.827|0
+Winneba||101|5.351|-0.623|0
+Wankyi||101|7.739|-2.104|0
+Wa||101|10.061|-2.502|0
+Wonosobo||117|-7.359|109.903|0
+Wonopringgo||117|-6.983|109.617|0
+Wongsorejo||117|-7.991|114.401|0
+Wiradesa||117|-6.892|109.619|0
+Weru||117|-6.711|108.504|0
+Weleri||117|-6.971|110.067|0
+Welahan||117|-6.800|110.717|0
+Wedi||117|-7.743|110.579|0
+Watampone||117|-4.539|120.328|0
+Wangon||117|-7.516|109.054|0
+Wanaraja||117|-7.175|107.981|0
+Waingapu||117|-9.657|120.264|0
+Waterford||118|52.258|-7.112|0
+West Jerusalem||119|31.782|35.220|0
+Wadi as Sir||127|31.954|35.818|0
+Wako||128|35.789|139.623|0
+Wakayama||128|34.233|135.167|0
+Watari||128|38.035|140.851|0
+Wakkanai||128|45.409|141.674|0
+Webuye||129|0.600|34.771|0
+Wajir||129|1.747|40.057|0
+Wonsan||134|39.153|127.444|0
+Wonju||135|37.351|127.945|0
+Wanju||135|35.845|127.148|0
+Waegwan||135|35.993|128.398|0
+Wabu||135|37.590|127.220|0
+Welisara||142|7.028|79.901|0
+Weligama||142|5.975|80.430|0
+Wattala||142|6.989|79.892|0
+Waddan||148|29.161|16.139|0
+Wakema||157|16.603|95.183|0
+Windhoek||170|-22.559|17.083|0
+Walvis Bay||170|-22.957|14.505|0
+Wukari||173|7.871|9.778|0
+Wudil||173|11.809|8.844|0
+Warri||173|5.517|5.750|0
+Wamba||173|8.942|8.603|0
+Woerden||175|52.085|4.883|0
+Winterswijk||175|51.972|6.719|0
+Wijchen||175|51.809|5.725|0
+Wierden||175|52.359|6.593|0
+Werkendam||175|51.810|4.894|0
+Weert||175|51.252|5.707|0
+Wassenaar||175|52.146|4.403|0
+Wageningen||175|51.970|5.667|0
+Waddinxveen||175|52.045|4.651|0
+Waalwijk||175|51.682|5.071|0
+Walin||177|27.984|83.759|0
+Wellington||178|-41.287|174.776|0
+Wanganui||178|-39.933|175.050|0
+Whangarei||178|-35.732|174.324|0
+Wazirabad||185|32.443|74.120|0
+Wyszkow||186|52.593|21.458|0
+Wołomin||186|52.340|21.242|0
+Wola||186|52.240|20.989|0
+Włochy||186|52.179|20.946|0
+Wesoła||186|52.255|21.224|0
+Wawer||186|52.197|21.178|0
+Warsaw||186|52.230|21.012|0
+Wrzesnia||186|52.325|17.565|0
+Wrocław||186|51.100|17.033|0
+Wodzisław Slaski||186|50.004|18.472|0
+Włocławek||186|52.648|19.068|0
+Wielun||186|51.221|18.570|0
+Wejherowo||186|54.606|18.236|0
+Wałcz||186|53.278|16.471|0
+Wałbrzych||186|50.771|16.284|0
+Wagrowiec||186|52.808|17.200|0
+Wad Medani||200|14.401|33.520|0
+Woodlands||202|1.438|103.789|0
+Wanlaweyn||207|2.619|44.894|0
+Winejok||209|9.012|27.571|0
+Wau||209|7.701|27.990|0
+Wichian Buri||216|15.658|101.106|0
+Warin Chamrap||216|15.193|104.863|0
+Wichit||216|7.889|98.385|0
+Wete||225|-5.056|39.729|0
+Wobulenzi||227|0.728|32.512|0
+Wakiso||227|0.404|32.459|0
+West Memphis||228|35.146|-90.185|0
+Washington, D.C.||228|38.895|-77.036|0
+Wilmington||228|39.746|-75.547|0
+Wekiwa Springs||228|28.699|-81.426|0
+Wellington||228|26.659|-80.241|0
+Wesley Chapel||228|28.240|-82.328|0
+Westchase||228|28.055|-82.610|0
+West Hollywood||228|26.021|-80.184|0
+West Little River||228|25.857|-80.237|0
+West Melbourne||228|28.072|-80.653|0
+West Palm Beach||228|26.715|-80.053|0
+West Pensacola||228|30.427|-87.280|0
+West and East Lealman||228|27.820|-82.689|0
+Westchester||228|25.755|-80.327|0
+Weston||228|26.100|-80.400|0
+Winter Garden||228|28.565|-81.586|0
+Winter Haven||228|28.022|-81.733|0
+Winter Park||228|28.600|-81.339|0
+Winter Springs||228|28.699|-81.308|0
+Wright||228|30.456|-86.638|0
+Warner Robins||228|32.616|-83.627|0
+Woodstock||228|34.101|-84.519|0
+Wichita||228|37.692|-97.338|0
+Waldorf||228|38.625|-76.939|0
+West Elkridge||228|39.207|-76.727|0
+Wheaton||228|39.040|-77.055|0
+Woodlawn||228|39.323|-76.728|0
+Webster Groves||228|38.593|-90.357|0
+Wentzville||228|38.811|-90.853|0
+Wildwood||228|38.583|-90.663|0
+West Gulfport||228|30.404|-89.094|0
+Wake Forest||228|35.980|-78.510|0
+West Raleigh||228|35.787|-78.664|0
+Wilson||228|35.721|-77.916|0
+Winston-Salem||228|36.100|-80.244|0
+Wharton||228|39.927|-75.157|0
+Whitman||228|39.917|-75.155|0
+Wade Hampton||228|34.904|-82.333|0
+Waco||228|31.549|-97.147|0
+Watauga||228|32.858|-97.255|0
+Waxahachie||228|32.387|-96.848|0
+Weatherford||228|32.759|-97.797|0
+Weslaco||228|26.160|-97.991|0
+Wichita Falls||228|33.914|-98.493|0
+Wylie||228|33.015|-96.539|0
+Waynesboro||228|38.068|-78.889|0
+West Lynchburg||228|37.403|-79.178|0
+West Springfield||228|38.773|-77.221|0
+Winchester||228|39.186|-78.163|0
+Waterbury||228|41.558|-73.052|0
+West Hartford||228|41.762|-72.742|0
+West Haven||228|41.271|-72.947|0
+West Torrington||228|41.818|-73.144|0
+Westport||228|41.141|-73.358|0
+Wethersfield||228|41.714|-72.653|0
+Windham||228|41.700|-72.157|0
+Windsor||228|41.853|-72.644|0
+Waterloo||228|42.493|-92.343|0
+West Des Moines||228|41.577|-93.711|0
+Wasco||228|41.938|-88.405|0
+Waukegan||228|42.364|-87.845|0
+West Chicago||228|41.885|-88.204|0
+West Englewood||228|41.778|-87.667|0
+West Lawn||228|41.773|-87.722|0
+West Ridge||228|42.000|-87.693|0
+West Town||228|41.894|-87.675|0
+Westmont||228|41.796|-87.976|0
+Wheeling||228|42.139|-87.929|0
+Wilmette||228|42.072|-87.723|0
+Woodridge||228|41.747|-88.050|0
+West Lafayette||228|40.426|-86.908|0
+Westfield||228|40.043|-86.127|0
+Wakefield||228|42.506|-71.073|0
+Waltham||228|42.376|-71.236|0
+Watertown||228|42.371|-71.183|0
+Wellesley||228|42.296|-71.293|0
+Westford||228|42.579|-71.438|0
+Weymouth||228|42.221|-70.940|0
+Woburn||228|42.479|-71.152|0
+Worcester||228|42.263|-71.802|0
+West Scarborough||228|43.570|-70.388|0
+Walker||228|43.001|-85.768|0
+Warren||228|42.490|-83.013|0
+Waterford||228|42.693|-83.412|0
+Waverly||228|42.739|-84.621|0
+Westland||228|42.324|-83.400|0
+Wyandotte||228|42.214|-83.150|0
+Wyoming||228|42.913|-85.705|0
+West Coon Rapids||228|45.160|-93.350|0
+White Bear Lake||228|45.085|-93.010|0
+Winona||228|44.050|-91.639|0
+Woodbury||228|44.924|-92.959|0
+West Fargo||228|46.875|-96.900|0
+Wayne||228|40.925|-74.277|0
+West Milford||228|41.131|-74.367|0
+West New York||228|40.788|-74.014|0
+West Orange||228|40.799|-74.239|0
+Willingboro||228|40.028|-74.869|0
+Washington Heights||228|40.850|-73.935|0
+West Albany||228|42.683|-73.778|0
+West Babylon||228|40.718|-73.354|0
+West Islip||228|40.706|-73.306|0
+West Seneca||228|42.850|-78.800|0
+White Plains||228|41.034|-73.763|0
+Whitestone||228|40.795|-73.818|0
+Williamsburg||228|40.714|-73.953|0
+Woodhaven||228|40.689|-73.858|0
+Woodrow||228|40.543|-74.198|0
+Woodside||228|40.745|-73.905|0
+Wadsworth||228|41.026|-81.730|0
+Westerville||228|40.126|-82.929|0
+Westlake||228|41.455|-81.918|0
+Willoughby||228|41.640|-81.406|0
+Wooster||228|40.805|-81.936|0
+West Mifflin||228|40.363|-79.866|0
+Whitehall Township||228|40.667|-75.500|0
+Wilkes-Barre||228|41.246|-75.881|0
+Williamsport||228|41.241|-77.001|0
+Warwick||228|41.700|-71.416|0
+West Warwick||228|41.697|-71.522|0
+Woonsocket||228|42.003|-71.515|0
+Waukesha||228|43.012|-88.231|0
+Wausau||228|44.959|-89.630|0
+Wauwatosa||228|43.049|-88.008|0
+West Allis||228|43.017|-88.007|0
+West Bend||228|43.425|-88.183|0
+Walnut||228|34.020|-117.865|0
+Walnut Creek||228|37.906|-122.065|0
+Watsonville||228|36.910|-121.757|0
+West Carson||228|33.822|-118.293|0
+West Covina||228|34.069|-117.939|0
+West Puente Valley||228|34.052|-117.968|0
+West Sacramento||228|38.580|-121.530|0
+Westminster||228|33.759|-118.007|0
+Whittier||228|33.979|-118.033|0
+Wildomar||228|33.599|-117.280|0
+Willowbrook||228|33.917|-118.255|0
+Winter Gardens||228|32.831|-116.933|0
+Woodland||228|38.679|-121.773|0
+Woodland Hills||228|34.168|-118.606|0
+Wheat Ridge||228|39.766|-105.077|0
+Whitney||228|36.098|-115.036|0
+West Odessa||228|31.842|-102.499|0
+Washington||228|37.131|-113.508|0
+Williston||228|48.147|-103.618|0
+West Linn||228|45.366|-122.612|0
+Wilsonville||228|45.300|-122.774|0
+Woodburn||228|45.144|-122.855|0
+West Jordan||228|40.610|-111.939|0
+West Valley City||228|40.692|-112.001|0
+Walla Walla||228|46.065|-118.343|0
+Wenatchee||228|47.423|-120.310|0
+West Lake Sammamish||228|47.578|-122.101|0
+West Lake Stevens||228|47.993|-122.102|0
+Waipahu||228|21.387|-158.009|0
+West Falls Church||228|38.865|-77.188|0
+West Bloomfield Township||228|42.569|-83.384|0
+West Whittier-Los Nietos||228|33.976|-118.069|0
+West Hills||228|34.197|-118.644|0
+Wolmaransstad||240|-27.197|25.983|0
+Witbank||240|-25.871|29.233|0
+Westonaria||240|-26.319|27.649|0
+Wesselsbron||240|-27.855|26.366|0
+Welkom||240|-27.977|26.735|0
+Warmbaths||240|-24.883|28.283|0
+Worcester||240|-33.647|19.449|0
+Wellington||240|-33.640|19.011|0

@@ -1,0 +1,1925 @@
+Indore|Indore|9|22.718|75.833|0
+Ichalkaranji|Kolhapur|0|16.691|74.461|0
+Imphal|Imphal West|24|24.808|93.944|0
+Ingraj Bazar|Maldah|3|25.004|88.146|0
+Itarsi|Hoshangabad|9|22.615|77.762|0
+Ilkal|Bagalkot|2|15.959|76.114|0
+Islampur|Dinajpur Uttar|3|26.265|88.190|0
+Idappadi|Salem|4|11.586|77.839|0
+Itanagar|Papum Pare|31|27.087|93.610|0
+Igatpuri|Nashik|0|19.695|73.563|0
+Indi|Vijayapura|2|17.177|75.953|0
+Ichchapuram|Srikakulam|14|19.114|84.687|0
+Islampur|Nalanda|10|25.141|85.206|0
+Irinjalakuda|Thrissur|19|10.342|76.211|0
+Islamnagar|Budaun|7|28.329|78.725|0
+Indapur|Raigad|0|18.300|73.250|0
+Iringal|Kozhikode|19|11.559|75.617|0
+Injambakkam|Chengalpattu|4|12.916|80.249|0
+Itimadpur|Agra|7|27.235|78.198|0
+Irugur|Coimbatore|4|11.018|77.063|0
+Indergarh|Kannauj|7|26.935|79.671|0
+Indri|Kurukshetra|12|29.880|77.060|0
+Ikauna|Shravasti|7|27.531|81.969|0
+Iglas|Aligarh|7|27.711|77.940|0
+Ichhawar|Sehore|9|23.028|77.017|0
+Iluppur|Pudukkottai|4|10.513|78.624|0
+Ilampillai|Salem|4|11.607|78.007|0
+Idukki|Idukki|19|9.850|76.967|0
+Isagarh|Ashoknagar|9|24.839|77.883|0
+Iklehra|Dewas|9|23.147|76.390|0
+Iawar|Sehore|9|23.009|76.501|0
+Inda Chhoi|Fatehabad|12|29.640|75.790|0
+Itaunja|Lucknow|7|27.083|80.897|0
+Iravennur|Jangoan|6|17.729|79.167|1
+Irladinne|Wanaparthy|6|16.375|77.775|0
+Indupial|Siddipet|6|17.925|78.563|0
+Itikyala|Siddipet|6|17.764|78.775|0
+Iskilla|Yadadri Bhuvanagiri|6|17.295|79.166|0
+Ithrajpalle|Karimnagar|6|18.512|79.224|0
+Ibrahimpet|Nalgonda|6|16.794|79.336|0
+Indloor|Nalgonda|6|17.062|79.422|0
+Iradapalle|Alluri Sitharama Raju|14|18.083|82.607|0
+Isukapalli|Kakinada|14|17.110|82.280|0
+Ilakolanu|East Godavari|14|17.038|81.949|0
+I.Polavaram|Alluri Sitharama Raju|14|17.410|81.800|0
+INS Kalinga|Visakhapatanam|14|17.863|83.414|0
+Ingilapalli Agraharam|Vizianagaram|14|17.127|82.340|0
+Irlapadu|Spsr Nellore|14|14.702|79.301|0
+Inagallu|Bapatla|14|16.039|80.292|0
+Ippagunta|Prakasam|14|15.228|79.783|0
+Iluru|Krishna|14|16.266|80.830|0
+Injore|Arwal|10|25.160|84.620|0
+Itasagar|Jamui|10|24.922|86.088|0
+Ishmilepur|Vaishali|10|25.695|85.240|0
+Inayatpur|Samastipur|10|25.614|85.494|0
+Idwada|Na|36|19.064|80.957|0
+Injeram|Raipur|20|19.600|81.510|1
+Industrial Estate|Kurnool|14|15.770|77.671|1
+Idupur|Prakasam|14|15.800|79.290|0
+Isukatripuravaram|Prakasam|14|16.090|79.510|0
+Injedu|Nandyal|14|15.420|78.456|1
+Illur|Y.S.R.|14|14.739|78.514|0
+Indiramma Colony GP|Chittoor|14|13.611|78.965|0
+Idimepalli|Spsr Nellore|14|14.295|79.943|0
+Izra|Madhubani|10|25.907|86.296|0
+Itwa Shivnagar|Darbhanga|10|25.954|86.142|0
+Imadpatti|Madhubani|10|26.257|86.084|0
+Itahari|Madhepura|10|25.929|86.791|0
+Itar|Aurangabad|10|19.876|75.343|0
+ITWAN|Aurangabad|10|19.876|75.343|0
+Ismailpur|Gaya|10|24.687|84.944|1
+Isharapura|Bhojpur|10|25.701|84.382|0
+Ippalapalli|Nagarkurnool|6|16.443|78.360|1
+Intikanne|Warangal|6|17.720|79.869|0
+Inchaguda|Mahabubabad|6|17.978|80.036|0
+Igaduru|Anantapur|14|15.010|78.010|0
+Irikipenta|Chittoor|14|13.550|78.500|0
+Inagalur|Sri Sathya Sai|14|14.117|77.671|1
+Isvi|Kurnool|14|15.770|77.671|1
+Ibharampuram|Kurnool|14|15.770|77.671|1
+Indireswaram|Nandyal|14|15.420|78.456|1
+Iranbanda|Kurnool|14|15.770|77.671|1
+Itakhuli|Jorhat|17|26.444|94.150|0
+Impui Hindu|Dima Hasao|17|25.180|93.110|0
+Itikyal|Mancherial|6|18.890|79.224|0
+Ityal|Kumuram Bheem Asifabad|6|19.224|79.605|0
+Icha|Gumla|18|23.333|84.562|0
+Irga RS|Lohardaga|18|23.421|84.784|0
+Ishlampur|Sahebganj|18|24.858|87.774|0
+Icha|Saraikela Kharsawan|18|22.586|85.805|0
+Indalawadi|Bengaluru Urban|2|12.690|77.730|0
+Idgal|Belagavi|2|15.950|75.370|0
+Ingali|Belagavi|2|16.572|74.756|0
+Indargi|Koppal|2|15.442|76.325|0
+Islampur|Belagavi|2|16.052|74.572|0
+Ichchhapur|Raipur|20|20.203|81.507|0
+Iskanderpora|Budgam|15|34.077|74.670|1
+Inharrah|Doda|15|33.141|75.473|1
+Itaria|Botad|5|21.974|71.415|0
+Ishra|Rajkot|5|21.741|70.278|0
+Itwai|Tapi|5|21.513|74.149|0
+Idloor|Yadgir|2|16.610|77.460|0
+Ivani|Kalaburagi|2|17.210|77.040|0
+Ingalagi|Kalaburagi|2|17.220|76.520|0
+Itagi|Haveri|2|14.550|75.671|0
+Ingaladahal|Chitradurga|2|14.222|76.400|0
+Iravalli|Hassan|2|13.200|75.800|0
+Ibbeedu|Hassan|2|13.160|75.920|0
+Islampur|Bharuch|5|21.976|72.641|0
+Italva|Navsari|5|20.920|72.960|0
+Imlota|Charki Dadri|12|28.592|76.265|0
+Indagaon|Gariyaband|20|21.500|81.500|0
+Isarva|Banas Kantha|5|24.041|71.750|0
+Itadar|Gandhinagar|5|22.260|72.190|0
+Islampura|Patan|5|15.593|72.428|0
+Itadi|Arvalli|5|23.471|73.202|0
+Inchhapuri|Gurugram|12|28.272|76.741|0
+Igrah|Jind|12|29.475|76.191|1
+Ibrahimpattan|Ratnagiri|0|16.901|73.503|0
+Ilye|Sindhudurg|0|16.359|73.401|0
+Itki Antargaon|Amravati|0|21.010|77.310|0
+Iruvail|Dakshina Kannada|2|12.994|75.008|0
+Irasavadi|Chamarajanagara|2|12.047|77.110|1
+Idu|Udupi|2|13.143|75.155|0
+Iduvani|Shivamogga|2|14.200|74.850|0
+Idagur|Tumakuru|2|13.174|76.963|0
+Inchathotty|Ernakulam|19|10.087|76.744|0
+Ivaleshwar|Nanded|0|18.979|77.566|0
+Izatgaon Bk|Nanded|0|18.986|77.586|0
+Indore|Nashik|0|20.202|73.831|0
+Ida Pida|Osmanabad|0|18.289|75.438|0
+Idoli|Jalna|0|19.588|76.370|0
+Irong Chessabal|Kakching|24|24.617|93.879|0
+Irang|Kangpokpi|24|25.346|94.115|0
+Irumpanangadu|Kollam|19|8.990|76.720|0
+Iverkala East|Kollam|19|9.070|76.720|0
+Idinjar|Thiruvananthapuram|19|8.750|77.070|0
+Ilanchiyam|Thiruvananthapuram|19|8.720|77.070|0
+Iringallur|Malappuram|19|11.039|75.990|0
+Iyyad|Kozhikode|19|11.420|75.870|0
+I.T.I.|Mandla|9|22.941|80.456|1
+Imaliya Raitwar|Seoni|9|22.371|79.552|1
+Imaliya|Tikamgarh|9|24.570|79.513|0
+Imlia (Kadhely)|Narsinghpur|9|22.946|79.188|1
+Imliya(Pipria)|Narsinghpur|9|22.946|79.188|1
+Itma|Rewa|9|24.537|81.304|0
+Itmanaditeer|Satna|9|24.579|80.832|0
+Ichaul|Satna|9|24.579|80.832|0
+Imlidol|Damoh|9|23.295|79.541|0
+Imalaiya|Katni|9|23.609|80.268|0
+Isarthuni|Ratlam|9|23.330|75.030|0
+Inzhala|Wardha|0|20.647|78.486|0
+Inamgaon|Pune|0|18.826|74.379|0
+Inglun|Pune|0|18.700|73.600|0
+Irgaon|Beed|0|19.100|75.828|0
+I.P.S Gwalior|Gwalior|9|26.138|78.105|0
+Ikara|Datia|9|25.665|78.538|0
+Indurkhi|Bhind|9|26.342|78.869|0
+Ibrampur|North Goa|30|15.528|73.834|1
+Ibrahimpur|Kolhapur|0|16.685|74.251|1
+Iras|Bhilwara|8|25.651|74.571|0
+Inkarabandha|Anugul|13|20.744|85.115|0
+Inchola|Kendujhar|13|21.113|86.250|0
+Ishanchandranagar|West Tripura|25|23.833|91.287|1
+Ishanpur|West Tripura|25|23.833|91.287|1
+Ihinli|Dibang Valley|31|28.325|95.376|0
+Ishneya(Isnia) I|Upper Subansiri|31|28.266|93.122|0
+Iduli|Lower Dibang Valley|31|28.051|95.731|0
+Irani|Unakoti|25|24.379|92.160|1
+Ichaisonapur|North Tripura|25|24.379|92.165|1
+Indurail|North Tripura|25|24.379|92.165|1
+Iawthymmai|West Jaintia Hills|28|25.585|91.400|1
+Iong-u-Lang|West Jaintia Hills|28|25.542|92.525|0
+Inderpura|Churu|8|28.451|74.999|0
+Inderpura|Jhunjhunu|8|27.762|75.459|0
+Inana|Nagaur|8|27.143|74.400|1
+Indawar|Nagaur|8|26.569|73.928|0
+Isali|Pali|8|25.567|73.650|0
+Ittiyampatti|Dharmapuri|4|12.051|78.480|0
+Ichampatti|Dharmapuri|4|12.127|78.158|0
+Irugalur|Erode|4|11.373|77.273|0
+Irugalur|Salem|4|11.534|77.958|0
+Iduhatti|The Nilgiris|4|11.459|76.780|0
+Ilayanagaram|Tirupathur|4|12.714|78.616|0
+Iduvoi|Tiruppur|4|10.973|77.454|1
+Itamundia|Mayurbhanj|13|21.775|86.672|0
+Indupur|Mayurbhanj|13|21.866|85.814|0
+Indupur|Rayagada|13|19.238|83.840|0
+Isharmand|Rajsamand|8|25.590|74.030|0
+Idana|Udaipur|8|24.320|74.080|0
+Intali|Udaipur|8|24.680|74.130|0
+Isarwas Dangiyan|Udaipur|8|24.160|74.050|0
+Isrota|Alwar|8|27.316|77.043|0
+Indpura|Alwar|8|27.264|76.585|0
+Indergarh|Jaipur|8|25.728|76.233|0
+Indawa|Dausa|8|26.827|76.323|1
+Irenia|Karauli|8|26.718|76.960|0
+Ibre Ka Tala|Barmer|8|25.301|70.960|0
+Ishra|Sirohi|8|24.730|72.810|0
+Iluppaithandalam|Ranipet|4|13.083|79.671|0
+Illalur|Chengalpattu|4|12.714|80.150|0
+Indiravanam|Tiruvannamalai|4|12.729|79.606|0
+Imaliya Sultanpur|Sitapur|7|27.532|80.899|0
+Indrauli|Sitapur|7|27.532|80.899|0
+Inayatpur|Sultanpur|7|26.815|82.960|0
+Isur|Sultanpur|7|26.202|82.284|0
+Ithrana|Dehradun|21|30.113|78.295|0
+Imalikhera|Haridwar|21|29.930|77.896|0
+Ibrahimpur|Haridwar|21|29.970|77.890|0
+Indranagar|Nainital|21|29.202|79.531|0
+Ijara|Champawat|21|29.450|80.020|0
+Ichhapur Abad|24 Paraganas North|3|22.574|88.916|0
+Ikra|Birbhum|3|23.815|87.637|0
+Iswaripur|24 Paraganas South|3|22.417|88.629|0
+Iyarpur|24 Paraganas South|3|22.298|88.297|0
+Indrapur|24 Paraganas South|3|21.655|88.399|0
+Ismailpur|Maldah|3|25.011|88.141|0
+Ichahar|Maldah|3|25.011|88.141|0
+Ishanpur|Pratapgarh|7|21.255|81.365|0
+Ismailpur|Bijnor|7|29.142|78.314|0
+Ishanagar|Rampur|7|28.611|79.170|0
+Incholi|Muzaffarnagar|7|29.272|77.606|0
+Imlia Kondar|Balrampur|7|27.602|82.664|0
+Ismaila|Gonda|7|27.032|82.525|0
+Irkona|Purba Bardhaman|3|23.320|87.660|0
+Ibrahambad Sonadanga|Purba Bardhaman|3|23.430|88.160|0
+Islampur|Purba Bardhaman|3|23.610|88.190|0
+Ichhabari|Medinipur East|3|21.934|87.677|0
+Islampur|Hamirpur|7|25.875|80.875|0
+Imiliya|Hamirpur|7|25.659|79.911|0
+Ichauli|Hamirpur|7|25.573|80.145|0
+Itauli|Unnao|7|26.430|80.597|0
+Imliha|Barabanki|7|26.870|81.677|0
+Ismail Nagar Singra|Ayodhya|7|26.627|81.121|0
+Ilavelangal|Tuticorin|4|8.932|77.834|0
+Ichanda|Tenkasi|4|9.046|77.469|0
+Inamkovilpatti|Tenkasi|4|9.322|77.464|0
+Ilanjembur|Ramanathapuram|4|9.320|78.540|0
+Itayal|Jhansi|7|25.236|79.136|0
+Itaura|Jalaun|7|25.910|78.949|0
+Itahiya|Jalaun|7|26.200|79.444|0
+Indaur|Ghazipur|7|25.576|83.573|1
+Ilandaikuli|Perambalur|4|11.260|79.000|0
+Irulneeki|Thiruvarur|4|10.650|79.560|0
+Idaiyiruppu|Thanjavur|4|10.860|79.270|0
+Izzatpur|Aligarh|7|27.962|78.285|0
+Indoure Khera|Bulandshahr|7|28.249|78.211|0
+Ishara Purbi|Etah|7|27.380|78.820|0
+Indrapuri Colony|Ranchi|18|23.385|85.307|0
+Indranagar|East Singhbum|18|22.773|86.237|0
+ISRO Anthariksha Bhavan|Bengaluru Urban|2|12.035|77.571|0
+Industrial Estate S.O (Bengaluru)|Bengaluru Urban|2|12.978|77.549|0
+Ijoor Ramangaram|Ramanagara|2|12.723|77.278|0
+Irimbanam|Ernakulam|19|10.110|76.360|0
+Idukki Colony|Idukki|19|9.857|76.996|0
+Irinjalakuda Mkt|Thrissur|19|10.350|76.217|0
+Iim Kozhikode Campus|Kozhikode|19|11.296|75.873|0
+IBD Hallmark city kolar road|Bhopal|9|23.240|77.450|0
+Ishanagar|Chhatarpur|9|24.900|79.600|0
+Indore Cat|Indore|9|22.669|75.814|0
+Indore DDU Nagar|Indore|9|22.756|75.875|0
+Indore Pardesipura|Indore|9|22.743|75.872|0
+Ichawar|Sehore|9|23.029|77.020|0
+Indergarh S.O (Datia|Datia|9|26.179|78.145|0
+ICO Spinning Mills|Kolhapur|0|16.633|74.495|0
+Industrial Area Pinguli|Sindhudurg|0|15.989|73.683|0
+International Airport|Mumbai Suburban|0|19.095|72.866|0
+IIM Mumbai|Mumbai Suburban|0|19.135|72.900|0
+I.A.T|Pune|0|18.514|73.907|1
+Islapur|Nanded|0|19.412|78.011|0
+Ind. Est. Malegaon Sinnar|Nashik|0|19.964|73.870|0
+India Security Press|Nashik|0|19.964|73.870|0
+Iewduh|East Khasi Hills|28|25.578|91.879|0
+Issannagar|Baleshwar|13|21.797|87.228|0
+IBC Raipur|Raipur|20|19.600|81.510|1
+Iqbalgadh|Banas Kantha|5|24.348|72.534|0
+Idar Town|Sabar Kantha|5|23.844|73.003|0
+Industrial Complex Dundahera|Gurugram|12|28.497|77.085|0
+Itps Banaharpali|Jharsuguda|13|21.856|84.013|0
+Industrial Estates|Ganjam|13|19.303|84.819|0
+Issru|Ludhiana|11|30.669|76.111|0
+I.P.I.A. KOTA|Kota|8|25.132|75.856|0
+Indergarh S.O (Bundi)|Bundi|8|25.438|76.170|0
+Intali Khera|Udaipur|8|23.998|73.954|0
+Indra Bazar|Jaipur|8|26.918|75.813|0
+IIT JODHPUR|Jodhpur|8|26.467|73.115|0
+Idwa|Nagaur|8|26.794|74.265|0
+Ins Rajali|Ranipet|4|13.141|79.717|0
+Injambakkam|Chennai|4|12.925|80.199|0
+IFTM University|Moradabad|7|28.832|78.672|0
+ITI SO Basti|Basti|7|26.799|82.719|0
+Ingohta|Hamirpur|7|25.757|80.109|0
+Indaipur|Ambedkar Nagar|7|26.463|82.844|0
+Inhauna|Amethi|7|26.314|81.294|0
+Itaurabujurg|Rae Bareli|7|26.003|81.171|0
+IMA|Dehradun|21|30.338|77.993|0
+IIT Roorkee|Haridwar|21|29.863|77.897|0
+Iqbalpur|Haridwar|21|29.875|77.802|0
+Indrani Park|Kolkata|3|22.502|88.351|0
+Ichapur Rifle Factory|24 Paraganas North|3|22.810|88.370|0
+Indunagar|The Nilgiris|4|11.250|76.400|0
+Idaikattur|Sivaganga|4|9.759|78.389|0
+Ilayangudi|Sivaganga|4|9.627|78.626|0
+Ittamozhi|Tirunelveli|4|8.394|77.849|0
+Irungalur|Tiruchirappalli|4|10.940|78.761|0
+Idangankottai Melaiyur|Thiruvarur|4|10.700|79.360|0
+Ipdc Bulandshahr|Bulandshahr|7|28.410|77.871|0
+I L C|Prayagraj|7|25.401|81.869|0
+I E Partapur|Meerut|7|29.311|77.132|0
+I E Partapur Ext|Na|36|19.268|80.991|1
+Industrial Estate S.O (Kurnool)|Nandyal|14|15.420|78.456|1
+Iragavaram|West Godavari|14|16.692|81.707|0
+Idupulapadu|Bapatla|14|15.904|80.197|0
+Isukapalle|Bapatla|14|16.016|80.826|0
+Industrial Estate S.O (East Godavari)|East Godavari|14|16.968|81.804|0
+Imamganj|Gaya|10|24.454|84.584|0
+Itarhi|Buxar|10|25.578|83.979|0
+Islampur SO Nalanda|Nalanda|10|25.196|85.521|0
+IIT Patna Bihta|Patna|10|25.563|84.870|0
+Ichag|Purulia|3|23.336|85.930|0
+Iswarpur|Medinipur East|3|21.320|86.754|0
+Indraprastha|Central|1|28.632|77.240|0
+Ieeja|Jogulamba Gadwal|6|16.018|77.671|0
+Ibrahimnagar|Siddipet|6|18.150|78.942|0
+Irkode|Siddipet|6|18.109|78.774|0
+Ibrahim Bagh Lines|Hyderabad|6|17.376|78.391|0
+Iral|Chittoor|14|13.385|78.985|0
+Iruvaram|Chittoor|14|13.193|79.076|0
+Ilaparru|West Godavari|14|16.652|81.811|0
+I.S.Raghavapuram|Eluru|14|17.028|81.483|0
+Inukurthi|Spsr Nellore|14|14.295|79.731|0
+Ippatam|Guntur|14|16.433|80.619|0
+Irsulapuram|Mahabubabad|6|18.046|80.734|0
+Illuru|Khammam|6|16.923|80.363|0
+IRLAPADU|Palnadu|14|16.167|79.826|0
+Isaka Damerla|Spsr Nellore|14|14.994|79.551|0
+Idara|Prakasam|14|15.911|79.812|0
+Inimerla|Prakasam|14|15.092|79.458|0
+Itasang Bhadwa|Nalanda|10|25.270|85.550|0
+Itriya|Rohtas|10|25.315|84.041|0
+Imirtha|Rohtas|10|25.262|84.248|0
+Irpanar|Dantewada|20|19.464|80.958|0
+Iragaon|Kanker|20|20.306|81.036|0
+Inderial|Yadadri Bhuvanagiri|6|17.345|78.824|0
+Idukuda|Nalgonda|6|16.982|79.060|0
+Issapalli|Nizamabad|6|18.800|78.238|0
+Indurth|Peddapalli|6|18.412|79.502|0
+Ippepally|Sangareddy|6|17.639|77.503|0
+Inupamula|Nalgonda|6|17.156|79.448|0
+Ippapahad|Nagarkurnool|6|16.443|78.360|1
+Indrakal|Nagarkurnool|6|16.443|78.360|1
+Indur|Vikarabad|6|17.363|77.579|0
+Ipperu|Anantapur|14|14.721|77.400|1
+Ishabpur|Barpeta|17|26.273|90.511|0
+Izara|Purbi Champaran|10|26.495|84.616|0
+Inrawa|Purbi Champaran|10|26.853|84.785|0
+Isakalapalem|Srikakulam|14|18.952|84.632|0
+Ippalavalasa|Vizianagaram|14|18.887|84.544|0
+Ikarani|Jorhat|17|26.265|94.076|0
+Ilapavuluru|Prakasam|14|15.680|79.917|0
+Itikalakota|West Godavari|14|17.275|81.562|0
+Iragi|Visakhapatanam|14|18.362|83.051|0
+Irripaka|Kakinada|14|17.240|82.090|0
+Itikayalapalli|East Godavari|14|17.228|81.793|0
+Israin|Madhepura|10|25.929|86.791|0
+Itahari|Saharsa|10|25.883|86.601|0
+Inayatpur|Saran|10|25.902|84.802|1
+Ismela|Saran|10|25.768|85.034|0
+Itikanellore|Chittoor|14|13.550|78.500|0
+Industrial Estate|Y.S.R.|14|14.451|78.838|0
+Iruguvoi|Chittoor|14|13.349|79.629|0
+Itahari|Godda|18|24.826|87.229|1
+Indaur|Buxar|10|25.400|84.004|0
+Itarhian|Buxar|10|25.341|84.002|0
+Ibrahimpur|Sheikhpura|10|25.124|85.459|0
+Itikyal|Jagitial|6|18.922|78.777|0
+Indhani|Kumuram Bheem Asifabad|6|19.473|79.234|0
+Itikalapalli|Jangoan|6|17.772|79.074|0
+Issipet|Jayashankar Bhupalapally|6|18.284|79.651|0
+Ichapiri|Ranchi|18|23.510|85.280|0
+Illami|Pakur|18|24.637|87.811|0
+Itore|West Singhbhum|18|22.555|85.574|1
+Ipilsingi|West Singhbhum|18|22.555|85.574|1
+Itagarh|Saraikela Kharsawan|18|22.805|86.203|0
+Iggalur|Ramanagara|2|12.480|77.140|0
+Illal|Bagalkot|2|16.185|75.696|0
+Inchal|Belagavi|2|15.870|74.840|0
+Idalahonda|Belagavi|2|15.700|74.520|0
+Ibrahimpura|Ballari|2|15.085|76.977|0
+Ittigudi|Vijaynagar|2|14.730|75.854|0
+Ivanagi|Vijayapura|2|16.535|75.978|0
+Ingalgeri|Vijayapura|2|16.421|76.201|0
+Ingalahalli|Dharwad|2|15.411|75.306|0
+Itagi|Kalaburagi|2|17.170|76.540|0
+Ijarilakmapur|Haveri|2|14.809|75.394|0
+Itar|Rajnandgaon|20|21.410|80.836|0
+Iawa Vasna|Ahmadabad|5|23.030|72.320|0
+Indroda|Gandhinagar|5|23.210|72.660|0
+Indrapura|Gandhinagar|5|22.890|72.420|0
+Itoda|Patan|5|15.593|72.511|0
+Isari|Arvalli|5|23.645|73.460|0
+Iploda|Arvalli|5|23.436|73.495|0
+Ingorala2|Amreli|5|21.828|71.684|0
+Ingoralaj|Amreli|5|21.827|71.684|0
+Ishwaria|Jamnagar|5|22.000|69.990|0
+Itgi|Raichur|2|16.400|77.070|0
+Itgi|Uttara Kannada|2|14.492|74.463|1
+Imangala|Kodagu|2|12.214|75.826|0
+Inna|Udupi|2|13.133|74.837|0
+Indiaganatha|Chamarajanagara|2|12.047|77.110|1
+Ingorala|Morbi|5|21.891|71.492|0
+Itola|Bharuch|5|21.932|72.822|0
+Itakla|Bharuch|5|21.572|73.247|0
+Igoo|Leh Ladakh|33|33.832|77.865|0
+Ishtahari|Udhampur|15|33.305|75.061|0
+Ichak|Latehar|18|23.835|84.781|0
+I E Sudna|Palamu|18|23.412|85.035|0
+Ishaq|Kurukshetra|12|29.981|76.589|0
+Indral|Panch Mahals|5|22.369|73.513|0
+Ishanpore|Surat|5|21.463|73.279|0
+Isanpur|Surat|5|21.463|73.279|0
+Itwad|Vadodara|5|15.590|73.340|0
+Indir Mewat|Nuh|12|28.248|77.066|0
+Intal Kalan|Jind|12|29.475|76.191|1
+Indapur|Osmanabad|0|18.572|76.018|0
+Ijairong|Noney|24|24.893|93.695|0
+Irengbam|Bishnupur|24|24.696|93.790|0
+Ichaigojang|Kangpokpi|24|25.083|94.011|0
+Irilbung|Imphal East|24|24.768|93.979|0
+Illeng|Tamenglong|24|24.709|93.909|0
+Irong Thokchom (TCD)|Thoubal|24|24.602|93.932|0
+Irom Meijrao|Imphal West|24|24.708|93.888|0
+Itan|Bhandara|0|21.148|79.093|0
+Istari|Gondia|0|20.850|80.460|0
+Indora|Nagpur|0|21.152|79.080|1
+Ittige|Davangere|2|14.110|75.900|0
+Ippadi|Tumakuru|2|12.954|77.105|0
+Idamalayar|Ernakulam|19|10.208|76.708|0
+Iranikulam|Thrissur|19|10.210|76.270|0
+Intkhedi|Raisen|9|23.178|77.971|0
+Indarwas|Vidisha|9|23.927|77.806|1
+Imlai|Jabalpur|9|23.297|80.020|0
+Indrana|Jabalpur|9|23.180|79.954|1
+Ichhapur|Burhanpur|9|21.155|76.157|0
+Igriya|Khargone|9|21.540|75.890|0
+Itawadi|Khargone|9|22.226|75.575|0
+Itawakhurd|Ratlam|9|23.330|75.030|0
+Insuli|Sindhudurg|0|15.857|73.797|0
+Isoli|Buldhana|0|20.398|76.469|0
+Indoli|Satara|0|17.287|74.181|0
+Idgaon|Jalgaon|0|21.131|75.541|0
+Irinchayam|Thiruvananthapuram|19|8.620|76.980|0
+Iringallur|Kozhikode|19|11.240|75.980|0
+Iriya|Kasaragod|19|12.391|75.169|0
+Iruvetti|Malappuram|19|11.180|76.067|0
+Irimbalasseri|Palakkad|19|10.400|76.300|0
+Iringavur|Malappuram|19|10.924|75.956|0
+Imaliya|Mandla|9|22.941|80.456|1
+Imligohan|Mandla|9|22.780|80.444|0
+Islam Nagar|Bhopal|9|23.350|77.420|0
+Itwan Khas|Panna|9|24.534|80.148|0
+Imlikheda|Chhindwara|9|22.003|78.935|0
+Itma|Satna|9|24.579|80.832|0
+Ikpana|Sagar|9|23.897|78.639|0
+Isurwara|Sagar|9|23.930|78.548|0
+Iklera|Rajgarh|9|23.502|76.820|0
+Ikodiya|Ashoknagar|9|24.545|77.470|0
+Imalia|Datia|9|25.665|78.461|0
+Iklod|Sheopur|9|26.020|77.326|0
+Itawali|Morena|9|26.310|77.908|0
+Isavali|Ratnagiri|0|16.831|73.685|0
+Itanwali|Firozepur|11|30.918|74.616|0
+Indergarh|Moga|11|30.908|75.310|0
+Itunda|Bhilwara|8|25.624|75.402|0
+Itmaria|Bhilwara|8|25.540|74.789|0
+Itala|Banswara|8|23.291|74.318|0
+Irumbai|Villupuram|4|12.010|79.790|0
+Iguvarpalayam|Thiruvallur|4|13.423|80.027|0
+Irumbedu|Tiruvannamalai|4|12.951|80.003|0
+Irungur|Ranipet|4|12.694|79.524|0
+Injampalli|Erode|4|11.208|77.820|0
+Iluppanatham|Salem|4|11.517|78.756|0
+Ichhapur|Cuttack|13|20.396|85.315|0
+Idar|Mayurbhanj|13|21.868|86.895|0
+Indukhali|Mayurbhanj|13|21.812|86.714|1
+Indipurdeuli|Puri|13|19.980|85.726|0
+Innao|Namsai|31|27.567|96.086|0
+Iswarpur|Baleshwar|13|21.348|86.720|0
+Iswarnagar|Anugul|13|21.423|85.214|0
+Inayati|Karauli|8|26.335|76.739|0
+Indokha|Nagaur|8|27.108|74.505|0
+Iswal|Udaipur|8|24.730|73.620|0
+Intali Pal|Udaipur|8|24.030|73.910|0
+Ikran|Bharatpur|8|27.211|77.606|0
+Iklera|Bharatpur|8|27.504|77.379|0
+Itawa|Jaipur|8|26.014|75.101|0
+Issewal|Ludhiana|11|30.897|75.698|0
+Indergarh|Hanumangarh|8|29.913|74.323|0
+Isur|Chengalpattu|4|12.604|79.949|0
+Iranyasidhi|Chengalpattu|4|12.446|79.997|0
+Illuppur|Thiruvallur|4|13.144|79.893|0
+Illupur|Thiruvallur|4|13.143|79.909|0
+Industrial Area Kashipur|Udam Singh Nagar|21|29.680|79.360|0
+Iswarigacha|24 Paraganas North|3|22.850|88.567|0
+Itagoria|Birbhum|3|23.929|87.600|0
+Indus|Birbhum|3|23.779|87.808|0
+Indrani|Murshidabad|3|24.134|88.017|0
+Ibrahimpur Mazra|Baghpat|7|29.204|77.316|0
+Isapur Sunwari|Sambhal|7|29.043|78.751|0
+Isso Pur Teel|Shamli|7|29.465|77.314|1
+Indeypur|Shahjahanpur|7|27.884|79.912|0
+Isari Salempur|Ballia|7|25.870|83.530|0
+Ibrahimpatti|Ballia|7|26.040|83.920|0
+Imiliha|Siddharth Nagar|7|27.191|83.124|0
+Itbahara|Basti|7|26.908|82.571|0
+Itaha|Jaunpur|7|26.690|82.770|0
+ITISiddikpur|Jaunpur|7|26.330|82.330|0
+Illia|Chandauli|7|25.281|83.119|0
+Ithara|Bhadohi|7|25.307|82.268|0
+Intgoan|Pilibhit|7|28.514|79.816|1
+Imliya|Bijnor|7|29.063|78.296|0
+Ikona|Sambhal|7|28.264|78.400|0
+Ishwarpur Sain|Hardoi|7|27.065|80.133|0
+Itara|Hardoi|7|27.640|80.171|0
+Indupur|Deoria|7|26.390|83.770|1
+Intai|Balrampur|7|27.361|82.495|0
+Imliya Gurdayal|Gonda|7|27.143|81.900|0
+Ingua|Banda|7|25.554|80.953|0
+Itwan|Chitrakoot|7|25.172|81.203|0
+Inderpura|Hamirpur|7|25.853|79.721|0
+Ismailpur|Kannauj|7|27.117|79.729|0
+Ijura Bujurg|Fatehpur|7|25.837|81.203|0
+Itra|Kanpur Nagar|7|26.556|80.223|0
+Itrra|Kanpur Nagar|7|26.152|80.239|0
+Ichipatti|Coimbatore|4|11.058|77.192|0
+Ilanchirai|Kanniyakumari|4|8.180|77.380|0
+Ilayathakudi|Sivaganga|4|10.199|78.651|0
+Ilambuvanam|Tuticorin|4|9.141|77.948|0
+ILLUPPAIYURANI|Tuticorin|4|9.180|77.882|0
+Irumbadi|Madurai|4|10.046|77.936|0
+Idaiyanvilai|Tuticorin|4|8.335|77.865|0
+Isali|Virudhunagar|4|9.620|78.270|0
+Inamkarisalkulam|Virudhunagar|4|9.480|77.630|0
+Iruppu|Cuddalore|4|11.520|79.590|0
+Ital|Dinajpur Uttar|3|25.220|88.770|0
+Islampur|Barabanki|7|26.662|81.491|0
+Ichauli|Rae Bareli|7|25.570|80.140|0
+Ishwardaspur|Rae Bareli|7|26.235|81.240|0
+Itauri|Sitapur|7|27.499|80.994|0
+Itauwa|Sitapur|7|27.577|80.581|0
+Irah|Almora|21|29.643|79.432|0
+Inunganur|Karur|4|10.690|77.830|0
+Ikkaraikosikurichi|Tiruchirappalli|4|10.360|78.400|0
+Inamponnambalapatti|Tiruchirappalli|4|10.530|78.250|0
+Injikollai|Thanjavur|4|10.870|79.460|0
+Idayathi|Thanjavur|4|10.410|79.170|0
+Irumbanadu|Pudukkottai|4|10.050|79.000|0
+Iyyampalayam|Tiruchirappalli|4|11.100|78.540|0
+Idangankottai Keelaiyur|Thiruvarur|4|10.700|79.380|0
+Irumbuthalai|Thanjavur|4|10.830|79.270|0
+Ilayaperumanallur|Ariyalur|4|11.220|79.460|0
+Iluppaikudi|Perambalur|4|11.140|79.000|0
+Ilandaikudam|Ariyalur|4|10.930|79.060|0
+Irumbilikurichi|Ariyalur|4|11.200|79.230|0
+Iriyur|Kallakurichi|4|11.600|79.000|0
+Innadu|Kallakurichi|4|11.830|78.680|0
+Isapur|Bulandshahr|7|28.513|77.788|0
+Inguwa Kathgaon|Prayagraj|7|25.453|81.837|1
+Ind Area Chandigarh|Chandigarh|16|30.690|76.794|0
+I I T ROPAR|Rupnagar|11|30.692|76.698|0
+Iqbal Ganj|Ludhiana|11|30.912|75.859|0
+Ie Makhu Pura Ajmer|Ajmer|8|26.402|74.651|0
+Itawa|Kota|8|25.539|76.378|0
+Icf Colony|Chennai|4|13.100|80.214|0
+Indian Institute Of Technology|Chennai|4|12.994|80.234|0
+Illodu|Villupuram|4|12.119|79.779|0
+Iyyampalayam|Dindigul|4|10.225|77.747|0
+Idayakottai|Dindigul|4|10.609|77.570|0
+Idaikal(TKS)|Tenkasi|4|9.020|77.304|0
+Ispurli|Kolhapur|0|16.561|74.181|0
+Industrial Area Butibori|Nagpur|0|20.929|78.999|0
+Ins Shivaji Lonavale|Pune|0|18.721|73.377|0
+Idgaon Devlali|Nashik|0|19.964|73.870|0
+Itkur|Osmanabad|0|18.561|75.912|0
+Impur|Mokokchung|27|26.322|94.514|0
+Iswarpur|Kendrapara|13|20.138|86.259|0
+Industrial Estate Jharsuguda S|Jharsuguda|13|21.856|84.013|0
+Ikhar|Bharuch|5|21.957|73.037|0
+Ind estate|Ambala|12|30.333|76.880|0
+IMT Manesar|Gurugram|12|28.342|76.936|0
+Industrial Estate SO Gurgaon|Gurugram|12|28.462|77.032|0
+Indore G.|Indore|9|22.708|75.879|0
+Indalwai RS|Nizamabad|6|18.547|78.243|0
+I S B Campus|Ranga Reddy|6|17.435|78.346|0
+Ibrahimpatnam|Ranga Reddy|6|17.197|78.651|0
+Ie Moulali|Hyderabad|6|17.453|78.554|0
+Indupalli|Eluru|14|16.460|80.896|0
+Industrial Estate S.O (Guntur)|Guntur|14|16.320|80.437|0
+Industrial Area|Khammam|6|17.209|80.303|1
+Inagudurupet|Krishna|14|16.211|81.158|0
+Inkollu|Bapatla|14|15.822|80.192|0
+Isakathota|Visakhapatanam|14|17.741|83.325|0
+Industrial Estate S.O (Vizianagaram)|Vizianagaram|14|18.089|83.389|0
+Infosys Campus|Mysuru|2|12.360|76.596|0
+Ishwaramangala|Dakshina Kannada|2|12.619|75.250|0
+Idukki Painavu|Idukki|19|9.855|76.948|0
+Indore Airport|Indore|9|22.728|75.804|0
+Indore Kanadia Road|Indore|9|22.727|75.919|0
+Indore Uchchanyayalay|Indore|9|22.719|75.873|0
+Indore Courts|Indore|9|22.722|75.865|0
+Indore Ram Bagh|Indore|9|22.724|75.858|0
+Indore Siyaganj|Indore|9|22.717|75.867|0
+INDRAPURAM|Agra|7|27.148|78.039|0
+Industrial Estate SO Mirzapur|Mirzapur|7|25.128|82.568|0
+Iffco Township|Bareilly|7|28.216|79.247|0
+ITBP|Bareilly|7|28.299|79.399|0
+IA Babrala|Sambhal|7|28.023|79.129|0
+Industrial Estate Deoband|Saharanpur|7|29.700|77.680|0
+ITE|Farrukhabad|7|27.380|79.579|0
+Indergarh SO Kannauj|Kannauj|7|27.051|79.914|0
+Iit|Kanpur Nagar|7|26.512|80.236|0
+Industrial Estate SO Kanpur Nagar|Kanpur Nagar|7|26.459|80.306|0
+Ishakchak|Bhagalpur|10|25.242|86.981|0
+Ishipur|Bhagalpur|10|25.219|87.373|0
+Indian Nation|Patna|10|25.436|85.215|1
+I E Bhilai|Durg|20|20.948|81.295|0
+ISPAT BHAWAN BHILAI|Durg|20|21.200|81.333|1
+IIM Lucknow|Lucknow|7|26.937|80.905|0
+IIT Dasauli|Lucknow|7|26.845|80.946|0
+Industria Area Chinhat|Lucknow|7|26.920|81.063|0
+Illambazar|Birbhum|3|23.623|87.539|0
+Indas|Bankura|3|23.146|87.627|0
+Ichlabad|Purba Bardhaman|3|23.256|87.279|0
+Islampur|Medinipur East|3|21.707|87.650|0
+Islampur|Howrah|3|22.575|88.140|1
+Ichhar|Purulia|3|23.624|86.493|0
+Iloo|Purulia|3|23.300|85.883|0
+Ibrahimpur|Arwal|10|24.800|84.840|0
+Ikil|Jehanabad|10|25.214|84.990|0
+Indpay|Jamui|10|24.898|86.216|0
+Ithari|Munger|10|25.313|86.549|0
+Itaura|Nalanda|10|25.210|85.430|1
+Irrenar|Na|36|18.755|81.031|0
+Inumella|Palnadu|14|16.288|79.833|0
+Ikkurru|Palnadu|14|16.222|80.005|0
+Indupur|Spsr Nellore|14|14.686|80.057|0
+Inamadugu|Spsr Nellore|14|14.512|80.015|0
+Immadicheruvu|Prakasam|14|15.315|79.278|0
+Iteru|Bapatla|14|15.912|80.212|1
+Ilavaram|Bapatla|14|15.912|80.212|1
+Indupalli|Konaseema|14|16.780|81.966|1
+Idatam|Visakhapatanam|14|17.284|82.534|0
+Idamadaka|Y.S.R.|14|14.944|78.611|0
+Inagalur|Tirupati|14|13.958|79.865|1
+Ingilipakalanka|Eluru|14|16.547|81.126|0
+Ipuru|Spsr Nellore|14|14.323|79.923|0
+Irakam|Tirupati|14|13.587|80.035|0
+Irlapudi|Khammam|6|17.784|81.083|0
+Indugupalli|Kakinada|14|17.450|82.520|0
+Iridi|Vizianagaram|14|18.151|83.375|1
+Ippanapadu|Konaseema|14|16.904|81.925|0
+Incherla|Mulugu|6|18.218|79.982|0
+Induvasi|Jogulamba Gadwal|6|16.037|77.526|0
+Itkyalapad|Jogulamba Gadwal|6|15.968|77.994|0
+Islampur|Medak|6|17.522|78.284|0
+Insanpally|Siddipet|6|18.080|78.825|0
+Ibrahimpur|Siddipet|6|18.249|78.768|0
+Inkriyala|Yadadri Bhuvanagiri|6|17.412|78.760|0
+Ibrahimpuram|Yadadri Bhuvanagiri|6|17.684|78.873|0
+Injamur|Nalgonda|6|16.854|78.814|0
+Indurthi|Nalgonda|6|16.495|78.956|0
+Issanagar|Kamareddy|6|18.184|78.513|0
+Isnapur|Sangareddy|6|17.545|78.198|0
+Indresham|Sangareddy|6|17.568|78.260|0
+Indugula|Nalgonda|6|16.980|79.584|0
+Isthalapuram|Suryapet|6|17.280|79.696|0
+Ithar|Darbhanga|10|25.863|85.781|0
+Indrawara|Samastipur|10|25.863|85.781|0
+Ishrauli|Saran|10|25.927|84.829|0
+Inarwa Bazar|Pashchim Champaran|10|27.137|84.678|0
+Indrar|Aurangabad|10|19.876|75.343|0
+Ithat|Aurangabad|10|19.876|75.343|0
+Ilra|Gaya|10|24.687|84.944|0
+Ippalapally|Nagarkurnool|6|16.443|78.360|1
+Ingurthy|Warangal|6|17.669|79.800|0
+Industrial Estate|Hanumakonda|6|18.000|79.587|0
+Ilavaripalle|Chittoor|14|14.220|77.929|0
+Itigullapadu|Y.S.R.|14|14.950|78.890|0
+Iskala|Nandyal|14|15.420|78.456|1
+Inthemgaon|Tinsukia|17|27.390|95.630|0
+Itkhola|Cachar|17|24.840|92.810|0
+Indaram|Mancherial|6|18.821|79.528|0
+Inderwa|Koderma|18|24.435|85.528|0
+Ichatu|Ramgarh|18|23.660|85.468|1
+Imamnagar Barewa|Palamu|18|24.487|83.945|0
+Ichak-2|Latehar|18|23.948|84.580|0
+Itam|Gumla|18|22.748|84.839|0
+Itakudar|Saraikela Kharsawan|18|22.699|85.933|0
+Ichagarh|Saraikela Kharsawan|18|23.046|85.937|0
+Indranaj|Anand|5|22.501|72.609|0
+Isarvada|Anand|5|22.489|72.658|0
+Itawa|Dohad|5|22.831|74.392|0
+Itola|Vadodara|5|15.590|72.870|0
+Isharwal|Bhiwani|12|28.722|75.766|0
+Ingalagi|Bagalkot|2|16.333|75.287|0
+Islampur|Bidar|2|17.907|77.343|1
+Ingaleshwar|Vijayapura|2|16.678|75.997|0
+Ittangihal|Vijayapura|2|16.885|75.656|0
+Ingalgi|Vijayapura|2|16.852|76.069|0
+Ingalgaon|Belagavi|2|16.783|75.029|0
+Ingalgi|Dharwad|2|15.121|75.234|0
+Itagi|Gadag|2|15.739|75.825|0
+Itagi|Koppal|2|15.446|75.968|0
+Ingorala|Bhavnagar|5|21.829|71.684|0
+Ishwariya|Bhavnagar|5|21.719|71.792|0
+Ivnagar|Junagadh|5|21.477|70.435|0
+Ishwaria|Porbandar|5|21.684|69.945|0
+Isanpur|Morbi|5|22.880|70.832|1
+Inder|Pulwama|15|33.870|74.890|1
+Indira Park|South West|1|28.575|77.052|1
+Issapur|South West|1|28.575|77.052|1
+Isand|Gandhinagar|5|22.130|72.210|0
+Indran|Arvalli|5|23.129|73.316|0
+Ibrahimpur|Yadgir|2|16.790|76.950|0
+Idapanur|Raichur|2|15.970|77.400|0
+Itguli|Uttara Kannada|2|14.492|74.463|1
+Isloor|Uttara Kannada|2|14.492|74.463|1
+Igoor|Hassan|2|12.790|75.830|0
+Irgampalli|Chikkaballapura|2|13.537|78.131|0
+Immareddipalli|Chikkaballapura|2|13.398|78.116|0
+Irai|Rajnandgaon|20|20.778|81.193|0
+Isad|Parbhani|0|18.909|76.772|0
+Itham|Imphal East|24|24.757|94.193|0
+Inem|Tamenglong|24|25.164|93.483|0
+Irong Tangkhul|Kangpokpi|24|24.655|94.124|0
+Ikishe|Dimapur|27|25.856|93.750|0
+Ikkanahalli|Mandya|2|12.535|76.870|1
+Itna|Mysuru|2|12.308|76.637|1
+Irvathur|Udupi|2|13.155|75.017|0
+Idkidu|Dakshina Kannada|2|12.800|75.143|0
+Irde|Dakshina Kannada|2|12.679|75.171|0
+Irakasandra|Tumakuru|2|13.442|76.909|0
+Innanje|Udupi|2|13.247|74.768|0
+Inchiyani|Kottayam|19|9.536|76.862|0
+Idinjamala|Idukki|19|9.822|77.075|0
+Ilappally|Idukki|19|9.770|76.849|0
+Inchakundu|Thrissur|19|10.300|76.280|0
+Illippakulam|Alappuzha|19|9.144|76.553|0
+Irali|Sangli|0|17.050|74.970|0
+Itkare|Sangli|0|17.550|74.140|0
+Isambari|Amravati|0|21.480|78.220|0
+Ittamgaon|Amravati|0|21.360|78.180|0
+Isrul|Buldhana|0|20.152|76.124|0
+Irri|Gondia|0|21.310|80.180|1
+Indora Khurd|Gondia|0|21.310|80.180|1
+Islampur|Solapur|0|17.807|74.844|0
+Indwar|Umaria|9|23.990|81.200|0
+Itawakalan|Ratlam|9|23.220|75.140|0
+Injabav|Satara|0|17.708|74.544|0
+Ingalgi|Solapur|0|17.683|75.895|0
+Irivallur|Kozhikode|19|11.350|75.830|0
+Irinavu|Kannur|19|11.960|75.319|0
+Ichlampady|Kasaragod|19|12.611|74.975|0
+Ichilangodu|Kasaragod|19|12.645|74.953|0
+Iringattiri|Malappuram|19|11.097|76.313|0
+Indianur|Malappuram|19|10.985|76.040|0
+Iringath|Kozhikode|19|11.530|75.660|0
+Iringannur|Kozhikode|19|11.710|75.610|0
+Ishwarpur|Mandla|9|22.941|80.456|1
+Itarshi|Sehore|9|22.605|77.754|0
+Ingoria|Ujjain|9|23.144|75.555|0
+Itm|Gwalior|9|26.138|78.208|0
+Itma|Gwalior|9|25.883|78.059|0
+Ingui|Datia|9|25.984|78.651|0
+Imliya|Morena|9|26.403|77.885|0
+Isapur|Kolhapur|0|16.685|74.251|1
+Inchnal|Kolhapur|0|16.685|74.251|1
+Itain|Panna|9|24.250|79.875|0
+IqbalPura|Tikamgarh|9|24.969|78.699|0
+Isharpur|Hoshangabad|9|22.706|77.767|1
+Itahara|Satna|9|24.579|80.832|0
+Ibban Kalan|Amritsar|11|31.580|74.840|0
+Islampur|Gurdaspur|11|32.130|75.310|0
+Ishapur Katara|Bharatpur|8|27.226|77.166|0
+Indrana|Barmer|8|25.652|72.423|0
+Ichhapur|Bhadrak|13|21.019|86.593|0
+Itipur|Khordha|13|20.199|85.837|0
+Isanpur|Jajapur|13|20.698|86.302|0
+Indalo|Kendrapara|13|20.448|86.316|0
+Ibrisingh|Jagatsinghapur|13|20.219|86.361|0
+Injidi|Anugul|13|21.199|85.298|0
+Ishana Vihar|Coimbatore|4|10.977|76.737|0
+Idigarai|Coimbatore|4|11.122|76.969|0
+Irumathur|Dharmapuri|4|12.120|78.150|0
+Ichambadi|Dharmapuri|4|12.185|78.349|0
+Ingur|Erode|4|11.214|77.583|0
+Ichipalayam|Erode|4|11.078|77.850|0
+Iruthalam|Krishnagiri|4|12.591|77.830|0
+Ithalar|The Nilgiris|4|11.338|76.647|0
+Irumborai|Coimbatore|4|11.352|77.095|0
+Ikkarainegamam|Erode|4|11.510|77.217|0
+Illuppapalayam|Coimbatore|4|11.338|76.999|0
+Ittiveerampalayam|Tiruppur|4|11.027|76.983|0
+Isanthimangalam|Kanniyakumari|4|8.250|77.460|0
+Ibrahimpur|Hoshiarpur|11|31.050|74.620|0
+Isherwal|Jalandhar|11|31.387|75.246|0
+Ibban|Kapurthala|11|31.383|75.327|0
+Iktasa|Jhalawar|8|24.484|76.296|0
+Ichacherra|Gomati|25|23.541|91.492|1
+Ichindo|Dibang Valley|31|28.270|95.511|0
+Ichailalcherra|North Tripura|25|24.379|92.165|1
+Ichabpur|Unakoti|25|24.379|92.160|1
+Iewmaroid|West Khasi Hills|28|25.600|91.028|1
+Iew Rambrai|West Jaintia Hills|28|25.639|91.374|0
+Ichamati|East Khasi Hills|28|25.574|91.879|1
+Ingsaw|Ri Bhoi|28|25.783|92.105|0
+Indra Nagar|Jodhpur|8|26.890|72.448|0
+Isar Navra|Nagaur|8|27.143|74.400|1
+Itendra Charnan|Pali|8|25.362|73.314|0
+Inderwara|Pali|8|25.557|73.480|0
+Itendra Mertiyan|Pali|8|25.535|73.300|0
+Ichhabatipur|Dhenkanal|13|20.809|85.592|0
+Indipur|Dhenkanal|13|20.666|85.526|0
+I B|Jharsuguda|13|21.820|83.947|0
+Itma|Sundargarh|13|22.142|84.230|0
+Indrapur|Sundargarh|13|22.410|84.654|0
+Indalur|Chengalpattu|4|12.639|80.003|1
+Irumbedu|Chengalpattu|4|12.349|80.003|0
+Ichhapur|Nadia|3|23.500|88.600|0
+Idrakpur|Nadia|3|23.450|88.350|0
+Indrapala|24 Paraganas South|3|22.323|88.418|0
+Indong|Jalpaiguri|3|26.930|88.810|0
+Isiya|Rae Bareli|7|26.480|81.060|0
+Imiliya Manpur|Sitapur|7|27.300|81.133|0
+ITI Almora|Almora|21|29.695|79.871|0
+Irani|Chamoli|21|30.294|79.561|0
+Ibrahimpur Masahi|Haridwar|21|29.960|77.830|0
+Industrial Estate|Nainital|21|29.138|79.519|0
+Irakhal|Pauri Garhwal|21|29.962|78.866|0
+Iskil|Jhansi|7|25.746|79.121|0
+Imiliya|Jalaun|7|25.973|79.321|0
+Ingui|Jalaun|7|26.203|79.168|0
+Issauta|Prayagraj|7|25.303|81.812|0
+Imli Gaon|Kaushambi|7|25.453|81.812|1
+Ismailganj|Prayagraj|7|25.538|81.872|0
+Itaye|Jaunpur|7|25.660|82.360|0
+Itaura|Pratapgarh|7|21.455|81.365|0
+Idaiyathur|Pudukkottai|4|10.350|78.580|0
+Inayathukkanpatti|Thanjavur|4|10.720|79.120|0
+Inamattur|Ariyalur|4|11.110|79.140|0
+Iluppaiyur|Ariyalur|4|11.240|79.120|0
+Irugaiyur|Ariyalur|4|11.080|79.340|0
+Idaichittur|Cuddalore|4|11.610|79.240|0
+Itailly|Auraiya|7|26.767|79.376|0
+Iraniyur|Sivaganga|4|10.176|78.627|0
+Irudhayapuram|Ramanathapuram|4|9.600|78.850|0
+Idaikal|Tenkasi|4|8.756|77.462|0
+Iluppaiyur|Virudhunagar|4|9.470|78.250|0
+Irukkangudi|Virudhunagar|4|9.340|77.990|0
+Inamreddiapatti|Virudhunagar|4|9.510|77.930|0
+Innungur|Karur|4|10.850|78.490|0
+Ilaiyur|Thiruvarur|4|10.840|79.470|0
+Iluppur|Nagapattinam|4|10.740|79.730|0
+Itaura|Hamirpur|7|25.988|79.520|0
+Ibrahimpur Zagir|Kannauj|7|27.029|79.926|0
+Itaily|Fatehpur|7|25.915|81.168|0
+Itaura|Ayodhya|7|26.698|82.171|0
+Iklehdi|Hapur|7|28.731|77.776|0
+Indara|Lucknow|7|27.081|80.896|0
+Inderpur Bhalya|Mau|7|25.960|83.690|0
+Imilia|Bahraich|7|27.137|81.972|0
+Inguri Bazar|Deoria|7|26.570|83.770|0
+Itahua Chandauli|Deoria|7|26.290|83.920|0
+Indrapur|Gorakhpur|7|27.180|83.758|0
+Ikri|Budaun|7|28.038|79.133|0
+Isapur Baheria|Budaun|7|28.002|79.007|0
+Itauwa|Kheri|7|28.120|80.300|0
+Idrishpur|Baghpat|7|29.174|77.356|0
+Incholi|Meerut|7|29.050|77.810|0
+Islamnagar|Saharanpur|7|29.842|77.397|0
+Ilahipur|Hooghly|3|22.740|88.350|0
+Igntu Amarkantak|Anuppur|9|23.299|81.357|0
+Indore Takshashila|Indore|9|22.718|75.833|0
+Indore Collectorate|Indore|9|22.710|75.855|0
+Indore R.S.S.Nagar|Indore|9|22.738|75.891|0
+Industrial Estate Gwalior|Gwalior|9|26.231|78.322|0
+Indrayaninagar|Pune|0|18.635|73.840|0
+Infotech Park (Hinjawadi)|Pune|0|18.586|73.737|0
+Indapur|Pune|0|18.112|75.026|0
+Indiranagar S.O (Solapur)|Solapur|0|17.645|75.896|0
+Itwara Nanded|Nanded|0|19.144|77.326|0
+Industrial Estate S.O (Nashik)|Nashik|0|19.988|73.721|0
+I.A. Musalgaon Sinnar|Nashik|0|19.836|74.054|0
+Ingaladahal|Kurnool|14|15.593|77.145|0
+IIITDM KURNOOL|Kurnool|14|15.837|78.045|0
+Intur|Bapatla|14|16.062|80.626|0
+Islamgaon|Lakhimpur|17|27.230|94.090|1
+Indrapur|Kamrup Metro|17|26.160|91.768|0
+IBC Guwahati|Kamrup Metro|17|26.189|91.746|0
+Imambari|Darbhanga|10|26.119|85.905|0
+Imlichatti|Muzaffarpur|10|26.159|85.497|0
+Ishuwapur|Saran|10|25.856|84.857|0
+Indrapuri|Rohtas|10|24.834|84.137|0
+I R C Village|Khordha|13|20.292|85.808|0
+Itamati|Nayagarh|13|20.166|85.150|0
+IBRAHIMWAL|Kapurthala|11|31.574|75.440|0
+Islampur S.O (Jhujhunu)|Jhunjhunu|8|28.150|75.539|0
+Irungattukottai|Kanchipuram|4|12.971|79.971|0
+Ilkal Alampurpet|Bagalkot|2|16.181|75.699|0
+Idgundi|Uttara Kannada|2|14.492|74.463|1
+International Business Centre IBC|Ernakulam|19|9.982|76.300|0
+Irukkur|Kannur|19|11.875|75.370|0
+Itwa|Siddharth Nagar|7|27.330|82.694|0
+Intyathok|Gonda|7|27.298|82.033|0
+Industrial Area|Lucknow|7|26.845|80.946|0
+IIM Joka|24 Paraganas South|3|22.445|88.297|0
+Itinda|24 Paraganas North|3|22.681|88.924|0
+Income Tax Building|Kolkata|3|22.566|88.351|0
+Indian Research|Kolkata|3|22.522|88.350|1
+Ichapur|24 Paraganas North|3|22.810|88.370|0
+Islampur SO North Dinajpur|Dinajpur Uttar|3|25.250|88.190|0
+Itahar|Dinajpur Uttar|3|25.452|88.170|0
+Ilsobamondalai|Hooghly|3|22.888|88.402|0
+Ichapur Rd|Howrah|3|22.590|88.316|0
+Indur|Dharmapuri|4|12.133|78.161|0
+Iduvampalayam|Tiruppur|4|11.092|77.312|0
+Irumeni|Ramanathapuram|4|9.307|79.031|0
+Ilayangudi West|Sivaganga|4|9.628|78.627|0
+Ilanthope|Mayiladuthurai|4|10.760|79.847|0
+Illuppur|Pudukkottai|4|10.500|78.640|0
+INDUSTRIAL ESTATE|Agra|7|27.202|78.051|0
+IRADAT NAGAR|Agra|7|26.966|78.044|0
+Industrial Area Aligarh|Aligarh|7|27.919|78.119|0
+Izzatnagar|Bareilly|7|28.403|79.425|0
+Industrial Estate SO Muzaffarnagar|Muzaffarnagar|7|29.473|77.708|0
+INDARA|Mau|7|26.020|83.630|0
+IP Extension|East|1|28.634|77.311|0
+IPEstate|Central|1|28.627|77.244|0
+Inderpuri|West|1|28.632|77.148|0
+Ignou|South|1|28.501|77.200|0
+I E Bapunagar|Ahmadabad|5|23.026|72.625|0
+IIT Gandhinagar|Gandhinagar|5|23.124|72.411|0
+IBC SURAT|Surat|5|21.216|72.977|1
+Industrial Estate Vadodara|Vadodara|5|15.593|73.260|1
+Industrial Area Dharuhera|Rewari|12|28.234|77.803|0
+Ismailabad|Kurukshetra|12|30.116|76.666|0
+Indra Colony Rohtak|Rohtak|12|28.901|76.564|0
+Industrial Estate Kundli|Sonipat|12|28.865|77.127|0
+Indora|Kangra|26|32.128|75.690|0
+Isri Bazar|Giridih|18|24.240|86.130|1
+Itkhori|Chatra|18|24.206|84.986|1
+Indervelli|Prakasam|14|15.513|79.511|1
+Integrated District Officers Complex(IDOC) Mancher|Mancherial|6|18.857|79.463|0
+Ippaguda|Jangoan|6|17.767|79.377|0
+IBC Hyderabad|Hyderabad|6|17.399|79.448|0
+Ibrahimpur|Medak|6|18.024|78.525|0
+Iddampalli|Nalgonda|6|16.733|78.780|0
+Illanthakunta|Karimnagar|6|18.292|79.503|0
+Isala Thakkallapalli|Peddapalli|6|18.724|79.376|0
+Imampet|Suryapet|6|17.089|79.649|0
+Irvin|Ranga Reddy|6|17.295|78.486|1
+Inole|Nagarkurnool|6|16.443|78.360|1
+Itikalapalli|Warangal|6|17.992|79.906|0
+Illuru|Anantapur|14|15.380|77.510|0
+Inchencherupalli|Mulugu|6|18.212|79.872|0
+Igalapadu|Prakasam|14|15.715|79.574|0
+Itikampadu|Guntur|14|16.338|80.441|1
+Idulagudem|Eluru|14|16.688|80.840|0
+Inapur|Krishna|14|16.249|80.834|0
+Ithavaram|Ntr|14|16.737|80.303|0
+Isukapudi|Konaseema|14|16.780|81.966|1
+Irusumanda|Konaseema|14|16.780|81.966|1
+Iti Araku|Visakhapatanam|14|18.327|82.878|0
+Injari|Visakhapatanam|14|18.167|82.390|0
+Iruwada|Srikakulam|14|18.519|83.968|1
+Indukuru|Alluri Sitharama Raju|14|17.247|81.795|0
+Inarabaran|Banka|10|24.980|87.364|0
+Ishapur Chorhar|Bhagalpur|10|25.367|86.325|0
+Ismailpur|Bhagalpur|10|25.368|86.225|0
+Ichari|Bhojpur|10|25.457|84.553|0
+Imadpur|Bhojpur|10|25.219|84.490|0
+IMALIYA|Jehanabad|10|25.280|85.090|0
+Itwa|Munger|10|25.256|86.402|0
+Ichhos|Nalanda|10|25.140|85.200|0
+Idulavalasa|Srikakulam|14|18.418|84.047|0
+Ippili|Srikakulam|14|18.288|83.913|0
+Islampeta|Visakhapatanam|14|17.594|83.156|0
+Ilaparru|Krishna|14|16.560|81.060|0
+Iskapalem|Spsr Nellore|14|14.323|79.923|0
+Ippala Singaram|Bhadradri Kothagudem|6|17.936|80.801|0
+Inampudi|Krishna|14|16.403|80.915|1
+Inumetla|Palnadu|14|16.378|79.982|0
+Iskapalli|Spsr Nellore|14|15.001|79.319|0
+Isakapalem|Spsr Nellore|14|14.535|79.877|0
+Itakhola|Sonitpur|17|26.800|92.967|0
+Itmadi|Khagaria|10|25.504|86.797|0
+Itwa|Purbi Champaran|10|26.356|84.751|0
+Ibrahimpur Parsauni|Purbi Champaran|10|26.515|85.158|0
+Izor Bara|Purbi Champaran|10|26.515|85.152|0
+Ibrahimpur|Muzaffarpur|10|26.121|85.365|0
+Itwa Bartwalia|Siwan|10|26.164|84.415|0
+Itimarpuram|Y.S.R.|14|14.604|78.643|1
+Inagandla|Kurnool|14|15.770|77.671|1
+Inagalur|Y.S.R.|14|14.539|78.271|0
+Irugulam|Tirupati|14|13.958|79.865|1
+Ibrahimnagar|Jagitial|6|18.783|79.001|0
+Indurthi|Karimnagar|6|18.223|79.136|0
+Ibrahimpatnam|Narayanpet|6|16.582|77.748|0
+Ippatur|Mahabubnagar|6|16.841|78.151|0
+Ibasapura|Bengaluru Rural|2|13.240|77.820|0
+Inamhongal|Belagavi|2|15.630|75.070|0
+Imdapura|Vijaynagar|2|14.683|76.467|0
+Indra|Junagadh|5|21.587|70.108|0
+Ingrodi|Surendranagar|5|22.971|71.805|0
+Indore|Bharuch|5|21.903|73.238|0
+Ichhapore|Navsari|5|20.870|72.990|0
+Ispur|Una|26|31.503|76.180|0
+Isham|Baramulla|15|34.079|73.962|0
+Ibrahimpur|Dharwad|2|15.543|75.428|0
+Itkal|Kalaburagi|2|16.910|77.390|0
+Irnapalli|Kalaburagi|2|17.070|77.390|0
+Ingalgondi|Haveri|2|14.434|75.439|0
+Ichangi|Haveri|2|14.963|75.546|0
+Indoor|Uttara Kannada|2|14.492|74.463|1
+Isamudra|Chitradurga|2|14.152|76.400|1
+Igoor|Davangere|2|14.449|76.007|0
+Inorahosahalli|Kolar|2|12.994|78.158|0
+IRA|Dakshina Kannada|2|12.816|74.996|0
+Ingorala Bhad|Amreli|5|21.658|71.475|0
+Inaj|Gir Somnath|5|20.982|70.418|0
+Indrad|Vadodara|5|15.590|73.520|0
+IACBP Hisar|Hisar|12|29.188|75.784|1
+Ismaila|Rohtak|12|28.672|76.748|0
+Idhata|Banas Kantha|5|24.464|71.568|0
+Ingoli|Ahmadabad|5|22.610|72.480|0
+Inderwal|Kishtwar|15|33.305|75.061|1
+Ind|Ramban|15|33.193|75.140|1
+Ichak|Chatra|18|24.061|85.144|0
+Iriyanni|Kasaragod|19|12.493|75.128|0
+Irumbuzhi|Malappuram|19|11.079|76.102|0
+Irimbakachola|Palakkad|19|10.837|76.576|0
+Iswaramangalam|Malappuram|19|10.372|76.305|0
+Iyyangode|Kozhikode|19|11.690|75.650|0
+Indri|Mandla|9|22.941|80.456|1
+Itka|Mandla|9|22.941|80.456|1
+Iklama|Raisen|9|22.954|77.865|0
+Imaliya|Bhopal|9|23.340|77.440|0
+Itwankala|Panna|9|24.571|80.176|0
+Imlaha|Chhatarpur|9|24.733|79.979|0
+Imaliya|Chhatarpur|9|25.062|79.440|0
+Inzori|Washim|0|20.390|77.510|0
+Indaram|Gadchiroli|0|18.818|79.529|0
+Irli BK|Bhandara|0|20.794|79.637|0
+Isapur Khurd|Nagpur|0|21.896|78.926|0
+Itoura|Katni|9|23.208|80.283|0
+Itariya|East Nimar|9|21.589|76.129|0
+Indhawadi|East Nimar|9|22.234|76.259|0
+Ikodiya (Sisri)|Guna|9|24.932|77.291|0
+Itoli|Parbhani|0|19.651|76.811|0
+Iroisemaba|Imphal West|24|24.810|93.891|0
+Indranagar|West Tripura|25|23.833|91.287|1
+Ipingo|Dibang Valley|31|28.332|95.493|0
+Insa|Namsai|31|27.421|96.125|0
+Indrathana|Yavatmal|0|20.460|77.851|0
+Ichgaon|Solapur|0|17.806|75.641|0
+Issarwadi|Aurangabad|0|19.561|75.438|0
+Illichira|Alappuzha|19|9.304|76.325|0
+Iramalloor|Ernakulam|19|10.624|76.000|0
+Ithithanam|Kottayam|19|9.488|76.547|0
+INCHAMUDI|Thrissur|19|10.418|76.175|0
+Idamattom|Kottayam|19|9.697|76.724|0
+Irunilamcode|Thrissur|19|10.400|76.213|1
+Iythala|Pathanamthitta|19|9.380|76.790|0
+Inchavila|Kollam|19|8.950|76.610|0
+Idakkadom|Kollam|19|8.960|76.720|0
+Ilamba|Thiruvananthapuram|19|8.690|76.850|0
+Iroopara|Thiruvananthapuram|19|8.610|76.910|0
+Imliya|Narsinghpur|9|22.946|79.188|1
+Imjhira|Narsinghpur|9|22.946|79.188|1
+Itma Kothar|Satna|9|24.537|81.832|0
+Iregaon|Nanded|0|19.434|78.028|0
+Itkal|Osmanabad|0|18.010|76.071|0
+Irla|Osmanabad|0|18.193|76.055|0
+Izora|Osmanabad|0|18.228|76.057|0
+Ingali|Kolhapur|0|16.685|74.251|1
+Indavati|Ratnagiri|0|16.831|73.685|0
+Inam Dhamni|Sangli|0|16.810|74.570|0
+Idra|Chittorgarh|8|24.593|74.259|0
+Indragada|Kandhamal|13|19.920|84.505|0
+Ichhapur|Rayagada|13|19.251|83.641|1
+Ikolaha|Ludhiana|11|30.703|76.163|0
+Iewmawiong|East Khasi Hills|28|25.574|91.879|1
+Ikida|Baleshwar|13|21.745|87.303|0
+Ichhada|Bhadrak|13|20.967|86.443|0
+Iswarpur|Jajapur|13|20.827|86.536|0
+Iswaramurtipalayam|Namakkal|4|11.570|78.395|0
+Irunapattu|Tirupathur|4|12.526|78.676|0
+Ikkaraithathapalli|Erode|4|11.481|77.168|0
+Irachi|Tuticorin|4|9.094|77.916|0
+Idayamelur|Sivaganga|4|9.910|78.460|0
+Idaichivilai|Tuticorin|4|8.344|77.893|0
+Irumbuli|Chengalpattu|4|12.349|80.003|0
+Irumbuliyur|Chengalpattu|4|12.904|80.078|0
+Injimedu|Tiruvannamalai|4|12.546|79.423|0
+Iluppili|Namakkal|4|11.363|78.015|0
+Iruppali|Salem|4|11.660|77.843|0
+Irukkur|Namakkal|4|11.145|77.966|0
+Ibrahimpur|Bharatpur|8|27.000|77.682|0
+Itwaya|Barmer|8|25.508|72.200|0
+Indpalsar|Bikaner|8|27.964|74.190|0
+Ichhapur|Jagatsinghapur|13|20.170|86.246|0
+Ichhapur|Sonepur|13|21.038|83.465|0
+Indroka|Jodhpur|8|26.441|72.909|0
+Itawalakha|Nagaur|8|27.055|74.719|0
+Itada|Jalore|8|24.768|71.989|0
+Inderpura|Hanumangarh|8|29.797|74.264|0
+Iklera|Baran|8|25.020|76.530|0
+Indoli|Tonk|8|26.240|75.312|0
+Indokia|Tonk|8|26.166|75.630|0
+Itera|Alwar|8|27.406|76.935|0
+Intoli|Alwar|8|27.145|76.773|0
+Injuarampur|Kanpur Dehat|7|26.594|79.735|0
+Indemau|Unnao|7|26.316|80.719|0
+Inayatpur|Barabanki|7|26.701|81.339|0
+Israuli|Barabanki|7|27.201|81.208|0
+Ismailpur Tahepur|Ambedkar Nagar|7|26.434|82.683|1
+Int Gaon|Lucknow|7|26.786|80.763|0
+Ismailmau|Rae Bareli|7|26.210|81.170|1
+Ibrahimpur|Rae Bareli|7|26.210|81.170|1
+Itia|Sitapur|7|27.532|80.837|1
+Itari|Sitapur|7|27.711|80.904|0
+Imligaon|Sultanpur|7|26.272|82.473|0
+Imligaon Chupi|Amethi|7|26.375|81.802|0
+Inampuliyur|Tiruchirappalli|4|10.808|78.564|0
+Irudayampattu|Kallakurichi|4|12.020|78.990|0
+Irulakurichi|Cuddalore|4|11.640|79.390|0
+Irundai|Kallakurichi|4|11.800|79.380|0
+Ismailpur|Aligarh|7|27.914|78.079|1
+Isauli|Etah|7|27.370|78.380|0
+Indapamau|Auraiya|7|26.755|79.551|0
+Isagarh|Jhansi|7|25.468|79.047|1
+Imiliya Buzurg|Jalaun|7|26.014|79.455|0
+Isai Gopalpur|Mainpuri|7|27.216|78.327|0
+Izzar|Chamoli|21|30.356|79.187|0
+Ira|Pauri Garhwal|21|29.925|78.827|0
+Ibrahima Bad|Ballia|7|25.740|84.440|0
+Indauli|Ballia|7|26.150|83.830|0
+Itaberia|Medinipur East|3|21.999|87.674|0
+Inchura Bazar|Hooghly|3|22.820|87.880|0
+Illaspur|Medinipur East|3|22.059|87.804|1
+Iswardahajalpai|Medinipur East|3|22.130|88.048|0
+Israuli|Deoria|7|26.180|83.870|0
+Imiliarupi|Gonda|7|27.117|82.105|0
+Intai Abdullah|Balrampur|7|27.147|82.375|0
+Ilahibagh|Gorakhpur|7|26.761|83.373|0
+Ishapur|Jaunpur|7|26.330|82.360|0
+Imalo|Jaunpur|7|26.360|81.880|0
+Idilpur|Pratapgarh|7|21.455|81.365|0
+Ibrhimpur Uparwar|Bhadohi|7|25.230|82.360|0
+Itau Dhura|Bareilly|7|28.631|79.804|0
+Imalia Gangi|Pilibhit|7|28.260|79.781|0
+Imamuddipur|24 Paraganas South|3|21.958|88.289|0
+Ishadpur|Maldah|3|25.011|88.141|0
+Ichapur|Paschim Bardhaman|3|23.613|87.268|0
+Ilanganathapuram|Tuticorin|4|8.468|77.972|0
+Iruvappapuram|Tuticorin|4|8.697|78.082|0
+Injar|Virudhunagar|4|9.490|77.710|0
+Ilandaikulam|Virudhunagar|4|9.660|77.720|0
+Injikudi|Thiruvarur|4|10.940|79.660|0
+Idumbavanam|Thiruvarur|4|10.420|79.600|0
+Idaiyur|Pudukkottai|4|9.880|79.070|0
+Ichangudi|Thanjavur|4|10.900|79.150|0
+Indore Nagar|Indore|9|22.720|75.861|0
+Indiranagar|Nirmal|6|19.090|78.349|0
+Industrial Area|Kumuram Bheem Asifabad|6|19.354|79.474|0
+Ibrahimpatnam|Jagitial|6|18.904|78.582|0
+Icrisat|Sangareddy|6|17.519|78.278|0
+IDA Pashamailaram|Sangareddy|6|17.534|78.194|0
+Ismailkhanpet|Sangareddy|6|17.628|78.158|0
+IIT HYDERABAD|Sangareddy|6|17.585|78.122|0
+I.E.Nacharam|Medchal Malkajgiri|6|17.432|78.554|0
+IICT|Hyderabad|6|17.422|78.538|0
+IDA Jeedimetla|Medchal Malkajgiri|6|17.521|78.445|0
+Industrial Estate S.O (West Godavari)|Eluru|14|16.421|81.041|0
+Itachali|Nagaon|17|26.350|92.692|0
+IARI|West|1|28.640|77.166|0
+IGI Airport|New Delhi|1|28.556|77.085|0
+Ilol|Sabar Kantha|5|23.652|72.899|0
+Ilav|Bharuch|5|21.449|72.798|0
+Industrial Estate Panchkula|Panchkula|12|30.677|76.837|0
+Industrial Area Faridabad|Faridabad|12|28.249|77.750|0
+Indri Town|Karnal|12|29.880|77.057|0
+IGMC|Shimla|26|31.106|77.183|0
+Indian School Of Mines|Dhanbad|18|23.810|86.442|0
+IEGomia|Bokaro|18|23.808|85.825|0
+Ichak|Hazaribagh|18|23.994|85.369|1
+Itki|Ranchi|18|23.349|85.111|0
+Irkalgad|Koppal|2|15.196|76.223|0
+Ittigegud|Mysuru|2|12.304|76.662|0
+InfoparkKochi|Ernakulam|19|9.972|76.282|0
+Irinjalakuda North|Thrissur|19|10.353|76.215|0
+Industrial Estate SO Thiruvananthapuram|Thiruvananthapuram|19|8.470|76.990|0
+Iritty|Kannur|19|11.753|75.491|0
+Irimbiliyam|Malappuram|19|10.865|76.098|0
+Indore Khajrana|Indore|9|22.718|75.833|0
+IIM CAMPUS RAO|Indore|9|22.708|75.879|0
+Indore Kumar Khadi|Indore|9|22.737|75.849|0
+I.T.I.|Jabalpur|9|23.195|79.911|0
+I.T.B.P Shivpuri|Shivpuri|9|25.473|77.705|0
+Ins Hamla|Mumbai Suburban|0|19.195|72.798|0
+Indl.Area Nagpur|Nagpur|0|21.117|78.002|0
+Indapur Bazar|Pune|0|18.120|75.032|0
+Indira Nagar S.O (Nashik)|Nashik|0|20.244|74.046|1
+Imphal Bazar|Imphal West|24|24.814|93.938|0
+IDC Radhakishorepur|Na|36|19.268|80.991|1
+Industrial Estate S.O (Cuttack)|Cuttack|13|20.443|85.909|0
+Igit Sarang|Dhenkanal|13|20.654|85.599|0
+Industerial Estate Kota|Kota|8|25.156|75.871|0
+I.A.Jalore|Jalore|8|25.314|72.637|0
+Ikkadu|Thiruvallur|4|13.165|79.909|0
+Iyyappanthangal|Thiruvallur|4|13.058|80.134|0
+Idaikkode|Kanniyakumari|4|8.368|77.198|0
+ILAYARASANENDAL|Tenkasi|4|9.205|77.757|0
+Ilanji|Tenkasi|4|8.946|77.251|0
+Idayangudi|Tirunelveli|4|8.313|77.182|0
+Idindakarai|Tirunelveli|4|8.179|77.742|0
+Isanatham|Karur|4|10.706|78.004|0
+Idaiyur|Thiruvarur|4|10.471|79.587|0
+Industrial Colony|Tiruchirappalli|4|10.646|78.721|0
+IAF|Agra|7|27.160|77.982|0
+IDGAH COLONY|Agra|7|27.158|77.962|0
+I T I Road|Aligarh|7|27.892|78.060|0
+Industrial Estate Sikandrabad|Bulandshahr|7|28.404|77.856|0
+I T I Etawah|Etawah|7|26.811|79.003|0
+I T I Naini|Prayagraj|7|25.385|81.868|0
+I A Najibabad|Bijnor|7|29.168|78.154|0
+Isanagar SO Kheri|Kheri|7|27.910|80.785|0
+Iti Mankapur|Gonda|7|27.068|82.234|0
+Indira Nagar SO Kanpur Nagar|Kanpur Nagar|7|26.474|80.351|0
+IA Surajpur|Gautam Buddha Nagar|7|28.513|77.478|0
+Indira Nagar|Lucknow|7|26.878|80.996|0
+Indiranagar Sec21|Lucknow|7|26.875|81.012|0
+IPE|Dehradun|21|30.345|78.033|0
+Iswarpurndtso|Birbhum|3|23.830|87.679|0
+ISI PO|24 Paraganas North|3|22.646|88.377|0
+Italghacha|24 Paraganas North|3|22.640|88.430|0
+Islampur Court|Dinajpur Uttar|3|26.262|88.191|0
+Indpur|Bankura|3|23.161|86.934|0
+Itachuna|Hooghly|3|23.032|88.310|0
+Ibrahimbad|Mahabubnagar|6|16.850|77.906|0
+Indanur|Vikarabad|6|17.062|77.510|0
+Ikkurthi|Yadadri Bhuvanagiri|6|17.602|79.071|0
+Indalwai|Nizamabad|6|18.541|78.224|0
+Ibrahimpet|Kamareddy|6|18.401|77.916|0
+Isrojiwadi|Kamareddy|6|18.383|78.338|0
+Indrakaran|Sangareddy|6|17.524|78.149|0
+Itukula Pahad|Nalgonda|6|17.272|79.477|0
+Inmulnarva|Ranga Reddy|6|17.295|78.486|1
+Isurallapalli|Anantapur|14|15.260|77.630|0
+Irsalagundam|Prakasam|14|15.525|79.523|0
+Inamanamelluru|Prakasam|14|15.605|80.086|0
+I.Pangidi|West Godavari|14|17.016|81.647|0
+Idupalli|Bapatla|14|15.912|80.212|1
+Ipuru|Bapatla|14|15.912|80.212|1
+Ida Kondaplli|Ntr|14|16.621|80.541|0
+Ilaprolu|Ntr|14|16.602|80.558|0
+I.Polavaram|Konaseema|14|16.780|81.966|1
+Immidivarappadu|Konaseema|14|16.780|81.966|1
+Idarada|Konaseema|14|16.780|81.966|1
+Ithakota|Konaseema|14|16.780|81.966|1
+Injaram|Kakinada|14|16.731|82.174|0
+Itlamamidipalli|Vizianagaram|14|18.151|83.375|1
+Ijjaluru|Alluri Sitharama Raju|14|17.640|81.558|0
+Izra|Vaishali|10|25.695|85.240|0
+Iti Bastar|Raipur|20|19.120|81.560|0
+Ichhapur|Raipur|20|19.112|81.931|0
+Irpa|Bastar|20|19.018|81.849|0
+Idjepal|Raipur|20|18.642|81.817|0
+Irakbutta|Kanker|20|20.155|80.154|0
+Ithapudi|Kakinada|14|16.800|82.140|0
+Irapadu|Srikakulam|14|18.671|83.950|0
+Itakhuli|Dibrugarh|17|27.100|95.220|0
+Islampur|Tinsukia|17|27.910|95.760|0
+Ibrahimpur|Aurangabad|10|19.876|75.343|0
+Itwan|Gaya|10|24.687|84.944|0
+Islamnagar|Jamui|10|24.861|86.283|1
+Indaut|Nawada|10|25.313|85.303|0
+Ichuakarna|Nawada|10|24.940|85.431|0
+Irongmara Bazar|Cachar|17|24.690|92.750|0
+Ishapur|Begusarai|10|25.417|86.129|0
+Inai|Darbhanga|10|25.910|86.035|1
+Inarwa Phulwar|Purbi Champaran|10|26.734|85.044|0
+I.S.Jagannadhapuram|Eluru|14|17.000|81.351|0
+IRNagar|Muzaffarpur|10|25.996|85.594|0
+Indrapur Barhara|Purnia|10|26.045|87.237|0
+Itawa|Saran|10|25.799|84.946|0
+Indarwa|Sitamarhi|10|26.522|85.324|0
+Inagaluru|Sri Sathya Sai|14|14.117|77.671|1
+Indlacheruvu|Prakasam|14|15.810|79.450|0
+Idamakallu|Prakasam|14|15.280|78.970|0
+Itekala|Nandyal|14|15.420|78.456|1
+Indukur|Y.S.R.|14|14.534|78.473|0
+Ippatla|Y.S.R.|14|14.432|78.179|0
+Ilapakurru|West Godavari|14|16.515|81.829|0
+Indanpalli|Mancherial|6|19.149|78.944|0
+Ibrahimpur|Jangoan|6|17.729|79.167|1
+Ilapuram|Mulugu|6|18.339|80.430|0
+Itkyala|Jogulamba Gadwal|6|16.060|77.892|0
+Icha|Khunti|18|22.966|85.039|0
+Irba|Ranchi|18|23.458|85.444|0
+Ichadag|Ranchi|18|23.549|85.474|0
+Itihasa|West Singhbhum|18|22.748|85.615|0
+Ichadih|Saraikela Kharsawan|18|23.662|85.231|0
+Ittmadu|Ramanagara|2|12.760|77.410|0
+Iddalgi|Bagalkot|2|16.172|76.054|0
+Ilal|Bagalkot|2|15.913|75.932|0
+Ingalgi|Belagavi|2|15.800|74.930|0
+Ittigi Muddapura|Ballari|2|15.451|76.706|0
+Ittigihal|Ballari|2|15.639|77.112|0
+Ishwariya|Rajkot|5|22.284|70.618|0
+Italva|Surat|5|21.083|72.987|0
+Indravarna|Narmada|5|21.872|73.661|0
+Ichhapore|Surat|5|21.186|72.710|0
+Itga|Bidar|2|17.907|77.343|1
+Inchageri|Vijayapura|2|17.111|75.690|0
+Indi Road|Vijayapura|2|17.210|75.917|0
+Itagi|Vijayapura|2|16.384|75.975|0
+Itnal|Belagavi|2|16.393|74.941|0
+Ijeri|Kalaburagi|2|16.910|76.700|0
+Indavara|Chikkamagaluru|2|13.326|75.747|0
+Ichhi|Kangra|26|32.142|76.273|0
+Indpur|Kangra|26|32.146|75.731|0
+Ijara|Baramulla|15|34.160|74.251|0
+Ikkanur|Chitradurga|2|13.937|76.788|0
+Imarakunte|Kolar|2|13.373|78.281|0
+Induvalu|Mandya|2|12.535|76.870|1
+Ichilampady|Dakshina Kannada|2|12.798|75.454|0
+Ilanthila|Dakshina Kannada|2|12.849|75.263|0
+Issur|Shivamogga|2|14.210|75.340|0
+Indamara|Rajnandgaon|20|21.108|80.948|0
+Indori|Kabirdham|20|21.945|81.356|0
+Ichkela|Jashpur|20|22.854|84.191|0
+Irai|Jashpur|20|23.182|83.993|0
+Ichgam|Budgam|15|34.077|74.670|1
+Indral|Chhotaudepur|5|15.593|73.400|0
+Itola RS|Vadodara|5|15.590|73.940|0
+Ikkas|Jind|12|29.475|76.191|1
+Isanpurdodia|Gandhinagar|5|23.110|72.910|0
+Isanpurmota|Gandhinagar|5|22.260|72.190|0
+Indrad|Mahesana|5|23.298|72.405|0
+Intva|Arvalli|5|23.607|73.520|0
+Itavadi|Sabar Kantha|5|23.913|73.290|0
+Ishavariya|Amreli|5|21.626|71.264|0
+Ingoraladand|Amreli|5|21.658|71.475|0
+Ingorala|Botad|5|21.891|71.491|0
+Ishavariya|Rajkot|5|22.033|71.203|0
+Intvaya|Gir Somnath|5|20.949|70.974|0
+Incha|Hingoli|0|19.781|77.089|0
+Irengnaga|Kangpokpi|24|24.848|93.774|0
+Irong Umang Khunou|Kakching|24|24.647|93.921|0
+Isok|Bishnupur|24|24.677|93.848|0
+Industrial Estate|Dimapur|27|25.902|93.694|0
+Ikiesingram|Peren|27|25.470|93.461|0
+Induria|Sepahijala|25|23.492|91.279|1
+Indira Nagar|Kozhikode|19|11.760|75.770|0
+Irasgumme|Gadchiroli|0|19.761|80.115|1
+ISAPUR|Chandrapur|0|19.700|79.180|0
+Ilda|Gondia|0|21.310|80.180|1
+Itgaon|Nagpur|0|20.986|79.645|0
+Indrapur|Barwani|9|22.724|75.809|0
+Indokh|Ujjain|9|23.707|75.757|0
+Ingosa Raipur|Bhind|9|26.593|78.581|0
+Idurkunhady|Udupi|2|13.754|74.782|0
+Illambakapalli|Ernakulam|19|10.153|76.493|0
+Idiyanal|Kottayam|19|9.800|76.662|0
+Irumpayam|Kottayam|19|9.779|76.450|0
+Iringapuram|Thrissur|19|10.400|76.213|1
+Iriveri|Kannur|19|11.871|75.481|0
+Induri|Pune|0|18.728|73.654|0
+Irle|Solapur|0|17.935|75.297|0
+Itwarabazar|Narsinghpur|9|22.946|79.188|1
+Imlia Boghora|Narsinghpur|9|22.946|79.188|1
+Itwa|Sagar|9|24.268|78.573|0
+Imalia|Vidisha|9|23.927|77.806|1
+Indave|Dhule|0|21.225|74.450|0
+Ilne|Ratnagiri|0|17.861|73.152|0
+Ingrul|Sangli|0|17.010|74.110|0
+Itdiya|Bhilwara|8|25.830|74.810|0
+Inginathi|Ganjam|13|19.879|84.612|0
+Indrakhi|Ganjam|13|19.198|84.812|0
+Imsambal|West Garo Hills|28|25.903|90.937|0
+Ildek Reserve|West Garo Hills|28|25.871|90.973|0
+Inchudi|Baleshwar|13|21.349|86.893|0
+Ilavampatti|Salem|4|11.684|77.928|0
+IVadipatti|Dindigul|4|10.620|77.750|0
+Irulappapuram|Kanniyakumari|4|8.160|77.440|0
+Irenipuram|Kanniyakumari|4|8.280|77.200|0
+Illuppakudi|Sivaganga|4|10.056|78.808|0
+Idaiseval|Tuticorin|4|9.077|77.787|0
+Ilamanur|Madurai|4|9.903|78.222|0
+Idivilagi|Ramanathapuram|4|9.250|78.370|0
+Idambadal|Ramanathapuram|4|9.260|78.680|0
+Indankulam|Sivaganga|4|9.700|78.650|0
+Idayankulam|Tirunelveli|4|8.589|77.576|0
+Idaiyarkadu|Tuticorin|4|8.629|77.913|0
+Indroi|Barmer|8|25.740|71.410|0
+Intada|Barmer|8|25.484|71.071|0
+Ishrol|Barmer|8|25.496|71.412|0
+Isramon Ka Tala|Barmer|8|25.996|71.496|0
+Inyara|Churu|8|28.495|74.912|1
+Indali|Jhunjhunu|8|28.099|75.499|0
+Irumbulicheri|Chengalpattu|4|12.597|80.056|0
+Idapattu|Villupuram|4|12.420|79.250|0
+Isukkalikatteri|Tiruvannamalai|4|12.121|79.151|0
+Inamkariyandal|Tiruvannamalai|4|12.227|79.075|0
+Ikkarai Boluvampatti|Coimbatore|4|10.967|76.800|0
+Ishru|Jodhpur|8|26.436|73.024|1
+Ichiputhur|Ranipet|4|13.137|79.634|0
+Ichhapara|Balangir|13|20.483|83.085|0
+Indora|Dungarpur|8|23.961|73.977|0
+Ishwarpura|Baran|8|25.290|76.530|0
+Ikrotia|Alwar|8|27.943|76.732|0
+Isroda|Alwar|8|27.993|76.809|0
+Ismailpur|Alwar|8|27.765|76.695|0
+Indrauli|Bharatpur|8|27.699|77.230|0
+Indrarukh|Kanpur Dehat|7|26.411|79.858|0
+Itaura|Barabanki|7|26.870|81.677|0
+Ismailpur|Barabanki|7|27.044|81.172|0
+Itaunja|Barabanki|7|27.081|80.898|0
+Itauri|Ambedkar Nagar|7|26.318|83.000|0
+Inayat Nagar|Sitapur|7|27.654|80.476|0
+Islamnagar|Sitapur|7|27.429|80.530|0
+Ishwarwara|Sitapur|7|27.818|80.608|0
+Isauli|Amethi|7|26.378|81.803|0
+Ikra Hazrapur|Birbhum|3|23.815|87.637|0
+Ishakpur|Birbhum|3|23.816|87.798|0
+Iswarchandrapur|Nadia|3|23.750|88.470|0
+Imilia|Chandauli|7|25.281|83.377|0
+Islamabad|Bijnor|7|29.476|78.495|0
+Isampur Danda|Sambhal|7|28.134|78.523|0
+Ikh Khera|Budaun|7|28.255|78.802|0
+Iqbalpur Urf Kamelpor|Amroha|7|28.954|78.259|0
+Ikonda|Amroha|7|28.833|78.465|0
+Imratpur|Amroha|7|28.900|78.460|0
+Itawa|Muzaffarnagar|7|29.226|77.469|0
+Islampur Ghasauli|Shamli|7|29.292|77.240|0
+Ishapur|Azamgarh|7|26.070|82.570|0
+Irani|Azamgarh|7|25.950|82.650|1
+Iraura Chaubey Pur|Mau|7|26.180|82.910|0
+Itaura Dori Pur|Mau|7|25.860|83.520|0
+Intaha|Bahraich|7|27.748|81.455|0
+Ibrahimabad Uprwar|Ballia|7|26.030|84.110|0
+Isarpitha Patti|Ballia|7|25.840|84.070|1
+Inds0|Ballia|7|25.990|83.850|0
+Itaberia|Nadia|3|23.374|88.576|0
+Ikarchala|Dinajpur Uttar|3|26.140|88.020|0
+Ikrah|Paschim Bardhaman|3|23.686|87.110|0
+Ichharia|Bankura|3|23.303|87.416|0
+Ilsara|Purba Bardhaman|3|23.110|88.080|0
+Insura|Hooghly|3|22.390|88.390|0
+Irpala|Medinipur West|3|22.725|87.675|0
+Idanganni|Ariyalur|4|11.100|79.390|0
+Ilaiyur|Ariyalur|4|11.230|79.310|0
+Inamkulathur|Tiruchirappalli|4|10.706|78.551|0
+Ishmail Pur|Bulandshahr|7|28.465|77.755|0
+Ikaurapur|Auraiya|7|26.505|79.557|0
+Indrawakhi|Etawah|7|26.642|79.304|0
+Ingurri|Etawah|7|26.692|79.124|0
+I L C Shikohabad|Firozabad|7|24.458|78.334|1
+Itwakungai|Basti|7|26.872|82.513|0
+Israuli|Gorakhpur|7|26.445|83.534|0
+Itwan Dundela|Chitrakoot|7|25.176|81.204|0
+Itailiya|Hamirpur|7|25.804|79.201|0
+Ishampur|Kannauj|7|27.032|79.490|0
+Irunjirai|Virudhunagar|4|9.630|78.330|0
+Innambur|Thanjavur|4|10.980|79.340|0
+Iluppur|Mayiladuthurai|4|11.020|79.760|0
+Idaikudi vadapathy|Mayiladuthurai|4|11.190|79.730|0
+Ilangadu|Thanjavur|4|10.450|79.440|0
+Irundirapatti|Pudukkottai|4|10.260|79.020|0
+Iluppakorai|Thanjavur|4|10.910|79.180|0
+Ilangarkudi|Thanjavur|4|10.930|79.230|0
+Indalur|Thanjavur|4|10.080|78.880|0
+Ind. Estate|Mahabubnagar|6|16.754|78.021|0
+I.E.Suryapet|Suryapet|6|17.215|79.112|0
+Illuri Kotha Peta|Nandyal|14|15.446|78.282|0
+Idupulapaya(IIIT)|Y.S.R.|14|14.421|78.227|0
+Ipuru|Palnadu|14|16.230|79.776|0
+Indukurpeta|Spsr Nellore|14|14.474|80.108|0
+Ipurupalem|Bapatla|14|15.848|80.384|0
+Ithanagar|Guntur|14|16.251|80.655|0
+Industrial Estate S.O (Krishna)|Ntr|14|16.525|80.675|0
+Ibrahimpatnam S.O (Krishna)|Ntr|14|16.722|80.147|0
+International Business Centre|Ntr|14|16.770|80.483|1
+Indrapalem|Kakinada|14|16.961|82.221|0
+INDUKURUPETA|East Godavari|14|17.263|81.783|0
+Industrial Estate S.O (Visakhapatnam)|Visakhapatanam|14|17.738|83.265|0
+IRSD Area|Visakhapatanam|14|17.727|83.266|0
+I I T|Kamrup|17|26.180|91.682|0
+Isabeel|Karimganj|17|24.868|92.360|0
+Ilmasnagar|Samastipur|10|25.863|85.781|0
+IIT Bhilai|Durg|20|21.242|81.314|0
+IT Hauz Khas|South|1|28.543|77.196|0
+I I M|Ahmadabad|5|23.034|72.535|0
+Isanpur|Ahmadabad|5|22.983|72.597|0
+Idar|Sabar Kantha|5|23.838|73.005|0
+I.T.B.P. Bhanu|Panchkula|12|30.634|76.915|0
+Indri|Karnal|12|29.549|77.051|0
+Israna|Panipat|12|29.273|76.851|0
+Industrial Estate SO Jammu|Jammu|15|32.675|74.876|0
+Ie Kathua|Kathua|15|32.381|75.527|0
+Indiranagar S.O (Bengaluru)|Bengaluru Urban|2|12.945|77.574|0
+Itagi|Belagavi|2|15.852|74.511|0
+Ittigi|Vijaynagar|2|14.951|76.095|0
+Ittakadibbanahalli|Tumakuru|2|13.819|77.314|0
+Iringole|Ernakulam|19|10.116|76.496|0
+IISER Bhouri|Bhopal|9|23.290|77.270|0
+Indore Manorama Ganj|Indore|9|22.719|75.888|0
+Indore Tillaknagar|Indore|9|22.718|75.896|0
+Indore Tukoganj|Indore|9|21.718|75.871|0
+Indore City 2|Indore|9|22.705|75.848|0
+Indore Cloth Market|Indore|9|22.718|75.850|0
+Industrial Estate S.O (Indore)|Indore|9|22.440|75.510|0
+Indore Nipaniya|Indore|9|22.759|75.930|0
+IRLA|Mumbai Suburban|0|19.108|72.839|0
+Indira Market Wardha|Wardha|0|20.436|78.597|0
+Issapur|Yavatmal|0|19.728|77.446|0
+Iaf Station|Pune|0|18.589|73.920|0
+Ieet|Osmanabad|0|18.621|75.600|0
+IDC Agartala|Na|36|19.268|80.991|1
+Irda|Baleshwar|13|21.797|87.228|0
+Indupur|Kendrapara|13|20.529|86.381|0
+IOCL(Paradeep)|Jagatsinghapur|13|20.262|86.282|1
+Industrial Area Ferozepur city|Firozepur|11|30.950|74.620|0
+Industrial Town|Jalandhar|11|31.351|75.573|0
+Indra Market|Bhilwara|8|24.344|74.635|0
+Isharda|Sawai Madhopur|8|26.171|76.030|0
+Iyerpadi|Coimbatore|4|10.362|76.980|0
+Industrial Colony Pettai|Tirunelveli|4|8.717|77.647|0
+Irudayapuram|Thanjavur|4|10.770|79.140|0
+I A Hathras|Hathras|7|27.582|77.981|0
+Indian Press|Prayagraj|7|25.458|81.854|0
+Iswargangi|Varanasi|7|25.319|83.013|0
+Industrial Estate Varanasi|Varanasi|7|25.312|82.956|0
+Iltifatganj|Ambedkar Nagar|7|26.610|82.561|0
+Inayatnagar|Ayodhya|7|26.620|81.962|0
+IESahibabad|Ghaziabad|7|28.669|77.353|0
+Indiranagar Sec14|Lucknow|7|26.889|81.002|0
+Indiranagar Sec18|Lucknow|7|26.882|80.990|0
+ITI SO Raebareli|Rae Bareli|7|26.235|81.241|0
+INC|Dehradun|21|30.327|77.995|0
+IIP|Dehradun|21|30.271|78.079|0
+Intally|Kolkata|3|22.557|88.366|0
+Indraprastha|Murshidabad|3|24.108|88.256|0
+Islampore|Murshidabad|3|24.154|88.468|0
+Ichapur Nawabganj|24 Paraganas North|3|22.800|88.360|0
+Industrial Market|Dinajpur Uttar|3|25.620|88.120|0
+Inda|Medinipur West|3|22.346|87.337|0
+Ingeniero Pablo Nogues||44|-34.478|-58.707|0
+Innsbruck||45|47.263|11.395|0
+Imishli||48|39.871|48.060|0
+Ishurdi||51|24.129|89.066|0
+Izegem||52|50.914|3.214|0
+Ieper||52|50.851|2.886|0
+Itupiranga||60|-5.135|-49.327|0
+Itacoatiara||60|-3.143|-58.444|0
+Itapipoca||60|-3.494|-39.579|0
+Itapecuru Mirim||60|-3.393|-44.359|0
+Itapage||60|-3.687|-39.586|0
+Itaituba||60|-4.276|-55.984|0
+Itaitinga||60|-3.969|-38.528|0
+Ipu||60|-4.322|-40.711|0
+Ipojuca||60|-8.399|-35.064|0
+Imperatriz||60|-5.526|-47.492|0
+Iguatu||60|-6.359|-39.299|0
+Igarape Miri||60|-1.975|-48.960|0
+Igarape Acu||60|-1.129|-47.620|0
+Igarassu||60|-7.834|-34.906|0
+Ico||60|-6.401|-38.862|0
+Ituverava||60|-20.339|-47.781|0
+Iturama||60|-19.728|-50.196|0
+Itupeva||60|-23.153|-47.058|0
+Itumbiara||60|-18.419|-49.215|0
+Ituiutaba||60|-18.974|-49.462|0
+Itu||60|-23.264|-47.299|0
+Itauna||60|-20.075|-44.576|0
+Itatiba||60|-23.006|-46.839|0
+Itarare||60|-24.113|-49.332|0
+Itaqui||60|-29.125|-56.553|0
+Itaquaquecetuba||60|-23.486|-46.348|0
+Itapolis||60|-21.596|-48.813|0
+Itapira||60|-22.436|-46.822|0
+Itapevi||60|-23.549|-46.934|0
+Itapeva||60|-23.982|-48.876|0
+Itapetininga||60|-23.592|-48.053|0
+Itapetinga||60|-15.249|-40.248|0
+Itaperuna||60|-21.205|-41.888|0
+Itaperucu||60|-25.220|-49.348|0
+Itapema||60|-27.090|-48.611|0
+Itapecerica da Serra||60|-23.717|-46.849|0
+Itaparica||60|-12.888|-38.679|0
+Itanhaem||60|-24.183|-46.789|0
+Itambe||60|-15.245|-40.624|0
+Itamaraju||60|-17.039|-39.531|0
+Itajuba||60|-22.426|-45.453|0
+Itajai||60|-26.908|-48.662|0
+Itai||60|-23.418|-49.091|0
+Itaguai||60|-22.852|-43.775|0
+Itabuna||60|-14.786|-39.280|0
+Itaborai||60|-22.744|-42.859|0
+Itabirito||60|-20.253|-43.801|0
+Itabira||60|-19.619|-43.227|0
+Itaberai||60|-16.020|-49.810|0
+Itaberaba||60|-12.527|-40.307|0
+Itabaiana||60|-10.685|-37.425|0
+Irece||60|-11.304|-41.856|0
+Irati||60|-25.467|-50.651|0
+Ipora||60|-16.442|-51.118|0
+Ipira||60|-12.158|-39.737|0
+Ipiau||60|-14.134|-39.739|0
+Ipatinga||60|-19.468|-42.537|0
+Inhumas||60|-16.358|-49.496|0
+Indaiatuba||60|-23.088|-47.212|0
+Indaial||60|-26.898|-49.232|0
+Imbituba||60|-28.240|-48.670|0
+Ilheus||60|-14.794|-39.039|0
+Ilha Solteira||60|-20.433|-51.343|0
+Ilhabela||60|-23.778|-45.358|0
+Ijui||60|-28.388|-53.915|0
+Iguape||60|-24.708|-47.555|0
+Igrejinha||60|-29.574|-50.790|0
+Igarape||60|-20.070|-44.302|0
+Igarapava||60|-20.038|-47.747|0
+Igaracu do Tiete||60|-22.509|-48.558|0
+Icara||60|-28.713|-49.300|0
+Ibiuna||60|-23.656|-47.222|0
+Ibitinga||60|-21.758|-48.829|0
+Ibirite||60|-20.022|-44.059|0
+Ibipora||60|-23.269|-51.048|0
+Ibate||60|-21.955|-47.997|0
+Ibaiti||60|-23.849|-50.188|0
+Iacu||60|-12.767|-40.212|0
+Ivatsevichy||64|52.709|25.340|0
+Isiro||67|2.774|27.616|0
+Ilebo||67|-4.331|20.586|0
+Inongo||67|-1.927|18.288|0
+Impfondo||69|1.618|18.060|0
+Issia||71|6.492|-6.586|0
+Iquique||72|-20.213|-70.150|0
+Illapel||72|-31.633|-71.170|0
+Itagui||75|6.185|-75.599|0
+Ipiales||75|0.825|-77.640|0
+Ibague||75|4.439|-75.232|0
+Ipis||76|9.967|-84.013|0
+Itzehoe||82|53.921|9.515|0
+Isernhagen Farster Bauerschaft||82|52.471|9.842|0
+Iserlohn||82|51.375|7.703|0
+Ingolstadt||82|48.765|11.424|0
+Ingelheim am Rhein||82|49.971|8.059|0
+Ilmenau||82|50.683|10.919|0
+Idstein||82|50.218|8.267|0
+Idar-Oberstein||82|49.714|7.308|0
+Ibbenburen||82|52.280|7.715|0
+I-n-Salah||86|27.194|2.461|0
+Ibarra||87|0.352|-78.122|0
+Itsa||89|29.238|30.789|0
+Isna||89|25.293|32.554|0
+Idku||89|31.307|30.298|0
+Idfu||89|24.979|32.877|0
+Ibshaway||89|29.359|30.681|0
+Ismailia||89|30.604|32.272|0
+Isla Cristina||92|37.200|-7.317|0
+Ingenio||92|27.919|-15.434|0
+Inca||92|39.721|2.911|0
+Icod de los Vinos||92|28.372|-16.712|0
+Ibiza||92|38.909|1.433|0
+Ibi||92|38.625|-0.572|0
+Irun||92|43.339|-1.789|0
+Illescas||92|40.122|-3.847|0
+Igualada||92|41.581|1.617|0
+Iturrama||92|42.808|-1.658|0
+Inda Silase||93|14.103|38.283|0
+Imatra||94|61.172|28.752|0
+Iisalmi||94|63.559|27.191|0
+Ivry-sur-Seine||96|48.816|2.385|0
+Istres||96|43.513|4.987|0
+Issy-les-Moulineaux||96|48.821|2.277|0
+Illkirch-Graffenstaden||96|48.529|7.715|0
+Islington||98|51.536|-0.103|0
+Isleworth||98|51.475|-0.342|0
+Irvine||98|55.619|-4.655|0
+Ipswich||98|52.059|1.155|0
+Inverness||98|57.479|-4.224|0
+Ilkeston||98|52.971|-1.310|0
+Ilion||107|38.033|23.700|0
+Irakleio||107|38.053|23.765|0
+Irakleion||107|35.328|25.143|0
+Ioannina||107|39.665|20.852|0
+Ilioupoli||107|37.931|23.768|0
+Indramayu||117|-6.326|108.320|0
+Imam Qasim||121|32.298|44.683|0
+Istgah-e Rah Ahan-e Garmsar||122|35.235|52.309|0
+Ilam||122|33.637|46.423|0
+Isfahan||122|32.652|51.675|0
+Iranshahr||122|27.202|60.685|0
+Iglesias||124|39.309|8.537|0
+Ivrea||124|45.467|7.876|0
+Imperia||124|43.889|8.039|0
+Imola||124|44.359|11.713|0
+Irbid||127|32.556|35.850|0
+Izumo||128|35.367|132.767|0
+Izumisano||128|34.417|135.317|0
+Izumiotsu||128|34.500|135.400|0
+Izumi||128|34.483|135.433|0
+Iwatsuki||128|35.965|139.696|0
+Iwata||128|34.700|137.850|0
+Iwakura||128|35.283|136.867|0
+Iwakuni||128|34.163|132.220|0
+Iwai||128|36.050|139.900|0
+Iwade||128|34.250|135.317|0
+Itsukaichi||128|35.725|139.218|0
+Itoman||128|26.126|127.669|0
+Itoigawa||128|37.033|137.850|0
+Ito||128|34.967|139.083|0
+Itami||128|34.784|135.401|0
+Ishiki||128|34.800|137.017|0
+Ishikawa||128|26.423|127.821|0
+Ishii||128|34.068|134.442|0
+Ishige||128|36.117|139.967|0
+Ishigaki||128|24.345|124.157|0
+Isesaki||128|36.317|139.200|0
+Isehara||128|35.399|139.310|0
+Ise||128|34.483|136.700|0
+Isawa||128|35.650|138.633|0
+Isahaya||128|32.841|130.043|0
+Inuyama||128|35.380|136.943|0
+Ino||128|33.550|133.433|0
+Innoshima||128|34.283|133.183|0
+Inazawa||128|35.250|136.783|0
+Ina||128|35.828|137.954|0
+Imaricho-ko||128|33.274|129.879|0
+Imaichi||128|36.717|139.683|0
+Ikoma||128|34.683|135.700|0
+Ikeda||128|34.822|135.430|0
+Ijuin||128|31.617|130.400|0
+Iizuka||128|33.637|130.687|0
+Iiyama||128|36.850|138.367|0
+Iida||128|35.520|137.821|0
+Ichinomiya||128|35.300|136.800|0
+Ibusuki||128|31.233|130.650|0
+Ibaraki||128|34.816|135.568|0
+Ibara||128|34.600|133.467|0
+Iyo||128|33.751|132.701|0
+Iwase||128|36.350|140.100|0
+Iwanuma||128|38.105|140.859|0
+Iwaki||128|37.050|140.883|0
+Itako||128|35.933|140.550|0
+Ishioka||128|36.183|140.267|0
+Ishinomaki||128|38.417|141.300|0
+Ichinoseki||128|38.917|141.133|0
+Ichihara||128|35.517|140.083|0
+Iwamizawa||128|43.200|141.760|0
+Ishikari||128|43.240|141.354|0
+Inashiki||128|35.956|140.324|0
+Iten||129|0.670|35.508|0
+Isiolo||129|0.355|37.582|0
+Iradan||130|40.267|72.100|0
+Iwon-up||134|40.323|128.655|0
+Iksan||135|35.944|126.954|0
+Incheon||135|37.456|126.705|0
+Imsil||135|35.613|127.279|0
+Icheon-si||135|37.279|127.442|0
+Ifrane||149|33.527|-5.110|0
+Imzouren||149|35.146|-3.851|0
+Ikongo||153|-21.883|47.433|0
+Izucar de Matamoros||167|18.602|-98.462|0
+Ixtepec||167|16.561|-95.104|0
+Ixtapaluca||167|19.316|-98.883|0
+Iztapalapa||167|19.355|-99.062|0
+Ixtaczoquitlan||167|18.854|-97.062|0
+Iztacalco||167|19.395|-99.098|0
+Ixmiquilpan||167|20.478|-99.217|0
+Iguala de la Independencia||167|18.345|-99.541|0
+Isla||167|18.028|-95.529|0
+Ixtapa-Zihuatanejo||167|17.643|-101.552|0
+Ixtlan del Rio||167|21.039|-104.371|0
+Ixtapa||167|20.716|-105.205|0
+Irapuato||167|20.677|-101.356|0
+Ipoh||168|4.584|101.083|0
+Ilha de Mocambique||169|-15.034|40.736|0
+Inhambane||169|-23.865|35.383|0
+Iwo||173|7.635|4.182|0
+Itu||173|5.201|7.984|0
+Isieke||173|6.382|8.037|0
+Ise-Ekiti||173|7.465|5.423|0
+Ipoti||173|7.874|5.077|0
+Inisa||173|7.849|4.330|0
+Ilorin||173|8.497|4.542|0
+Ilobu||173|7.840|4.486|0
+Ilesa||173|7.628|4.742|0
+Ilaro||173|6.889|3.014|0
+Ila Orangun||173|8.017|4.904|0
+Ikot Ekpene||173|5.182|7.715|0
+Ikom||173|5.967|8.706|0
+Ikirun||173|7.913|4.667|0
+Ikire||173|7.370|4.186|0
+Ikere-Ekiti||173|7.497|5.230|0
+Ikeja||173|6.597|3.342|0
+Ijero-Ekiti||173|7.815|5.067|0
+Ijebu-Ode||173|6.819|3.917|0
+Ijebu-Jesa||173|7.683|4.818|0
+Ijebu-Igbo||173|6.972|3.999|0
+Ihiala||173|5.855|6.859|0
+Igede-Ekiti||173|7.668|5.126|0
+Igbo-Ukwu||173|6.018|7.020|0
+Igbo-Ora||173|7.434|3.288|0
+Igboho||173|8.838|3.756|0
+Igbeti||173|8.749|4.131|0
+Igbara-Odo||173|7.503|5.063|0
+Ifo||173|6.815|3.195|0
+Idanre||173|7.113|5.116|0
+Idah||173|7.113|6.739|0
+Ibi||173|8.181|9.744|0
+Ibadan||173|7.378|3.906|0
+IJsselstein||175|52.020|5.043|0
+IJmuiden||175|52.460|4.610|0
+Inaruwa||177|26.607|87.148|0
+Invercargill||178|-46.400|168.350|0
+Izki||179|22.933|57.767|0
+Ibra’||179|22.691|58.533|0
+Iquitos||181|-3.749|-73.254|0
+Imperial||181|-13.059|-76.353|0
+Ilo||181|-17.632|-71.341|0
+Ica||181|-14.068|-75.729|0
+Itogon||184|16.364|120.677|0
+Isulan||184|6.629|124.605|0
+Irosin||184|12.700|124.032|0
+Iriga City||184|13.432|123.412|0
+Indang||184|14.195|120.877|0
+Imus||184|14.430|120.937|0
+Iloilo||184|10.697|122.564|0
+Iligan City||184|8.250|124.400|0
+Iligan||184|8.229|124.243|0
+Ilagan||184|17.149|121.889|0
+Iba||184|15.328|119.978|0
+Islamabad||185|33.721|73.043|0
+Inowrocław||186|52.799|18.264|0
+Iława||186|53.596|19.568|0
+Itaugua||190|-25.393|-57.354|0
+Iasi||193|47.167|27.600|0
+Inđija||194|45.048|20.082|0
+Izobil’nyy||195|45.371|41.708|0
+Izmaylovo||195|55.787|37.802|0
+Izhevsk||195|56.850|53.204|0
+Izberbash||195|42.570|47.864|0
+Ivanteyevka||195|55.971|37.921|0
+Ivanovskoye||195|55.767|37.833|0
+Ivanovo||195|56.997|40.971|0
+Istra||195|55.920|36.869|0
+Ishimbay||195|53.454|56.041|0
+Ipatovo||195|45.718|42.904|0
+Inozemtsevo||195|44.093|43.091|0
+Il’skiy||195|44.842|38.567|0
+Igra||195|57.555|53.054|0
+Iskitim||195|54.637|83.305|0
+Ishim||195|56.113|69.490|0
+Irbit||195|57.671|63.071|0
+Irkutsk||195|52.298|104.296|0
+Isakogorka||195|64.446|40.653|0
+Ilopango||211|13.702|-89.109|0
+Inkhil||212|33.018|36.128|0
+Idlib||212|35.931|36.634|0
+I‘zaz||212|36.587|37.046|0
+Istaravshan||217|39.914|69.003|0
+Ishqoshim||217|36.725|71.613|0
+Isfara||217|40.126|70.625|0
+Izmir||222|38.413|27.138|0
+Isparta||222|37.764|30.552|0
+Iskenderun||222|36.587|36.173|0
+Imamoglu||222|37.265|35.657|0
+Ilgın||222|38.279|31.914|0
+Igdır||222|39.924|44.045|0
+Idil||222|37.335|41.889|0
+Iznik||222|40.429|29.721|0
+Izmit||222|40.765|29.929|0
+Istanbul||222|41.014|28.950|0
+Inegol||222|40.078|29.513|0
+Isaka||225|-3.900|32.933|0
+Iringa||225|-7.767|35.700|0
+Ilula||225|-7.677|36.037|0
+Igurusi||225|-8.850|33.850|0
+Igunga||225|-4.283|33.883|0
+Igugunu||225|-4.567|34.633|0
+Ifakara||225|-8.133|36.683|0
+Izyum||226|49.209|37.248|0
+Izmail||226|45.351|28.838|0
+Ivano-Frankivsk||226|48.922|24.710|0
+Irpin||226|50.522|30.251|0
+Iganga||227|0.609|33.469|0
+Ibanda||227|-0.134|30.496|0
+Immokalee||228|26.419|-81.417|0
+Indianapolis||228|39.768|-86.158|0
+Independence||228|38.943|-84.544|0
+Ironville||228|38.456|-82.692|0
+Ilchester||228|39.251|-76.765|0
+Indian Trail||228|35.077|-80.669|0
+Irving||228|32.814|-96.949|0
+Inkster||228|42.294|-83.310|0
+Iowa City||228|41.661|-91.530|0
+Irving Park||228|41.953|-87.736|0
+Inver Grove Heights||228|44.848|-93.043|0
+Irvington||228|40.732|-74.235|0
+Irondequoit||228|43.213|-77.580|0
+Ithaca||228|42.441|-76.497|0
+Imperial Beach||228|32.584|-117.113|0
+Indio||228|33.721|-116.217|0
+Inglewood||228|33.962|-118.353|0
+Irvine||228|33.669|-117.823|0
+Isla Vista||228|34.413|-119.861|0
+Idaho Falls||228|43.467|-112.034|0
+Issaquah||228|47.530|-122.033|0
+Inglewood-Finn Hill||228|47.720|-122.232|0
+Iskandar||230|41.554|69.701|0
+Istok||237|42.781|20.488|0
+Ibb||238|13.967|44.183|0

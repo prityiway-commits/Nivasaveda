@@ -1,0 +1,265 @@
+9thMile Thanda|Bhadradri Kothagudem|6|17.546|80.428|0
+40 K.M. Camp|East Kameng|31|27.345|93.030|0
+8 K.M. Labour Camp|Tawang|31|27.363|91.478|0
+19 Pudur|Dindigul|4|10.380|77.870|1
+9 Sdr|Hanumangarh|8|29.215|75.155|0
+44 Ssw|Hanumangarh|8|29.456|74.160|0
+24 Ssw|Hanumangarh|8|29.471|74.269|0
+9 Jrk|Hanumangarh|8|29.614|74.190|0
+25 Stg|Hanumangarh|8|29.288|74.636|1
+10 Dwm|Hanumangarh|8|29.288|74.636|1
+39 Ps|Ganganagar|8|29.659|73.737|1
+15 Ff|Ganganagar|8|29.669|73.430|0
+35 Bb|Ganganagar|8|29.664|73.488|0
+56 F|Ganganagar|8|29.659|73.737|1
+10 Tkw|Ganganagar|8|29.703|73.923|0
+37 Lnp|Ganganagar|8|29.676|73.824|0
+2 Rkma|Ganganagar|8|29.659|73.737|1
+5 Psd|Ganganagar|8|29.659|73.737|1
+7 Gd|Ganganagar|8|29.659|73.737|1
+1 Jkm|Ganganagar|8|29.343|73.607|0
+2 K M|Ganganagar|8|29.659|73.737|1
+19 Gd|Ganganagar|8|29.659|73.737|1
+12 Gd|Ganganagar|8|29.659|73.737|1
+16ps|Ganganagar|8|29.554|73.576|0
+3 Jkm|Ganganagar|8|29.338|73.536|0
+15blda|Ganganagar|8|29.659|73.737|1
+1 Ps|Ganganagar|8|29.659|73.737|1
+25 Gb|Ganganagar|8|29.231|73.589|0
+1O Spd|Ganganagar|8|29.344|74.207|0
+8 Shpd|Ganganagar|8|29.290|74.259|0
+27.845 Rdr|Ganganagar|8|29.141|73.846|0
+79.200 Rdl|Ganganagar|8|29.030|73.921|0
+99 Koylanchal City|Dhanbad|18|23.811|86.453|0
+25th PAC|Rae Bareli|7|26.209|81.270|0
+509 Commad|Agra|7|27.140|78.008|0
+2CBPO|Kolkata|3|22.573|88.347|0
+9 DRD|Pune|0|18.514|73.907|1
+18th Mile Camp|East Kameng|31|27.292|93.125|0
+20th Mile (Chailiang)|Lohit|31|27.513|95.564|0
+5 Rmg|Hanumangarh|8|29.154|74.927|0
+7 Mod|Hanumangarh|8|29.591|74.144|0
+3 Y|Ganganagar|8|29.958|73.880|0
+90 Gb|Ganganagar|8|29.659|73.737|1
+41 Ps|Ganganagar|8|29.659|73.737|1
+2 Bwsm|Ganganagar|8|29.435|73.225|0
+4 Jj|Ganganagar|8|29.659|73.737|1
+2 Gmb|Ganganagar|8|29.659|73.737|1
+10 Rjm|Ganganagar|8|29.659|73.737|1
+13 Zwm|Ganganagar|8|29.659|73.737|1
+9 Kwsm|Ganganagar|8|29.659|73.737|1
+19 F|Ganganagar|8|29.925|73.658|0
+13 M D|Ganganagar|8|29.659|73.737|1
+15 H|Ganganagar|8|29.659|73.737|1
+4 Km|Ganganagar|8|29.659|73.737|1
+11 Z|Ganganagar|8|29.929|73.833|0
+12 Nrd-A|Ganganagar|8|29.483|73.692|0
+15 Np|Ganganagar|8|29.435|73.574|0
+40f|Ganganagar|8|29.789|73.615|0
+5nn|Ganganagar|8|29.768|73.646|0
+8nn|Ganganagar|8|29.758|73.588|0
+16BB|Ganganagar|8|29.742|73.691|0
+11ps|Ganganagar|8|29.554|73.483|0
+22ps|Ganganagar|8|29.542|73.459|0
+2a|Ganganagar|8|29.659|73.737|1
+3nd|Ganganagar|8|29.659|73.737|1
+51gb|Ganganagar|8|29.659|73.737|1
+70gb|Ganganagar|8|29.659|73.737|1
+74gb|Ganganagar|8|29.659|73.737|1
+9lm|Ganganagar|8|29.659|73.737|1
+11 As|Ganganagar|8|29.659|73.737|1
+4 Bld|Ganganagar|8|29.329|73.467|0
+6 Bgd|Ganganagar|8|29.343|73.639|0
+1 Bpsm|Ganganagar|8|29.233|73.667|0
+2 Gdsm|Ganganagar|8|29.099|73.596|0
+1 Do|Ganganagar|8|29.079|73.673|0
+3 o|Ganganagar|8|29.869|73.580|0
+9 Nrd - A|Ganganagar|8|29.469|73.715|0
+28 Pbn-B|Ganganagar|8|29.368|73.879|0
+34 Pbn-A|Ganganagar|8|29.316|73.875|0
+4 Sjm|Ganganagar|8|29.659|73.737|1
+7 Kpd|Ganganagar|8|29.659|73.737|1
+2 Pm Ii-B|Ganganagar|8|29.659|73.737|1
+29 As-B|Ganganagar|8|29.659|73.737|1
+10th BN P A C Barabanki|Barabanki|7|26.933|81.200|0
+7th Mile Kalimpong|Kalimpong|3|27.068|88.451|0
+2 No Bokanala|Lakhimpur|17|27.450|95.010|0
+3 No Borbil|Tinsukia|17|27.390|95.630|0
+85 R.Komarapalayam|Namakkal|4|11.425|78.132|0
+15 Velampalayam|Tiruppur|4|11.144|77.305|0
+34 KYD|Bikaner|8|28.028|73.359|1
+26 Ssw|Hanumangarh|8|29.469|74.261|0
+4 Khd|Hanumangarh|8|29.288|74.636|1
+13 Ksp-B|Mulugu|6|18.212|80.377|1
+12 Z|Ganganagar|8|29.904|73.803|0
+78 Gb|Ganganagar|8|29.659|73.737|1
+9 Sjm|Ganganagar|8|29.659|73.737|1
+10 Lsm|Ganganagar|8|29.659|73.737|1
+7 Mld|Ganganagar|8|29.659|73.737|1
+6 Mgm|Ganganagar|8|29.659|73.737|1
+4 Mgm|Ganganagar|8|29.659|73.737|1
+16 Kwm|Ganganagar|8|29.659|73.737|1
+15 Kwm|Ganganagar|8|29.659|73.737|1
+34 Rsm|Ganganagar|8|29.659|73.737|1
+22 Md|Ganganagar|8|29.659|73.737|1
+10 Z|Ganganagar|8|29.906|73.837|0
+6tk|Ganganagar|8|29.516|73.545|0
+10TK|Ganganagar|8|29.525|73.506|0
+13ff|Ganganagar|8|29.756|73.527|0
+14ff|Ganganagar|8|29.745|73.489|0
+29bb|Ganganagar|8|29.683|73.566|0
+5 EEA|Ganganagar|8|29.686|73.686|0
+9ps|Ganganagar|8|29.562|73.502|0
+65gb|Ganganagar|8|29.659|73.737|1
+8 Gm|Ganganagar|8|29.659|73.737|1
+69 Lnp|Ganganagar|8|29.659|73.737|1
+3 F D M|Ganganagar|8|29.390|73.787|0
+40 Gb|Ganganagar|8|29.203|73.452|0
+42 Gb|Ganganagar|8|29.189|73.509|0
+5 As|Ganganagar|8|29.911|73.880|0
+14 Bgd|Ganganagar|8|29.282|73.503|0
+3 Bpm|Ganganagar|8|29.253|73.662|0
+47 F|Ganganagar|8|29.808|73.466|0
+61 F|Ganganagar|8|29.741|73.381|0
+14 S Majhiwala|Ganganagar|8|29.947|73.445|0
+1.825 Rdl|Ganganagar|8|29.175|73.927|0
+2 Spd|Ganganagar|8|29.460|73.788|0
+3 Kd-B|Ganganagar|8|29.659|73.737|1
+2 Sjm-A|Ganganagar|8|29.659|73.737|1
+3 Khm|Ganganagar|8|29.659|73.737|1
+8 Skm-A|Ganganagar|8|29.659|73.737|1
+5 Star MIDC Kagal|Kolhapur|0|16.609|74.360|0
+31 Bn PAC Rudarpur|Udam Singh Nagar|21|29.990|79.413|0
+1CBPO|Kushi Nagar|7|26.730|83.290|1
+17 K.Y.D.|Bikaner|8|28.783|72.656|0
+61 Head|Bikaner|8|28.028|73.359|1
+4 Mrn|Hanumangarh|8|29.239|75.271|0
+24 Ntr|Hanumangarh|8|29.227|74.860|0
+4 Cym|Hanumangarh|8|29.288|74.636|1
+2 Khd|Hanumangarh|8|29.288|74.636|1
+1lsm9(Bada Colony)|Ganganagar|8|29.659|73.737|1
+30 Apd|Ganganagar|8|29.659|73.737|1
+8 K-B|Ganganagar|8|29.659|73.737|1
+12 A-A|Ganganagar|8|29.659|73.737|1
+19 Rb|Ganganagar|8|29.616|73.441|0
+23 Ff|Ganganagar|8|29.659|73.451|0
+32 Bb|Ganganagar|8|29.683|73.533|0
+28 Ff|Ganganagar|8|29.683|73.360|0
+9 Ml|Ganganagar|8|29.766|73.874|0
+3 Mlk-B|Ganganagar|8|29.659|73.737|1
+10 Kwm|Ganganagar|8|29.659|73.737|1
+17 Kwm|Ganganagar|8|29.659|73.737|1
+8 Kwm|Ganganagar|8|29.659|73.737|1
+6 Gb|Ganganagar|8|29.310|73.704|0
+7 Lc|Ganganagar|8|29.310|73.704|0
+3 Ksm|Ganganagar|8|29.256|73.696|0
+6 D D|Ganganagar|8|29.659|73.737|1
+19 Z|Ganganagar|8|29.936|73.763|0
+23 Z|Ganganagar|8|29.908|73.712|0
+19ps|Ganganagar|8|29.543|73.534|0
+3mk|Ganganagar|8|29.553|73.662|0
+5tk|Ganganagar|8|29.494|73.551|0
+4nn|Ganganagar|8|29.769|73.674|0
+41RB|Ganganagar|8|29.624|73.585|0
+72gb|Ganganagar|8|29.659|73.737|1
+12 Gb|Ganganagar|8|29.296|73.639|0
+17 Gb|Ganganagar|8|29.276|73.609|0
+2 Bkm|Ganganagar|8|29.115|73.630|0
+15 o|Ganganagar|8|29.868|73.496|0
+6 o|Ganganagar|8|29.869|73.546|0
+1 Srpm|Ganganagar|8|29.304|74.182|0
+38 Pbn|Ganganagar|8|29.293|73.880|0
+27 Rjd|Ganganagar|8|29.659|73.737|1
+2noNatunfulia|Nadia|3|23.246|88.421|0
+33 Bn Pac Jhansi|Jhansi|7|25.392|78.555|0
+173 K.M. Point|Dibang Valley|31|28.276|95.505|0
+1700 Chain PWD Camp|West Kameng|31|26.553|92.072|0
+6th Mile Camp|Namsai|31|27.413|95.536|0
+43rd Mile|Lohit|31|27.593|96.106|0
+63 Velampalayam|Tiruppur|4|11.137|77.312|0
+2 K.L.D.|Bikaner|8|28.812|72.724|0
+9 Ssw|Mulugu|6|18.212|80.377|1
+6 Rpm|Hanumangarh|8|29.273|74.774|0
+18 Pbn-B|Hanumangarh|8|29.288|74.636|1
+45 Ndr|Hanumangarh|8|29.288|74.636|1
+7 Stb|Hanumangarh|8|29.288|74.636|1
+15 Kwd|Hanumangarh|8|29.288|74.636|1
+4 Dwm|Hanumangarh|8|29.288|74.636|1
+91 Rd|Hanumangarh|8|29.288|74.636|1
+15 Z|Ganganagar|8|29.895|73.778|0
+8 Lsm|Ganganagar|8|29.659|73.737|1
+6 Lsm|Ganganagar|8|29.659|73.737|1
+5 A-B|Ganganagar|8|29.659|73.737|1
+37 Ps|Ganganagar|8|29.525|73.271|0
+2 Ffa|Ganganagar|8|29.669|73.430|0
+1 Sm|Ganganagar|8|29.659|73.737|1
+12 MLD|Ganganagar|8|29.659|73.737|1
+23 Rjm|Ganganagar|8|29.659|73.737|1
+7 Kwm|Ganganagar|8|29.659|73.737|1
+8 Kwsm|Ganganagar|8|29.659|73.737|1
+1 R|Ganganagar|8|30.016|73.669|0
+12 H|Ganganagar|8|29.659|73.737|1
+18 P|Ganganagar|8|29.659|73.737|1
+6 H|Ganganagar|8|29.659|73.737|1
+2 P M|Ganganagar|8|29.659|73.737|1
+6 Zwm|Ganganagar|8|29.659|73.737|1
+3 C Chotti|Ganganagar|8|29.936|73.765|0
+31ml|Ganganagar|8|29.519|73.710|0
+50gg|Ganganagar|8|29.762|73.562|0
+23bb|Ganganagar|8|29.689|73.619|0
+2rb|Ganganagar|8|29.655|73.651|0
+6cc|Ganganagar|8|29.737|73.634|0
+67rb|Ganganagar|8|29.585|73.467|0
+68np|Ganganagar|8|29.407|73.356|0
+71rb|Ganganagar|8|29.601|73.451|0
+15lm|Ganganagar|8|29.659|73.737|1
+48gba|Ganganagar|8|29.659|73.737|1
+61gb|Ganganagar|8|29.659|73.737|1
+2 Dm|Ganganagar|8|29.659|73.737|1
+54 Lnp|Ganganagar|8|29.659|73.737|1
+39 Ptp|Hanumangarh|8|29.854|74.127|0
+19 Gb|Ganganagar|8|29.277|73.574|0
+2 Bmm|Ganganagar|8|29.149|73.742|0
+2 Gbm|Ganganagar|8|29.163|73.828|0
+1 Ap|Ganganagar|8|29.198|73.866|0
+42 H|Ganganagar|8|29.878|73.433|0
+41 Pbn|Ganganagar|8|29.329|73.834|0
+103 Rdl|Ganganagar|8|28.996|73.955|0
+23 Kd|Ganganagar|8|29.659|73.737|1
+3 EME Centre|Bhopal|9|23.290|77.320|0
+15 Bn PAC|Agra|7|27.164|78.034|0
+39 Gtd|Varanasi|7|25.327|82.973|0
+32 Bn PAC SO Lucknow|Lucknow|7|26.845|80.946|0
+27 Bn PAC|Sitapur|7|27.552|80.676|0
+'Ali Sabieh||83|11.156|42.712|0
+’Ain Merane||86|36.163|0.970|0
+’Ain el Turk||86|35.744|-0.769|0
+’Ain el Melh||86|34.841|4.164|0
+’Ain el Hammam||86|36.565|4.306|0
+‘Ain el Hadjel||86|35.670|3.882|0
+’Ain el Bell||86|34.344|3.225|0
+’Ain Deheb||86|34.842|1.547|0
+’Ain Benian||86|36.803|2.922|0
+’Ain Abid||86|36.232|6.943|0
+‘Izbat al Burj||89|31.508|31.841|0
+‘Aqrah||121|36.760|43.894|0
+‘Afak||121|32.064|45.247|0
+‘Anah||121|34.369|41.982|0
+‘Ajab Shir||122|37.478|45.894|0
+‘Izra||127|31.159|35.693|0
+‘Ajlun||127|32.333|35.753|0
+'s-Hertogenbosch||175|51.699|5.304|0
+‘Ibri||179|23.226|56.516|0
+Łukow||186|51.929|22.380|0
+Łomza||186|53.178|22.059|0
+Łeczna||186|51.301|22.881|0
+Łowicz||186|52.107|19.945|0
+Łodz||186|51.771|19.474|0
+Łaziska Gorne||186|50.150|18.842|0
+‘Irbin||212|33.537|36.366|0
+‘Ayn al ‘Arab||212|36.891|38.353|0
+‘Afrin||212|36.512|36.870|0
+‘Ewa Gentry||228|21.340|-158.030|0
+Đuc Trong||234|11.736|108.373|0
+Ða Lat||234|11.946|108.442|0
+‘Amran||238|15.659|43.944|0

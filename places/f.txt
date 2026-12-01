@@ -1,0 +1,1089 @@
+Faridabad|Faridabad|12|28.411|77.313|0
+Firozabad|Agra|7|27.151|78.398|0
+Farrukhabad|Farrukhabad|7|27.391|79.579|0
+Fatehpur|Fatehpur|7|25.928|80.813|0
+Fyzabad|Ayodhya|7|26.775|82.150|0
+Ferozepore|Fazilka|11|30.926|74.613|0
+Fatehpur|Sikar|8|27.995|74.956|0
+Faridkot|Faridkot|11|30.674|74.756|0
+Faridpur|Bareilly|7|28.210|79.541|0
+Fazilka|Fazilka|11|30.402|74.028|0
+Fatehabad|Fatehabad|12|29.515|75.456|0
+Forbesganj|Araria|10|26.303|87.266|0
+Fatwa|Patna|10|25.510|85.305|0
+Farrukhnagar|Ranga Reddy|6|17.078|78.203|0
+Fatehpur|Barabanki|7|27.173|81.211|0
+Ferokh|Kozhikode|19|11.180|75.841|0
+Fatehpur Sikri|Agra|7|27.094|77.660|0
+Faizpur|Jalgaon|0|21.168|75.860|0
+Fatehganj West|Bareilly|7|28.466|79.307|0
+Fatehabad|Agra|7|27.026|78.303|0
+Farakka|Murshidabad|3|24.817|87.900|0
+Firozpur Jhirka|Alwar|8|27.789|76.945|0
+Falakata|Alipurduar|3|26.520|89.204|0
+French Rocks|Mandya|2|12.501|76.674|0
+Fort Gloster|Howrah|3|22.504|88.183|0
+Fatehgarh Churian|Gurdaspur|11|31.864|74.957|0
+Fatehgarh|Farrukhabad|7|27.364|79.631|0
+Faridnagar|Ghaziabad|7|28.769|77.629|0
+Farrukhnagar|Gurugram|12|28.447|76.824|0
+Farah|Agra|7|27.321|77.762|0
+Fatehpur Chaurasi|Unnao|7|26.789|80.265|0
+Fathlapur|Kamareddy|6|18.381|77.676|0
+Fareedpeta|Srikakulam|14|18.282|83.825|0
+Fakialgaon|Dibrugarh|17|27.280|95.240|0
+Fulbari Bokanadi|Lakhimpur|17|27.160|94.010|0
+Fultoli Bazar|Hojai|17|26.349|92.701|0
+Farda|Munger|10|25.375|86.474|0
+Fazilpur|Begusarai|10|25.417|86.129|0
+Fardaha|Darbhanga|10|26.012|86.054|0
+Fateha|Muzaffarpur|10|26.325|85.453|0
+FATEHPUR|Katihar|10|25.538|87.566|0
+Farkia|Araria|10|25.777|87.475|0
+Fatehpur|Madhepura|10|25.929|86.791|0
+Fursatpur|Saran|10|25.859|84.973|0
+Faizullahpur|Gopalganj|10|26.180|84.666|0
+Falangani|Golaghat|17|26.500|93.972|0
+Fetagaon|Golaghat|17|26.512|93.972|0
+Fenairbond|Karimganj|17|24.750|92.340|0
+Farshipam|Sonitpur|17|26.830|92.490|0
+Forest Block|East Singhbum|18|22.618|86.405|1
+Futgaon Badni|Gadag|2|15.119|75.544|0
+Fufgaon|Kondagaon|20|19.600|81.667|0
+Fagundah|Balod|20|20.685|81.403|0
+Fuljhar|Rajnandgaon|20|21.161|81.160|0
+Faloura|Jammu|15|32.622|74.260|0
+Fatehpur|Rajouri|15|33.376|74.618|0
+Fot|Devbhumi Dwarka|5|22.030|69.650|0
+Fatsar|Gir Somnath|5|20.928|70.985|0
+Fali|Surat|5|21.300|73.231|0
+Finav|Anand|5|22.313|72.619|0
+Fatehpur|Yamunanagar|12|30.209|77.132|0
+Fangadi|Ahmadabad|5|22.940|72.330|0
+Fuletra|Mahesana|5|23.217|72.387|0
+Ferozepur Namak|Nuh|12|28.248|77.066|1
+Fozal|Kullu|26|32.090|77.090|0
+Fangloshi|Thane|0|19.391|73.659|0
+Fitari|Dindori|9|22.508|81.233|0
+Fatehabad Chandrawati Ganj|Indore|9|22.718|75.836|1
+Fadtala Badi|Alirajpur|9|22.016|74.321|0
+Futana|Gondia|0|21.310|80.180|1
+Fattepur|Gondia|0|21.310|80.180|1
+Fetri|Nagpur|0|21.152|79.080|1
+Fegad|Nagpur|0|20.934|79.579|0
+Fulgaon|Pune|0|18.577|74.234|0
+Fekari|Jalgaon|0|20.882|75.250|1
+Fattepur|Nandurbar|0|21.664|74.457|0
+Filozpura|Sheopur|9|25.583|76.664|0
+Fateh Garh Panjtoor|Moga|11|31.056|75.133|0
+Ferozepur Kalan|Pathankot|11|32.330|75.580|0
+Fatehpur Bhattlan|Hoshiarpur|11|31.940|75.130|0
+Fasimal|Sambalpur|13|21.601|84.282|0
+Fazl Ali College|Mokokchung|27|26.332|94.553|0
+Fatehpura|Sikar|8|27.524|74.845|0
+Fulkimunda|Balangir|13|20.711|82.820|0
+Fatehgarh Panjgrian|Sangrur|11|30.523|75.705|0
+Fatuhi Khera|Sri Muktsar Sahib|11|30.058|73.861|0
+Fatehpur|Udaipur|8|24.900|73.610|0
+Faliawas|Jaipur|8|26.803|75.990|0
+Fogera|Barmer|8|25.839|71.327|0
+Federation Buildings|Ranipet|4|12.911|79.273|0
+Fateh Nagar|Sitapur|7|27.403|80.687|0
+Ferozpur Kala|Sultanpur|7|26.345|81.978|0
+Fanar|Dehradun|21|30.316|78.032|0
+Falda|Pauri Garhwal|21|30.051|78.730|0
+Fazilpur|24 Paraganas North|3|22.733|88.578|0
+Fewgram|Birbhum|3|23.757|87.836|0
+Fakirdanga|Nadia|3|23.340|88.340|0
+Futigoda|24 Paraganas South|3|22.149|88.410|0
+Fatickpur|24 Paraganas South|3|21.910|88.353|0
+Fulbari|Coochbehar|3|26.500|89.130|0
+Fatapukur|Jalpaiguri|3|26.570|88.540|0
+Fesuda|Chandauli|7|25.281|83.377|0
+Faridpur Bhogi|Bijnor|7|29.394|78.167|0
+Fatehpur|Budaun|7|28.007|79.216|0
+Faridapur|Hardoi|7|27.395|80.135|0
+Fatehpur Gayand|Hardoi|7|27.681|79.994|0
+Fakharpur|Baghpat|7|28.840|77.298|0
+Fatehpur Vishnoi|Moradabad|7|28.610|79.160|0
+Faridpur Khushal|Sambhal|7|28.397|78.624|0
+Fareed Nagar Mustqum|Moradabad|7|29.194|78.861|0
+Fulesh|Azamgarh|7|25.990|82.760|0
+Fariha|Azamgarh|7|26.390|82.650|0
+Fateh Pur Tal Naraja|Mau|7|25.949|83.550|1
+Farda Sumerpur|Bahraich|7|27.425|81.774|0
+Fakirapur|Balrampur|7|27.270|82.375|0
+Firojpur Tarhar|Gonda|7|27.162|81.929|0
+Forbisganj|Gonda|7|27.128|81.935|0
+Farenda Khurda|Gonda|7|27.065|82.470|0
+Fattepur|Gonda|7|27.066|81.969|1
+Farsand|Gorakhpur|7|26.287|83.491|0
+Fatepur Hat|Dinajpur Uttar|3|25.360|88.520|0
+Fulmati|Bankura|3|23.017|87.108|0
+Fuleswar|Howrah|3|22.480|88.112|0
+Fatehpur|Kannauj|7|27.088|79.819|0
+Fatehpur Roshnai|Kanpur Nagar|7|26.426|80.169|0
+Fonder|Mathura|7|27.470|77.690|0
+Fathimanagar|Tiruchirappalli|4|10.670|78.600|0
+Fatehgarhi|Aligarh|7|27.977|77.805|0
+Fatehpur|Kasganj|7|27.650|78.910|0
+Fatehgarh|Na|36|19.268|80.991|1
+Fattepur|Jalgaon|0|20.646|75.882|0
+Fulbari S.O (West Garo Hills)|West Garo Hills|28|25.512|90.221|0
+Fadvel|Navsari|5|20.740|73.180|0
+Fatepura SO Vadodara|Vadodara|5|15.593|73.260|1
+Faridabad Sector 9|Faridabad|12|28.372|77.332|0
+Ferozepur Jhirka|Nuh|12|27.778|76.945|0
+Fatehgarh Sahib|Fatehgarh Sahib|11|30.648|76.393|0
+Fatehpur Rajputan|Amritsar|11|31.648|74.999|0
+Ferozeshah|Firozepur|11|30.881|74.787|0
+Fatehpur Shekhawati|Sikar|8|27.997|74.960|0
+Fertilizer Factory|Gorakhpur|7|26.749|83.366|0
+Faizabad City|Ayodhya|7|26.781|82.148|0
+Faizabad Kutchery|Ayodhya|7|26.773|82.126|0
+Fgtp Unchahar|Rae Bareli|7|26.235|81.241|0
+Fursatganj|Amethi|7|26.252|81.378|0
+Farakka Barrage|Murshidabad|3|24.804|87.912|0
+Fingapara|24 Paraganas North|3|22.860|88.410|0
+Fakir Chand College|24 Paraganas South|3|22.196|88.180|0
+Fulbari|Na|36|19.268|80.991|1
+Finger Post|The Nilgiris|4|11.349|76.803|0
+Fort St.David|Cuddalore|4|11.740|79.780|0
+FATEHPUR SIKARI ROAD|Agra|7|27.194|78.012|0
+Fatehganj East|Bareilly|7|28.367|79.430|0
+Factories Ward|Guntur|14|16.285|80.430|0
+Fort Gate|East Godavari|14|17.055|82.166|0
+Fulwaria Tajpur|Saran|10|25.902|84.506|0
+Fatechak|Medinipur West|3|22.384|87.745|0
+Fatepur Sindri|Purulia|3|23.043|86.495|0
+Faridabad NIT|Faridabad|12|28.392|77.302|0
+Firozabad|Firozabad|7|24.458|78.334|1
+Fertilizercity|Peddapalli|6|18.723|79.497|0
+Film Nagar|Hyderabad|6|17.416|78.411|0
+Fulbagadi|Na|36|18.383|81.553|0
+Fathenagar|Nizamabad|6|18.787|77.992|0
+Fathimapur|Ranga Reddy|6|17.295|78.486|1
+Fulbari|Cachar|17|24.861|92.597|0
+Fatasimalugaon|Sonitpur|17|26.706|92.542|0
+Fulerchar|South Salmara Mancachar|17|25.844|89.900|1
+Falimari Pt i|Dhubri|17|26.057|89.964|0
+Fatehpur|Araria|10|26.131|87.354|1
+Fatehpur|Bhagalpur|10|25.223|86.733|1
+Fatehpur Nepa|Gaya|10|24.624|84.944|0
+Fatehpur|Patna|10|25.385|85.649|0
+Fathepur|Jangoan|6|17.813|79.334|0
+Firozabad|Kalaburagi|2|17.080|76.790|0
+Faradfod|Balod|20|20.946|81.078|0
+Fatepura|Gandhinagar|5|23.300|72.220|0
+Falasan|Sabar Kantha|5|23.802|72.912|0
+Fifad|Amreli|5|21.424|71.539|0
+Fulka|Gir Somnath|5|20.861|70.934|0
+Fulrama|Junagadh|5|21.391|70.031|0
+Fotdi|Kachchh|5|23.219|69.489|0
+Fatana|Porbandar|5|21.844|69.556|0
+Fichwada|Bharuch|5|21.852|73.285|0
+Fangani|Anand|5|22.477|72.799|0
+Fatepur|Dhanbad|18|23.796|86.430|1
+Fulia|Palamu|18|24.318|83.928|0
+FAZILPUR|Sonipat|12|28.990|77.010|0
+Fatu Ka Bag|Kangra|26|32.224|75.828|0
+Fartikui|Vadodara|5|15.593|73.311|0
+Fatehgarh|Ambala|12|30.378|76.777|0
+Fatehgarh Tumbi|Yamunanagar|12|30.316|77.235|0
+Fartia Bhima|Bhiwani|12|28.427|75.804|0
+Faridpur|Faridabad|12|28.380|77.321|1
+Fatehpuri|Fatehabad|12|29.721|75.571|0
+Fiskuti|Chandrapur|0|20.062|79.852|0
+FATTAPUR RY.|Chandrapur|0|20.420|78.980|0
+Fukkimeta|Gondia|0|21.440|80.420|0
+Falegaon|Yavatmal|0|20.646|78.147|0
+Fakrabad|Ahmednagar|0|18.560|75.270|0
+Fata|Alirajpur|9|22.000|74.000|0
+Fungus|Ratnagiri|0|17.168|73.546|0
+Falegaon|Washim|0|20.064|77.203|0
+Futana|Chandrapur|0|20.995|80.405|0
+Fulcher(m)|Gadchiroli|0|19.560|80.750|0
+Fatyabad|Ahmednagar|0|19.546|74.568|0
+Fulgaon|Jalgaon|0|20.882|75.250|1
+Futer|Tikamgarh|9|24.878|79.090|0
+Funga|Anuppur|9|23.180|81.810|0
+Futera Alias Nayagaon|Ashoknagar|9|24.889|77.949|0
+Fatttuwala|Firozepur|11|30.992|74.613|0
+Fatehgarh Korotana|Moga|11|30.943|75.237|0
+Fazlabad|Gurdaspur|11|31.940|75.160|0
+Fattupur|Gurdaspur|11|31.970|75.110|0
+Fatehpur|Hoshiarpur|11|31.450|75.450|0
+Fefar|Banswara|8|23.568|74.692|0
+Fengche Jayanti|East Kameng|31|27.185|92.590|0
+Flago|East Kameng|31|27.363|93.722|0
+Fatehpur|Karauli|8|26.589|77.108|0
+Forest Lodge|Bharatpur|8|27.190|77.510|0
+Farso|Bharatpur|8|27.024|77.304|0
+Fatehpura Khurd|Jaipur|8|26.900|75.790|1
+Fatehgarh Niwan|Fatehgarh Sahib|11|30.700|76.310|0
+Falna Village|Pali|8|25.231|73.238|0
+Falka Kalan|Pali|8|26.389|73.969|0
+Footala|Sikar|8|27.422|75.707|0
+Fagotra|Jalore|8|25.002|72.032|0
+Fatehpura|Hanumangarh|8|29.623|74.404|0
+Fozuwala|Ganganagar|8|29.453|73.876|0
+Farkande Talli|Chamoli|21|30.069|79.275|0
+Fitari|Uttar Kashi|21|31.140|78.269|0
+Fulpur|Murshidabad|3|24.332|88.058|0
+Fatullapur|Murshidabad|3|24.075|88.037|0
+Fatepur|Kheri|7|27.110|80.780|0
+Faizpur Ninana|Baghpat|7|29.010|77.080|0
+Faizabad|Saharanpur|7|30.318|77.594|0
+Farsatar|Ballia|7|26.070|83.810|0
+Fatehpur|Pratapgarh|7|21.432|81.432|0
+Fazalpur|Bijnor|7|29.296|78.417|0
+Farendaha|Kushi Nagar|7|26.730|83.290|0
+Ferozpur|Kannauj|7|26.886|79.723|0
+Farshi|Fatehpur|7|25.519|81.269|0
+Faridpur Katter|Unnao|7|26.963|80.110|0
+Fatehpur|Maldah|3|25.011|88.141|0
+Fatepur|Dinajpur Dakshin|3|25.220|88.770|0
+Fuljhore|Paschim Bardhaman|3|23.539|87.340|0
+Fulkusma Khattagram|Bankura|3|23.163|86.934|0
+Ferozpur Makhdoomi|Ayodhya|7|26.751|81.750|0
+Fatehpur|Amethi|7|25.840|80.890|0
+Faridpur|Sultanpur|7|26.237|82.581|0
+Fatehpur Sangat|Sultanpur|7|26.154|81.814|0
+Firka Kilaiyur|Tiruchirappalli|4|10.580|78.450|0
+Fathimapuram|Perambalur|4|11.340|78.890|0
+Fagnaul|Etah|7|27.560|78.940|0
+Fadanpur|Ghazipur|7|25.576|83.573|1
+Fatehabad SO Amritsar|Tarn Taran|11|31.380|75.095|0
+Fatehnagar S.O (Udaipur)|Udaipur|8|24.073|73.689|0
+Fairlands|Salem|4|11.677|78.146|0
+Friday Market|Kanniyakumari|4|8.152|77.337|0
+Furus|Ratnagiri|0|17.737|73.323|0
+FCI|Mumbai Suburban|0|19.038|72.895|0
+Fazalpura|Aurangabad|0|19.929|75.337|1
+Fatikroy|Unakoti|25|24.104|92.011|0
+Faridabad Sector 15|Faridabad|12|28.395|77.315|0
+Faridabad Sector 22|Faridabad|12|28.392|77.302|0
+Faridabad Sector 29|Faridabad|12|28.392|77.302|0
+Fri|Dhanbad|18|23.693|86.417|0
+Ferozepur|Firozepur|11|30.928|74.610|0
+Fatimanagar|Hanumakonda|6|17.985|79.524|0
+Falaknuma|Hyderabad|6|17.337|78.469|0
+Fortward|Visakhapatanam|14|17.694|83.292|0
+Falawda Road Khatauli|Muzaffarnagar|7|29.278|77.750|0
+Fahimabad|Kanpur Nagar|7|26.466|80.337|0
+Farrashkhana|Kanpur Nagar|7|26.469|80.344|0
+Fatehganj|Ayodhya|7|26.777|82.148|0
+Fakiragram|Kokrajhar|17|26.365|90.183|0
+Fulertal|Cachar|17|24.824|92.802|0
+Fatehpur SO Gaya|Gaya|10|24.794|85.008|0
+Fort William|Kolkata|3|22.390|88.338|0
+Feeder Road|24 Paraganas North|3|22.820|88.380|0
+Fatehpur SO South 24 Parganas|24 Paraganas South|3|22.285|88.229|0
+Fatesingpur|Medinipur West|3|22.431|87.321|0
+Fuljhore|Purulia|3|23.014|86.479|0
+FARIDPUR|Patna|10|25.131|85.121|0
+Fandiwaya|Na|36|19.170|80.450|0
+Fukagirola|Kondagaon|20|19.600|81.664|1
+Forebey Dam Camp|Alluri Sitharama Raju|14|17.930|81.799|0
+Forest Bazar|West Karbi Anglong|17|25.852|92.857|0
+Fakali Pathar|Nagaon|17|26.413|92.743|0
+Fallangani|Golaghat|17|26.453|93.865|0
+Fazilnagar|Rajanna Sircilla|6|18.558|78.893|0
+Fasalwadi|Sangareddy|6|17.640|78.124|0
+Fatehpur Bela|Samastipur|10|25.863|85.781|0
+Fatehpur Chain|Saran|10|25.799|84.946|0
+Ferusa|Saran|10|25.881|84.802|0
+Fatahapur|Sheohar|10|26.577|85.230|0
+Fag|Aurangabad|10|19.876|75.343|0
+Faruqnagar|Ranga Reddy|6|17.295|78.486|1
+Farreh|Khagaria|10|25.511|86.477|0
+Fango|Khagaria|10|25.511|86.477|0
+Fatehabad|Muzaffarpur|10|26.124|85.365|1
+Fatehpur|Kishanganj|10|26.313|87.758|0
+Fakuagram|Karimganj|17|24.680|92.340|0
+Fateha|Begusarai|10|25.417|86.129|0
+Fasia|Godda|18|24.828|87.211|0
+Fulsar|Narmada|5|21.708|73.591|0
+Fulvadi|Narmada|5|22.000|73.444|0
+Fatepur|Kheda|5|22.700|72.867|0
+Fulpura|Dohad|5|23.136|74.249|0
+Farod|Panch Mahals|5|22.568|73.607|0
+Ferkuva|Chhotaudepur|5|15.593|73.572|0
+Fatepura|Narmada|5|22.314|73.180|0
+Fazalpur|Vadodara|5|15.590|73.460|0
+Fanaswada|Valsad|5|20.639|73.014|0
+Fariyadka|Bhavnagar|5|21.719|72.074|0
+Falla|Jamnagar|5|22.530|70.300|0
+Farer|Porbandar|5|21.456|70.006|0
+Fatepur|Surendranagar|5|23.400|71.630|0
+Fulwadi|Surat|5|21.254|73.302|0
+Flote|Kathua|15|32.468|75.449|1
+Faing|Leh Ladakh|33|34.184|77.490|0
+Fatehpur|Poonch|15|33.474|74.309|1
+Fazalabad|Poonch|15|33.474|74.309|1
+Ferozpora|Baramulla|15|34.162|74.420|1
+Fatehpur|Dhanbad|18|23.796|86.430|0
+FATAMAHUL|Dhanbad|18|23.840|86.310|0
+Farfod|Raipur|20|19.600|81.510|1
+Fudeda|Mahesana|5|23.695|72.796|0
+Fasterpur|Mungeli|20|22.107|81.551|0
+Faguram|Janjgir-Champa|20|21.947|83.098|0
+Fazilpur|Gurugram|12|28.391|77.051|0
+Ferozabad|Sirsa|12|29.546|74.975|1
+Furwain Kalan|Sirsa|12|29.546|74.975|1
+Farmland|Tamenglong|24|25.001|93.480|0
+Fungkah|Lawngtlai|22|22.652|92.968|0
+Fathimapuram|Kottayam|19|9.443|76.556|0
+Fetra|Washim|0|20.408|77.177|0
+Fubgaon Kharbi|Yavatmal|0|20.313|77.769|0
+Farkoda|Indore|9|23.005|75.529|0
+Fatyapur|Barwani|9|21.581|75.169|0
+Fatehgarh|Mandsaur|9|24.082|75.606|1
+Foolmal|Alirajpur|9|22.110|74.370|0
+Fatehgarh|Guna|9|24.790|76.960|0
+Fatehgarh Siwian|Ludhiana|11|30.969|75.058|0
+Fatehpur|Mansa|11|30.140|74.939|0
+Fatta Maluka|Mansa|11|30.140|74.939|0
+Fatehpur Minian|Sri Muktsar Sahib|11|30.067|74.477|0
+Fazula Chak|Gurdaspur|11|31.871|75.284|0
+Falsawata|Sawai Madhopur|8|26.205|76.462|0
+Fakirabad|Kendrapara|13|20.502|86.418|0
+Futukisole|Mayurbhanj|13|21.907|86.892|0
+Fatehpur|Baran|8|25.100|76.580|0
+Fatikchhera|West Tripura|25|23.833|91.287|1
+Fuba|Kurung Kumey|31|28.713|93.201|0
+Fultali|Unakoti|25|24.379|92.160|1
+Fatehpur|Baleshwar|13|21.321|86.460|0
+Fulwar kaswa|Baleshwar|13|21.543|86.939|0
+Fitkasani|Jodhpur|8|26.332|73.148|0
+Funda|Kalahandi|13|19.941|82.903|0
+Fatehgarh|Hanumangarh|8|29.510|74.243|0
+Farm Colony Suratgarh|Ganganagar|8|29.323|73.906|0
+Fulbariabad|24 Paraganas North|3|22.559|88.771|0
+Faridpur|Murshidabad|3|24.608|87.998|0
+Fatehmamud|Coochbehar|3|26.330|88.810|0
+Futkipara|Jalpaiguri|3|26.620|88.540|0
+Fatehkhani|Maldah|3|25.011|88.141|0
+Fakharpur|Sitapur|7|27.569|80.412|0
+Falyati|Bageshwar|21|29.944|79.590|0
+Farsali|Bageshwar|21|29.946|79.903|0
+Falasi|Rudra Prayag|21|30.362|79.047|0
+Fatehpur Tanda|Dehradun|21|30.173|78.125|0
+Fathepur|Nainital|21|29.264|79.462|0
+Fakot|Tehri Garhwal|21|30.227|78.351|0
+Firozabad Bazar|Firozabad|7|24.359|78.215|0
+Farida|Firozabad|7|24.122|78.233|0
+Fattapur Kalan|Barabanki|7|26.791|81.584|0
+Fatehpur Belabagh|Ambedkar Nagar|7|26.485|82.598|0
+Fatehpur Kamasin|Ayodhya|7|26.850|80.899|0
+Firuddin Pur|Azamgarh|7|26.390|82.650|0
+Fakirpuri|Bahraich|7|27.866|81.497|0
+Fatehpur Kalan|Bijnor|7|29.272|78.188|0
+Faizganj Behta|Budaun|7|28.387|78.845|0
+Fatehpur Gazi|Hardoi|7|27.688|80.031|0
+Fardhan|Kheri|7|28.990|80.650|0
+Firozabad|Kheri|7|27.820|81.240|0
+Fazalpur|Baghpat|7|29.060|77.380|0
+Fatehpur Samsoi|Sambhal|7|28.397|78.624|0
+Fahimpur Khurd|Muzaffarnagar|7|29.244|77.772|0
+Fulgram|Purba Bardhaman|3|23.440|88.060|0
+Fagupur|Purba Bardhaman|3|23.270|87.810|0
+Fuleswar|Medinipur East|3|22.481|88.112|0
+Fulgeria|Medinipur West|3|22.204|87.370|0
+Fului|Hooghly|3|22.888|88.380|0
+Furfura|Hooghly|3|22.762|88.171|0
+Fatorda|South Goa|30|15.292|73.966|0
+Fulbani|Baleshwar|13|21.797|87.228|0
+Furkating|Golaghat|17|26.274|94.012|0
+Fulnakhara|Cuttack|13|20.367|85.891|0
+Fertilizer Township|Sundargarh|13|22.194|84.866|0
+Fatahpur|Amritsar|11|31.630|74.880|0
+Fentonganj|Jalandhar|11|31.330|75.589|0
+Fathegarh|Ajmer|8|26.023|75.064|0
+Fatehgarh|Jaisalmer|8|26.496|71.204|0
+Falna I. E.|Pali|8|25.231|73.238|0
+Falna|Pali|8|25.238|73.236|0
+Fatehpur Bazar|Sikar|8|27.998|74.957|0
+Flowers Road|Chennai|4|13.079|80.252|0
+Fraser Town|Bengaluru Urban|2|13.001|77.616|0
+Falnir|Dakshina Kannada|2|12.864|74.849|0
+Farook College|Kozhikode|19|11.199|75.857|0
+Feroke Pettah|Kozhikode|19|11.184|75.839|0
+Farrukhabad R S|Farrukhabad|7|27.383|79.571|0
+Fatehgarh RS|Farrukhabad|7|27.370|79.625|0
+FFTC INDAURABAGH|Lucknow|7|26.847|80.946|0
+Farakka Project|Murshidabad|3|24.483|87.545|0
+Falta|24 Paraganas South|3|22.295|88.123|0
+Feder Road|Bankura|3|23.228|87.068|0
+Fortgloster|Howrah|3|22.489|88.171|0
+Fernhill|The Nilgiris|4|11.349|76.803|0
+Form Press|Aligarh|7|27.897|78.075|0
+Faij Ganj Bazar|Moradabad|7|28.842|78.770|1
+Fatepura SO Dahod|Dohad|5|23.259|74.040|0
+Freelandganj|Dohad|5|22.840|74.243|0
+Fartilizer Nagar|Vadodara|5|15.593|73.260|1
+Factory Area Faridabad|Faridabad|12|28.200|77.206|0
+Faridabad City|Faridabad|12|28.708|77.272|0
+Faridabad Sector 16|Faridabad|12|28.408|77.322|0
+Faridabad Sector 16a|Faridabad|12|28.392|77.302|0
+Faridabad Sector 18|Faridabad|12|28.418|77.326|0
+Fatehpur SO Kangra|Kangra|26|32.098|75.943|0
+Fateh Kadal|Srinagar|15|34.089|74.806|0
+Fathenagar Colony|Medchal Malkajgiri|6|17.752|78.702|0
+Fareedpur|Medak|6|18.077|78.200|0
+Fathepur|Hanumakonda|6|17.558|79.694|0
+Fatheshapur|Jangoan|6|17.756|79.220|0
+F K Palem|Kakinada|14|17.080|82.190|0
+Foulkspeta|Alluri Sitharama Raju|14|17.529|82.206|0
+Fatehpur Fulwaria|Vaishali|10|25.674|85.366|0
+fullodi|Bijapur|20|19.013|81.050|0
+Fafni|Kondagaon|20|19.154|81.918|0
+Fulnar|Na|36|18.859|81.445|0
+Fullidumar|Banka|10|24.985|86.789|0
+Fatehpur SO BhagalpBO|Bhagalpur|10|24.755|86.265|0
+Fatehpur Sanda|Arwal|10|25.300|84.630|0
+Fukhanarhat|Lakhimpur|17|27.140|94.110|0
+Falihamari Pathar|Marigaon|17|26.419|92.343|0
+Fulaguri|Nagaon|17|26.228|92.520|0
+Fakalapather|Jorhat|17|26.502|94.144|0
+Fetangapara|Goalpara|17|26.028|90.463|1
+Fulguri|Chirang|17|26.516|90.401|0
+Failaguri|Kokrajhar|17|26.400|89.877|0
+Futkibari|Kokrajhar|17|26.344|90.214|0
+Futuri|Kamrup|17|26.101|91.505|0
+Fengpui|Dima Hasao|17|24.576|92.867|0
+Fakuli|Saran|10|25.836|84.718|0
+Fulkahan|Sitamarhi|10|26.847|85.580|0
+Faridpur|Siwan|10|26.110|84.293|0
+Fareedpur|Mahabubnagar|6|16.526|77.783|0
+Fathepur|Mahabubnagar|6|16.841|78.151|0
+Fulay Chhari|Kachchh|5|23.404|69.818|0
+Felsani|Mahisagar|5|23.024|73.318|0
+Fangia|Dohad|5|22.568|73.947|0
+Fatehpur|Mandi|26|31.630|76.730|0
+Faredi|Arvalli|5|23.361|73.466|0
+Fatepur Mota|Sabar Kantha|5|23.494|73.010|0
+Fatsar|Morbi|5|22.880|70.832|1
+Fagas|Jamnagar|5|22.090|70.350|0
+Fanta|Chhotaudepur|5|15.593|73.455|0
+Falod|Vadodara|5|15.590|73.340|0
+Fatehgarh Haryana|Bhiwani|12|28.708|76.220|0
+Faridpur|Hisar|12|29.188|75.784|1
+Fekari|Durg|20|21.051|81.412|0
+Faraswani|Raigarh|20|21.584|83.194|0
+Farkanara|Raigarh|20|22.098|83.084|0
+Fateh Pora|Anantnag|15|33.653|75.158|0
+Frisal|Kulgam|15|33.890|74.673|1
+FATEHPUR|Balaghat|9|21.780|80.214|1
+Fadkimal|Dindori|9|22.610|80.502|0
+Fulara|Seoni|9|22.371|79.552|1
+Fulumari|Washim|0|20.100|77.560|0
+Fharada|Gadchiroli|0|19.761|80.115|1
+Fundi (m)|Gadchiroli|0|19.500|80.350|0
+FURDIHETI|Chandrapur|0|19.740|79.720|0
+Farad|Shajapur|9|23.245|76.899|0
+Farkawn|Champhai|22|23.079|93.293|0
+Fulkumari|Gomati|25|23.541|91.492|1
+Fatehpur|Hoshangabad|9|22.706|77.767|1
+Fatehpur|Damoh|9|24.179|79.510|0
+Fes|Nandurbar|0|21.407|74.636|0
+Farkande|Jalgaon|0|20.836|75.260|0
+Fatehwal|Amritsar|11|31.870|74.720|0
+Fatehgarh Dabri Khana|Faridkot|11|30.437|74.997|0
+Faridewala|Firozepur|11|29.971|74.576|0
+Fateh Nangal|Gurdaspur|11|31.900|75.290|1
+Fateh Pur Kothi|Hoshiarpur|11|31.650|75.840|0
+Fatehgarh Niara|Hoshiarpur|11|31.450|75.640|1
+Fateh Pur Khurd|Hoshiarpur|11|31.250|75.410|0
+Farkia|Ajmer|8|26.432|74.833|0
+Fathepura|Ajmer|8|26.410|74.420|0
+Farang|Kalahandi|13|19.945|82.892|0
+Fulbari|North Tripura|25|24.379|92.165|1
+Fatikcherra|Unakoti|25|24.379|92.160|1
+Farrashpura|Dausa|8|26.827|76.323|1
+Feench|Jodhpur|8|26.328|73.080|0
+Fattapura|Pali|8|25.159|73.100|0
+Fadanpura|Sikar|8|27.848|75.105|0
+Fathui|Ganganagar|8|30.058|73.861|0
+Fakirwali|Ganganagar|8|29.619|73.685|0
+Falonj|Dungarpur|8|23.869|73.871|0
+Fateh Garh|Jhalawar|8|24.230|76.120|0
+Firoujpur|Gautam Buddha Nagar|7|28.170|77.754|0
+Faleda|Gautam Buddha Nagar|7|28.215|77.548|0
+Farkana Gangagarhi|Bulandshahr|7|28.192|77.957|0
+Fazalpur|Bulandshahr|7|28.141|78.067|0
+Fatehpur Beni|Auraiya|7|26.626|79.452|0
+Fatehpura|Etawah|7|26.627|79.187|0
+Fafanj|Rudra Prayag|21|30.203|79.198|0
+Fauzi Coloney|Udam Singh Nagar|21|29.189|79.098|0
+Fatehpur|Pauri Garhwal|21|29.807|78.609|0
+Fungar|Champawat|21|29.340|80.120|0
+Folddhanari|Uttar Kashi|21|30.708|78.353|0
+Fultala|24 Paraganas North|3|22.838|88.704|0
+Fulur|Birbhum|3|23.960|87.678|0
+Fatepur|Murshidabad|3|24.060|87.887|0
+FARENDA|Balrampur|7|27.843|82.564|0
+Faredi|Moradabad|7|28.830|78.770|0
+Fatehpur Malakpur|Sambhal|7|29.044|78.751|0
+Faridpur|Azamgarh|7|26.130|82.810|0
+Fatehpur|Mau|7|25.949|83.550|1
+Fatehpur Talratoy|Mau|7|26.120|83.140|0
+Fatehpurwapur|Bahraich|7|27.545|81.479|0
+Faridpur|Purba Bardhaman|3|23.330|88.040|0
+Fulberia|Medinipur West|3|22.863|87.354|0
+Fushrabad|Purulia|3|23.460|86.541|0
+Fatehpur|Siddharth Nagar|7|27.196|82.648|0
+Fatehpur|Deoria|7|26.730|83.290|0
+Fardaha|Kushi Nagar|7|26.730|83.290|0
+Fatehpur Tekari|Fatehpur|7|25.920|80.810|0
+Fatehpur Ghat|Prayagraj|7|25.550|81.731|0
+Fateullahpur|Ghazipur|7|25.576|83.573|1
+Faiznagar|Bareilly|7|28.579|79.548|0
+Fazalpur Dhaki|Bijnor|7|29.193|78.323|0
+Fatepur Majdia|Nadia|3|23.419|88.725|0
+Falimari|Coochbehar|3|26.380|89.810|0
+Fulkadabri|Coochbehar|3|26.320|88.950|0
+Fulbari|Maldah|3|25.062|88.150|0
+Faridpur|Dinajpur Uttar|3|25.670|88.330|0
+Fort Warangal|Hanumakonda|6|17.956|79.620|0
+Fatehdarwaza|Hyderabad|6|17.354|78.465|0
+Fakirganj|Dhubri|17|26.016|89.992|0
+Fancy Bazar|Kamrup Metro|17|26.179|91.736|0
+F F C Okhla|South East|1|28.558|77.265|0
+Fatehpur Beri|South|1|28.508|77.209|0
+Fateh Nagar|West|1|28.633|77.100|0
+Fort Songadh|Tapi|5|21.167|73.561|0
+Faridabad Sector 7|Faridabad|12|28.392|77.302|0
+Farrukh Nagar|Gurugram|12|28.449|76.822|0
+Fatehpur S.O (Kaithal)|Kaithal|12|29.802|76.560|0
+Farmana|Sonipat|12|28.983|76.814|0
+Fagu SO Shimla|Shimla|26|31.405|77.602|0
+Fatehpur SO Jamtara|Jamtara|18|24.245|87.242|0
+Factory Area Sangli|Sangli|0|16.862|74.579|0
+Fulsavangi|Yavatmal|0|19.723|77.876|0
+Film Institute|Pune|0|18.513|73.829|0
+Fakirmohan College|Baleshwar|13|21.491|86.933|0
+Ferro Chrome Project|Jajapur|13|20.852|86.329|0
+Ferozepur City|Firozepur|11|30.933|74.623|0
+Fort St George|Chennai|4|13.079|80.286|0
+Farah|Mathura|7|27.320|77.761|0
+Fatehganj SO Jaunpur|Jaunpur|7|25.588|82.763|0
+Fazilnagar|Kushi Nagar|7|26.210|83.260|0
+Fatehpur Court|Fatehpur|7|25.927|80.801|0
+Faizabad Cantt|Ayodhya|7|26.791|82.130|0
+Faizabad RS|Ayodhya|7|26.768|82.132|0
+Fultala|Murshidabad|3|24.467|88.067|0
+Fulia Colony|Nadia|3|23.235|88.499|0
+Fagu SO Darjeeling|Kalimpong|3|26.960|88.700|0
+Fulkusma|Bankura|3|22.870|86.872|0
+Faridpet|Kamareddy|6|18.314|78.456|0
+Faizabad|Medak|6|17.845|78.122|0
+Fakhrabad|Kaimur (Bhabua)|10|25.091|83.722|0
+Fundari|Na|36|18.981|81.143|0
+Fulwari|Mungeli|20|22.291|81.564|0
+Faraswani|Korba|20|22.101|82.673|0
+Faraswani|Janjgir-Champa|20|21.836|83.052|0
+Fechual|Jorhat|17|26.708|94.396|0
+Fulbari|Jorhat|17|26.600|94.202|0
+Fagunagaon|Chirang|17|26.497|90.736|0
+Fort Daudnagar|Aurangabad|10|19.876|75.343|1
+Fatehpur|Jamui|10|24.808|86.362|0
+Fulelpur|Patna|10|25.437|85.636|0
+Frahimabad|Nawada|10|24.884|85.533|0
+Falka|Katihar|10|26.065|87.391|0
+Finglas|Supaul|10|26.132|86.611|0
+FGirmishani|Sitamarhi|10|26.560|85.520|0
+FATHEPUR|Nizamabad|6|18.848|78.304|0
+Fasia|Gumla|18|22.872|84.830|0
+Fatehgadh|Kachchh|5|23.254|69.633|1
+Fulra|Kachchh|5|23.708|68.786|0
+Fulay|Kachchh|5|23.438|68.749|0
+Fulgram|Surendranagar|5|22.554|71.544|0
+Fagvel|Kheda|5|22.700|72.988|1
+Faridkhanwadi|Belagavi|2|16.671|74.792|0
+Fulgaddi|Belagavi|2|16.246|74.944|0
+Farmana|Rohtak|12|28.463|76.615|0
+Fakloh|Kangra|26|32.472|75.925|0
+Fatehpur|Hamirpur|26|31.762|76.368|0
+Fatehpur|Kathua|15|32.468|75.449|1
+Farnot|Kathua|15|32.706|75.973|0
+Fulkodo|Rajnandgaon|20|20.439|80.805|0
+Farsatoli|Jashpur|20|22.377|83.744|0
+Farsia|Dhamtari|20|21.500|81.200|0
+Fatewadi|Ahmadabad|5|22.976|72.499|0
+Forna|Banas Kantha|5|24.188|71.869|0
+Faladhara|Valsad|5|20.506|73.094|0
+Fatehpur Billoch|Faridabad|12|28.257|77.371|0
+Fatehpur Tagga|Faridabad|12|28.352|77.188|0
+Fateh Garh|Jind|12|29.475|76.191|1
+Faridpur|Karnal|12|29.590|76.110|0
+Falu|Mahesana|5|23.561|72.751|0
+Fangli|Patan|5|15.593|72.329|1
+Finchod|Sabar Kantha|5|23.848|72.835|0
+Fatepur|Amreli|5|21.567|71.212|0
+Fulsar|Bhavnagar|5|21.282|72.033|0
+Fareni|Rajkot|5|21.711|70.504|0
+Fadsar|Morbi|5|22.870|70.560|0
+Fengche|East Kameng|31|27.192|92.574|0
+Fulchur|Balaghat|9|21.780|80.214|1
+Fodewada (m)|Gadchiroli|0|19.520|80.820|0
+Fatehpur (Chikli)|Mandsaur|9|24.068|75.391|0
+Fool khedi|Rajgarh|9|24.011|76.656|0
+Foodra|Sehore|9|23.067|77.143|1
+Fair Field|Idukki|19|9.634|76.960|0
+Fetra|Yavatmal|0|19.898|77.551|0
+Farahada|Rewa|9|24.537|81.304|0
+Fatorpa|South Goa|30|15.292|73.971|1
+Farmagudi|South Goa|30|15.292|73.971|1
+Fatehpur|Patiala|11|30.530|76.150|0
+Fatehgarh Shukarchack|Amritsar|11|31.660|74.980|0
+Faqarsar|Sri Muktsar Sahib|11|30.189|74.505|0
+Fatehgarh Sabrah|Firozepur|11|31.099|74.934|0
+Farida Nagar|Pathankot|11|32.200|75.570|0
+Fatehpur|Pathankot|11|32.290|75.450|0
+Fattu Dhinga|Kapurthala|11|31.383|75.327|0
+Fathegarh|Pratapgarh|8|24.817|74.549|0
+Fased|Boudh|13|20.787|84.271|1
+Fulcherri|Dhalai|25|23.906|91.991|1
+Fatepur|Bhadrak|13|20.930|86.538|0
+Fakirpada|Cuttack|13|20.416|85.999|0
+Fatehpur|Jajapur|13|20.702|86.459|0
+Fathima Nagar|Kanniyakumari|4|8.310|77.140|0
+Faraspura|Dholpur|8|26.771|78.085|0
+Footalo|Jaipur|8|27.016|76.938|0
+Farm Tea Estate|The Nilgiris|4|11.420|76.830|0
+Firwasi|Nagaur|8|27.400|74.576|0
+Fakirwali Kothi|Ganganagar|8|29.659|73.737|1
+Fania|Mayurbhanj|13|22.028|86.867|0
+Fategarh|Nayagarh|13|20.298|85.329|0
+Fatkara|Balangir|13|20.654|83.345|0
+Fuljhar|Kendujhar|13|21.738|85.427|0
+FIRINGIMAL|Bargarh|13|21.265|83.521|1
+Fetehpur|Alwar|8|27.717|76.378|0
+Faridpur Kalan|Ambedkar Nagar|7|26.434|82.683|1
+Fatehpur|Ambedkar Nagar|7|26.367|82.755|0
+Farrukh Ng|Ghaziabad|7|28.726|77.374|0
+Fulwari|Bageshwar|21|30.105|79.853|0
+Farsari|Pauri Garhwal|21|29.913|79.087|0
+Fultari|Pithoragarh|21|29.827|80.519|0
+Falenda|Tehri Garhwal|21|30.433|78.692|0
+Fajil Nagar|Nadia|3|23.930|88.490|0
+Farenzi|Mainpuri|7|27.124|78.125|0
+Faridpur Salem|Kaushambi|7|25.437|81.606|0
+Farenda|Kheri|7|27.970|80.150|0
+Fatehpur Poothi|Baghpat|7|29.060|77.340|0
+Faizullahpur|Mau|7|25.860|83.520|0
+Fatepur|Nadia|3|22.938|88.588|0
+Fulia Boyra|Nadia|3|23.235|88.500|0
+Fokirtakia Sarberiahat|24 Paraganas North|3|22.379|88.790|0
+Freser Ganj|24 Paraganas South|3|21.582|88.258|0
+Fulbarihat|Jalpaiguri|3|26.543|88.721|0
+Fulsusunia|Bankura|3|23.131|87.185|0
+Fatepur|Medinipur West|3|22.537|87.714|0
+Fateganj|Vadodara|5|15.593|73.260|1
+Faroli|Kasganj|7|27.770|78.800|0
+Fardahani|Gorakhpur|7|26.395|83.290|0
+Faizabad|Ayodhya|7|26.779|82.135|0
+Fathekhanpeta|Spsr Nellore|14|14.445|79.976|0
+Fekamari|South Salmara Mancachar|17|25.695|89.898|0
+Funduldihari|Surguja|20|23.334|82.520|0
+Farsabahar|Jashpur|20|21.896|83.847|0
+Fedra|Ahmadabad|5|22.467|72.160|0
+Faridabad Sector 12|Faridabad|12|28.383|77.326|0
+Faridabad Sector 3|Faridabad|12|28.351|77.346|0
+Faridabad Sector 8|Faridabad|12|28.357|77.334|0
+Feroz Gandhi Nagar Faridabad|Faridabad|12|28.546|77.281|0
+Fatehabad SO Fatehabad|Fatehabad|12|29.508|75.454|0
+Fatehabd Kty|Fatehabad|12|29.503|75.470|0
+Farhatabad|Kalaburagi|2|17.341|76.834|0
+Farangipet|Dakshina Kannada|2|12.875|74.958|0
+Feroke|Kozhikode|19|11.177|75.831|0
+Falkland Road|Mumbai|0|18.963|72.822|0
+Fagana|Dhule|0|20.892|74.836|0
+Fakirpur|Kendujhar|13|21.200|86.149|0
+Fertilizer Factory Nangal|Rupnagar|11|31.382|76.360|0
+Focal Point|Ludhiana|11|30.884|75.909|0
+Focal Point|Amritsar|11|31.620|74.910|0
+Factory Area Chohal|Hoshiarpur|11|31.591|75.963|0
+Footla Bazar|Jhunjhunu|8|28.125|75.395|0
+Fatehpuri Gate|Sikar|8|27.614|75.106|0
+Flower Bazaar|Chennai|4|13.088|80.282|0
+Fatehabad Bazar|Agra|7|27.000|78.000|0
+Foundary Nagar|Agra|7|27.000|78.000|0
+Fakharpur|Bahraich|7|27.424|81.524|0
+Fatehpur City|Fatehpur|7|25.928|80.821|0
+Fatehpur Town|Fatehpur|7|25.934|80.813|0
+Fayzabad||39|37.117|70.580|0
+Farah||39|32.375|62.116|0
+Fier-Cifci||41|40.717|19.567|0
+Fier||41|40.724|19.556|0
+Formosa||44|-26.185|-58.173|0
+Fontana||44|-27.418|-59.024|0
+Famailla||44|-27.054|-65.403|0
+Floridsdorf||45|48.250|16.400|0
+Feldkirch||45|47.233|9.600|0
+Favoriten||45|48.161|16.382|0
+Frankston East||46|-38.133|145.133|0
+Frankston||46|-38.145|145.123|0
+Ferntree Gully||46|-37.885|145.295|0
+Forest Lake||46|-27.626|152.969|0
+Fizuli||48|39.601|47.145|0
+Feni||51|23.014|91.397|0
+Faridpur||51|23.606|89.841|0
+Frameries||52|50.406|3.896|0
+Fleurus||52|50.484|4.550|0
+Flemalle-Haute||52|50.600|5.445|0
+Fada N'gourma||53|12.062|0.358|0
+Fortaleza||60|-3.717|-38.543|0
+Floriano||60|-6.767|-43.023|0
+Frutal||60|-20.025|-48.941|0
+Frederico Westphalen||60|-27.359|-53.394|0
+Franco da Rocha||60|-23.322|-46.727|0
+Francisco Morato||60|-23.282|-46.745|0
+Francisco Beltrao||60|-26.081|-53.055|0
+Franca||60|-20.539|-47.401|0
+Foz do Iguacu||60|-25.548|-54.588|0
+Forquilhinha||60|-28.747|-49.472|0
+Formosa||60|-15.537|-47.334|0
+Formiga||60|-20.464|-45.426|0
+Florianopolis||60|-27.597|-48.549|0
+Flores da Cunha||60|-29.029|-51.182|0
+Ferraz de Vasconcelos||60|-23.541|-46.369|0
+Fernandopolis||60|-20.284|-50.246|0
+Feira de Santana||60|-12.267|-38.967|0
+Farroupilha||60|-29.225|-51.348|0
+Freguesia do Ribeirao da Ilha||60|-27.718|-48.563|0
+Freeport||61|26.533|-78.700|0
+Francistown||63|-21.170|27.508|0
+Fort McMurray||66|56.727|-111.381|0
+Fredericton||66|45.945|-66.666|0
+Fallingbrook||66|45.476|-75.484|0
+Fribourg||70|46.802|7.151|0
+Frauenfeld||70|47.558|8.899|0
+Ferkessedougou||71|9.593|-5.194|0
+Fundong||73|6.250|10.267|0
+Foumbot||73|5.508|10.633|0
+Foumban||73|5.727|10.899|0
+Fontem||73|5.468|9.882|0
+Feicheng||74|36.249|116.766|0
+Fuding||74|27.327|120.214|0
+Fuqing||74|25.729|119.375|0
+Fu’an||74|27.064|119.653|0
+Fuzhou||74|26.061|119.306|0
+Fuyang||74|32.900|115.817|0
+Fuling||74|29.706|107.396|0
+Foshan||74|23.027|113.131|0
+Fenyi||74|27.811|114.668|0
+Fengxian||74|34.704|116.587|0
+Fengrun||74|39.833|118.117|0
+Fengkou||74|30.083|113.333|0
+Fangshan||74|39.687|115.997|0
+Fenghua||74|29.656|121.406|0
+Fendou||74|46.641|124.863|0
+Fuyuan||74|48.363|134.289|0
+Fuyu||74|47.798|124.457|0
+Fuxin||74|42.016|121.659|0
+Fushun||74|41.887|123.944|0
+Fuli||74|46.722|131.139|0
+Fujin||74|47.260|132.032|0
+Fengxiang||74|47.575|130.823|0
+Fengcheng||74|40.454|124.072|0
+Fenghuang||74|27.936|109.600|0
+Fusagasuga||75|4.336|-74.364|0
+Funza||75|4.716|-74.212|0
+Fundacion||75|10.521|-74.185|0
+Fonseca||75|10.886|-72.849|0
+Floridablanca||75|7.062|-73.086|0
+Florida||75|3.322|-76.235|0
+Florencia||75|1.614|-75.606|0
+Flandes||75|4.290|-74.816|0
+Facatativa||75|4.814|-74.355|0
+Florida||77|21.525|-78.226|0
+Famagusta||80|35.125|33.941|0
+Frydek-Mistek||81|49.683|18.350|0
+Furth||82|49.476|10.989|0
+Furstenwalde||82|52.361|14.062|0
+Furstenfeldbruck||82|48.179|11.255|0
+Fulda||82|50.552|9.675|0
+Frondenberg||82|51.476|7.769|0
+Friesoythe||82|53.023|7.858|0
+Friedrichshain||82|52.516|13.455|0
+Friedrichshafen||82|47.657|9.476|0
+Friedrichsfelde||82|52.506|13.508|0
+Friedrichsdorf||82|50.250|8.643|0
+Friedenau||82|52.471|13.328|0
+Friedberg||82|50.337|8.756|0
+Freudenstadt||82|48.467|8.414|0
+Freital||82|51.002|13.649|0
+Freising||82|48.404|11.749|0
+Freiburg||82|47.996|7.852|0
+Freiberg||82|50.911|13.339|0
+Frechen||82|50.915|6.812|0
+Frankfurt am Main||82|50.116|8.684|0
+Frankfurt (Oder)||82|52.347|14.551|0
+Frankenthal||82|49.534|8.354|0
+Forst||82|51.735|14.640|0
+Forchheim||82|49.718|11.059|0
+Florsheim||82|50.013|8.428|0
+Flensburg||82|54.784|9.440|0
+Fellbach||82|48.809|9.277|0
+Falkensee||82|52.560|13.093|0
+Filderstadt||82|48.657|9.220|0
+Farmsen-Berne||82|53.606|10.120|0
+Falkenhagener Feld||82|52.552|13.168|0
+Fennpfuhl||82|52.529|13.473|0
+Frederikshavn||84|57.441|10.537|0
+Frederiksberg||84|55.679|12.535|0
+Fredericia||84|55.566|9.753|0
+Frenda||86|35.065|1.049|0
+Freha||86|36.752|4.316|0
+Feraoun||86|36.560|4.855|0
+Fuwwah||89|31.204|30.549|0
+Farshut||89|26.055|32.163|0
+Faraskur||89|31.330|31.715|0
+Faqus||89|30.728|31.797|0
+Fuengirola||92|36.540|-4.625|0
+Fuenlabrada||92|40.284|-3.794|0
+Figueres||92|42.266|2.962|0
+Ferrol||92|43.485|-8.233|0
+Fort Pienc||92|41.395|2.179|0
+Fuencarral-El Pardo||92|40.498|-3.731|0
+Finote Selam||93|10.700|37.267|0
+Fiche||93|9.800|38.733|0
+Felege Neway||93|6.300|36.883|0
+Frontignan||96|43.448|3.754|0
+Fresnes||96|48.756|2.322|0
+Frejus||96|43.433|6.736|0
+Franconville||96|48.983|2.233|0
+Fougeres||96|48.352|-1.200|0
+Forbach||96|49.188|6.893|0
+Fontenay-sous-Bois||96|48.854|2.483|0
+Fontenay-aux-Roses||96|48.793|2.293|0
+Fontaine||96|45.193|5.688|0
+Fleury-les-Aubrais||96|47.933|1.918|0
+Fecamp||96|49.758|0.375|0
+Franceville||97|-1.633|13.584|0
+Fylde||98|53.833|-2.917|0
+Frome||98|51.228|-2.322|0
+Formby||98|53.558|-3.070|0
+Folkestone||98|51.082|1.167|0
+Flint||98|53.245|-3.132|0
+Fleetwood||98|53.925|-3.011|0
+Fleet||98|51.283|-0.833|0
+Feltham||98|51.446|-0.414|0
+Felling||98|54.953|-1.572|0
+Felixstowe||98|51.964|1.351|0
+Farnworth||98|53.550|-2.400|0
+Farnham||98|51.214|-0.801|0
+Farnborough||98|51.294|-0.756|0
+Fareham||98|50.852|-1.179|0
+Falmouth||98|50.154|-5.071|0
+Falkirk||98|56.002|-3.785|0
+Failsworth||98|53.505|-2.166|0
+Foso||101|5.701|-1.287|0
+Farafenni||103|13.567|-15.600|0
+Fria||104|10.367|-13.583|0
+Fraijanes||108|14.465|-90.441|0
+Flores||108|16.923|-89.899|0
+Farrokh Shahr||122|32.272|50.980|0
+Fuman||122|37.224|49.313|0
+Firuzabad||122|28.844|52.571|0
+Fereydun Kenar||122|36.685|52.519|0
+Fasa||122|28.938|53.648|0
+Farsan||122|32.257|50.561|0
+Falavarjan||122|32.555|51.510|0
+Floridia||124|37.083|15.153|0
+Favara||124|37.318|13.662|0
+Fuorigrotta||124|40.833|14.200|0
+Frosinone||124|41.640|13.341|0
+Frattamaggiore||124|40.941|14.276|0
+Frascati||124|41.809|12.679|0
+Francavilla Fontana||124|40.531|17.585|0
+Francavilla al Mare||124|42.422|14.282|0
+Formigine||124|44.573|10.847|0
+Formia||124|41.256|13.609|0
+Forli||124|44.222|12.041|0
+Fondi||124|41.358|13.427|0
+Follonica||124|42.928|10.765|0
+Foligno||124|42.955|12.703|0
+Foggia||124|41.458|15.552|0
+Fiumicino-Isola Sacra||124|41.771|12.237|0
+Florence||124|43.779|11.246|0
+Fidenza||124|44.867|10.060|0
+Ferrara||124|44.838|11.621|0
+Fasano||124|40.836|17.360|0
+Fano||124|43.841|13.017|0
+Falconara Marittima||124|43.626|13.400|0
+Faenza||124|44.290|11.879|0
+Fabriano||124|43.339|12.903|0
+Futtsu||128|35.311|139.819|0
+Fukuyama||128|34.483|133.367|0
+Fukuroi||128|34.750|137.917|0
+Fukuoka||128|33.600|130.417|0
+Fukui-shi||128|36.064|136.223|0
+Fukuecho||128|32.697|128.846|0
+Fukuchiyama||128|35.300|135.117|0
+Fukiage-fujimi||128|36.100|139.450|0
+Fukayacho||128|36.200|139.283|0
+Fujisawa||128|35.349|139.477|0
+Fujioka||128|36.246|139.072|0
+Fujinomiya||128|35.217|138.617|0
+Fujieda||128|34.867|138.267|0
+Fuji||128|35.167|138.683|0
+Fuchucho||128|34.574|133.235|0
+Fussa||128|35.737|139.324|0
+Furukawa||128|38.572|140.956|0
+Funehikimachi-funehiki||128|37.447|140.577|0
+Funaishikawa||128|36.467|140.567|0
+Fukushima||128|37.750|140.467|0
+Fujishiro||128|35.917|140.117|0
+Fukagawa||128|43.708|142.039|0
+Fujikawaguchiko||128|35.489|138.688|0
+Fujiyoshida||128|35.440|138.796|0
+Fabijoniskes||145|54.733|25.242|0
+Fnidek||149|35.849|-5.357|0
+Fes al Bali||149|34.070|-4.955|0
+Fes||149|34.033|-5.000|0
+Fianarantsoa||153|-21.453|47.086|0
+Fenoarivo Atsinanana||153|-17.381|49.408|0
+Faratsiho||153|-19.400|46.950|0
+Farafangana||153|-22.822|47.826|0
+Fandriana||153|-20.233|47.383|0
+Fort-de-France||161|14.604|-61.074|0
+Frontera||167|18.543|-92.645|0
+Fortin de las Flores||167|18.908|-97.000|0
+Felipe Carrillo Puerto||167|19.578|-88.045|0
+Fresnillo||167|23.181|-102.871|0
+Francisco I. Madero||167|25.773|-103.271|0
+Fuentes del Valle||167|19.633|-99.139|0
+Fraccionamiento Real Palmas||167|25.904|-100.160|0
+Funtua||173|11.524|7.312|0
+Fiditi||173|7.714|3.917|0
+Fredrikstad||176|59.218|10.930|0
+Ferrenafe||181|-6.639|-79.789|0
+Faaa||182|-17.550|-149.600|0
+Fort Abbas||185|29.193|72.855|0
+Fazilpur||185|32.176|75.066|0
+Faruka||185|31.886|72.414|0
+Faqirwali||185|29.468|73.035|0
+Faisalabad||185|31.416|73.090|0
+Fordon||186|53.148|18.170|0
+Fajardo||187|18.326|-65.652|0
+Funchal||189|32.666|-16.925|0
+Faro||189|37.019|-7.927|0
+Figueira da Foz||189|40.151|-8.862|0
+Felgueiras||189|41.368|-8.194|0
+Fanzeres||189|41.168|-8.530|0
+Fernando de la Mora||190|-25.339|-57.522|0
+Focsani||193|45.700|27.183|0
+Fetesti-Gara||193|44.420|27.825|0
+Fetesti||193|44.383|27.833|0
+Falticeni||193|47.450|26.300|0
+Fagaras||193|45.850|24.967|0
+Furmanov||195|57.254|41.108|0
+Fryazino||195|55.961|38.046|0
+Fryazevo||195|55.733|38.465|0
+Frolovo||195|49.771|43.662|0
+Fili||195|55.748|37.480|0
+Fokino||195|42.974|132.406|0
+Finlyandskiy||195|59.968|30.364|0
+Fedorovskiy||195|61.606|73.714|0
+Falun||201|60.604|15.626|0
+Falkenberg||201|56.906|12.491|0
+Freetown||205|8.487|-13.236|0
+Fada||214|17.185|21.581|0
+Farkhor||217|37.492|69.404|0
+Fethiye||222|36.640|29.128|0
+Ferizli||222|40.941|30.486|0
+Fatsa||222|41.028|37.501|0
+Feodosiya||226|45.032|35.382|0
+Fastiv||226|50.077|29.918|0
+Fort Portal||227|0.662|30.275|0
+Florence||228|34.800|-87.677|0
+Fayetteville||228|36.063|-94.157|0
+Fort Smith||228|35.386|-94.399|0
+Ferry Pass||228|30.510|-87.212|0
+Flagami||228|25.762|-80.316|0
+Fleming Island||228|30.093|-81.719|0
+Fort Lauderdale||228|26.122|-80.143|0
+Fort Myers||228|26.622|-81.841|0
+Fort Pierce||228|27.447|-80.326|0
+Fort Walton Beach||228|30.421|-86.617|0
+Fountainebleau||228|25.773|-80.348|0
+Fruit Cove||228|30.111|-81.642|0
+Fishers||228|39.956|-86.014|0
+Frankfort||228|38.201|-84.873|0
+Fairland||228|39.076|-76.958|0
+Fort Washington||228|38.707|-77.023|0
+Frederick||228|39.414|-77.411|0
+Ferguson||228|38.744|-90.305|0
+Florissant||228|38.789|-90.323|0
+Fuquay-Varina||228|35.584|-78.800|0
+Fairborn||228|39.821|-84.019|0
+Fairfield||228|39.346|-84.561|0
+Farragut||228|35.885|-84.154|0
+Franklin||228|35.925|-86.869|0
+Farmers Branch||228|32.927|-96.896|0
+Flower Mound||228|33.015|-97.097|0
+Fort Worth||228|32.725|-97.321|0
+Friendswood||228|29.529|-95.201|0
+Frisco||228|33.151|-96.824|0
+Fairfax||228|38.846|-77.306|0
+Fredericksburg||228|38.303|-77.461|0
+Farmington||228|41.720|-72.832|0
+Fort Dodge||228|42.497|-94.168|0
+Freeport||228|42.297|-89.621|0
+Fort Wayne||228|41.131|-85.129|0
+Fall River||228|41.701|-71.155|0
+Fitchburg||228|42.583|-71.802|0
+Framingham||228|42.279|-71.416|0
+Framingham Center||228|42.297|-71.437|0
+Farmington Hills||228|42.485|-83.377|0
+Ferndale||228|42.461|-83.135|0
+Flint||228|43.013|-83.687|0
+Forest Hills||228|42.959|-85.490|0
+Faribault||228|44.295|-93.269|0
+Fridley||228|45.086|-93.263|0
+Fargo||228|46.877|-96.790|0
+Fremont||228|41.433|-96.498|0
+Fair Lawn||228|40.940|-74.132|0
+Fort Lee||228|40.851|-73.970|0
+Far Rockaway||228|40.605|-73.755|0
+Flatbush||228|40.652|-73.959|0
+Flatlands||228|40.621|-73.935|0
+Fordham||228|40.859|-73.898|0
+Fort Hamilton||228|40.619|-74.033|0
+Franklin Square||228|40.707|-73.676|0
+Fresh Meadows||228|40.735|-73.793|0
+Findlay||228|41.044|-83.650|0
+Fond du Lac||228|43.775|-88.439|0
+Flagstaff||228|35.198|-111.651|0
+Fortuna Foothills||228|32.658|-114.412|0
+Fountain Hills||228|33.612|-111.717|0
+Fair Oaks||228|38.645|-121.272|0
+Fallbrook||228|33.376|-117.251|0
+Florin||228|38.496|-121.409|0
+Folsom||228|38.678|-121.176|0
+Fontana||228|34.092|-117.435|0
+Foothill Farms||228|38.679|-121.351|0
+Foster City||228|37.559|-122.271|0
+Fountain Valley||228|33.709|-117.954|0
+Fresno||228|36.748|-119.772|0
+Fullerton||228|33.870|-117.925|0
+Fountain||228|38.682|-104.701|0
+Fort Collins||228|40.585|-105.084|0
+Forest Grove||228|45.520|-123.111|0
+Federal Way||228|47.322|-122.313|0
+Fairbanks||228|64.838|-147.716|0
+Fort Bragg||228|35.139|-79.006|0
+Four Corners||228|28.333|-81.647|0
+Florence-Graham||228|33.968|-118.244|0
+Fort Hood||228|31.135|-97.776|0
+Fairfield Heights||228|39.829|-86.382|0
+Financial District||228|40.708|-74.009|0
+Fray Bentos||229|-33.117|-58.311|0
+Florida||229|-34.096|-56.214|0
+Fergana||230|40.384|71.784|0
+Ferizaj||237|42.371|21.155|0
+Fort Beaufort||240|-32.775|26.634|0
+Fochville||240|-26.489|27.494|0

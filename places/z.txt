@@ -1,0 +1,511 @@
+Zahirabad|Sangareddy|6|17.681|77.607|0
+Zaidpur|Barabanki|7|26.831|81.329|0
+Zamania|Ghazipur|7|25.420|83.558|0
+Zira|Firozepur|11|30.969|74.991|0
+Zunheboto|Zunheboto|27|25.967|94.517|0
+Ziro|Lower Subansiri|31|27.595|93.839|0
+Zafarabad|Jaunpur|7|25.699|82.734|0
+Zapti Nacharam|Siddipet|6|17.975|78.860|0
+Z.Medapadu|Konaseema|14|16.908|81.902|0
+Zulakallu|Palnadu|14|16.444|79.787|0
+Zianganj|Purnia|10|25.777|87.475|0
+Zilladakunta|Sri Sathya Sai|14|14.117|77.671|1
+Zachaldara|Kupwara|15|34.400|74.280|0
+Zanipora|Shopian|15|33.824|74.853|1
+Zoora|Shopian|15|33.824|74.853|1
+Zinzavadar Nana|Botad|5|22.005|71.693|0
+Zinavari|Devbhumi Dwarka|5|22.020|69.930|0
+Zampodad|Junagadh|5|21.522|70.246|0
+Zaru|Kachchh|5|23.195|70.001|0
+Zinjri|Junagadh|5|21.607|70.188|0
+Zilariya|Rajkot|5|22.457|70.609|0
+Zamar|Surendranagar|5|22.818|71.761|0
+Zab|Surat|5|21.300|73.231|0
+Zab|Dohad|5|22.619|73.944|0
+Zabu|Dohad|5|22.670|74.164|0
+Zerjitagadh|Dohad|5|22.908|74.100|0
+Zari Buzarg|Dohad|5|22.677|74.355|0
+Zankharia|Panch Mahals|5|22.468|73.523|0
+Zaroli|Valsad|5|20.245|72.905|0
+Zinzar|Ahmadabad|5|22.740|72.340|0
+Zilia|Patan|5|15.593|72.722|0
+Zilvana|Patan|5|15.593|71.868|0
+Zarda|Arvalli|5|23.554|73.518|0
+Zinzva|Sabar Kantha|5|23.464|72.935|0
+Zulpewadi|Kolhapur|0|16.685|74.251|1
+Zombadi|Ratnagiri|0|17.487|73.327|0
+Zare Wadi|Ratnagiri|0|17.017|73.414|0
+Zarap|Sindhudurg|0|16.137|73.675|1
+Zidake|Na|36|19.268|80.991|1
+Zari|Palghar|0|20.116|72.919|0
+Zodga|Washim|0|20.560|77.550|0
+Zenhang Lamka|Jiribam|24|24.346|93.702|0
+Zote e|Champhai|22|23.488|93.337|0
+Zodin|Lunglei|22|22.914|92.475|0
+ZORAM MEDICAL COLLEGE|Na|36|19.268|80.991|1
+ZAWLSEI|Champhai|22|23.392|93.322|1
+Zubza|Kohima|27|25.712|94.041|0
+Zanziya|Gondia|0|21.350|80.200|0
+Zamkoli|Nagpur|0|20.731|79.190|0
+Zatala|Yavatmal|0|19.991|78.339|0
+Zadgaon|Yavatmal|0|20.420|78.516|0
+Zamkola|Yavatmal|0|20.056|78.952|0
+Zephenyu|Kohima|27|25.943|94.220|0
+Zirdo|West Siang|31|27.536|94.514|0
+Zingpuring|Upper Subansiri|31|28.193|94.233|0
+Zigzak|South West Garo Hills|28|25.412|90.017|1
+Zekabari|West Garo Hills|28|25.653|90.320|1
+Zamin Kottampatti|Coimbatore|4|10.591|77.014|0
+Zarifnagar|Sambhal|7|28.147|78.640|0
+Zarinpur|Shahjahanpur|7|27.884|79.912|1
+Zaminkollangondan|Virudhunagar|4|9.400|77.520|0
+Zamaitha|Jaunpur|7|26.580|82.470|0
+Zeerapur|Rajgarh|9|24.018|76.377|0
+Zodga|Nashik|0|20.554|74.512|0
+Zakhira|West|1|28.666|77.165|0
+Zincnagar|Sundargarh|13|22.035|83.923|0
+Zirakpur|S.A.S Nagar|11|30.654|76.821|0
+Zinc Smelter|Udaipur|8|24.599|73.816|0
+Zamania RS|Ghazipur|7|25.416|83.560|0
+Zoo Road|Kamrup Metro|17|26.171|91.778|0
+Zammavaram|Spsr Nellore|14|14.716|79.722|0
+Zuvvaleru|Prakasam|14|15.644|79.588|0
+Zion|Dima Hasao|17|24.456|92.843|0
+Zutlibari|Dibrugarh|17|27.340|95.350|0
+Zarada|Parvathipuram Manyam|14|18.761|83.632|1
+Zamin Degree|Munger|10|25.375|86.474|0
+Zunzurwad|Belagavi|2|16.603|75.243|0
+Zalki.B|Kalaburagi|2|17.450|76.430|0
+Zanzarva|Ahmadabad|5|23.030|72.290|0
+Zanzarka|Ahmadabad|5|23.050|72.250|0
+Zazam|Patan|5|15.593|72.329|0
+Zanjmer|Bhavnagar|5|21.183|72.062|0
+Zundala|Rajkot|5|21.837|71.078|0
+Zinkdi|Kachchh|5|23.336|69.805|0
+Ziyana|Rajkot|5|22.402|70.929|0
+Zampodad|Surendranagar|5|22.741|71.782|0
+Zaridungarda|Dang|5|20.626|73.702|0
+Zarnawadi|Narmada|5|21.608|73.556|0
+Zurhama|Kupwara|15|34.515|74.173|0
+Zandpur|Kangra|26|32.064|76.617|0
+Zanzad|Vadodara|5|15.593|73.258|0
+Zarwad|Nashik|0|19.885|73.534|0
+Zari|Parbhani|0|19.316|76.447|0
+Zohnuai|Lunglei|22|22.902|92.761|0
+Zawngling|Saiha|22|22.266|93.045|0
+Zawngin|Saitual|22|23.900|93.015|0
+Zawlnuam|Aizawl|22|23.726|92.719|0
+Zashinagar|Gondia|0|20.890|80.210|0
+Zilpa|Nagpur|0|21.341|78.685|0
+Zadsi|Wardha|0|20.863|78.638|0
+Zare|Solapur|0|18.329|75.138|0
+Zikrakheda|Dewas|9|22.693|76.250|0
+Zamin Elampalli|Namakkal|4|11.219|77.876|0
+Zavame|Phek|27|25.513|94.314|0
+Zangkham|Mon|27|26.804|95.159|0
+Zarultali|Unakoti|25|24.379|92.160|1
+Zorawarpura|Ganganagar|8|29.758|73.450|0
+Zamin Budur|Chengalpattu|4|12.338|80.032|0
+Zafarpur|Azamgarh|7|25.950|82.650|1
+Zamin Katghar|Azamgarh|7|26.090|83.000|0
+Zara|Maharajganj|7|27.477|83.460|0
+Zamipur|Unnao|7|26.250|80.824|0
+Zamindevarkulam|Tuticorin|4|9.112|77.705|0
+ZMelur|Ariyalur|4|11.250|79.400|0
+Zafarpur Mahawan|Kaushambi|7|25.453|81.817|0
+Zera|Prayagraj|7|25.453|81.827|0
+Zamin Endathur|Chengalpattu|4|12.446|79.933|0
+Zamin Muthur|Coimbatore|4|10.677|76.969|0
+Zakoora|Srinagar|15|34.164|74.830|0
+Zaffargadh|Jangoan|6|17.768|79.486|0
+Zinc Smelter P|Visakhapatanam|14|17.690|83.225|0
+ZANGIPUR|Ghazipur|7|25.654|83.553|0
+Zeradei|Siwan|10|26.198|84.255|0
+Zilaparisad|Rae Bareli|7|26.215|81.245|0
+Zangalapalli|Tirupati|14|13.789|79.922|0
+Z.Bhavaram|Kakinada|14|16.840|82.100|0
+Zonekareng|Dhemaji|17|27.830|95.220|0
+Zapthi Lingareddypalli|Siddipet|6|18.012|78.690|0
+Zilkabad|Saran|10|25.958|85.005|0
+Zarkona|Baksa|17|26.607|91.581|0
+ZariVansda|Navsari|5|20.780|73.230|0
+ZariChikhli|Navsari|5|20.670|73.240|0
+Zinzari|Panch Mahals|5|22.526|73.672|0
+Zoz|Chhotaudepur|5|15.593|73.903|0
+Zer|Chhotaudepur|5|15.593|73.298|0
+Zalki|Vijayapura|2|17.255|75.802|0
+Zadakla|Bhavnagar|5|21.372|71.621|0
+Zura|Kachchh|5|23.435|69.617|0
+Zankhari|Tapi|5|21.110|73.397|0
+Zethan|Baramulla|15|34.310|74.320|0
+Zaloora|Baramulla|15|34.412|74.374|0
+Zugu Khyran|Budgam|15|34.077|74.670|1
+Zantrag|Pulwama|15|33.870|74.890|1
+Zanu|Ahmadabad|5|23.024|72.690|0
+Zenal|Banas Kantha|5|24.330|72.042|0
+Zalmor|Banas Kantha|5|24.095|71.868|0
+Zezra|Ahmadabad|5|23.040|72.710|0
+Zanzva panai|Sabar Kantha|5|24.113|73.046|0
+Zari|Latur|0|18.096|76.263|0
+Zouzangtek|Kangpokpi|24|24.663|93.632|0
+Zohmun|Aizawl|22|24.285|92.947|0
+ZOPUI|Mamit|22|23.643|92.516|1
+ZONUAM|Aizawl|22|23.726|92.719|1
+Zhadima|Kohima|27|25.801|94.064|0
+Zuketsa|Phek|27|25.536|94.237|0
+Zapade|Ratnagiri|0|16.862|73.549|0
+Zolambe|Sindhudurg|0|15.834|73.945|0
+Zirad|Raigad|0|18.755|72.882|0
+Zada|Amravati|0|20.790|78.270|0
+Zari|Gadchiroli|0|19.761|80.115|1
+Zimela|Gadchiroli|0|19.280|80.090|0
+Zilmiri|Gondia|0|21.310|80.180|1
+Zalutola|Gondia|0|21.460|80.195|0
+Zaliya|Gondia|0|21.560|80.260|0
+Zarekathi|Ahmednagar|0|19.498|74.444|0
+Zende Anjan|Dhule|0|21.516|74.962|0
+Zaithang|North Tripura|25|24.379|92.165|1
+Zoor|Almora|21|29.598|79.662|0
+Zilasu|Chamoli|21|30.410|79.319|0
+Zainuddinpur|Ambedkar Nagar|7|26.543|82.834|0
+Zeera Basti|Ballia|7|25.790|84.140|0
+Zalukie|Peren|27|25.512|93.738|0
+Zawar Mines|Udaipur|8|24.356|73.746|0
+Zervavra|Surat|5|20.922|73.116|0
+Zaheerabad|Sangareddy|6|17.680|77.611|0
+Zirayathnagar|Nizamabad|6|18.798|78.286|0
+Zarasangam|Sangareddy|6|17.764|77.711|0
+Zamistanpur|Hyderabad|6|17.414|78.505|0
+Zapthi Shivnoor|Medak|6|18.073|78.431|0
+Zakkulanekkalam|Krishna|14|16.539|80.746|0
+Zeenabadu|Alluri Sitharama Raju|14|18.006|82.958|0
+Z Ragampeta|Kakinada|14|17.160|82.040|0
+Zira|Goalpara|17|26.028|90.463|1
+Zammalamadaka|Palnadu|14|16.511|79.437|0
+Zuvvaladinne|Spsr Nellore|14|14.788|80.070|0
+Zinkiyali|Morbi|5|22.947|70.829|0
+Zadiyana|Surendranagar|5|23.440|71.736|0
+Zarwani|Narmada|5|21.810|73.705|0
+Zinzwa|Mahisagar|5|23.207|73.753|0
+Zamanabad|Kangra|26|31.120|76.266|0
+Zakatkhana|Bilaspur|26|31.280|76.713|0
+Zalki K|Kalaburagi|2|17.450|76.480|0
+Zundal|Ahmadabad|5|23.140|72.580|0
+Zandala|Patan|5|15.593|72.329|0
+ZAHIRABAD|Sabar Kantha|5|23.609|72.949|0
+Zinza Vadar Mota|Botad|5|22.055|71.742|0
+Zanzmer|Rajkot|5|22.058|70.782|1
+Zinzuda|Morbi|5|22.910|70.550|0
+Zaffarpur|Ambala|12|30.316|77.235|0
+Zap|Palghar|0|19.837|73.282|0
+Zodga|Akola|0|20.470|77.180|0
+Zodga|Buldhana|0|20.933|76.189|0
+Zotinga|Buldhana|0|20.066|76.359|0
+Zadegaon|Buldhana|0|20.791|76.680|0
+ZILBODI|Chandrapur|0|20.610|79.860|0
+Zadgaon Gosavi|Wardha|0|20.675|78.602|0
+Zirvi|Dhar|9|22.601|75.300|1
+Zara|Hingoli|0|19.645|77.384|0
+Zoupi|Chandel|24|24.297|93.875|0
+Zelengphai|Kangpokpi|24|25.058|94.061|0
+Zawlpui|Aizawl|22|23.038|92.336|0
+Zote S|Serchhip|22|23.217|92.795|0
+Zaonger|Kiphire|27|25.857|94.881|0
+Zaboka|Mon|27|26.933|95.143|0
+Zara|Kurung Kumey|31|27.545|93.365|1
+Zanzwad|Satara|0|17.922|73.656|0
+Zurkheda|Jalgaon|0|21.060|75.395|0
+Zamin Paiyanur|Chengalpattu|4|12.639|80.193|0
+Zamin Suthamalli|Ariyalur|4|11.120|79.240|0
+Zindpura|Shahjahanpur|7|27.884|79.912|0
+Zoom|West District|34|27.140|88.260|0
+Zamin Athur|Karur|4|10.680|78.020|0
+Zinzuwada|Surendranagar|5|22.725|71.627|0
+Zankhvav|Surat|5|21.451|73.322|0
+Zainakote|Srinagar|15|34.101|74.735|0
+Zotlang|Lunglei|22|22.867|92.767|0
+Zilla Parishad|Mainpuri|7|27.239|79.050|0
+Zamania Bazar|Ghazipur|7|25.388|83.548|0
+Zuvvigunta|Prakasam|14|15.440|79.724|0
+Zammalamadaka|Prakasam|14|15.909|79.882|0
+Zindapur|Gaya|10|24.687|84.944|0
+Zarugumalli|Tirupati|14|14.443|79.986|0
+Zakkepalligudur|Spsr Nellore|14|14.751|79.886|0
+Zarpara|Kachchh|5|22.838|69.648|0
+Zinzuda|Surendranagar|5|22.386|71.103|0
+Zariawadi|Narmada|5|21.920|73.729|0
+Zak|Narmada|5|21.497|73.499|0
+Zangatihal|Belagavi|2|16.249|74.724|0
+Zangla|Kargil|33|33.670|76.885|0
+Zawan|Srinagar|15|34.126|74.673|0
+Zainabad|Rewari|12|28.293|76.622|1
+Zekhada|Patan|5|15.593|72.329|0
+Zamrala|Botad|5|22.096|71.841|0
+Zakhar|Jamnagar|5|22.360|69.770|0
+Zudvali|Gir Somnath|5|20.889|70.991|0
+Zanlawn|Kolasib|22|23.981|92.717|0
+ZOKHAWTHAR|Champhai|22|23.365|93.383|0
+Zobawk|Aizawl|22|22.858|92.822|0
+Zamuang|Aizawl|22|24.100|92.398|0
+Zuangtui|Aizawl|22|23.756|92.740|0
+Zeliangrong|Dimapur|27|25.863|93.754|1
+Zeloma|Phek|27|25.520|94.337|0
+Zimithang|Tawang|31|27.710|91.728|0
+Zilpi|Amravati|0|21.460|76.810|0
+Zarpada|Gondia|0|20.803|79.989|0
+Zirpi|Jalna|0|19.839|75.785|1
+Zummad|Nandurbar|0|21.737|74.299|0
+Zadi|Nashik|0|20.417|74.419|0
+Zare|Sangli|0|17.380|74.930|0
+Zarebambar Vasahat|Sindhudurg|0|15.802|74.060|0
+Zaffarwal|Gurdaspur|11|31.920|75.330|0
+Zahura|Hoshiarpur|11|31.450|75.640|1
+Zafarpur|24 Paraganas North|3|22.384|88.452|0
+Zafar Manzil|Aligarh|7|27.952|78.468|0
+Zitkiri|Hamirpur|7|25.839|79.567|0
+Zakir Nagar|South East|1|28.567|77.279|0
+Zadeshwar|Bharuch|5|21.714|73.034|0
+Zilla Adalitha Bhavan|Chamarajanagara|2|12.047|77.110|1
+Zuarinagar|South Goa|30|15.382|73.878|0
+Zillla Parishad (Yavatmal)|Yavatmal|0|20.394|78.129|0
+Zari Jamni|Yavatmal|0|19.867|78.728|0
+Zemabawk|Aizawl|22|23.726|92.719|0
+Zayed City||38|23.654|53.705|0
+Zaranj||39|30.960|61.860|0
+Zarate||44|-34.098|-59.029|0
+Zapala||44|-38.899|-70.054|0
+Zabrat||48|40.477|49.942|0
+Zenica||49|44.202|17.904|0
+Zwevegem||52|50.813|3.338|0
+Zottegem||52|50.870|3.811|0
+Zoersel||52|51.268|4.713|0
+Zemst||52|50.983|4.461|0
+Zele||52|51.066|4.040|0
+Zedelgem||52|51.142|3.137|0
+Zaventem||52|50.884|4.473|0
+Zorgo||53|12.249|-0.615|0
+Zhlobin||64|52.893|30.024|0
+Zurich||70|47.367|8.550|0
+Zug||70|47.172|8.517|0
+Zurich (Kreis 4) / Aussersihl||70|47.378|8.521|0
+Zurich (Kreis 3) / Sihlfeld||70|47.374|8.512|0
+Zurich (Kreis 6) / Unterstrass||70|47.395|8.537|0
+Zurich (Kreis 9) / Altstetten||70|47.389|8.485|0
+Zurich (Kreis 12)||70|47.404|8.576|0
+Zurich (Kreis 3)||70|47.358|8.503|0
+Zurich (Kreis 11)||70|47.423|8.522|0
+Zurich (Kreis 9)||70|47.382|8.480|0
+Zurich (Kreis 10)||70|47.408|8.501|0
+Zurich (Kreis 2)||70|47.338|8.521|0
+Zurich (Kreis 7)||70|47.373|8.580|0
+Zurich (Kreis 6)||70|47.392|8.544|0
+Zuenoula||71|7.430|-6.051|0
+Zunyi||74|27.687|106.907|0
+Zoucheng||74|35.401|116.966|0
+Zigong||74|29.342|104.777|0
+Zhuzhou||74|27.833|113.150|0
+Zhumadian||74|32.979|114.029|0
+Zhujiajiao||74|31.108|121.057|0
+Zhuji||74|29.719|120.242|0
+Zhuanghe||74|39.701|122.991|0
+Zhouzhuang||74|31.118|120.844|0
+Zhoukou||74|33.633|114.633|0
+Zhoucun||74|36.817|117.817|0
+Zhongxing||74|33.704|118.679|0
+Zhongshu||74|24.517|103.767|0
+Zhicheng||74|31.008|119.909|0
+Zhenzhou||74|32.280|119.170|0
+Zhenjiang||74|32.211|119.455|0
+Zhaobaoshan||74|29.970|121.688|0
+Zhengzhou||74|34.758|113.649|0
+Zhaotong||74|27.317|103.717|0
+Zhaoqing||74|23.049|112.461|0
+Zhaogezhuang||74|39.765|118.412|0
+Zhaoyuan||74|37.365|120.410|0
+Zhanjiang||74|21.281|110.343|0
+Zhangzhou||74|24.513|117.656|0
+Zhangye||74|38.934|100.452|0
+Zibo||74|36.791|118.063|0
+Zhabei||74|31.259|121.460|0
+Zaozhuang||74|34.865|117.554|0
+Zaoyang||74|32.127|112.754|0
+Zhongxiang||74|31.166|112.583|0
+Zhangjiagang||74|31.865|120.539|0
+Zijinglu||74|34.760|112.971|0
+Zhuhai||74|22.277|113.568|0
+Zhuangyuan||74|37.306|120.827|0
+Zhijiang||74|30.421|111.753|0
+Zhangjiajie||74|29.129|110.478|0
+Zhoushan||74|29.989|122.205|0
+Zhongshan||74|21.320|110.572|0
+Zhoucheng||74|35.912|116.312|0
+Zhenlai||74|45.850|123.297|0
+Zhengjiatun||74|43.506|123.506|0
+Zhaozhou||74|45.683|125.317|0
+Zhaodong||74|46.068|125.983|0
+Zhangjiakou||74|40.810|114.879|0
+Zhalantun||74|48.009|122.737|0
+Zhangjiakou Shi Xuanhua Qu||74|40.610|115.045|0
+Zhu Cheng City||74|35.995|119.403|0
+Zipaquira||75|5.022|-74.005|0
+Zarzal||75|4.395|-76.072|0
+Znojmo||81|48.855|16.049|0
+Zlin||81|49.226|17.671|0
+Zdar nad Sazavou||81|49.563|15.939|0
+Zwickau||82|50.727|12.488|0
+Zweibrucken||82|49.247|7.370|0
+Zulpich||82|50.694|6.654|0
+Zittau||82|50.898|14.808|0
+Zirndorf||82|49.442|10.954|0
+Zeitz||82|51.050|12.137|0
+Zehlendorf||82|52.433|13.250|0
+Zeribet el Oued||86|34.683|6.511|0
+Zemoura||86|35.723|0.755|0
+Zefta||89|30.714|31.244|0
+Zagazig||89|30.588|31.502|0
+Zarautz||92|43.284|-2.170|0
+Zaragoza||92|41.656|-0.877|0
+Zamora||92|41.506|-5.745|0
+Ziway||93|7.933|38.717|0
+Zugdidi||99|42.509|41.871|0
+Zest’aponi||99|42.109|43.036|0
+Zografos||107|37.976|23.769|0
+Zacapa||108|14.972|-89.531|0
+Zagreb||114|45.814|15.978|0
+Zadar||114|44.116|15.225|0
+Zuglo||116|47.518|19.105|0
+Zalaegerszeg||116|46.840|16.844|0
+Zaxo||121|37.149|42.686|0
+Zarand||122|30.813|56.564|0
+Zanjan||122|36.676|48.496|0
+Zabol||122|31.031|61.495|0
+Zahedan||122|29.496|60.863|0
+Zarqa||127|32.073|36.088|0
+Zushi||128|35.295|139.578|0
+Zama||128|35.488|139.391|0
+Zhanaozen||138|43.341|52.862|0
+Zyryanovsk||138|49.727|84.273|0
+Zhosaly||138|45.488|64.078|0
+Zhezqazghan||138|47.783|67.767|0
+Zhangatas||138|43.562|69.734|0
+Zharkent||138|44.167|80.007|0
+Zahle||140|33.847|35.902|0
+Zwedru||143|6.068|-8.136|0
+Zuwarah||148|32.931|12.082|0
+Zliten||148|32.467|14.569|0
+Zawiya||148|32.752|12.728|0
+Zintan||148|31.932|12.253|0
+Zaio||149|34.943|-2.733|0
+Zagora||149|30.332|-5.838|0
+Zelino||155|41.980|21.064|0
+Zouerate||162|22.735|-12.471|0
+Zomba||166|-15.386|35.319|0
+Zumpango||167|19.797|-99.099|0
+Zumpango del Rio||167|17.654|-99.527|0
+Zacualtipan||167|20.650|-98.656|0
+Zacatlan||167|19.936|-97.961|0
+Zacatepec||167|18.654|-99.190|0
+Zinacantepec||167|19.284|-99.734|0
+Zacatelco||167|19.216|-98.240|0
+Zapotlanejo||167|20.622|-103.068|0
+Zapotiltic||167|19.627|-103.418|0
+Zapopan||167|20.724|-103.385|0
+Zamora||167|19.985|-102.284|0
+Zacatecas||167|22.768|-102.581|0
+Zacapu||167|19.814|-101.792|0
+Zinder||172|13.807|8.988|0
+Zuru||173|11.435|5.235|0
+Zungeru||173|9.807|6.152|0
+Zaria||173|11.111|7.723|0
+Zwolle||175|52.513|6.094|0
+Zwijndrecht||175|51.818|4.633|0
+Zutphen||175|52.138|6.201|0
+Zoetermeer||175|52.057|4.493|0
+Zevenaar||175|51.930|6.071|0
+Zeist||175|52.090|5.233|0
+Zaltbommel||175|51.810|5.244|0
+Zaanstad||175|52.453|4.814|0
+Zaandam||175|52.439|4.826|0
+Zamboanga||184|6.910|122.074|0
+Zhob||185|31.341|69.449|0
+Zaida||185|34.059|72.467|0
+Zahir Pir||185|28.813|70.523|0
+Zafarwal||185|32.345|74.900|0
+Zyrardow||186|52.049|20.446|0
+Zoliborz||186|52.269|20.986|0
+Zamosc||186|50.723|23.252|0
+Zambrow||186|52.986|22.243|0
+Zabki||186|52.293|21.105|0
+Zywiec||186|49.685|19.192|0
+Zory||186|50.045|18.701|0
+Zielona Gora||186|51.935|15.506|0
+Zgorzelec||186|51.149|15.008|0
+Zgierz||186|51.856|19.406|0
+Zdunska Wola||186|51.599|18.940|0
+Zawiercie||186|50.488|19.417|0
+Zary||186|51.642|15.137|0
+Zakopane||186|49.299|19.949|0
+Zagan||186|51.618|15.315|0
+Zabrze||186|50.325|18.786|0
+Zarnesti||193|45.561|25.318|0
+Zalau||193|47.200|23.050|0
+Zrenjanin||194|45.384|20.382|0
+Zemun||194|44.846|20.401|0
+Zajecar||194|43.904|22.264|0
+Zyuzino||195|55.656|37.568|0
+Zyablikovo||195|55.617|37.767|0
+Zverevo||195|48.021|40.123|0
+Zlatoust||195|55.171|59.651|0
+Zhulebino||195|55.700|37.850|0
+Zhukovskiy||195|55.595|38.120|0
+Zhigulevsk||195|53.400|49.495|0
+Zheleznovodsk||195|44.139|43.020|0
+Zheleznogorsk||195|52.331|35.371|0
+Zheleznodorozhnyy||195|55.744|38.017|0
+Zernograd||195|46.845|40.308|0
+Zelenokumsk||195|44.407|43.881|0
+Zelenograd||195|55.983|37.181|0
+Zelenodolsk||195|55.844|48.518|0
+Zelenchukskaya||195|43.858|41.589|0
+Zavolzh’ye||195|56.641|43.394|0
+Zarechnyy||195|53.204|45.192|0
+Zaraysk||195|54.761|38.878|0
+Zamoskvorech’ye||195|55.733|37.633|0
+Zainsk||195|55.319|52.069|0
+Znamensk||195|48.584|45.734|0
+Zavodoukovsk||195|56.504|66.552|0
+Zarinsk||195|53.707|84.949|0
+Zelenogorsk||195|56.112|94.599|0
+Zima||195|53.920|102.044|0
+Zheleznogorsk-Ilimskiy||195|56.577|104.122|0
+Zeya||195|53.736|127.257|0
+Zagor’ye||195|55.577|37.667|0
+Zarya||195|55.755|38.096|0
+Zalingei||200|12.909|23.471|0
+Zvolen||204|48.574|19.153|0
+Zilina||204|49.223|18.739|0
+Ziguinchor||206|12.568|-16.273|0
+Zacatecoluca||211|13.500|-88.867|0
+Zarzis||220|33.504|11.112|0
+Zouila||220|35.501|11.061|0
+Zonguldak||222|41.451|31.793|0
+Zile||222|40.303|35.886|0
+Zeytinburnu||222|40.994|28.904|0
+Zhongxing New Village||224|23.959|120.685|0
+Zanzibar||225|-6.164|39.198|0
+Zolotonosha||226|49.668|32.040|0
+Zolochiv||226|49.806|24.894|0
+Znomenka||226|48.713|32.665|0
+Zhytomyr||226|50.265|28.677|0
+Zhmerynka||226|49.037|28.112|0
+Zhovti Vody||226|48.345|33.504|0
+Zdolbuniv||226|50.521|26.243|0
+Zaporizhia||226|47.823|35.190|0
+Zionsville||228|39.951|-86.262|0
+Zanesville||228|39.940|-82.013|0
+Zion||228|42.446|-87.833|0
+Zomin Shaharchasi||230|39.961|68.396|0
+Zafar||230|40.983|68.900|0
+Zaraza||232|9.350|-65.325|0
+Zabid||238|14.195|43.315|0
+Zvishavane||242|-20.327|30.066|0

@@ -1,0 +1,1185 @@
+Ongole|Prakasam|14|15.504|80.045|0
+Orai|Jalaun|7|25.990|79.453|0
+Ooty|The Nilgiris|4|11.413|76.695|0
+Osmanabad|Osmanabad|0|18.182|76.039|0
+Obra|Sonbhadra|7|24.419|82.988|0
+Ottappalam|Palakkad|19|10.774|76.378|0
+Ozar|Nashik|0|20.095|73.928|0
+Okha|Devbhumi Dwarka|5|22.468|69.070|0
+Olpad|Surat|5|21.336|72.752|0
+Omalur|Salem|4|11.741|78.046|0
+Odlabari|Jalpaiguri|3|26.836|88.629|0
+Orchha|Niwari|9|25.352|78.640|0
+Odugattur|Vellore|4|12.768|78.883|0
+Oran|Banda|7|25.369|80.742|0
+Old Town|Kumuram Bheem Asifabad|6|19.345|79.478|0
+Oorattam|Mulugu|6|18.323|80.219|0
+Ottimalla|Rajanna Sircilla|6|18.546|78.892|0
+Old Varni|Nizamabad|6|18.541|77.919|0
+Ogodu|Nalgonda|6|17.251|79.463|0
+Opivada Venkampeta|Srikakulam|14|18.288|83.900|0
+Ouphulia Chariali|Dibrugarh|17|27.240|94.980|0
+Obulesunipalle|Palnadu|14|16.422|79.558|0
+Oguru|Prakasam|14|15.234|79.957|0
+Okhariyagolab|Nawada|10|24.832|85.884|0
+Okenar|Na|36|18.863|81.196|0
+Obulapuram|Prakasam|14|15.300|78.880|0
+Obayapalle|Y.S.R.|14|14.771|78.664|0
+Obulareddypalle|Y.S.R.|14|14.436|78.445|0
+Obulampalle|Annamayya|14|13.656|78.350|1
+Obulayapalle|Tirupati|14|13.958|79.865|1
+Ollur|Tirupati|14|13.958|79.865|1
+Ojhaul|Darbhanga|10|25.597|85.341|0
+Orlaha Bazitpur|Supaul|10|26.129|86.890|0
+Olahanpur|Saran|10|25.881|84.802|0
+Obanapalli|Y.S.R.|14|14.604|78.643|1
+Obulapuram|Sri Sathya Sai|14|14.117|77.671|1
+Obulareddipalli|Sri Sathya Sai|14|14.117|77.671|1
+Odulapalli|Sri Sathya Sai|14|14.117|77.671|1
+Ouguri Shyam|Charaideo|17|27.064|95.094|0
+Ouguri|Chirang|17|26.528|90.646|1
+Outola|Darrang|17|26.578|91.950|0
+ORLA|Ramgarh|18|23.750|85.479|0
+Ormo|Pakur|18|24.505|87.514|0
+Otar|West Singhbhum|18|22.712|85.669|0
+Otadiri|Saraikela Kharsawan|18|22.583|85.580|0
+Obalapura|Bengaluru Rural|2|13.240|77.310|0
+Old Daroji|Ballari|2|15.267|76.666|0
+Othagi|Bidar|2|17.907|77.343|1
+Otihal|Vijayapura|2|16.894|76.141|0
+Otekasa|Kanker|20|19.255|81.025|0
+Oteband|Durg|20|21.043|81.290|0
+Odgi|Surajpur|20|23.474|82.805|0
+Orkela|Jashpur|20|22.929|83.980|0
+Omba|Kargil|33|34.477|76.277|1
+Obindora|Anantnag|15|33.805|75.134|1
+Oliya|Amreli|5|21.402|71.408|0
+Osa|Junagadh|5|21.373|70.059|0
+Obalapura|Hassan|2|13.040|76.410|0
+Obha|Bharuch|5|21.464|72.868|0
+Orma|Surat|5|21.308|72.730|0
+Ozarda|Valsad|5|20.425|73.196|0
+OTGAN|Na|36|19.268|80.991|1
+Odan|Baloda Bazar|20|21.500|81.200|0
+Odhava|Banas Kantha|5|24.417|72.376|0
+Oda|Sabar Kantha|5|23.839|72.864|0
+Ovali|Ratnagiri|0|17.492|73.576|0
+Ori|Ratnagiri|0|17.171|73.397|0
+Otav|Sindhudurg|0|16.361|73.643|0
+Odiyoor|Dakshina Kannada|2|12.739|75.029|0
+Ozhavur East|Kottayam|19|9.656|76.569|1
+Ollur Thaikkattussery|Thrissur|19|10.400|76.213|1
+Oonnakavu|Pathanamthitta|19|9.390|76.760|0
+Osmanpur|Jalna|0|19.530|76.258|0
+Othalur Ttl|Palakkad|19|10.864|76.487|1
+Osara|Mandsaur|9|23.375|76.205|0
+Opera|Bhandara|0|20.757|79.884|0
+Ochhapura|Sheopur|9|25.889|76.997|0
+Ochhari|Chittorgarh|8|24.839|74.633|0
+Odund|Chittorgarh|8|24.886|74.543|0
+Oad|Dungarpur|8|23.731|74.005|0
+Odiya Khedi|Jhalawar|8|24.160|76.030|0
+Odasha|Anugul|13|21.266|85.209|0
+Odisha|Dhenkanal|13|20.969|85.745|0
+Orali|Kendujhar|13|21.132|86.280|0
+Oriya|Kendujhar|13|21.389|85.424|0
+Ollarigada|Ganjam|13|19.430|84.693|0
+Oting|Mon|27|26.846|94.957|0
+Old Lainwang|Tirap|31|27.510|95.365|0
+Old Ziro|Lower Subansiri|31|27.675|93.883|0
+Okkapara|West Garo Hills|28|25.653|90.320|1
+Odhania|Jaisalmer|8|26.916|70.908|1
+Olvi|Jodhpur|8|26.196|73.459|0
+Oppadavadi|Krishnagiri|4|12.531|78.203|0
+Oruvandur|Namakkal|4|11.046|78.157|0
+Olapalayam|Tiruppur|4|10.962|77.648|0
+Orathupalayam|Tiruppur|4|10.867|77.764|0
+Odderpalayam|Coimbatore|4|11.242|77.092|0
+Ottupatti|Dindigul|4|10.220|77.800|0
+Old Oddanchatram|Dindigul|4|10.490|77.750|0
+Orasahi|Bhadrak|13|20.777|86.806|0
+Ohal|Puri|13|20.025|85.956|0
+Olikana|Puri|13|20.085|85.938|0
+OLAKANA|Cuttack|13|20.566|86.274|0
+O M P|Cuttack|13|20.458|85.905|0
+Oddisso Andeigoda|Jajapur|13|20.827|86.130|0
+Odapada|Jajapur|13|21.068|86.198|0
+Olei Chandanpur|Jajapur|13|20.686|86.480|0
+Ostapur|Kendrapara|13|20.505|86.466|0
+Odiapentha|Koraput|13|18.923|82.951|0
+Ondrangi|Koraput|13|18.495|82.895|0
+Otalan|Ludhiana|11|30.817|76.196|0
+Othian|Amritsar|11|31.800|74.680|0
+Oda|Rajsamand|8|25.020|73.550|0
+Orwaria|Udaipur|8|24.260|74.080|0
+Orki|Ganganagar|8|30.094|73.893|0
+Ozhughur|Ranipet|4|12.925|79.367|0
+Orikkai|Kanchipuram|4|12.802|79.712|0
+Olugarai|Pondicherry|23|11.940|79.780|0
+Olundiyapattu|Villupuram|4|12.050|79.770|0
+Olagapuram|Villupuram|4|12.160|79.770|0
+Oragadam|Thiruvallur|4|13.118|80.126|0
+Orakadu|Thiruvallur|4|13.230|80.153|0
+Olaipadi|Tiruvannamalai|4|12.107|79.245|0
+Odada|Tehri Garhwal|21|30.232|78.383|0
+Okaity|Darjeeling|3|27.036|88.263|0
+Odra|Hardoi|7|27.289|80.111|0
+Obri|Sambhal|7|28.826|78.677|0
+Orphuli|Howrah|3|22.438|87.905|0
+Oraha|Banda|7|25.285|80.624|0
+Ora|Chitrakoot|7|25.427|80.917|0
+Orhar|Unnao|7|26.559|80.563|0
+Oppilan|Ramanathapuram|4|9.210|78.540|0
+Oriyur|Ramanathapuram|4|9.850|79.050|0
+Omarikadu|Tuticorin|4|8.627|78.060|0
+Othayal Mettupatti|Virudhunagar|4|9.330|77.890|0
+Oliyamangalam|Pudukkottai|4|10.420|78.540|0
+Oorgudi|Thiruvarur|4|10.790|79.510|0
+Okkur|Nagapattinam|4|10.830|79.770|0
+Oeni Mishra|Sonbhadra|7|24.755|82.955|0
+Ovarur|Thiruvarur|4|10.490|79.600|0
+Odayalipatti|Pudukkottai|4|10.600|78.910|0
+Okkur Perunthamarai|Pudukkottai|4|10.010|79.020|0
+Olaipadi|Perambalur|4|11.330|79.090|0
+Okkarai|Tiruchirappalli|4|11.210|78.540|0
+Oothucadu|Thiruvarur|4|10.880|79.310|0
+Ombathuveli|Thanjavur|4|10.870|79.270|0
+Odayalur|Thanjavur|4|10.910|79.370|0
+Ogipur|Aligarh|7|28.076|77.883|0
+Obalapura|Chitradurga|2|14.222|76.397|0
+Orumanayur|Thrissur|19|10.560|76.036|0
+Omallurkla|Pathanamthitta|19|9.249|76.758|0
+Ochira|Kollam|19|9.130|76.510|0
+Orlim|South Goa|30|15.224|73.948|0
+Oshiwara|Mumbai Suburban|0|19.147|72.857|0
+Ongc Complexpanvel|Raigad|0|18.972|73.122|0
+Ordnance Factory Dehu Road|Pune|0|18.680|73.740|0
+ONGC Colony|Bharuch|5|21.638|73.011|0
+Ongc Nagar|Surat|5|21.198|72.834|0
+OHRoad|Jammu|15|32.734|74.866|0
+Omara Morh|Udhampur|15|32.812|75.381|0
+Old Town S.O (Khorda)|Khordha|13|20.187|85.622|0
+Odisha Assembly|Khordha|13|20.273|85.831|0
+Osap Campus|Khordha|13|20.311|85.826|0
+Odagaon|Nayagarh|13|20.023|84.980|0
+Odava|Gajapati|13|19.486|84.163|0
+Ocheri|Ranipet|4|12.900|79.508|0
+Orakattupettai|Kanchipuram|4|12.925|80.199|0
+Oggiamthoraipakkam|Chennai|4|12.949|80.240|0
+Olakkur|Villupuram|4|12.312|79.717|0
+Orijote|Basti|7|26.796|82.747|0
+Okhalkanda|Nainital|21|29.422|79.712|0
+Ordnance Factory|24 Paraganas North|3|22.380|88.253|0
+Orderly Bazar|24 Paraganas North|3|22.770|88.360|0
+Old Malda|Maldah|3|24.998|88.138|0
+Oyaria|Paschim Bardhaman|3|23.573|87.233|0
+Olabibitala|Howrah|3|22.577|88.314|0
+Odugathur|Vellore|4|12.916|79.979|0
+Olagadam|Erode|4|11.564|77.642|0
+Ondikadai|Salem|4|11.786|78.208|0
+Oomerabad|Tirupathur|4|12.843|78.709|0
+Orai Town|Jalaun|7|25.986|79.452|0
+Oel SO Kheri|Kheri|7|27.910|80.785|0
+Onipenta|Y.S.R.|14|14.794|78.792|0
+Old Guntur|Guntur|14|16.294|80.460|0
+Odalbakra|Kamrup Metro|17|26.142|91.742|0
+Orhanpur|Nawada|10|24.959|85.531|0
+Osmannagar|Hyderabad|6|17.371|78.501|0
+Ohari|Nawada|10|24.916|85.591|0
+Odru|Na|36|19.156|80.559|0
+Ooraed|Peddapalli|6|18.483|79.643|0
+Ontimamidipalli|Hanumakonda|6|17.877|79.537|0
+Oddupalli|Anantapur|14|14.670|77.450|0
+Ontimiddi|Anantapur|14|14.550|77.030|0
+Oxiguri|Kokrajhar|17|26.636|89.992|0
+Orientoli|Sonitpur|17|26.676|92.437|0
+Olapur Ganguar|Khagaria|10|25.511|86.477|0
+Oper Uzaragaon|Nagaon|17|26.350|92.678|1
+Olipur Sarhachia|Sitamarhi|10|26.269|85.429|0
+Oddepalle|Chittoor|14|13.354|79.022|1
+Om Nagar|Kurnool|14|15.770|77.671|1
+Obulareddypeta|Y.S.R.|14|14.699|78.696|0
+Osain|Bhojpur|10|25.557|84.411|0
+Ojha Baraon|Buxar|10|25.493|84.257|0
+Onama|Sheikhpura|10|25.142|85.863|0
+Orabagicha|Munger|10|25.254|86.428|0
+Ope|Nalanda|10|25.200|85.300|0
+Ootsurangapalli|Kumuram Bheem Asifabad|6|19.667|78.533|0
+Orga|Simdega|18|22.450|84.916|0
+Orenga|West Singhbhum|18|22.507|85.379|0
+Oblapur|Belagavi|2|16.020|75.310|0
+Oolenur|Koppal|2|15.499|76.718|0
+Oranga|Balrampur|20|23.184|83.226|0
+Ode|Ahmadabad|5|23.009|72.450|1
+Odhava D|Banas Kantha|5|24.255|72.045|0
+Ognaj|Ahmadabad|5|23.116|72.513|0
+Oran|Sabar Kantha|5|23.408|72.822|0
+Otha|Bhavnagar|5|21.188|71.842|0
+Odadar|Porbandar|5|21.578|69.672|0
+Otala|Morbi|5|22.602|70.630|0
+Odu|Surendranagar|5|23.230|71.695|0
+Ozarala|Kheda|5|22.751|72.685|0
+Orgam|Surat|5|21.177|73.215|0
+Ongayee|Udhampur|15|33.305|75.061|0
+Obra|Garhwa|18|24.101|83.819|0
+Ohraphati|Chamba|26|32.443|76.533|0
+Olwa|Kullu|26|31.168|77.531|0
+Okharoo|Shimla|26|31.210|77.606|0
+Orvada|Panch Mahals|5|22.801|73.774|0
+Ozar|Valsad|5|20.524|73.079|0
+Obra|Bhiwani|12|28.630|75.618|0
+Oney|Nashik|0|19.962|73.868|0
+Oinam|Bishnupur|24|24.694|93.803|0
+Oinam Thingel|Imphal West|24|24.775|93.940|0
+Owara|Gondia|0|21.200|80.350|0
+Osade|Pune|0|18.378|73.687|0
+Oorkere|Tumakuru|2|13.405|77.088|0
+Onakkoor|Ernakulam|19|9.889|76.503|0
+Oonnukal|Pathanamthitta|19|9.250|76.740|0
+Odgadi|Singrauli|9|23.850|82.380|0
+Omkara|Dewas|9|22.833|76.350|1
+Osargaon|Sindhudurg|0|16.197|73.644|0
+Oros Budruk|Sindhudurg|0|16.120|73.682|0
+Ordanance Dep Talegaon Dabhade|Na|36|19.268|80.991|1
+Ozar|Jalgaon|0|20.474|75.035|0
+Ottathai|Kannur|19|12.204|75.493|0
+Olayampadi|Kannur|19|12.185|75.322|0
+Olat|Kasaragod|19|12.199|75.200|0
+Oorakam Melmuri|Malappuram|19|11.068|76.080|0
+Omanur|Malappuram|19|11.245|75.967|0
+Ozhur|Malappuram|19|10.964|75.907|0
+Orina|Datia|9|25.723|78.242|0
+Odhpura|Gwalior|9|26.209|78.102|0
+ONGC Ipsem Betul|South Goa|30|15.292|73.971|1
+Ozare|Ratnagiri|0|16.706|73.596|0
+Ojayada|Bhilwara|8|25.205|74.600|0
+Obla|Banswara|8|23.351|74.027|0
+Osav|Jhalawar|8|24.250|76.070|0
+Orukodi|Villupuram|4|11.920|79.430|0
+Osur|Tiruvannamalai|4|13.171|80.011|0
+Oorgoundanur|Tiruvannamalai|4|11.752|79.304|0
+Oraikkalpalayam|Coimbatore|4|11.157|77.066|0
+Odayampalayam|Coimbatore|4|11.011|77.002|0
+Odasalahalli|Dharmapuri|4|12.109|78.294|0
+Odayagoundenpalayam|Erode|4|11.442|77.302|0
+Onnalvadi|Krishnagiri|4|12.684|77.859|0
+Oddapatti|Krishnagiri|4|12.531|78.203|0
+Odayakulam|Coimbatore|4|11.018|76.983|1
+Olaipatti|Salem|4|11.778|78.013|0
+Odanga|Bhadrak|13|21.130|86.380|0
+Olanga|Bhadrak|13|21.095|86.452|0
+Ollalo|Jajapur|13|21.004|86.063|0
+Oranda|Cuttack|13|20.544|85.801|0
+Odal|Puri|13|19.932|85.575|0
+Old Richi|Upper Subansiri|31|28.139|94.153|0
+Olipur|Baleshwar|13|21.593|86.960|0
+Oskapalli|Anugul|13|21.009|84.437|0
+Ogala|Barmer|8|25.158|71.394|0
+Ola|Jaisalmer|8|26.916|70.908|1
+Odan|Rajsamand|8|24.900|73.810|0
+Onarsingh Ki Bhagal|Udaipur|8|24.560|74.020|0
+Omadingi|Rayagada|13|19.094|83.723|0
+Ora|Kandhamal|13|19.897|83.886|0
+Odwara|Jalore|8|25.509|72.590|0
+Odappai|Thiruvallur|4|13.211|79.797|0
+Okhaldhunga|Nainital|21|29.590|79.830|0
+Ogla|Pithoragarh|21|29.744|80.305|0
+Okhla|Tehri Garhwal|21|30.458|78.431|0
+Oriya|Kanpur Nagar|7|26.835|80.063|0
+Olalakoil|Erode|4|11.300|77.329|0
+Odaipatti|Dindigul|4|10.590|77.680|0
+Othakoilpatti|Madurai|4|10.180|78.340|0
+Omampuliyur|Cuddalore|4|11.220|79.560|0
+Oodlabari|Jalpaiguri|3|26.860|88.620|0
+Okharey|West District|34|27.140|88.100|0
+Old Sitarampur|Paschim Bardhaman|3|23.666|87.164|1
+Okkanadumelaiyur|Thanjavur|4|10.640|79.320|0
+Odugampatti|Pudukkottai|4|10.580|78.860|0
+Ogalur|Perambalur|4|11.390|79.060|0
+Ootathur|Tiruchirappalli|4|11.070|78.860|0
+Oddampatti|Tiruchirappalli|4|11.230|78.580|0
+Olagankathan|Kallakurichi|4|11.700|78.930|0
+Oddampattu|Villupuram|4|12.050|79.240|0
+Orangur|Cuddalore|4|11.500|78.960|0
+Orani Dalpatpur|Aligarh|7|28.031|78.286|0
+Old Mau|Jhansi|7|25.232|79.207|0
+Osa|Kaushambi|7|25.303|81.812|0
+Orarai|Ghazipur|7|25.576|83.573|1
+Onnupuram|Tiruvannamalai|4|12.720|79.170|0
+Omalur Cutcherry|Salem|4|11.737|78.039|0
+Oddanchatram North|Dindigul|4|10.492|77.746|0
+Oddanchatram|Dindigul|4|10.487|77.749|0
+O.Siruvayal|Sivaganga|4|10.090|78.759|0
+Othakadai|Madurai|4|9.944|78.155|0
+O.E.Ambernath|Thane|0|19.215|73.184|0
+Ogalewadi|Satara|0|17.315|74.215|0
+Osmannagar S.O (Nanded)|Nanded|0|18.967|77.294|0
+O.M.P. Line Jharsuguda|Jharsuguda|13|21.856|84.013|0
+Orient Colliery Brajarajnagar|Jharsuguda|13|21.830|83.910|0
+Orna|Surat|5|21.246|73.062|0
+Oachghat|Solan|26|30.869|77.145|0
+Oorgaum|Kolar|2|12.957|78.238|0
+Oldabadi|Nalgonda|6|17.053|79.259|0
+Old Town S.O (Ananthapur)|Anantapur|14|14.682|77.607|0
+Obulavaripalli|Y.S.R.|14|14.038|79.263|0
+Ochanthuruth|Ernakulam|19|10.004|76.233|0
+Olakettiambalam|Alappuzha|19|9.193|76.534|0
+Oyur|Kollam|19|8.870|76.780|0
+Ooruttambalam|Thiruvananthapuram|19|8.459|77.062|0
+OFE Itarsi|Hoshangabad|9|22.581|77.850|0
+Onda I.E.|North Goa|30|15.549|74.065|0
+Odaipatti|Theni|4|9.833|77.443|0
+Orai Kutchery|Jalaun|7|26.888|79.441|0
+Obra SO Sonbhadra|Sonbhadra|7|24.448|82.864|0
+Old City|Bareilly|7|28.451|79.630|0
+Oating|Golaghat|17|26.500|93.969|1
+Ongc Jorhat|Jorhat|17|27.005|94.513|0
+Orang|Udalguri|17|26.554|92.332|0
+Okhla Industrial Estate|South|1|28.552|77.269|0
+OLD TOWN|Sitapur|7|27.532|80.899|0
+Onda|Bankura|3|23.144|87.197|0
+Okarsa|Purba Bardhaman|3|23.530|88.190|0
+Onda|Nalanda|10|25.250|85.660|0
+Oraina|Nawada|10|24.957|85.532|0
+Osaon|Rohtas|10|24.629|83.920|0
+Oorugonda|Warangal|6|18.068|79.687|0
+Olda|Alluri Sitharama Raju|14|18.125|82.854|0
+Obulanaidupalem|Guntur|14|16.261|80.360|0
+Oakland|Dibrugarh|17|27.450|95.080|0
+Ookondi|Nalgonda|6|17.136|79.076|0
+Ootai|Mahabubabad|6|18.003|80.053|0
+Oblapur|Jangoan|6|17.729|79.484|0
+Obulapuram|Anantapur|14|14.690|77.730|0
+Obireddipalle|Annamayya|14|13.623|78.259|0
+Obulampalli|Y.S.R.|14|14.516|78.832|0
+Olaha Madubani|Purbi Champaran|10|26.357|85.537|0
+Orlaha|Purnia|10|25.739|87.097|0
+Odalguri|Bajali|17|26.500|91.179|0
+Old-bellampali|Mancherial|6|18.981|79.482|1
+Okhargara|Garhwa|18|24.176|83.814|0
+Oreya|Gumla|18|23.356|84.324|0
+Ojhadih|Deoghar|18|24.253|86.609|0
+Omaro|West Singhbhum|18|22.375|85.193|0
+Ochhan|Bharuch|5|21.984|73.032|0
+Ori|Narmada|5|21.909|73.393|0
+Onjal|Navsari|5|20.830|72.840|0
+Oslam|Vadodara|5|15.590|73.160|0
+Olmani|Belagavi|2|15.700|74.400|0
+Ojanhalli|Koppal|2|15.386|76.146|0
+Okhamadhi|Devbhumi Dwarka|5|22.170|69.080|0
+Oddi|Shimla|26|31.290|77.478|0
+Otaria|Ahmadabad|5|22.250|72.130|0
+Okali|Kalaburagi|2|17.600|76.960|0
+Onikeri|Uttara Kannada|2|14.492|74.463|1
+Oralgi|Uttara Kannada|2|14.492|74.463|1
+Orcha|Narayanpur|20|19.443|81.075|1
+Okhar|Bilaspur|20|21.859|82.231|0
+Odekera|Janjgir-Champa|20|21.820|82.855|0
+Ongana|Raigarh|20|22.411|83.269|0
+Olehrian|Kangra|26|32.226|75.661|0
+Ojharkhed|Nashik|0|20.244|73.817|0
+Omerga Court|Latur|0|17.957|76.650|0
+Odeyarapalyam|Chamarajanagara|2|12.047|77.110|1
+Oliyapuram|Ernakulam|19|9.886|76.572|0
+Onamthuruthu|Kottayam|19|9.656|76.569|1
+Oshivale|Ratnagiri|0|16.656|73.518|0
+Ovaliye|Sindhudurg|0|16.169|73.644|0
+Ombali|Raigad|0|17.641|73.189|0
+Ozewadi|Solapur|0|17.594|75.461|0
+Otur|Nashik|0|20.405|73.988|0
+Ottackal|Kollam|19|8.970|77.050|0
+Odayam|Thiruvananthapuram|19|8.749|76.695|0
+Oorupoika|Thiruvananthapuram|19|8.680|76.850|0
+Olavattur|Malappuram|19|11.199|75.943|0
+Olalapadi|Palakkad|19|10.864|76.487|1
+Oravil|Kozhikode|19|11.460|75.770|0
+Okhari Kheda|Ashoknagar|9|24.953|77.815|0
+Onda|North Goa|30|15.528|73.834|1
+Otapurwa|Chhatarpur|9|24.911|79.588|0
+Obra|Satna|9|24.579|81.832|0
+Ondrahal|Koraput|13|18.753|82.434|0
+Obra Kalan|Udaipur|8|24.790|73.510|0
+Oda|Udaipur|8|24.410|73.370|0
+Odi|Dholpur|8|26.758|77.871|0
+Ondelgaddi|Bharatpur|8|27.023|77.564|0
+Olaga|Bhadrak|13|20.826|86.621|0
+Orikanta|Cuttack|13|20.430|86.175|0
+OSTAPUR|Cuttack|13|20.511|86.201|0
+OLABA|Cuttack|13|20.506|85.224|0
+OSTAPALA|Cuttack|13|20.517|85.230|0
+Olasingh|Khordha|13|20.057|85.495|0
+Olhan|Puri|13|19.969|85.571|0
+Oblinaickenhalli|Dharmapuri|4|12.109|78.294|0
+Odathurai|Erode|4|11.457|77.516|0
+Odayandahalli|Krishnagiri|4|12.512|78.026|0
+Okkilipatti|Salem|4|11.581|77.765|0
+Old Valparai|Coimbatore|4|11.018|76.983|1
+Ojhiyana|Bhilwara|8|25.472|74.654|1
+Odwara|Banswara|8|23.504|74.142|0
+Old Hane|Upper Subansiri|31|28.578|94.204|0
+Ompoli - Hoj|Papum Pare|31|27.154|93.404|0
+Otongkhua|Longding|31|27.535|95.220|0
+Odangi|Baleshwar|13|21.561|86.980|0
+Ojtu|Jhunjhunu|8|28.223|75.604|0
+Odit|Nagaur|8|27.650|74.400|0
+Othwala|Jalore|8|25.348|72.398|0
+Oriya|Sirohi|8|24.624|72.739|0
+Ore|Sirohi|8|24.505|72.823|0
+Olaiyur|Kanchipuram|4|12.614|79.757|0
+Olimohamedpet|Kanchipuram|4|12.852|79.745|0
+Olugarai|Kanchipuram|4|12.834|79.704|0
+Odikkadu|Thiruvallur|4|13.188|79.940|0
+Odiampattu|Pondicherry|23|11.910|79.780|0
+Ottiyambakkam|Chengalpattu|4|12.592|80.026|0
+Ongapadi|Vellore|4|12.823|78.946|0
+Ograbanj|South Andamans|29|11.666|92.741|1
+Oie|Rae Bareli|7|26.210|81.170|1
+Okhalson|Bageshwar|21|29.896|79.619|0
+Odgaon|Uttar Kashi|21|30.789|78.141|0
+Ole|Mathura|7|27.470|77.690|0
+Oyarchak|Chandauli|7|25.281|83.377|0
+Onangudi|Pudukkottai|4|10.280|78.880|0
+Odhiyam|Perambalur|4|11.220|78.990|0
+Olimidi|Thiruvarur|4|10.770|79.450|0
+O Koothur|Ariyalur|4|11.150|79.140|0
+Odiyathur|Villupuram|4|12.020|79.320|0
+Odaipatti|Madurai|4|9.696|77.974|0
+Orikottai|Ramanathapuram|4|9.820|78.910|0
+Ooranikottai|Ramanathapuram|4|9.910|78.930|0
+Oyyangudi|Tuticorin|4|8.573|77.993|0
+Odappankuppam|Cuddalore|4|11.670|79.420|0
+Oraiyur|Cuddalore|4|11.820|79.500|0
+Orathur|Nagapattinam|4|10.730|79.800|0
+Osia|Unnao|7|26.344|80.681|0
+Ora|Azamgarh|7|25.950|82.650|1
+Odra Pachlai|Hardoi|7|27.211|80.164|0
+Osa Mafi|Amroha|7|28.900|78.460|0
+Orali|Jhargram|3|22.632|86.764|0
+Oni|Ratnagiri|0|16.724|73.576|0
+Opera House|Mumbai|0|18.956|72.816|0
+Old Cotton Market|Amravati|0|20.934|77.754|0
+Ond|Satara|0|17.590|74.453|0
+Old Jalna|Jalna|0|19.839|75.785|1
+Old Muktainagar|Jalgaon|0|21.052|76.257|0
+Ojhar T.S.|Nashik|0|20.094|73.926|0
+Omerga Bazar|Osmanabad|0|17.836|76.774|0
+Omerga|Osmanabad|0|17.839|76.621|0
+Ongole Bazar|Prakasam|14|15.504|80.046|0
+ONGC Colony|Sivasagar|17|26.984|94.650|0
+Olivacherra|Karimganj|17|24.678|92.555|0
+Orissa High Court|Cuttack|13|20.463|85.858|0
+O G Press|Cuttack|13|20.444|85.896|0
+Onukadeli|Koraput|13|18.440|82.683|0
+Obri|Dungarpur|8|23.851|73.710|0
+Osian|Jodhpur|8|26.731|72.905|0
+Oragadam|Kanchipuram|4|12.648|80.039|0
+Old Pallavaram|Chengalpattu|4|12.960|80.171|0
+Ormanjhi|Ranchi|18|23.470|85.467|0
+Oojein|Vijaynagar|2|14.723|76.288|0
+Old Hubballi|Dharwad|2|15.337|75.130|0
+Olessa|Kottayam|19|9.608|76.478|0
+Ozhavur|Kottayam|19|9.789|76.610|0
+Otherawest|Pathanamthitta|19|9.359|76.615|0
+Obedullaganj|Raisen|9|23.000|77.590|0
+Orwalliya|Maharajganj|7|27.230|83.552|0
+Old High Court Campus|Lucknow|7|26.856|80.930|0
+Okhimath|Rudra Prayag|21|30.512|79.094|0
+Old Jagacha|Howrah|3|22.588|88.284|0
+Ondipudur|Coimbatore|4|11.006|77.047|0
+Oluganacheri|Kanniyakumari|4|8.190|77.438|0
+Okkur|Sivaganga|4|9.940|78.520|0
+Orattanad|Thanjavur|4|10.630|79.254|0
+Obs Gulaothi|Bulandshahr|7|28.586|77.789|0
+Obra Thermal|Sonbhadra|7|24.446|82.974|0
+Ozh|Bhadohi|7|25.185|82.212|0
+Odhav Industrial Estate|Ahmadabad|5|23.021|72.660|0
+Ongc Col|Vadodara|5|15.593|73.260|1
+Oel SO Una|Una|26|31.779|76.998|0
+Olavakkot|Palakkad|19|10.800|76.642|0
+Ootnur|Adilabad|6|19.368|78.775|0
+Old Guntakal|Anantapur|14|15.153|77.377|0
+Odela|Peddapalli|6|18.454|79.448|0
+OGULAPUR|Hanumakonda|6|17.993|79.558|1
+Ookal|Hanumakonda|6|17.938|79.707|0
+Old Singarayakonda|Prakasam|14|15.251|80.024|0
+Odar|Kaimur (Bhabua)|10|24.908|83.532|0
+Otenda|Kondagaon|20|19.847|81.929|0
+Oriyawan|Nalanda|10|25.250|85.250|0
+Ompalli|Vizianagaram|14|18.151|83.375|1
+Ouguri|Dibrugarh|17|27.220|95.170|0
+Ouguri Dangdhara|Lakhimpur|17|27.310|94.450|0
+Okrang|Karbi Anglong|17|25.841|93.425|0
+Ouguri Missing|Jorhat|17|26.495|94.242|0
+Ootlapalli|Bhadradri Kothagudem|6|17.245|81.105|0
+Orahi|Madhepura|10|26.157|86.796|0
+Obulakkapalli|Prakasam|14|15.900|79.320|0
+Obularajukandriga|Tirupati|14|13.958|79.865|1
+Oteru|Na|36|19.268|80.991|1
+Ola|Nirmal|6|19.182|78.069|0
+Obulkeshavapur|Jangoan|6|17.750|79.076|0
+Oppair|Jogulamba Gadwal|6|16.238|77.792|0
+Obera Sundarpur|Gumla|18|23.044|84.538|0
+Oruvai|Ballari|2|15.347|76.458|0
+Olak|Surendranagar|5|22.927|71.888|0
+Ogli|Shimla|26|31.102|77.130|0
+Onagam|Bandipora|15|34.435|74.613|0
+Owoora|Kupwara|15|34.515|74.173|0
+Oolavadi|Chikkaballapura|2|13.399|78.086|0
+Ori|Rajkot|5|22.039|71.209|0
+Odiakhurd|Kabirdham|20|21.868|81.183|0
+Odha|Gariyaband|20|20.355|82.330|0
+Odhav|Ahmadabad|5|23.460|71.990|0
+Ochhad|Poonch|15|33.474|74.309|1
+Omanagri|Anantnag|15|33.805|75.134|1
+Opzen|Anantnag|15|33.805|75.134|1
+Otligam|Budgam|15|34.077|74.670|1
+Ompora|Budgam|15|34.077|74.670|1
+Ordana|Bokaro|18|23.390|85.490|0
+Olamathil|Malappuram|19|11.145|76.041|0
+Olasseri|Palakkad|19|10.864|76.487|1
+Olakara|Malappuram|19|10.851|75.892|0
+Onchiyam|Kozhikode|19|11.660|75.580|0
+OTEKASA|Balaghat|9|21.780|80.214|1
+Ojhaldhana|Chhindwara|9|21.567|78.980|0
+Ozar|Palghar|0|20.006|73.120|0
+Ogada|Palghar|0|19.721|73.291|0
+OWALA|Chandrapur|0|20.520|79.600|0
+Onder|Ashoknagar|9|24.290|77.930|0
+Oklu|Chandel|24|24.215|94.041|0
+Oktan|Noney|24|24.926|93.670|0
+Ongpangkong|Mokokchung|27|26.334|94.501|0
+Old Phek|Phek|27|25.666|94.468|0
+Ojugu|Upper Subansiri|31|28.255|93.112|0
+Oonnukal|Ernakulam|19|10.051|76.716|0
+Ollur North|Thrissur|19|10.400|76.213|1
+Olathanni|Thiruvananthapuram|19|8.370|77.090|0
+Olavanna|Kozhikode|19|11.210|75.850|0
+Old Dhule|Dhule|0|20.907|74.779|0
+Odha|Nashik|0|20.011|73.774|0
+Omerga Chivari|Osmanabad|0|18.010|76.071|0
+Ozari|North Goa|30|15.528|73.834|1
+Oni navase|Ratnagiri|0|17.593|73.162|0
+Omali|Ratnagiri|0|17.533|73.517|0
+Ozarde|Sangli|0|17.030|74.210|0
+Ozaram|Sindhudurg|0|16.423|73.628|0
+OUTAL|Deogarh|13|21.575|85.161|0
+Odasingi|Ganjam|13|19.339|84.556|0
+OSANGA|Cuttack|13|20.554|86.207|0
+Oudapada|Kendrapara|13|20.540|86.671|0
+Odasingh|Cuttack|13|20.542|86.097|0
+Oduvankurichi|Namakkal|4|11.445|78.247|0
+Old Batlagundu|Dindigul|4|10.150|77.740|0
+Oruthattu|Dindigul|4|10.190|77.900|0
+Okkaraipatti|Theni|4|9.896|77.284|0
+Oothu|Tirunelveli|4|8.576|77.343|0
+Oragadam|Chengalpattu|4|12.837|79.947|0
+Ozhalur|Chengalpattu|4|12.639|79.959|0
+Omipper|Villupuram|4|12.170|79.850|0
+Ongur|Villupuram|4|12.394|79.191|0
+Orathur|Villupuram|4|12.000|79.500|0
+Old Perungalathur|Chengalpattu|4|12.901|80.055|0
+Olapalayam|Erode|4|11.270|77.543|0
+O.Rajapalayam|Namakkal|4|11.413|77.911|0
+Odisso|Jagatsinghapur|13|20.215|86.187|0
+Olarah|Jagatsinghapur|13|20.143|86.357|0
+Oskana|Jagatsinghapur|13|20.072|86.322|0
+Orachandbilla|Mayurbhanj|13|21.803|86.713|0
+Oda|Sirohi|8|25.031|72.807|0
+Olanakhera|Rajsamand|8|25.230|74.000|0
+Olanda|Bharatpur|8|27.582|77.180|0
+Osah|Rae Bareli|7|26.210|81.170|1
+Ottakoil|Ariyalur|4|11.190|79.110|0
+Olagiyanallur|Kallakurichi|4|11.620|78.970|0
+Olna|Pauri Garhwal|21|30.011|78.692|0
+Okhrani|Pithoragarh|21|29.882|80.097|0
+Odadhar|Tehri Garhwal|21|30.430|78.658|0
+Omarpur|Murshidabad|3|23.269|87.706|0
+Olanpara|Howrah|3|22.501|87.987|0
+Oldih|Purulia|3|23.406|86.018|0
+Orawara|Basti|7|26.920|82.736|0
+Ori|Mirzapur|7|25.136|83.084|0
+Odaipatti|Virudhunagar|4|9.290|77.920|0
+Orantharayankudikadu|Thanjavur|4|10.580|79.260|0
+Oonaiyur|Pudukkottai|4|10.210|78.770|0
+Odayalampudur|Tiruchirappalli|4|11.060|78.280|0
+Omandur|Tiruchirappalli|4|11.030|78.670|0
+Ottapalam|Palakkad|19|10.771|76.379|0
+Obula Devara Cheruvu|Sri Sathya Sai|14|14.026|78.000|0
+Old Seemapuri|Shahdara|1|28.681|77.330|0
+O N G C|Ahmadabad|5|23.103|72.585|0
+Old Sosale|Mysuru|2|12.241|76.910|0
+Ollur|Thrissur|19|10.475|76.240|0
+Odanavattom|Kollam|19|8.950|76.770|0
+Othera|Pathanamthitta|19|9.350|76.624|0
+Ottasekharamangalam|Thiruvananthapuram|19|8.476|77.135|0
+Othukkungal|Malappuram|19|11.026|76.024|0
+Old Secretriate|Bhopal|9|23.265|77.382|0
+Of Itarsi|Hoshangabad|9|22.754|77.736|0
+Orlem|Mumbai Suburban|0|19.187|72.842|0
+Otur|Pune|0|19.265|73.981|0
+Osmanpura|Aurangabad|0|19.929|75.337|1
+Oakland|East Khasi Hills|28|25.574|91.879|1
+Oupada|Baleshwar|13|20.502|86.923|0
+Olavar|Kendrapara|13|20.700|86.637|0
+Ollenbatch Nagar|Kandhamal|13|20.481|84.229|0
+Ogna|Udaipur|8|24.819|73.738|0
+Orathy|Chengalpattu|4|12.005|79.500|0
+Ottupattarai|The Nilgiris|4|11.349|76.780|0
+Otapidaram|Tuticorin|4|8.915|78.023|0
+Ottangadu|Thanjavur|4|10.344|79.246|0
+Oomangalam|Cuddalore|4|11.538|79.441|0
+Orai Railway Station|Jalaun|7|25.983|79.459|0
+Oralkatcha|North And Middle Andaman|29|12.166|92.777|0
+Ookal Raiparthy|Warangal|6|17.670|79.660|0
+Orella|Ranga Reddy|6|17.356|78.130|0
+Orrah|Kaimur (Bhabua)|10|24.982|83.668|0
+Odia|Bemetara|20|21.868|81.409|0
+Oob|Aurangabad|10|19.876|75.343|1
+Orhara|Banka|10|24.855|86.324|1
+ORRO|Nawada|10|24.940|85.431|0
+Odiveedu|Y.S.R.|14|14.604|78.643|1
+Obili|Y.S.R.|14|14.604|78.643|1
+Oddualvagupalle|Prakasam|14|15.420|78.990|0
+Obulampalle|Nandyal|14|15.420|78.456|1
+Opa|Lohardaga|18|23.565|84.755|0
+Olmunda|Gumla|18|23.042|84.739|0
+Oria|Saraikela Kharsawan|18|23.137|85.932|0
+Othwad|Mahisagar|5|22.751|72.685|0
+Oz|Vadodara|5|15.593|73.260|1
+Orpa|Narmada|5|21.929|73.770|0
+Ora|Bharuch|5|21.868|72.881|0
+Onjal Machhivad|Navsari|5|20.810|72.830|0
+Ohra|Chamba|26|32.546|76.081|0
+Oie|Kangra|26|31.996|76.297|0
+Ootpur|Mandi|26|31.708|76.931|0
+Oorkunte Mittur|Kolar|2|13.073|78.335|0
+Old Town Ujire|Dakshina Kannada|2|12.996|75.318|0
+Onkarband|Mahasamund|20|21.030|82.225|0
+Otaria Sarvodaya Ashram|Ahmadabad|5|22.240|72.130|0
+Olgora|Bokaro|18|23.691|86.113|0
+Orkhar|Giridih|18|24.220|85.550|0
+Oria|Hazaribagh|18|23.994|85.393|0
+Orsa|Latehar|18|23.744|84.504|0
+Ohargara West|Garhwa|18|24.188|83.808|1
+Ottu|Sirsa|12|29.546|74.975|1
+Ogan|Ahmadabad|5|23.070|72.160|0
+Odhva|Patan|5|15.593|72.329|1
+Odha|Arvalli|5|23.211|73.315|0
+Ode|Arvalli|5|23.486|73.300|1
+Oinam Hill|Senapati|24|25.351|93.972|0
+Oklong|Senapati|24|25.393|94.005|0
+Okram Wangmataba|Thoubal|24|24.661|93.960|0
+Old Agartala|West Tripura|25|23.833|91.287|1
+Old Daring|West Siang|31|27.514|94.483|0
+Orak Camp|Upper Subansiri|31|28.212|93.324|0
+Old Riddi|Upper Subansiri|31|28.296|94.122|0
+Old Phinthing|Tirap|31|27.943|95.373|0
+Oyan|East Siang|31|27.888|95.312|0
+Ozhinhavalappu|Kasaragod|19|12.264|75.104|0
+Oorakam Kizhumuri|Malappuram|19|11.060|76.006|0
+Olukur|Malappuram|19|11.050|76.073|1
+Olivemount|Palakkad|19|10.864|76.487|1
+Olinkadavu|Palakkad|19|10.864|76.487|1
+Othalur West|Malappuram|19|10.799|76.081|0
+Omachapuzha|Malappuram|19|10.978|75.931|0
+Oughatkhapri|Mandla|9|22.531|80.456|0
+Ondhe|Palghar|0|19.774|73.090|0
+Ojhar|Barwani|9|21.858|75.242|0
+Ojhara|Khargone|9|22.047|75.624|0
+Obalapura|Tumakuru|2|13.431|77.155|0
+Olavaipu|Alappuzha|19|9.796|76.338|0
+Ooramana|Ernakulam|19|9.967|76.505|0
+Ottalloor|Idukki|19|9.840|76.710|0
+Oottupara|Pathanamthitta|19|9.200|76.880|0
+Ozhukkuparackal|Kollam|19|8.920|76.870|0
+Ookode|Thiruvananthapuram|19|8.440|77.060|0
+Ozar|Pune|0|19.188|73.901|0
+Ozarde|Satara|0|17.915|73.950|0
+Obra|Umaria|9|23.510|80.590|0
+Okhlikheda|Vidisha|9|23.927|77.806|1
+Oxel|North Goa|30|15.528|73.834|1
+Ozare Khurd|Ratnagiri|0|17.094|73.658|0
+Ozare Budruk|Ratnagiri|0|16.977|73.731|0
+Otavane|Sindhudurg|0|15.885|73.861|0
+ONGC dronagiri|Raigad|0|18.880|72.950|0
+Olmara|Baleshwar|13|21.942|87.226|0
+Othaka|Puri|13|20.008|86.174|0
+O.Sowdapuram|Namakkal|4|11.476|78.089|0
+Odiyathur|Vellore|4|12.868|78.928|0
+Olaikuda|Ramanathapuram|4|9.310|79.330|0
+Odaimarichan|Tenkasi|4|8.800|77.533|0
+Onambakkam|Chengalpattu|4|12.349|80.003|0
+Ozhavetti|Chengalpattu|4|12.349|80.003|0
+Omandur|Villupuram|4|12.160|79.690|0
+Otteri Extension|Chengalpattu|4|12.868|80.047|0
+Odalavadi|Tiruvannamalai|4|12.723|79.574|0
+Onnappagoundanahalli|Dharmapuri|4|12.133|77.896|0
+Oricheri|Erode|4|11.467|77.602|0
+Orappam|Krishnagiri|4|12.532|78.281|0
+Olakkchinnanur|Salem|4|11.524|77.890|0
+Odiyathur|Salem|4|11.548|78.663|0
+Olapadi|Salem|4|11.620|78.515|0
+Oladan|Nagaur|8|26.823|73.862|0
+Ola|Puri|13|19.913|85.710|0
+Odabada|Dungarpur|8|23.814|73.604|0
+Odwariya|Dungarpur|8|23.903|73.839|0
+Owan|Bundi|8|25.446|75.347|0
+Osiya|Unnao|7|26.791|80.354|0
+Odari|Amethi|7|26.272|81.717|1
+Ondeeh|Amethi|7|26.329|81.398|0
+Okhalisirod|Bageshwar|21|29.757|79.761|0
+Othgi Tarhar|Prayagraj|7|25.303|81.812|0
+Orasan|Ghazipur|7|25.576|83.573|1
+Oina|Jaunpur|7|25.880|81.730|0
+Obradeeh|Sonbhadra|7|24.692|82.911|0
+Odar|Varanasi|7|25.459|82.884|0
+Odara|Kheri|7|27.810|80.510|0
+Oril|Azamgarh|7|26.070|83.180|0
+Orgram|Purba Bardhaman|3|23.440|87.770|0
+Oari|Purba Bardhaman|3|23.200|87.720|0
+Odalchua|Jhargram|3|22.632|86.764|0
+Old Kharagpur|Medinipur West|3|22.346|87.232|0
+Osmanchak|Medinipur East|3|22.209|88.275|0
+Olaiyur|Ariyalur|4|11.410|79.320|0
+Orathur|Kallakurichi|4|12.000|79.500|0
+Ottimedu|Cuddalore|4|11.430|79.450|0
+Oledha|Bulandshahr|7|28.528|77.775|0
+Orchha Gate|Jhansi|7|25.468|79.047|1
+Okhra|Firozabad|7|24.458|78.334|1
+Ojhaganj|Basti|7|26.754|82.582|0
+Onia|Sant Kabeer Nagar|7|27.082|83.066|0
+Obarideeh|Balrampur|7|27.110|82.416|0
+Odera|Hamirpur|7|25.546|79.566|0
+Odakkanallur|Cuddalore|4|11.150|79.890|0
+Othaiyur|Na|36|19.268|80.991|1
+Oppiliappankoil|Thanjavur|4|10.960|79.430|0
+Okkanad Kilaiyur|Thanjavur|4|10.630|79.330|0
+Odukkur|Pudukkottai|4|10.540|78.750|0
+Odayarkoil|Thanjavur|4|10.790|79.310|0
+Orathur|Thanjavur|4|10.810|78.930|0
+Osmangunj|Mahabubnagar|6|16.740|77.988|0
+Ootur|Karimnagar|6|18.459|79.323|0
+O.F.Yeddumailaram|Sangareddy|6|17.505|78.144|0
+Owk|Nandyal|14|15.208|78.117|0
+Old Mangalagiri|Guntur|14|16.424|80.567|0
+Obra SO AurangabadBH|Aurangabad|10|19.876|75.343|1
+Ordnance Factory Rajgir|Nalanda|10|25.190|85.520|0
+Okhla Industrial Area Phasei|South East|1|28.543|77.258|0
+Ode|Anand|5|22.623|73.117|0
+Odhan|Sirsa|12|29.765|74.899|0
+Old Commissioner Compound|Ranchi|18|23.367|85.322|0
+Oorgaumpet|Kolar|2|12.968|78.330|0
+Okkal|Ernakulam|19|10.092|76.265|0
+Ollukkara|Thrissur|19|10.523|76.248|0
+Omasseri|Kozhikode|19|11.364|75.964|0
+Olavilam|Kannur|19|11.753|75.491|0
+Orkatteri|Kozhikode|19|11.654|75.603|0
+Ordanance Dep Talegaon Dabhade|Pune|0|18.723|73.703|0
+Ojhar A.F. Stn.|Nashik|0|19.988|73.721|0
+Ojhar|Nashik|0|20.079|74.105|0
+Osmanabad Town|Osmanabad|0|18.228|76.057|0
+O S E|Cuttack|13|20.478|85.894|0
+Orissa Engineering College|Khordha|13|20.164|85.770|0
+Of Badmal|Balangir|13|20.381|83.283|0
+Omp Line|Koraput|13|18.930|82.791|0
+Othakkalmandapam|Coimbatore|4|10.856|76.943|0
+Odayapatti|Salem|4|11.666|78.214|0
+Ottanatham|Tuticorin|4|8.906|77.899|0
+Orathur|Cuddalore|4|11.420|79.600|0
+Ordnance Estate TR|Tiruchirappalli|4|10.723|78.780|0
+Oef Firozabad|Firozabad|7|24.458|78.334|1
+Oraiyadeeh|Pratapgarh|7|21.455|81.455|1
+Oe Factory|Kanpur Nagar|7|26.473|80.367|0
+Obera||44|-27.487|-55.120|0
+Olavarria||44|-36.893|-60.323|0
+Ottakring||45|48.217|16.300|0
+Orange||46|-33.284|149.100|0
+Oranjestad||47|12.524|-70.027|0
+Overijse||52|50.774|4.535|0
+Oupeye||52|50.712|5.647|0
+Oudenaarde||52|50.852|3.609|0
+Oostkamp||52|51.154|3.231|0
+Ostend||52|51.216|2.927|0
+Ouahigouya||53|13.583|-2.422|0
+Ouagadougou||53|12.366|-1.534|0
+Ouidah||57|6.363|2.085|0
+Oruro||59|-17.983|-67.150|0
+Ouricuri||60|-7.883|-40.082|0
+Oriximina||60|-1.766|-55.866|0
+Olinda||60|-8.009|-34.855|0
+Oeiras||60|-7.025|-42.131|0
+Obidos||60|-1.917|-55.518|0
+Ouro Preto||60|-20.395|-43.505|0
+Ouro Branco||60|-20.523|-43.695|0
+Ourinhos||60|-22.979|-49.871|0
+Osvaldo Cruz||60|-21.797|-50.879|0
+Osorio||60|-29.887|-50.270|0
+Osasco||60|-23.532|-46.792|0
+Orlandia||60|-20.720|-47.887|0
+Oliveira||60|-20.696|-44.827|0
+Olimpia||60|-20.737|-48.915|0
+Ouro Preto do Oeste||60|-10.748|-62.216|0
+Ourilandia do Norte||60|-6.755|-51.084|0
+Orsha||64|54.508|30.417|0
+Oakville||66|43.450|-79.683|0
+Orangeville||66|43.917|-80.100|0
+Orillia||66|44.609|-79.421|0
+Oshawa||66|43.900|-78.850|0
+Ottawa||66|45.411|-75.698|0
+Owen Sound||66|44.567|-80.943|0
+Okanagan||66|50.364|-119.350|0
+Owando||69|-0.482|15.900|0
+Ouesso||69|1.614|16.052|0
+Oume||71|6.383|-5.418|0
+Odienne||71|9.505|-7.564|0
+Ovalle||72|-30.601|-71.199|0
+Osorno||72|-40.574|-73.133|0
+Obala||73|4.167|11.533|0
+Oroqen Zizhiqi||74|50.567|123.717|0
+Ordos||74|39.609|109.782|0
+Ocana||75|8.238|-73.356|0
+Ostrava||81|49.835|18.282|0
+Orlova||81|49.845|18.430|0
+Opava||81|49.939|17.903|0
+Olomouc||81|49.596|17.252|0
+Overath||82|50.933|7.284|0
+Ottensen||82|53.550|9.917|0
+Osterholz-Scharmbeck||82|53.227|8.795|0
+Osnabruck||82|52.273|8.050|0
+Oranienburg||82|52.756|13.242|0
+Opladen||82|51.069|7.004|0
+Olpe||82|51.029|7.851|0
+Oldenburg||82|53.141|8.215|0
+Olching||82|48.200|11.333|0
+Ohringen||82|49.199|9.507|0
+Offenburg||82|48.474|7.945|0
+Offenbach||82|50.101|8.766|0
+Oer-Erkenschwick||82|51.642|7.265|0
+Oelde||82|51.829|8.147|0
+Oberursel||82|50.207|8.577|0
+Obertshausen||82|50.071|8.851|0
+Oberkirch||82|48.532|8.079|0
+Oberhausen||82|51.478|6.862|0
+Ostfildern||82|48.727|9.250|0
+Odense||84|55.396|10.388|0
+Oum el Bouaghi||86|35.875|7.114|0
+Ouled Mimoun||86|34.905|-1.034|0
+Oued Sly||86|36.101|1.199|0
+Oued Rhiou||86|35.961|0.919|0
+Oued Fodda||86|36.185|1.533|0
+Oued el Alleug||86|36.555|2.790|0
+Oued el Abtal||86|35.456|0.688|0
+Ouargla||86|31.949|5.325|0
+Oran||86|35.699|-0.636|0
+Otavalo||87|0.235|-78.262|0
+Orihuela||92|38.085|-0.944|0
+Ontinyent||92|38.822|-0.606|0
+Onda||92|39.965|-0.260|0
+Oliva||92|38.920|-0.119|0
+Oviedo||92|43.360|-5.845|0
+Ourense||92|42.337|-7.864|0
+Olot||92|42.181|2.490|0
+Olesa de Montserrat||92|41.544|1.894|0
+Oleiros||92|43.333|-8.317|0
+Oliver-Valdefierro||92|41.645|-0.933|0
+Oulu||94|65.012|25.468|0
+Ozoir-la-Ferriere||96|48.767|2.669|0
+Oyonnax||96|46.259|5.657|0
+Oullins||96|45.714|4.808|0
+Orvault||96|47.271|-1.622|0
+Orly||96|48.748|2.393|0
+Orleans||96|47.903|1.904|0
+Orange||96|44.138|4.810|0
+Olivet||96|47.862|1.899|0
+Oyem||97|1.599|11.579|0
+Oxford||98|51.752|-1.256|0
+Ossett||98|53.680|-1.580|0
+Ormskirk||98|53.567|-2.882|0
+Omagh||98|54.600|-7.300|0
+Oldham||98|53.541|-2.118|0
+Oadby||98|52.606|-1.084|0
+Orkney||98|58.985|-2.960|0
+Ozurgeti||99|41.924|42.007|0
+Obuase||101|6.202|-1.668|0
+Ostuncalco||108|14.869|-91.621|0
+Olanchito||113|15.481|-86.574|0
+Osijek||114|45.551|18.694|0
+Okap||115|19.759|-72.198|0
+Ozd||116|48.217|20.300|0
+Oroshaza||116|46.567|20.667|0
+Oroszlany||116|47.487|18.312|0
+Or Yehuda||119|32.029|34.858|0
+Ofaqim||119|31.314|34.620|0
+Oshnaviyeh||122|37.040|45.098|0
+Orumiyeh||122|37.553|45.076|0
+Omidiyeh||122|30.763|49.702|0
+Oristano||124|39.904|8.593|0
+Ottaviano||124|40.852|14.478|0
+Ostuni||124|40.729|17.577|0
+Orbassano||124|45.005|7.538|0
+Olbia||124|40.923|9.498|0
+Orta di Atella||124|40.964|14.269|0
+Old Harbour||126|17.941|-77.109|0
+Ozu||128|32.880|130.872|0
+Oyama||128|36.300|139.800|0
+Owase||128|34.067|136.200|0
+Otsuki||128|35.619|138.974|0
+Otsu||128|35.000|135.867|0
+Otake||128|34.208|132.221|0
+Ota||128|36.300|139.367|0
+Osaka||128|34.694|135.502|0
+Onomichi||128|34.417|133.200|0
+Onoda||128|34.001|131.184|0
+Ono||128|35.981|136.487|0
+Ono-hara||128|34.283|132.267|0
+Omuta||128|33.033|130.450|0
+Omura||128|32.921|129.954|0
+Ome||128|35.784|139.243|0
+Omamacho-omama||128|36.432|139.275|0
+Omachi||128|36.500|137.867|0
+Okuchi-shinohara||128|32.068|130.624|0
+Okegawa||128|36.000|139.557|0
+Okazaki||128|34.950|137.167|0
+Okayama||128|34.650|133.933|0
+Okaya||128|36.057|138.045|0
+Okawa||128|33.206|130.375|0
+Ojiya||128|37.300|138.800|0
+Oita||128|33.233|131.600|0
+Oiso||128|35.316|139.316|0
+Oi||128|35.851|139.520|0
+Ogori-shimogo||128|34.100|131.400|0
+Ogawa||128|36.053|139.266|0
+Ogaki||128|35.350|136.617|0
+Odawara||128|35.256|139.160|0
+Odacho-oda||128|35.190|132.508|0
+Obu||128|35.018|136.949|0
+Obita||128|32.817|129.883|0
+Obama||128|35.496|135.746|0
+Omihachiman||128|35.129|136.098|0
+Okinawa||128|26.336|127.801|0
+Otawara||128|36.867|140.033|0
+Omiya||128|36.550|140.417|0
+Omigawa||128|35.850|140.617|0
+Omagari||128|39.450|140.483|0
+Okunoya||128|36.283|140.417|0
+Okawara||128|38.050|140.734|0
+Ohara||128|35.248|140.393|0
+Ofunato||128|39.072|141.717|0
+Obanazawa||128|38.603|140.402|0
+Oami||128|35.517|140.317|0
+Otofuke||128|42.992|143.200|0
+Otaru||128|43.189|141.002|0
+Odate||128|40.272|140.558|0
+Obihiro||128|42.917|143.204|0
+Onojo||128|33.536|130.479|0
+Ol Kalou||129|-0.271|36.379|0
+Osh||130|40.528|72.799|0
+Ongjin||134|37.935|125.362|0
+Osan||135|37.152|127.071|0
+Okcheon||135|36.301|127.568|0
+Oral||138|51.233|51.367|0
+Ogre||147|56.816|24.614|0
+Oulad Teima||149|30.395|-9.209|0
+Oujda-Angad||149|34.681|-1.909|0
+Oued Zem||149|32.863|-6.574|0
+Ouezzane||149|34.796|-5.578|0
+Ouarzazat||149|30.919|-6.893|0
+Orhei||151|47.385|28.824|0
+Ohrid||155|41.117|20.802|0
+Olgii||158|48.968|89.963|0
+Oxkutzkab||167|20.307|-89.418|0
+Orizaba||167|18.852|-97.100|0
+Ometepec||167|16.690|-98.408|0
+Ocozocoautla de Espinosa||167|16.762|-93.375|0
+Ocoyoacac||167|19.271|-99.458|0
+Ocosingo||167|16.906|-92.094|0
+Oaxaca||167|17.065|-96.724|0
+Ojo de Agua||167|19.680|-99.010|0
+Ojinaga||167|29.567|-104.545|0
+Ocotlan||167|20.355|-102.774|0
+Otjiwarongo||170|-20.464|16.648|0
+Oshakati||170|-17.788|15.704|0
+Okahandja||170|-21.983|16.917|0
+Ozubulu||173|5.958|6.853|0
+Oyo||173|7.853|3.931|0
+Oyan||173|8.050|4.767|0
+Owo||173|7.196|5.587|0
+Owerri||173|5.484|7.033|0
+Otukpa||173|7.102|7.659|0
+Otan Ayegbaju||173|7.948|4.788|0
+Osogbo||173|7.771|4.557|0
+Orita Eruwa||173|7.550|3.433|0
+Onitsha||173|6.150|6.786|0
+Ondo||173|7.093|4.835|0
+Olupona||173|7.600|4.183|0
+Okuta||173|9.217|3.183|0
+Okrika||173|4.742|7.084|0
+Okigwe||173|5.829|7.351|0
+Okene||173|7.551|6.236|0
+Oke Mesi||173|7.817|4.917|0
+Oke Ila||173|7.950|4.983|0
+Ohafia-Ifigh||173|5.615|7.812|0
+Ogwashi-Uku||173|6.178|6.525|0
+Oguta||173|5.710|6.809|0
+Ogoja||173|6.658|8.799|0
+Ogaminana||173|7.594|6.218|0
+Offa||173|8.149|4.721|0
+Ode||173|7.790|5.712|0
+Obonoma||173|4.711|6.791|0
+Ocotal||174|13.632|-86.475|0
+Oud-Beijerland||175|51.824|4.412|0
+Oss||175|51.765|5.518|0
+Oosterhout||175|51.645|4.860|0
+Ommoord||175|51.960|4.545|0
+Oldenzaal||175|52.313|6.929|0
+Oisterwijk||175|51.579|5.189|0
+Oegstgeest||175|52.180|4.469|0
+Oslo||176|59.913|10.746|0
+Oman Smart Future City||179|23.653|57.599|0
+Ozamiz City||184|8.148|123.841|0
+Oroquieta||184|8.486|123.805|0
+Ormoc||184|11.006|124.608|0
+Orion||184|14.621|120.582|0
+Orani||184|14.801|120.537|0
+Olongapo||184|14.829|120.283|0
+Obando||184|14.710|120.936|0
+Okara||185|30.810|73.452|0
+Otwock||186|52.106|21.261|0
+Ostrow Mazowiecka||186|52.802|21.895|0
+Ostrowiec Swietokrzyski||186|50.929|21.385|0
+Ostrołeka||186|53.086|21.576|0
+Opoczno||186|51.376|20.278|0
+Olsztyn||186|53.780|20.494|0
+Ochota||186|52.221|20.985|0
+Ozorkow||186|51.963|19.291|0
+Oswiecim||186|50.034|19.210|0
+Ostrow Wielkopolski||186|51.655|17.807|0
+Ostroda||186|53.697|19.965|0
+Opole||186|50.672|17.925|0
+Olkusz||186|50.281|19.565|0
+Olesnica||186|51.213|17.390|0
+Oława||186|50.947|17.293|0
+Old City||188|31.777|35.234|0
+Olivais||189|38.770|-9.107|0
+Olhao||189|37.029|-7.841|0
+Oeiras||189|38.691|-9.311|0
+Odivelas||189|38.793|-9.184|0
+Oliveira do Douro||189|41.125|-8.585|0
+Orastie||193|45.833|23.200|0
+Oradea||193|47.046|21.918|0
+Oltenita||193|44.083|26.633|0
+Odorheiu Secuiesc||193|46.300|25.300|0
+Ozery||195|54.860|38.551|0
+Ozerki||195|60.039|30.311|0
+Otradnyy||195|53.376|51.345|0
+Otradnoye||195|59.778|30.818|0
+Otradnaya||195|44.393|41.521|0
+Ostrov||195|57.344|28.354|0
+Ostrogozhsk||195|50.866|39.076|0
+Ostankinskiy||195|55.830|37.616|0
+Osa||195|57.283|55.459|0
+Orsk||195|51.205|58.567|0
+Orenburg||195|51.773|55.099|0
+Orel||195|52.965|36.078|0
+Orekhovo-Zuyevo||195|55.807|38.962|0
+Orekhovo-Borisovo Severnoye||195|55.617|37.683|0
+Onega||195|63.907|38.111|0
+Omutninsk||195|58.670|52.193|0
+Olenegorsk||195|68.143|33.253|0
+Oktyabr’skiy||195|54.481|53.471|0
+Oktyabr’sk||195|53.167|48.701|0
+Odintsovo||195|55.678|37.278|0
+Ochakovo-Matveyevskoye||195|55.684|37.447|0
+Obninsk||195|55.097|36.610|0
+Obukhovo||195|59.844|30.451|0
+Osinniki||195|53.624|87.360|0
+Omsk||195|54.992|73.369|0
+Ob’||195|54.987|82.717|0
+Ozersk||195|55.756|60.703|0
+Okha||195|53.590|142.953|0
+Orekhovo-Borisovo||195|55.613|37.726|0
+Omdurman||200|15.645|32.478|0
+Ostersund||201|63.179|14.636|0
+Ostermalm||201|59.339|18.085|0
+Ornskoldsvik||201|63.291|18.715|0
+Orebro||201|59.274|15.207|0
+Oued Lill||220|36.834|10.041|0
+Osmaniye||222|37.074|36.248|0
+Ortakoy||222|38.737|34.039|0
+Odemis||222|38.228|27.970|0
+Osmancık||222|40.978|34.805|0
+Orhangazi||222|40.489|29.309|0
+Ordu||222|40.978|37.890|0
+Oltu||222|40.539|41.987|0
+Of||222|40.941|40.259|0
+Old Shinyanga||225|-3.550|33.400|0
+Oleksandriya||226|48.670|33.116|0
+Odessa||226|46.477|30.733|0
+Obukhiv||226|50.107|30.618|0
+Okhtyrka||226|50.310|34.899|0
+Opelika||228|32.645|-85.378|0
+Oxford||228|33.614|-85.835|0
+Oak Ridge||228|28.471|-81.425|0
+Oakland Park||228|26.172|-80.132|0
+Ocala||228|29.187|-82.140|0
+Ocoee||228|28.569|-81.544|0
+Orlando||228|28.538|-81.379|0
+Ormond Beach||228|29.286|-81.056|0
+Oviedo||228|28.670|-81.208|0
+O'Fallon||228|38.592|-89.911|0
+Olathe||228|38.881|-94.819|0
+Overland Park||228|38.982|-94.671|0
+Owensboro||228|37.774|-87.113|0
+Odenton||228|39.084|-76.700|0
+Olney||228|39.153|-77.067|0
+Owings Mills||228|39.420|-76.780|0
+Oakville||228|38.470|-90.305|0
+Olive Branch||228|34.962|-89.830|0
+Oklahoma City||228|35.468|-97.516|0
+Owasso||228|36.270|-95.855|0
+Oakton||228|38.881|-77.301|0
+Ottumwa||228|41.020|-92.411|0
+Oak Forest||228|41.603|-87.744|0
+Oak Lawn||228|41.711|-87.758|0
+Oak Park||228|41.885|-87.784|0
+Orland Park||228|41.630|-87.854|0
+Oswego||228|41.683|-88.351|0
+Okemos||228|42.722|-84.427|0
+Oakdale||228|44.963|-92.965|0
+Owatonna||228|44.084|-93.226|0
+Omaha||228|41.256|-95.940|0
+Old Bridge||228|40.415|-74.365|0
+Orange||228|40.771|-74.233|0
+Oceanside||228|40.639|-73.640|0
+Ossining||228|41.163|-73.862|0
+Ozone Park||228|40.677|-73.844|0
+Oregon||228|41.644|-83.487|0
+Oak Creek||228|42.886|-87.863|0
+Oshkosh||228|44.025|-88.543|0
+Oro Valley||228|32.391|-110.966|0
+Oakland||228|37.804|-122.271|0
+Oakley||228|37.997|-121.712|0
+Oildale||228|35.420|-119.020|0
+Ontario||228|34.063|-117.651|0
+Orangevale||228|38.679|-121.226|0
+Orcutt||228|34.865|-120.436|0
+Oxnard||228|34.197|-119.177|0
+Odessa||228|31.846|-102.368|0
+Oregon City||228|45.357|-122.607|0
+Ogden||228|41.223|-111.974|0
+Orem||228|40.297|-111.695|0
+Oak Harbor||228|48.293|-122.643|0
+Olympia||228|47.038|-122.901|0
+Opportunity||228|47.650|-117.240|0
+Oxon Hill-Glassmanor||228|38.796|-76.975|0
+Oakleaf Plantation||228|30.171|-81.835|0
+Oak Hill||228|38.926|-77.402|0
+Oltinko‘l||230|43.069|58.904|0
+Oqtosh||230|39.921|65.925|0
+Olmaliq||230|40.845|69.598|0
+Ohangaron||230|40.906|69.638|0
+Oltiariq||230|40.392|71.474|0
+Ocumare del Tuy||232|10.118|-66.775|0
+Orahovac||237|42.399|20.655|0
+Oudtshoorn||240|-33.600|22.200|0
+Orkney||240|-26.980|26.673|0

@@ -1,0 +1,4942 @@
+Hyderabad|Hyderabad|6|17.384|78.456|0
+Haora|Howrah|3|22.577|88.319|0
+Hubli|Dharwad|2|15.348|75.134|0
+Hisar|Hisar|12|29.154|75.723|0
+Hapur|Hapur|7|28.730|77.781|0
+Hospet|Vijaynagar|2|15.270|76.387|0
+Haridwar|Haridwar|21|29.948|78.160|0
+Hugli|Hooghly|3|22.909|88.397|0
+Haldia|Medinipur East|3|22.060|88.110|0
+Hoshiarpur|Hoshiarpur|11|31.537|75.913|0
+Hanumangarh|Hanumangarh|8|29.582|74.329|0
+Hazaribagh|Hazaribagh|18|23.992|85.362|0
+Haldwani|Nainital|21|29.223|79.529|0
+Habra|24 Paraganas North|3|22.842|88.656|0
+Hajipur|Vaishali|10|25.685|85.210|0
+Hindupur|Sri Sathya Sai|14|13.828|77.491|0
+Hassan|Hassan|2|13.007|76.096|0
+Halisahar|24 Paraganas North|3|22.932|88.419|0
+Hathras|Hathras|7|27.596|78.052|0
+Hardoi|Hardoi|7|27.395|80.132|0
+Hoshangabad|Hoshangabad|9|22.747|77.727|0
+Hosur|Krishnagiri|4|12.736|77.833|0
+Hinganghat|Wardha|0|20.549|78.840|0
+Hindaun|Karauli|8|26.734|77.035|0
+Hansi|Hisar|12|29.102|75.963|0
+Harihar|Davangere|2|14.513|75.807|0
+Hingoli|Hingoli|0|19.715|77.142|0
+Harda Khas|Dewas|9|22.344|77.095|0
+Himatnagar|Sabar Kantha|5|23.599|72.966|0
+Haveri|Haveri|2|14.794|75.404|0
+Hasanpur|Amroha|7|28.722|78.284|0
+Hiriyur|Chitradurga|2|13.945|76.617|0
+Hunsur|Mysuru|2|12.304|76.293|0
+Halol|Panch Mahals|5|22.503|73.472|0
+Harpanahalli|Vijaynagar|2|14.788|75.989|0
+Hodal|Palwal|12|27.892|77.367|0
+Homnabad|Bidar|2|17.771|77.125|0
+Hoskote|Bengaluru Rural|2|13.071|77.798|0
+Hilsa|Nawada|10|25.316|85.282|0
+Hasimara|Alipurduar|3|26.747|89.354|0
+Haflong|Dima Hasao|17|25.165|93.017|0
+Hojai|Hojai|17|26.003|92.856|0
+Hamirpur|Hamirpur|7|25.955|80.148|0
+Hailakandi|Hailakandi|17|24.684|92.561|0
+Hatta|Damoh|9|24.134|79.601|0
+Hole Narsipur|Hassan|2|12.786|76.243|0
+Hisua|Nawada|10|24.834|85.417|0
+Hirakud|Sambalpur|13|21.525|83.873|0
+Hangal|Haveri|2|14.765|75.125|0
+Hadgaon|Nanded|0|19.496|77.659|0
+Halvad|Morbi|5|23.015|71.180|0
+Husainabad|Palamu|18|24.528|84.000|0
+Hadagalli|Vijaynagar|2|15.020|75.932|0
+Hosdurga|Chitradurga|2|13.796|76.284|0
+Hastinapur|Meerut|7|29.160|78.008|0
+Hinjilikatu|Ganjam|13|19.482|84.745|0
+Haliyal|Dharwad|2|15.329|74.756|0
+Hukeri|Belagavi|2|16.231|74.602|0
+Harur|Dharmapuri|4|12.053|78.480|0
+Hamirpur|Hamirpur|26|31.684|76.525|0
+Hungund|Bagalkot|2|16.062|76.059|0
+Harij|Mahesana|5|23.694|71.907|0
+Haldaur|Bijnor|7|29.290|78.284|0
+Honavar|Uttara Kannada|2|14.281|74.445|0
+Handia|Prayagraj|7|25.364|82.187|0
+Harpalpur|Mahoba|7|25.288|79.333|0
+Howli|Barpeta|17|26.422|90.980|0
+Honnali|Davangere|2|14.240|75.645|0
+Harsud|East Nimar|9|22.099|76.734|0
+Hirekerur|Haveri|2|14.455|75.395|0
+Hajo|Kamrup|17|26.245|91.525|0
+Holalkere|Chitradurga|2|14.043|76.185|0
+Hindoria|Damoh|9|23.903|79.569|0
+Haldibari|Jalpaiguri|3|26.339|88.782|0
+Heggadadevankote|Mysuru|2|12.088|76.330|0
+Hansot|Bharuch|5|21.585|72.808|0
+Harduaganj|Aligarh|7|27.944|78.158|0
+Hata|Kushi Nagar|7|26.741|83.745|0
+Hosakote|Anantapur|14|14.276|77.168|0
+Hajan|Bandipora|15|34.299|74.617|0
+Harrai|Chhindwara|9|22.614|79.222|0
+Hampi|Vijaynagar|2|15.335|76.460|0
+Hasanpur|Aligarh|7|27.969|77.495|0
+Haringhata|Nadia|3|22.965|88.575|0
+Harbatpur|Dehradun|21|30.439|77.741|0
+Hiranagar|Kathua|15|32.455|75.272|0
+Hatod|Indore|9|22.794|75.739|0
+Haraiya|Basti|7|26.795|82.464|0
+Hariana|Hoshiarpur|11|31.635|75.839|0
+Haripur|Hooghly|3|22.936|88.232|0
+Harnai|Ratnagiri|0|17.813|73.097|0
+Hesla|Hazaribagh|18|24.063|85.879|0
+Harindanga|24 Paraganas South|3|22.038|88.321|0
+Hirapur Hamesha|Bhandara|0|21.555|79.786|0
+Hajipur|Kangra|26|31.977|75.754|0
+Hosanagara|Shivamogga|2|13.914|75.065|0
+Hosangadi|Udupi|2|13.698|74.954|0
+Hayuliang|Anjaw|31|28.073|96.543|0
+Harina Pashdal Bar|Medinipur East|3|21.902|87.706|0
+Hawai|Anjaw|31|27.887|96.802|0
+Hatsingimari|South Salmara Mancachar|17|25.710|89.901|0
+Hamren|West Karbi Anglong|17|25.934|92.617|0
+Hakeempet|Narayanpet|6|17.038|77.746|0
+Habsipur|Siddipet|6|18.132|78.669|0
+Hasgal|Kamareddy|6|18.434|77.756|0
+Hoti|Sangareddy|6|17.659|77.582|0
+Hatiali Siding|Dibrugarh|17|27.470|95.170|0
+Hatibondha|Dibrugarh|17|27.380|95.170|0
+Harlongpher|Hojai|17|26.349|92.701|0
+Haloakanda|Marigaon|17|26.350|92.692|0
+Hahcharagaon|Marigaon|17|26.453|92.424|0
+Hemachandrapuram|Bhadradri Kothagudem|6|17.545|80.647|0
+Hasanapuram|Spsr Nellore|14|14.668|79.760|0
+Hanumapuram|Prakasam|14|15.674|80.056|0
+Hukumpeta|West Godavari|14|16.684|81.624|1
+H Mutyalampadu|Ntr|14|16.895|80.624|0
+Hanumanthapuram|Krishna|14|16.303|80.883|0
+Hati|Jehanabad|10|25.214|84.990|0
+Hussainabad|Sheikhpura|10|25.107|85.856|0
+Hargawan|Nalanda|10|25.140|85.560|0
+Hanriya|Nawada|10|24.519|85.311|0
+Hasapur|Nawada|10|24.884|85.533|0
+Harauli|Vaishali|10|25.695|85.240|0
+Hargovindpur|Vaishali|10|25.680|85.547|0
+Harpur Fatikwara|Vaishali|10|25.674|85.366|0
+Hasanpur|Vaishali|10|25.614|85.494|0
+Hirapur|Raipur|20|18.525|80.761|0
+Hakwa|Na|36|18.879|81.021|0
+Haram|Dantewada|20|18.981|81.385|0
+Hiroli|Dantewada|20|18.592|81.245|0
+Hazarathgudem|Prakasam|14|15.590|79.110|0
+Harivaram|Nandyal|14|15.420|78.456|1
+Hanumanthapuram|Tirupati|14|13.599|79.391|0
+Harinmar|Khagaria|10|25.511|86.477|0
+Haripur|Khagaria|10|25.511|86.477|0
+Hariharpur|Darbhanga|10|26.272|87.045|0
+Hawasa|Darbhanga|10|25.749|85.651|0
+Haripur|Darbhanga|10|25.799|85.995|0
+Haraj Narullahpur|Purbi Champaran|10|26.691|85.169|0
+Harna|Madhubani|10|26.359|86.495|0
+Haldikhora|Kishanganj|10|25.781|87.465|0
+Harpatti|Purnia|10|25.777|87.475|0
+Haripur Dak|Araria|10|26.238|87.256|0
+Hasanganj|Purnia|10|25.777|87.475|1
+Hathionda|Madhepura|10|25.929|86.791|0
+Herdi|Supaul|10|26.157|86.796|0
+Hareshwari Dighi|Madhepura|10|25.929|86.791|0
+Haripur|Saharsa|10|25.883|86.601|0
+Hati|Supaul|10|26.132|86.611|0
+Hardaspur Diara|Samastipur|10|25.863|85.781|0
+Hasanpur Jitwarpur|Samastipur|10|25.863|85.781|0
+Harpur Ailoth|Samastipur|10|25.863|85.781|0
+Harpur Mahmada|Samastipur|10|25.863|85.781|0
+Hasanpur [Rusera|Samastipur|10|25.863|85.781|0
+Harinagar|Darbhanga|10|25.863|85.781|0
+Harpur Bochaha|Samastipur|10|25.863|85.781|0
+Haraji|Saran|10|25.745|85.014|0
+Hussepur|Saran|10|25.981|84.575|0
+Haribela|Sitamarhi|10|26.847|85.580|0
+Harnahiya|Sitamarhi|10|26.560|85.520|0
+Hanumannagar|Sitamarhi|10|26.522|85.524|1
+Hussepur|Gopalganj|10|26.449|84.109|0
+Harpurjan|Gopalganj|10|26.180|84.808|0
+Harnatar|Siwan|10|26.227|84.356|0
+Hathura|Siwan|10|26.302|84.367|0
+Harnatar|Pashchim Champaran|10|27.303|84.018|0
+Harhar|Banka|10|24.855|86.324|1
+Harnathpur|Bhagalpur|10|25.211|86.988|0
+Hetampur|Bhojpur|10|25.504|84.408|0
+Hethua|Buxar|10|25.379|83.938|0
+Hajipur|Nagarkurnool|6|16.443|78.360|1
+Himayathnagar|Ranga Reddy|6|17.344|78.309|0
+Hampapuram|Anantapur|14|14.550|77.610|0
+Hallikera Devarahalli|Sri Sathya Sai|14|14.117|77.671|1
+Halkur|Sri Sathya Sai|14|14.117|77.671|1
+Hindupur Fort|Sri Sathya Sai|14|14.117|77.671|1
+Honnampalli|Sri Sathya Sai|14|14.117|77.671|1
+Hanumpalli|Sri Sathya Sai|14|14.117|77.671|1
+Haligera|Kurnool|14|15.770|77.671|1
+Honnur|Kurnool|14|15.770|77.671|1
+Hanavolu|Kurnool|14|15.770|77.671|1
+H.Muravani|Kurnool|14|15.770|77.671|1
+Haladhibari|Golaghat|17|26.342|94.072|0
+Hatiekhowa|Golaghat|17|26.509|93.969|0
+Habichukia|Golaghat|17|26.500|93.969|1
+Hafaluting|Sivasagar|17|26.591|94.375|1
+Hudupara|Sivasagar|17|26.989|94.632|0
+Hahkhati|Tinsukia|17|27.390|95.557|1
+Hanchara|Chirang|17|26.528|90.646|1
+Hazirhat|South Salmara Mancachar|17|25.844|89.900|1
+Hinguli|Kamrup|17|26.346|91.690|0
+Halda|Kamrup|17|26.204|91.472|0
+Harinetilla|Cachar|17|24.690|92.750|0
+Harinagar Bazar|Cachar|17|24.680|92.730|0
+Hange|Dima Hasao|17|25.180|93.110|0
+Hazarikapara|Darrang|17|26.401|91.895|0
+Howli Mohanpur|Darrang|17|26.425|90.969|0
+Hengalpara|Darrang|17|26.470|91.844|0
+Hatimara|Darrang|17|26.594|91.988|0
+Haleswar|Sonitpur|17|26.717|92.763|0
+Harkapur|Prakasam|14|15.513|79.511|1
+Haphuwa|Chatra|18|24.185|84.824|0
+Hirodih|Koderma|18|24.450|85.427|0
+Hara|Chatra|18|24.340|84.723|0
+Honhey|Ramgarh|18|23.660|85.468|1
+Hutukdag|Palamu|18|24.300|84.241|0
+Halka|Palamu|18|23.651|85.290|0
+Hesag|Gumla|18|23.299|85.315|0
+Henjla|Lohardaga|18|23.538|84.874|0
+Hasapiri|Lohardaga|18|23.209|85.543|0
+Hisri|Lohardaga|18|23.514|85.187|0
+Hisir|Gumla|18|23.044|84.567|1
+Halhu|Ranchi|18|23.277|85.202|0
+Hurhuri|Ranchi|18|23.444|85.233|0
+Haripur Gorbana|Godda|18|24.826|87.173|0
+Harirakha|Jamtara|18|23.970|86.837|0
+Haripur Kolwa|Deoghar|18|24.253|86.609|0
+Hirapur|Pakur|18|24.138|87.136|0
+Hatigarah|Sahebganj|18|25.016|87.602|0
+HATHNAWA|Dumka|18|24.398|86.991|0
+Hariprasad Diara|Sahebganj|18|24.894|87.631|1
+Hazipur Bari Kodarjana|Sahebganj|18|24.894|87.631|1
+Haribhanj|Saraikela Kharsawan|18|22.809|85.830|0
+Hesakocha|Saraikela Kharsawan|18|22.964|85.976|0
+Hunasamaranahalli|Bengaluru Urban|2|13.130|77.650|0
+Hegganahalli|Bengaluru Rural|2|13.220|77.680|0
+Hulikunte|Bengaluru Rural|2|13.280|77.350|0
+Hoskote Indl. Area|Bengaluru Rural|2|13.120|77.840|0
+Hunasanahalli|Ramanagara|2|12.380|77.590|0
+Halkurki|Bagalkot|2|15.915|75.677|0
+Haveli|Bagalkot|2|16.185|75.696|0
+Hirenasabi|Bagalkot|2|16.121|76.006|0
+Haunsnur|Bagalkot|2|16.036|75.766|0
+Herur|Bagalkot|2|16.061|76.055|0
+Hirebudihal|Bagalkot|2|16.058|75.648|0
+Hoolgeri|Bagalkot|2|16.039|75.536|0
+Hulyal|Bagalkot|2|16.504|75.292|0
+Hunshikatti|Bagalkot|2|16.504|75.292|0
+Hanchinal|Bagalkot|2|16.341|75.628|0
+Harugoppa|Belagavi|2|15.900|74.880|0
+Hirebellikatti|Belagavi|2|15.660|74.860|0
+Hosavantmuri|Belagavi|2|16.030|74.530|0
+Halasal|Belagavi|2|15.530|74.550|0
+Halashi|Belagavi|2|15.540|74.590|0
+Hebbal|Belagavi|2|15.600|74.560|0
+Halga|Belagavi|2|15.820|74.560|0
+Halagatti|Belagavi|2|15.960|75.330|0
+Hulkund|Belagavi|2|16.150|75.120|0
+Havinal|Ballari|2|15.430|76.795|0
+Halekota|Ballari|2|15.571|76.884|0
+Hirekeriginalli|Ballari|2|14.952|76.460|0
+Hosakote|Vijaynagar|2|14.643|76.102|0
+Huralihal|Vijaynagar|2|14.716|76.555|0
+Hosur|Vijaynagar|2|15.272|76.377|0
+Hulikatti|Vijaynagar|2|14.814|75.883|0
+Hirebannimatti|Vijaynagar|2|14.914|75.693|0
+Hirekolachi|Vijaynagar|2|14.910|75.867|0
+Huvinahadagali Bazar|Vijaynagar|2|15.023|75.932|0
+Hampi Power House|Na|36|19.268|80.991|1
+Hagari Gajapura|Vijaynagar|2|14.838|76.163|0
+Halagapura|Vijaynagar|2|15.087|76.317|0
+Hampa Patna|Vijaynagar|2|15.113|76.275|0
+Hangarga(B)|Bidar|2|17.907|77.343|1
+Halsi (L)|Bidar|2|17.907|77.343|1
+Haladkeri|Bidar|2|17.907|77.343|1
+Handikera|Bidar|2|17.907|77.343|1
+Halhalli (K)|Bidar|2|17.891|77.343|0
+Halsi Tugaon|Bidar|2|17.907|77.343|1
+Hallikhed (K)|Bidar|2|17.907|77.343|1
+Hankuni|Bidar|2|17.907|77.343|1
+Humnabad Industrial Area|Bidar|2|17.907|77.343|1
+Holsamunder|Bidar|2|17.907|77.343|1
+Hupla|Bidar|2|17.907|77.343|1
+Halhalli|Bidar|2|17.907|77.343|1
+Hedgapur|Bidar|2|17.907|77.343|1
+Huvinhalli|Vijayapura|2|17.049|76.221|0
+Hokkundi|Vijayapura|2|16.648|75.534|0
+Hubnur|Vijayapura|2|16.944|75.532|0
+Hallur|Vijayapura|2|16.474|76.115|0
+Hadalsang|Vijayapura|2|17.174|75.753|0
+Hunshyal|Vijayapura|2|16.296|75.055|0
+Halladgennur|Vijayapura|2|16.490|75.650|0
+Handiganur|Vijayapura|2|16.737|76.254|0
+Hanjagi|Vijayapura|2|16.753|75.975|1
+Hagargond|Vijayapura|2|16.397|76.268|0
+Hebbal|Vijayapura|2|16.412|75.970|0
+Hullur|Vijayapura|2|16.351|75.999|0
+Halagani|Vijayapura|2|16.630|75.572|0
+Honnutgi|Vijayapura|2|16.824|75.923|0
+Handargal|Vijayapura|2|16.284|76.055|0
+Halhalli|Belagavi|2|16.737|75.351|0
+Halekusugal|Dharwad|2|15.606|75.289|0
+Hebbal|Dharwad|2|15.626|75.266|0
+Hirekoppa|Gadag|2|15.478|75.652|0
+Hatalgeri|Gadag|2|15.418|75.688|0
+Halkeri|Gadag|2|15.616|75.879|0
+Hosalli|Gadag|2|15.703|75.811|0
+Hullur|Gadag|2|15.741|75.669|0
+Hiremyageri|Koppal|2|15.677|75.923|0
+Halwagali|Koppal|2|15.175|75.967|0
+Hatti|Koppal|2|15.216|75.935|0
+Hirebaganal|Koppal|2|15.517|76.207|1
+Hoolgera|Koppal|2|15.954|76.053|0
+Hiregonnagar|Koppal|2|15.810|75.953|0
+Hebbal|Koppal|2|15.449|76.609|0
+Hirenandi|Belagavi|2|16.095|74.726|1
+Hadalga|Belagavi|2|16.283|74.343|0
+Hiroli|Kalaburagi|2|17.580|76.360|0
+Hadagil Haruthi|Kalaburagi|2|17.300|76.730|0
+Hire Bennur|Kalaburagi|2|17.390|76.960|0
+Hasargundagi|Kalaburagi|2|17.140|76.590|0
+Havnoor|Kalaburagi|2|17.250|76.690|0
+Hatkongera|Raipur|20|20.320|81.510|0
+Hanumanpur|Kanker|20|19.554|81.165|0
+Hanpatri|Kanker|20|19.568|81.155|0
+Hadeli|Kondagaon|20|20.555|81.015|0
+Haradula|Raipur|20|20.490|81.420|0
+Hichka|Kondagaon|20|20.045|81.424|0
+Hatma|Raipur|20|20.098|81.810|0
+Harethikala|Janjgir-Champa|20|21.789|82.861|0
+Hathnewra|Janjgir-Champa|20|21.990|82.679|0
+Hatranka|Bemetara|20|21.736|81.370|0
+Hasda|Bemetara|20|21.190|81.461|0
+Halahuli|Raigarh|20|21.975|83.044|0
+Hikkam|Lahul And Spiti|26|32.246|78.035|0
+Haripur Khol|Sirmaur|26|30.461|77.388|0
+Hinner|Solan|26|30.970|77.105|0
+Hiran|Una|26|31.422|76.232|0
+Halmatpora|Kupwara|15|34.569|74.233|0
+Hanjiwera|Baramulla|15|34.140|74.597|0
+Hajin|Bandipora|15|34.292|74.619|0
+Harwan|Baramulla|15|34.384|74.433|0
+Halqa|Jammu|15|32.763|74.706|0
+Hanoo|Leh Ladakh|33|34.592|76.763|0
+Hari|Poonch|15|33.474|74.309|1
+Hari Budha|Poonch|15|33.474|74.309|1
+Hari Marhote|Poonch|15|33.474|74.309|1
+Hardtour|Anantnag|15|33.805|75.134|1
+Hiller Arahama|Anantnag|15|33.805|75.134|1
+Hiller Shahabad|Anantnag|15|33.805|75.134|1
+Haripora|Ganderbal|15|34.290|74.836|0
+Hari Gaiwan|Ganderbal|15|34.221|74.779|1
+Hartrian|Udhampur|15|32.926|75.144|1
+Horladih|Dhanbad|18|23.796|86.430|0
+Hesla|Giridih|18|24.400|85.520|0
+Hardia|Giridih|18|24.681|85.944|0
+Hathab|Bhavnagar|5|21.595|72.271|0
+Hoidad|Bhavnagar|5|21.617|72.244|0
+Habukvad|Bhavnagar|5|21.426|72.022|0
+Hajamchora|Jamnagar|5|22.680|70.420|0
+Hadatoda|Jamnagar|5|22.640|70.130|0
+Haripar|Jamnagar|5|22.270|70.000|0
+Hadmatiya Vishal|Junagadh|5|21.615|70.582|0
+Hamirpar|Kachchh|5|22.512|70.710|0
+Halra|Kachchh|5|23.411|70.453|0
+Halapar|Kachchh|5|23.023|69.113|0
+Hajapar|Kachchh|5|23.136|69.770|0
+Hadmatiya|Morbi|5|23.084|70.396|0
+Hirapar|Morbi|5|22.101|70.698|0
+Hathoda|Tapi|5|21.513|74.149|0
+Hiravadi|Tapi|5|20.976|73.835|0
+Haripur|Tapi|5|21.193|73.749|0
+Holkunda|Kalaburagi|2|17.530|76.970|0
+Hongunta|Kalaburagi|2|17.060|76.990|0
+Hiremudnoor|Yadgir|2|16.600|76.490|0
+Hunsihole|Yadgir|2|16.380|76.640|0
+Hireanur|Yadgir|2|16.570|77.180|0
+Handarki|Kalaburagi|2|16.970|77.230|0
+Hirealoor|Kalaburagi|2|16.970|77.160|0
+Hattigudur|Yadgir|2|16.600|76.880|0
+Havanagi|Haveri|2|14.729|75.202|0
+Hotanahalli|Haveri|2|14.886|75.137|0
+Hungund|Haveri|2|14.910|75.173|0
+Hullatti|Haveri|2|14.486|75.487|0
+Hosakatti|Haveri|2|14.343|75.511|0
+Hirebidari|Haveri|2|14.639|75.808|0
+Huralikoppi|Haveri|2|14.923|75.347|0
+Hiremanakatti|Haveri|2|15.054|75.212|0
+Harwada|Uttara Kannada|2|14.731|74.265|0
+Heble|Uttara Kannada|2|14.022|74.505|0
+Holangadde|Uttara Kannada|2|14.451|74.382|0
+Hodkeshirur|Uttara Kannada|2|14.384|74.513|0
+Honmav|Uttara Kannada|2|14.417|74.411|0
+Hosur Siddapur|Raichur|2|16.340|76.790|0
+Hosur|Raichur|2|15.900|76.950|0
+Harvi|Raichur|2|16.070|77.060|0
+Hanamapur|Raichur|2|15.970|77.290|0
+Hirebhergi|Raichur|2|15.763|76.506|0
+Huttigudda|Raichur|2|15.789|76.559|0
+Hosapete|Raichur|2|16.252|77.323|0
+Hallibail|Uttara Kannada|2|14.492|74.463|1
+Hullunde|Uttara Kannada|2|14.492|74.463|1
+Hasangi|Uttara Kannada|2|14.492|74.463|1
+Hosapete|Uttara Kannada|2|14.492|74.463|1
+Handi|Chikkamagaluru|2|13.183|75.674|0
+Hemmakki|Chikkamagaluru|2|13.232|75.435|0
+Hiremagalur|Chikkamagaluru|2|13.304|75.796|0
+Halase|Chikkamagaluru|2|13.118|75.653|0
+Honnenahalli|Chikkamagaluru|2|13.609|76.231|0
+Hulikere|Chikkamagaluru|2|13.387|75.959|0
+Hirekodige|Chikkamagaluru|2|13.589|75.318|0
+Hosakoppa|Chikkamagaluru|2|13.481|75.306|0
+Honnekodige|Chikkamagaluru|2|13.566|75.538|0
+Hulithotlu|Chitradurga|2|14.021|76.535|0
+Hireguntanur|Chitradurga|2|14.215|76.283|0
+Hebbal|Davangere|2|14.284|75.920|1
+Heggatta|Hassan|2|13.170|76.330|0
+Hebbalu|Hassan|2|13.200|75.920|0
+Honnenahalli|Hassan|2|12.950|76.550|0
+Hebbale|Hassan|2|12.810|76.120|0
+Halasulige|Hassan|2|12.970|75.810|0
+Heggadihalli|Hassan|2|12.680|76.030|0
+Hulikallu|Hassan|2|12.700|76.040|0
+Hongadahalla|Hassan|2|12.790|75.700|0
+Hongere|Hassan|2|12.950|76.200|0
+Hysodlur|Kodagu|2|12.017|75.875|0
+Haradur|Kodagu|2|12.489|75.827|0
+Hosahudya|Chikkaballapura|2|13.802|77.773|0
+Hampasandra|Chikkaballapura|2|13.743|77.752|0
+HEMARALAHALLI|Chikkaballapura|2|13.278|77.910|0
+Hirenagavalli|Chikkaballapura|2|13.627|77.758|0
+Hulibele|Kolar|2|13.009|78.166|0
+Hirekattigenahalli|Chikkaballapura|2|13.303|78.044|0
+Hongenahalli|Kolar|2|13.049|77.991|0
+Hassandahalli|Kolar|2|12.889|78.025|0
+Hebbani|Kolar|2|13.283|78.564|0
+Hanakere|Mandya|2|12.535|76.870|1
+Hosakere|Mandya|2|12.535|76.870|1
+Hallegere|Mandya|2|12.535|76.870|1
+Hemmanahalli|Mandya|2|12.535|76.870|1
+Hosur mandya|Mandya|2|12.535|76.870|1
+Hariharapura|Mandya|2|12.535|76.870|1
+Hulikere|Mandya|2|12.535|76.870|1
+Honnenahalli|Mandya|2|12.535|76.870|1
+Honnavara|Mandya|2|12.535|76.870|1
+Hingalla|Bharuch|5|21.815|73.000|0
+Hajarpura|Narmada|5|21.890|73.480|0
+Heranj|Kheda|5|22.819|72.939|0
+Hirapur|Mahisagar|5|22.396|73.717|0
+Hirapur|Panch Mahals|5|23.168|73.936|0
+Harsani|Surat|5|21.481|73.179|0
+Harni|Vadodara|5|15.593|73.260|1
+Harnaul|Yamunanagar|12|30.244|77.190|1
+Haluwas|Bhiwani|12|28.716|76.141|0
+Hathbay|Gariyaband|20|20.573|82.230|0
+Hatodbazar|Baloda Bazar|20|21.500|81.500|0
+Hathibahra|Mahasamund|20|21.500|81.200|0
+Hiranki|North|1|28.798|77.130|0
+Hastal Village|West|1|28.638|77.049|0
+Hasanpur|Banas Kantha|5|24.267|72.560|0
+Haripur|Amreli|5|21.616|71.443|0
+Hirwari|Nuh|12|28.248|77.066|1
+Hajrawan Khurd|Fatehabad|12|29.508|75.454|0
+Haibatpur|Hisar|12|29.225|76.139|0
+Hanspur|Fatehabad|12|29.685|75.576|0
+Hassangarh|Hisar|12|29.507|76.338|0
+Habuana|Sirsa|12|29.546|74.975|1
+Hathwala|Jind|12|29.475|76.191|1
+Hanori|Karnal|12|29.590|76.110|0
+Himgiri|Chamba|26|32.538|75.965|0
+Har|Kangra|26|32.145|76.029|0
+Hatli Jamwala|Kangra|26|32.319|75.931|0
+Hangloh|Kangra|26|32.051|76.274|1
+Harsour|Hamirpur|26|31.471|76.505|0
+Hanoh|Hamirpur|26|31.669|76.687|0
+Hurla|Kullu|26|31.870|77.300|0
+Halewadi|Kolhapur|0|16.685|74.251|1
+Holi|Ratnagiri|0|16.656|73.518|0
+Haripur|Sangli|0|16.820|74.610|0
+Hingangaon Bk|Sangli|0|17.300|74.330|0
+Hingangaon Khurd|Sangli|0|17.320|74.400|0
+Hingangade|Sangli|0|17.260|74.710|0
+Hirlewadi|Sindhudurg|0|16.186|73.447|0
+Humarmala|Sindhudurg|0|16.081|73.705|0
+Het|Sindhudurg|0|16.582|73.777|0
+Hodgaon|Raigad|0|18.232|73.307|0
+Hinglud|Thane|0|19.539|73.588|0
+Hamarapur|Palghar|0|19.700|72.951|0
+Hartala|Amravati|0|20.920|77.580|0
+Hirabambai|Amravati|0|21.360|76.810|0
+Hatru|Amravati|0|21.680|77.340|0
+Hiwara Khurd|Buldhana|0|20.328|76.573|0
+Hirdao|Buldhana|0|19.964|76.546|0
+Hiwara BK|Buldhana|0|20.140|76.563|0
+Halodandi (m)|Gadchiroli|0|19.500|80.710|0
+Hirekalale|Mandya|2|12.535|76.870|1
+Haravu|Mandya|2|12.535|76.870|1
+Halebeedu|Mandya|2|12.535|76.870|1
+Haradur|Mysuru|2|12.308|76.637|1
+Hussainpura|Mysuru|2|12.308|76.637|1
+Hosakote|Mysuru|2|12.308|76.637|1
+Hirekyathanahalli|Mysuru|2|12.308|76.637|1
+Hebbathur|Mysuru|2|12.308|76.637|1
+Honnenahalli|Mysuru|2|12.308|76.637|1
+Hadanur|Mysuru|2|12.308|76.637|1
+Hanumanalu|Mysuru|2|12.308|76.637|1
+Hebbasur|Chamarajanagara|2|12.047|77.110|1
+Hosa Alagodu|Mysuru|2|12.308|76.637|1
+Hyakanur|Mysuru|2|12.308|76.637|1
+Hirikati|Chamarajanagara|2|12.047|77.110|1
+Hongalli|Chamarajanagara|2|12.047|77.110|1
+Haradanahalli|Mysuru|2|12.308|76.637|1
+Heggavady|Chamarajanagara|2|12.047|77.110|1
+Hosabettu|Dakshina Kannada|2|13.029|75.007|0
+Hirebandady|Dakshina Kannada|2|12.811|75.268|0
+Hulikal|Shivamogga|2|13.730|75.020|0
+Hosa Agrahara|Shivamogga|2|13.610|75.250|0
+Hadonahalli|Shivamogga|2|14.060|75.730|0
+Heddaripura|Shivamogga|2|13.930|75.270|0
+Hadigallu|Shivamogga|2|13.830|75.230|0
+Harohithlu|Shivamogga|2|13.960|75.340|0
+Hanagere|Shivamogga|2|13.840|75.400|0
+Hadavanahalli|Tumakuru|2|13.275|76.717|0
+Honnebagi|Tumakuru|2|13.416|76.625|0
+Hulihalli|Tumakuru|2|13.330|76.387|0
+Halevoor|Tumakuru|2|13.666|76.647|0
+Honnenahalli|Tumakuru|2|13.061|77.028|0
+Hagalawadi|Tumakuru|2|13.079|76.755|0
+Hosakere|Tumakuru|2|13.658|77.215|0
+Handanahalli|Tumakuru|2|13.004|76.908|0
+Honnavalli Road|Tumakuru|2|13.258|76.479|0
+Hanumanahalli|Tumakuru|2|13.523|77.101|0
+Hunsekatte|Tumakuru|2|13.721|77.235|0
+Halenahalli|Tumakuru|2|13.819|77.313|0
+Haldodderi|Tumakuru|2|13.459|77.068|0
+Halanur|Tumakuru|2|13.342|77.039|0
+Halnadu|Udupi|2|13.632|74.782|0
+Hardallimandalli|Udupi|2|13.579|74.816|0
+Heskethur|Udupi|2|13.553|74.776|0
+Herur|Udupi|2|13.412|74.745|0
+Hottal|Nanded|0|18.479|77.562|0
+Hungunda|Nanded|0|18.808|77.819|0
+Hadoli|Nanded|0|18.873|77.192|0
+Hardaf|Nanded|0|19.865|78.059|0
+Hingani|Nanded|0|19.750|77.875|0
+Halni|Nanded|0|18.461|77.306|0
+Haste|Nashik|0|20.336|73.675|0
+Hatrundi (Surgana)|Nashik|0|20.300|73.490|0
+Helamb|Latur|0|18.262|77.082|0
+Hadga|Latur|0|18.129|76.750|0
+Halki|Latur|0|18.371|76.750|1
+Harangul KH|Latur|0|18.378|76.503|0
+Hasegaon|Latur|0|18.378|76.503|0
+Hadongri|Osmanabad|0|18.450|75.676|0
+Hatta B.O AUNDHA|Hingoli|0|19.331|76.946|0
+Hayatnagar|Hingoli|0|19.275|77.067|0
+Harangul|Parbhani|0|18.907|76.651|0
+Holgira|Hingoli|0|19.783|76.760|0
+Henglep|Churachandpur|24|24.422|93.539|0
+Hundung|Ukhrul|24|25.084|94.357|0
+Hauruang|Aizawl|22|22.877|92.714|0
+Hrangchalkawn|Aizawl|22|22.850|92.794|0
+HLUMTE|Aizawl|22|23.726|92.719|1
+Hrianghmun|Saitual|22|23.970|93.291|0
+HRIANGTLANG|Serchhip|22|23.341|92.943|1
+Hmuntha|Serchhip|22|23.493|92.943|0
+Hening Kunglwa|Peren|27|25.663|93.777|0
+Hakhizhe|Dimapur|27|25.926|93.921|0
+Heroor|Kasaragod|19|12.649|74.966|0
+Hosabettu|Kasaragod|19|12.714|74.887|0
+HARDOLI|Balaghat|9|21.780|80.214|1
+Hirdenagar|Mandla|9|22.556|80.413|0
+Harratola|Mandla|9|22.941|80.456|1
+Hatta|Tikamgarh|9|24.134|79.601|0
+Hanotiya|Chhindwara|9|22.191|78.582|0
+Hirankheda|Hoshangabad|9|22.706|77.767|1
+Hiranpur|Narsinghpur|9|22.946|79.188|1
+Hardi|Rewa|9|24.537|81.304|0
+Hardua|Rewa|9|24.537|81.304|0
+Hati|Satna|9|24.579|81.832|0
+Hatia|Satna|9|24.579|81.832|0
+Hardua|Satna|9|24.579|80.832|0
+Hirapur|Sagar|9|24.367|79.214|0
+Haiki|Sidhi|9|24.370|81.730|1
+Hinauti|Sidhi|9|24.370|81.730|1
+Harsili|Raisen|9|23.010|78.154|0
+Hatnapur|Raisen|9|23.347|78.992|0
+Hedri|Dhar|9|22.377|75.312|0
+Hathibhar|Katni|9|23.716|79.815|0
+Hadarhata|Katni|9|23.734|80.816|0
+Harduwa|Katni|9|24.060|80.773|0
+Haidarpur|Burhanpur|9|21.494|76.536|0
+Hamirgarh|Mandsaur|9|24.541|75.707|0
+Hanspur|Neemuch|9|24.477|75.144|0
+Haraswat|Alirajpur|9|22.000|74.000|0
+Harinagar|Jhabua|9|22.777|74.590|1
+Hatpiplia|Ratlam|9|23.720|75.370|0
+HIVARA MO.|Chandrapur|0|19.580|79.630|0
+Hirdamali|Gondia|0|21.373|80.204|0
+Hiwara|Wardha|0|20.539|78.324|0
+Hingani|Wardha|0|20.837|78.709|0
+Hatgaon|Ahmednagar|0|19.330|75.550|0
+Halgaon|Ahmednagar|0|18.550|75.260|0
+Hasnapur|Ahmednagar|0|19.170|75.170|0
+Hanga|Ahmednagar|0|18.910|74.440|0
+Hole|Solapur|0|17.765|75.300|0
+Hingniberdi|Pune|0|18.463|74.579|0
+Hivare|Pune|0|18.769|74.130|0
+Harni|Pune|0|18.189|74.118|0
+Helwak|Satara|0|17.377|73.901|0
+Hotgigaon|Solapur|0|17.557|75.958|0
+Hattur|Solapur|0|17.548|75.893|0
+Hasta|Aurangabad|0|20.267|75.133|0
+Hastepokhari|Jalna|0|19.614|75.785|0
+Hivra Roshangaon|Jalna|0|19.181|75.754|0
+Hatti|Aurangabad|0|20.273|75.618|0
+Hingni BK|Beed|0|18.928|76.260|0
+Harichanra Pimpri|Beed|0|19.056|76.071|0
+Hingona|Jalgaon|0|20.882|75.250|1
+Hisale|Dhule|0|21.267|75.100|0
+Hingona Kh|Jalgaon|0|20.536|75.116|0
+Hasnabad|Sehore|9|23.067|77.143|1
+Hakimabad|Sehore|9|23.067|77.143|1
+Hinotia|Guna|9|24.730|77.460|0
+Hastinapur|Gwalior|9|26.167|78.453|0
+Heerapura (lahar)|Bhind|9|26.248|78.934|0
+Herwad|Kolhapur|0|16.685|74.251|1
+Haldi|Kolhapur|0|16.685|74.251|1
+Hera|Kolhapur|0|16.685|74.251|1
+Hitni|Kolhapur|0|16.685|74.251|1
+Hasur Sasgiri|Kolhapur|0|16.685|74.251|1
+Hiralge|Kolhapur|0|16.685|74.251|1
+Hadalage|Kolhapur|0|16.685|74.251|1
+Hardo Jhande|Gurdaspur|11|31.790|75.150|0
+Hardorwal|Gurdaspur|11|31.920|74.930|0
+Harpura Dhandoi|Gurdaspur|11|31.754|75.174|0
+Hara|Pathankot|11|32.330|75.800|0
+Harse Mansar|Hoshiarpur|11|31.990|75.620|0
+Handwal|Hoshiarpur|11|31.250|75.450|0
+Hoshiarpur Kalota|Hoshiarpur|11|31.514|75.911|0
+Hakimpur|Shahid Bhagat Singh Nagar|11|31.119|75.956|0
+Hazara|Jalandhar|11|31.384|75.639|0
+Harrajpura|Ajmer|8|26.091|74.464|0
+Hinglat|Pratapgarh|8|23.753|74.801|0
+Hathai|Dungarpur|8|23.895|73.895|0
+Harigarh|Jhalawar|8|24.662|76.264|0
+Harnawda|Jhalawar|8|24.027|75.849|0
+Hana Heri|Baran|8|24.490|76.940|0
+Hingonia|Kota|8|25.156|76.060|1
+Hingi|Kota|8|24.860|76.320|0
+Harchandera|Tonk|8|26.126|75.894|0
+Harinapali|Sonepur|13|20.962|83.937|0
+Hatura|Dhenkanal|13|20.690|85.211|0
+Haladiabahal|Dhenkanal|13|20.788|85.350|0
+Hunda|Kendujhar|13|21.400|85.665|0
+Haladharpur|Kendujhar|13|21.628|85.745|0
+Hirma|Jharsuguda|13|21.791|83.984|0
+Hindola|Ganjam|13|19.611|84.739|0
+Haripur Burudi|Ganjam|13|19.483|85.086|0
+Hottapur|Ganjam|13|19.502|84.853|0
+Hadubhangi|Gajapati|13|18.816|83.942|0
+Hatikhoj|Kalahandi|13|20.297|83.396|0
+Hanjariaguda|Malkangiri|13|18.230|82.058|1
+Huker|Tuensang|27|26.050|94.695|0
+Hak|Tuensang|27|26.306|94.773|0
+Hadra|Gomati|25|23.541|91.492|1
+Hollongi Chariali|Papum Pare|31|26.574|93.353|0
+Hukanjuri|Tirap|31|27.113|95.453|0
+Hime|Lower Siang|31|27.334|94.221|0
+Harang|Kurung Kumey|31|27.543|93.253|0
+Ha|Kurung Kumey|31|28.420|93.472|0
+Harincherra|Dhalai|25|23.906|91.991|1
+Hmungchuan|North Tripura|25|24.379|92.165|1
+Hadrai|Khowai|25|23.979|91.596|1
+Hatibel|South Garo Hills|28|25.200|90.861|0
+Haladiapada|Baleshwar|13|21.702|87.077|0
+Hodu|Barmer|8|25.611|71.758|0
+Hansera|Bikaner|8|28.439|73.640|0
+Hiyadesar|Bikaner|8|27.610|73.343|0
+Hadyal Village|Churu|8|28.491|75.200|0
+Hansiyawas|Churu|8|28.833|75.417|0
+Hansasari|Jhunjhunu|8|28.196|75.309|0
+Hameeron Ki Basti|Jaisalmer|8|26.870|70.300|0
+Hariyasar|Jaisalmer|8|26.491|71.655|0
+Hariada|Jodhpur|8|26.184|73.499|0
+Hariyadhana|Jodhpur|8|26.383|73.544|0
+Himmatpura|Jodhpur|8|26.347|72.327|0
+Harsolav|Nagaur|8|26.717|73.709|0
+Hemliyawas Kala|Pali|8|25.762|73.599|0
+Hemawas|Pali|8|25.767|73.350|0
+Haripur|Pali|8|26.027|74.037|0
+Hudera|Sikar|8|28.009|74.834|0
+Hanumantheertham|Krishnagiri|4|11.870|78.380|0
+Hulical|The Nilgiris|4|11.320|76.773|0
+Haripur|Baleshwar|13|21.259|86.386|0
+Harianka|Kendrapara|13|20.454|86.302|0
+Harianta|Cuttack|13|20.541|85.970|0
+Harisinghpur|Jagatsinghapur|13|20.296|86.271|0
+Haripur|Mayurbhanj|13|21.813|87.164|0
+Haldia (Baripada)|Mayurbhanj|13|22.041|86.703|0
+Harekrushnapur|Mayurbhanj|13|21.842|87.039|0
+Halda|Mayurbhanj|13|21.812|86.714|1
+Harichandanpur|Khordha|13|19.851|85.226|0
+Hariharpur|Nayagarh|13|20.025|85.083|0
+HATIBEDA|Nabarangpur|13|19.410|82.376|0
+Haridaguda|Koraput|13|18.858|82.683|1
+Hataguda|Koraput|13|18.699|82.863|0
+Hatimunda|Kandhamal|13|19.693|84.078|0
+Handesera|S.A.S Nagar|11|30.692|76.698|0
+Harayu Khurd|Patiala|11|29.920|76.010|0
+Hargana|Fatehgarh Sahib|11|30.740|76.360|0
+Harlalpur|Fatehgarh Sahib|11|30.640|76.360|0
+Hassanpur|Sangrur|11|30.132|75.884|1
+Haryau|Sangrur|11|30.132|75.884|1
+Himtana|Malerkotla|11|30.453|75.867|0
+Herike|Sangrur|11|30.132|75.884|1
+Hiron Kalan|Mansa|11|30.118|75.629|0
+Hasta Kalan|Fazilka|11|30.374|74.035|0
+Hamirpur|Tonk|8|26.206|75.688|1
+Hinta|Udaipur|8|24.570|74.170|0
+Hasanpur|Alwar|8|27.568|76.624|1
+Hameerka|Alwar|8|27.247|76.185|0
+Hathbai|Dholpur|8|26.845|78.037|0
+Hishamada|Bharatpur|8|27.065|77.158|0
+Hansmahal|Jaipur|8|26.900|75.790|1
+Habaspura|Jaipur|8|26.014|75.101|0
+Heerapura|Jaipur|8|26.890|75.728|0
+Hathal|Sirohi|8|24.667|72.628|0
+Hindor|Ganganagar|8|29.087|73.936|0
+Hasnapur|Sitapur|7|27.494|80.997|0
+Hargaon ND|Sitapur|7|27.767|80.733|0
+Hanumanganj|Sultanpur|7|26.256|82.122|1
+Harthua Babhanpur|Sultanpur|7|26.237|82.073|0
+Haji Patti|Sultanpur|7|26.154|81.814|0
+Hardaspur|Sultanpur|7|26.140|82.227|0
+Haza|Dehradun|21|30.702|77.870|0
+Harawala|Dehradun|21|30.317|78.003|0
+Haldwari|Dehradun|21|30.086|78.268|0
+Haripur Kalan|Dehradun|21|30.020|78.210|0
+Hallumajra|Haridwar|21|29.960|77.830|0
+Haldi Udham Singh Nagar|Udam Singh Nagar|21|29.037|79.447|0
+Hanumanti|Pauri Garhwal|21|29.807|78.609|0
+Hadiyanakholi|Tehri Garhwal|21|30.430|78.658|0
+Hudoli|Uttar Kashi|21|30.837|78.109|0
+Hadipur|24 Paraganas North|3|22.673|88.685|0
+Harioka|Birbhum|3|24.150|87.765|0
+Hilora|Birbhum|3|24.497|87.967|0
+Harinsingha|Birbhum|3|23.995|87.609|0
+Hatora|Birbhum|3|23.840|87.619|0
+Hatinagar|Murshidabad|3|24.105|88.252|0
+Hasanpur|Murshidabad|3|24.081|87.910|0
+Hatisala|Nadia|3|23.640|88.500|0
+Hanspukuria|Nadia|3|23.700|88.510|0
+Haldipara|Nadia|3|23.326|88.612|0
+Humaniapota|Nadia|3|23.137|88.686|0
+Hironmoypur|24 Paraganas South|3|22.122|88.679|0
+Hentalkhali|24 Paraganas South|3|22.471|88.160|0
+Haradhan Pur|24 Paraganas South|3|22.742|88.141|0
+Hardamnagar|Maldah|3|25.011|88.141|0
+Hanumanganj|Ballia|7|25.800|84.140|0
+Hariharganj|Fatehpur|7|26.147|80.594|0
+Harakhpur Kotwa|Pratapgarh|7|21.455|81.365|0
+Hathiyarkalan|Varanasi|7|25.494|83.013|0
+Hariharpur|Varanasi|7|25.350|82.820|0
+Haraulia|Bareilly|7|28.230|79.430|0
+Hurhuri|Bareilly|7|28.505|79.406|0
+Hussainpur|Bijnor|7|29.552|78.141|0
+Haijarpur|Bijnor|7|29.368|78.423|0
+Hirawali|Bijnor|7|29.164|78.375|1
+Hatsa|Budaun|7|28.304|78.971|0
+Hazratpur|Budaun|7|27.890|79.425|0
+Hariharpur|Hardoi|7|27.449|80.340|0
+Hilwari|Baghpat|7|29.060|77.280|0
+Halalpur|Saharanpur|7|30.000|77.529|0
+Hasanpur Kalan|Meerut|7|28.894|77.872|0
+Hathipur Chandoi|Moradabad|7|28.663|78.353|0
+Hamidabad|Rampur|7|28.611|79.170|0
+Hari Nagar|Muzaffarnagar|7|29.642|77.892|0
+Hind|Shamli|7|29.532|77.375|0
+Halwana|Saharanpur|7|30.039|77.744|0
+Harora|Saharanpur|7|29.995|77.679|0
+Hatgaon|Shahjahanpur|7|27.884|79.912|0
+Hira Patti|Azamgarh|7|25.950|82.650|1
+Hardaspur|Azamgarh|7|25.950|82.650|1
+Hamid Pur|Mau|7|25.949|83.550|1
+Hardi|Bahraich|7|27.558|81.389|0
+Hariharpur|Bahraich|7|27.461|81.656|0
+Hempur|Shravasti|7|27.709|82.231|0
+Hathaunj|Ballia|7|25.870|83.770|0
+Hariahan Kalan|Ballia|7|25.740|84.380|0
+Hajauli|Ballia|7|25.840|83.980|0
+Hiyaroopur|Basti|7|27.126|82.236|0
+Haribanshpur|Basti|7|26.754|82.582|0
+Hundrakunwar|Basti|7|26.872|82.513|0
+Hatwa|Sant Kabeer Nagar|7|26.910|82.925|0
+Haldhar Mau|Gonda|7|27.145|81.779|0
+Hata Buzurg|Gorakhpur|7|26.512|83.279|0
+Hariharpur|Gorakhpur|7|26.663|83.003|0
+Harpur Budhat|Gorakhpur|7|26.759|83.214|0
+Harpurtiwari|Maharajganj|7|26.984|83.556|0
+Hatgachhi|Dinajpur Uttar|3|25.520|88.160|0
+Hemtabad|Dinajpur Uttar|3|25.165|88.140|0
+Holidana|Dinajpur Dakshin|3|25.300|88.570|0
+Hirapur|Bankura|3|23.665|86.933|0
+Hijaldiha|Bankura|3|23.047|87.447|0
+Harialgara|Bankura|3|22.981|86.782|0
+Hatbele|Purba Bardhaman|3|23.240|88.250|0
+Hatbaincha|Medinipur East|3|21.881|87.657|0
+Haludbari|Medinipur East|3|21.903|87.889|0
+Haldia Patna|Medinipur East|3|21.926|87.836|0
+Hiatpur|Hooghly|3|22.800|87.900|0
+Harishchak|Hooghly|3|22.660|87.870|0
+Hatni|Hooghly|3|22.890|88.390|0
+Harit|Hooghly|3|22.950|88.390|0
+Harishnagar|Hooghly|3|22.815|88.234|0
+Haturia|Howrah|3|22.316|88.291|0
+Hantal Anantabati|Howrah|3|22.639|88.144|0
+Harishpur|Howrah|3|23.029|88.733|0
+Hatgacha|Howrah|3|22.575|88.140|1
+Harekrishnapur|Medinipur West|3|22.607|87.725|0
+Harirajpur|Medinipur West|3|22.607|87.725|0
+Harishpur|Medinipur West|3|22.330|87.318|0
+Harchandkhera|Kanpur Nagar|7|26.244|80.430|0
+Hadha|Unnao|7|26.424|80.528|0
+Harrai|Barabanki|7|27.044|81.172|0
+Hakami|Barabanki|7|26.774|81.526|0
+Hazratpur|Barabanki|7|27.201|81.208|0
+Husainpur|Ambedkar Nagar|7|26.360|82.583|0
+Hardoiya|Ayodhya|7|26.601|81.927|0
+Hathigo|Ayodhya|7|26.476|82.129|0
+Hasanpur|Hapur|7|28.724|78.285|0
+Hasanpur Bhowapur|Ghaziabad|7|28.641|77.319|0
+Hafizpur Ubarpur|Hapur|7|28.677|77.760|0
+Hosdarpur Garhi|Hapur|7|28.724|77.850|0
+Haidarpur|Hapur|7|28.869|78.045|0
+Hamirmau|Rae Bareli|7|26.078|80.900|0
+Highwavys|Theni|4|9.631|77.355|0
+Hanumanthapuram|Thiruvarur|4|11.330|79.730|0
+Hardoi|Etawah|7|26.930|79.071|0
+Harchandpur|Jalaun|7|26.261|79.170|0
+Hayatpur|Mathura|7|27.470|77.690|0
+Harnaul|Mathura|7|27.470|77.690|0
+Harraipur|Kaushambi|7|25.453|81.827|0
+Hetapur|Prayagraj|7|25.453|81.827|0
+Harpur|Na|36|19.268|80.991|1
+Harbaspur|Jaunpur|7|26.580|82.580|0
+Hathwani|Sonbhadra|7|24.210|83.250|0
+Haran Khudi|Mirzapur|7|24.680|82.735|0
+Hargarh Bazar|Mirzapur|7|25.204|82.295|0
+Hallia|Mirzapur|7|24.918|82.314|0
+Hardi Gulalpur|Mirzapur|7|24.734|82.429|0
+Hansipur|Mirzapur|7|25.159|82.868|0
+Hariharpur Bedauli|Mirzapur|7|25.147|82.585|0
+Holipura|Agra|7|26.000|78.000|0
+Hasanpur|Agra|7|27.286|78.069|0
+HNKhera|Agra|7|27.017|78.124|0
+Hastpur Chandfari|Aligarh|7|27.774|77.984|0
+Haranpur Kalan|Aligarh|7|28.014|78.591|0
+Hardoi|Aligarh|7|27.952|78.468|0
+Hetalpur|Aligarh|7|28.007|77.628|0
+Hazipur|Bulandshahr|7|28.629|78.119|0
+Harchana|Bulandshahr|7|28.525|77.794|0
+Harsena|Kasganj|7|27.890|78.580|0
+Hathodaban|Kasganj|7|27.670|79.950|0
+Hindipith|Deoghar|18|24.490|86.691|0
+H A Farm|Bengaluru Urban|2|13.030|77.587|0
+Hebbal Kempapura|Bengaluru Urban|2|13.049|77.605|0
+H K P Road|Bengaluru Urban|2|12.155|78.012|0
+Hessarghatta|Bengaluru Urban|2|13.134|77.479|0
+Harohalli|Ramanagara|2|12.681|77.475|0
+Honganur|Ramanagara|2|12.609|77.221|0
+Hunnur|Bagalkot|2|16.181|75.699|0
+Hosur S.O (Belagavi)|Belagavi|2|15.852|74.511|0
+Hindawadi|Belagavi|2|15.839|74.512|0
+Hosapete Patel Nagar|Ballari|2|15.274|76.378|0
+Halbarga|Bidar|2|17.590|77.190|0
+Hallikhed (B)|Bidar|2|17.912|77.519|0
+Huvin Hippargi|Vijayapura|2|16.557|76.076|0
+Hulkoppa|Dharwad|2|15.313|74.914|0
+Hubballi Bengeri|Dharwad|2|15.369|75.146|0
+Hubballi Eng College|Dharwad|2|15.368|75.123|0
+Hubballi Sarafkatta|Dharwad|2|15.341|75.143|0
+Hubballi Tabibland|Dharwad|2|15.346|75.148|0
+Hanamsagar|Koppal|2|15.870|76.044|0
+Hunasgi|Yadgir|2|16.270|76.310|0
+Haveri B.S.|Haveri|2|14.789|75.399|0
+Hulgur|Haveri|2|15.087|75.289|0
+Hiregutti|Uttara Kannada|2|14.417|74.423|0
+Hosad|Uttara Kannada|2|14.264|74.487|0
+Hutti|Raichur|2|16.194|76.652|0
+Haliyal|Uttara Kannada|2|14.492|74.463|1
+Hariharapura|Chikkamagaluru|2|13.520|75.300|0
+Harihara|Davangere|2|14.469|75.920|0
+Hallymysore|Hassan|2|13.047|76.577|0
+Hudikeri|Kodagu|2|12.086|75.942|0
+Hampapura (H D Kote)|Mysuru|2|12.122|76.480|0
+Haradanahalli|Chamarajanagara|2|11.878|76.955|0
+Hangala|Chamarajanagara|2|11.745|76.649|0
+Holehonner|Shivamogga|2|13.987|75.691|0
+Harnahalli|Shivamogga|2|14.787|75.988|0
+Hosanagar|Shivamogga|2|13.916|75.067|0
+Hithla|Shivamogga|2|12.920|75.560|0
+Hejmadi|Udupi|2|13.108|74.779|0
+Hmt Colony|Ernakulam|19|10.043|76.329|0
+H.E. Hospital|Bhopal|9|23.210|77.444|0
+Hoshangabad City|Hoshangabad|9|22.761|77.716|0
+Hathital|Jabalpur|9|23.150|79.924|0
+Howbagh|Jabalpur|9|23.153|79.933|0
+Hazira Chowk|Gwalior|9|26.231|78.322|0
+Hatkalangada|Kolhapur|0|16.745|74.427|0
+Hanuman Road|Mumbai Suburban|0|19.103|72.852|0
+Haines Road|Mumbai|0|18.977|72.824|0
+Hadpsar I.E.|Pune|0|18.508|73.917|0
+Hotgi|Solapur|0|17.562|75.988|0
+Hanegaon|Nanded|0|18.342|77.444|0
+Hrishyamukh|South Tripura|25|23.541|91.492|0
+Halahali|Dhalai|25|24.147|91.823|0
+Hatigarh S.O (Baleswar)|Baleshwar|13|20.502|86.923|0
+Hatta SO Kaimur Bhabua|Kaimur (Bhabua)|10|25.043|83.606|0
+Hajipur Chowk|Vaishali|10|25.892|85.331|0
+High Court Bilaspur|Bilaspur|20|22.018|82.100|0
+Hardi SO Raigarh|Raigarh|20|21.642|83.109|0
+Hathband|Baloda Bazar|20|20.894|81.599|0
+Hari Nagar Ashram|South East|1|28.570|77.260|0
+Hari Nagar BE Block|West|1|28.629|77.123|0
+Harij|Patan|5|15.593|72.329|1
+Harni Colony|Vadodara|5|15.593|73.260|1
+Hanuman Bhagda|Valsad|5|20.632|72.923|0
+Hisar Kty|Hisar|12|29.188|75.784|1
+Hathwala|Panipat|12|29.226|77.116|0
+Hissar Road Rohtak|Rohtak|12|28.406|76.216|0
+Hpbose Dharamsala|Kangra|26|32.051|76.274|1
+Harlog|Bilaspur|26|31.449|76.749|0
+Haripur SO Kullu|Kullu|26|32.149|77.173|0
+Hatkoti|Shimla|26|31.131|77.745|0
+Haroli|Una|26|31.422|76.233|0
+Hyderpora|Budgam|15|34.038|74.787|0
+Hamidganj|Palamu|18|24.034|84.050|0
+Haridaspur|Jajapur|13|20.852|86.329|0
+Humma|Ganjam|13|19.428|85.075|0
+Hambran|Ludhiana|11|30.936|75.670|0
+Hathur|Ludhiana|11|30.602|75.429|0
+Harike|Tarn Taran|11|31.170|74.940|0
+Hoshiarpur City|Hoshiarpur|11|31.535|75.915|0
+Harsauli|Alwar|8|27.866|76.630|0
+Harsora|Alwar|8|27.862|76.553|0
+HINGONIA|Jaipur|8|27.033|75.461|0
+Harsore|Nagaur|8|26.736|74.477|0
+Hindi Prachar Sabha|Chennai|4|13.034|80.239|0
+Hasthinapuram|Chengalpattu|4|12.068|80.235|0
+HALDHARPUR|Mau|7|25.940|83.550|0
+Haldi SO Ballia|Ballia|7|25.742|84.305|0
+Hainsar Bazar|Sant Kabeer Nagar|7|26.541|83.008|0
+Harraiya|Basti|7|26.793|82.470|0
+HANUMAN MANDIR|Deoria|7|26.210|83.260|0
+Hetimpur|Deoria|7|26.210|83.260|0
+Hbti|Kanpur Nagar|7|26.501|80.288|0
+Hns Nagar|Kanpur Nagar|7|26.467|80.303|0
+Hasanganj|Unnao|7|27.335|80.415|0
+Hanswar|Ambedkar Nagar|7|26.512|82.825|0
+Hindon Nagar|Ghaziabad|7|28.683|77.589|0
+H C Bench|Lucknow|7|26.873|81.012|0
+Hussainabad|Lucknow|7|26.868|80.908|0
+H E School|Lucknow|7|26.869|80.959|0
+Harbansganj|Amethi|7|26.244|81.465|0
+Husainganj SO Sitapur|Sitapur|7|27.487|80.995|0
+H A L Korwa|Amethi|7|26.214|81.821|0
+Hasanpur SO Sultanpur|Sultanpur|7|26.275|82.006|0
+Halduchaur|Nainital|21|29.112|79.524|0
+Hatkhola|Kolkata|3|22.597|88.361|0
+Hridaypur|24 Paraganas North|3|22.710|88.468|0
+Hetampur Rajbati|Birbhum|3|23.776|87.394|0
+Haltu|Kolkata|3|22.510|88.383|0
+Haridevpur|Kolkata|3|22.573|88.347|0
+Hatiara|24 Paraganas North|3|22.615|88.441|0
+Hariharpara|Murshidabad|3|24.043|88.425|0
+Hanskhali|Nadia|3|22.962|89.037|0
+Hazinagar|24 Paraganas North|3|22.910|88.410|0
+Hansuri|24 Paraganas South|3|21.658|88.658|0
+Hatuganj|24 Paraganas South|3|22.583|88.416|0
+Haddo|South Andamans|29|11.666|92.741|0
+Haldibari|Coochbehar|3|26.340|88.780|0
+Hosur S.O (Dharmapuri)|Krishnagiri|4|12.741|77.825|0
+Hapf Township|Tiruchirappalli|4|10.710|78.796|0
+Hadrukh|Jalaun|7|26.259|79.371|0
+Hassupura|Bijnor|7|29.133|78.436|0
+Hardoi Kutchery|Hardoi|7|27.398|80.133|0
+Hindupur Extns|Anantapur|14|14.721|77.400|1
+Hukumpeta|Alluri Sitharama Raju|14|18.154|82.692|0
+Hatigaon Chariali|Kamrup Metro|17|26.129|91.787|0
+Hengrabari|Kamrup Metro|17|26.151|91.798|0
+Hatikhira|Karimganj|17|24.868|92.360|0
+Harengajao|Dima Hasao|17|24.824|92.802|0
+Hatigarh S.O (Darrang|Udalguri|17|26.721|92.223|0
+Hayaghat Bilashpur|Darbhanga|10|26.022|85.898|0
+Harsiddhi|Purbi Champaran|10|26.913|84.140|0
+HDJain College|Bhojpur|10|25.549|84.655|0
+Hasan Bazar|Bhojpur|10|25.268|84.347|0
+Hulashganj|Jehanabad|10|25.083|85.145|0
+Halsi|Munger|10|25.033|86.053|0
+Hathidah|Patna|10|25.591|85.176|0
+Hizla|Purulia|3|23.041|86.426|0
+Hatimuri|Purulia|3|23.457|86.152|0
+Hinjuri Shyampur|Purulia|3|23.487|86.115|0
+Hensla|Purulia|3|23.279|86.259|0
+Hatiberia|Medinipur East|3|22.922|87.984|0
+Hijalberia|Medinipur East|3|22.358|88.192|0
+Haripur|Medinipur East|3|22.209|88.275|0
+Hamirpur HO HP Circle|Hamirpur|26|31.686|76.521|0
+Hasanparthy|Hanumakonda|6|18.072|79.521|0
+Husnabad|Siddipet|6|18.794|78.915|0
+Haveli Ghanpur|Medak|6|18.085|78.263|0
+Hadnur|Sangareddy|6|17.803|77.628|0
+Huda Resi. Complex|Ranga Reddy|6|17.353|78.535|0
+Hassannayunipalem|Palnadu|14|16.026|79.800|0
+Hussainnagaram|Palnadu|14|16.517|80.235|0
+Hanumoji Palem|Bapatla|14|15.836|80.223|0
+HANSADIH|Patna|10|25.223|85.021|0
+HATTA BO (CHENARI SO)|Rohtas|10|24.905|83.201|0
+Harnathpur|Kaimur (Bhabua)|10|25.082|83.517|0
+Hilalpur Madarpur|Vaishali|10|25.686|85.312|0
+Hingmeta|Na|36|19.213|80.754|0
+Hameergarh|Raipur|20|18.713|81.781|0
+Hulghat|Kanker|20|20.161|80.803|0
+Hatkarra|Raipur|20|20.240|81.260|0
+Hikul|Narayanpur|20|19.450|81.075|0
+Hariharpur|Kanker|20|20.024|81.643|0
+Hirri|Durg|20|21.309|81.244|0
+Honawandi|Raipur|20|20.078|81.793|0
+Hadigaon|Kondagaon|20|19.220|81.621|0
+Harditonakala|Bilaspur|20|22.007|82.169|0
+Hardi S|Janjgir-Champa|20|21.912|82.678|0
+Hasakothur|Nizamabad|6|18.835|78.511|0
+Hangarga|Nizamabad|6|18.792|77.873|0
+Hansa|Nizamabad|6|18.668|77.779|0
+Hangarga|Kamareddy|6|18.427|77.573|0
+Humnapur|Nizamabad|6|18.566|77.919|0
+Hazarigudem|Nalgonda|6|16.801|79.335|0
+HARSHAGUDA|Ranga Reddy|6|17.204|78.438|0
+Hanchanahal|Anantapur|14|15.660|77.410|0
+Honnur|Anantapur|14|14.950|77.260|0
+Havaligi|Anantapur|14|15.190|77.200|0
+Hatipara|Kamrup|17|26.113|91.343|0
+Hablaka|Kamrup|17|26.249|91.524|0
+Hudukhata|Barpeta|17|26.295|91.043|0
+Helana|Bajali|17|26.445|91.438|0
+Hailakandi College|Hailakandi|17|24.080|92.150|0
+Hilara Colony|Cachar|17|24.970|92.580|0
+Hmarkhawlin|Cachar|17|24.590|92.840|0
+Haflo R.S.|Dima Hasao|17|24.592|92.842|0
+Hazadisha|Dima Hasao|17|25.300|93.130|0
+Hoograjuli|Sonitpur|17|26.770|92.272|0
+Hasanpur|Begusarai|10|25.660|86.194|0
+Harnaraina|Purbi Champaran|10|26.691|85.169|0
+Hattapur|Madhubani|10|26.359|86.495|0
+Harri|Madhubani|10|26.359|86.495|0
+Haripur Baxi Tola|Madhubani|10|26.318|86.152|0
+Hasanbada|Konaseema|14|16.810|82.090|0
+Honjaram|Srikakulam|14|18.347|83.755|0
+Honnali|Srikakulam|14|18.920|84.464|0
+Harak Pathar|Dibrugarh|17|27.470|94.910|0
+Harabari|Dibrugarh|17|27.480|95.020|0
+Hollowdanga|Dhemaji|17|27.420|94.430|0
+Hatigarh|Dhemaji|17|27.600|94.760|0
+Hatilung|Lakhimpur|17|27.230|94.090|0
+Harmoti Merbil|Lakhimpur|17|27.120|93.930|0
+Hatichung|Nagaon|17|26.303|92.626|0
+Hindu Block|Hojai|17|26.117|92.867|0
+Hariamukh|Nagaon|17|26.228|92.520|0
+Hatipukhuri|Nagaon|17|26.448|92.660|0
+Hahpani|Golaghat|17|26.709|93.975|0
+Hollong Gutibari|Tinsukia|17|27.550|95.690|0
+Howrarpar|Dhubri|17|26.012|89.913|0
+Hatipota|Dhubri|17|26.553|90.522|0
+Haltugaon|Kokrajhar|17|26.556|90.254|0
+Hakamabil|Kokrajhar|17|26.483|90.168|0
+Harnahi|Muzaffarpur|10|26.283|85.101|0
+Hat Balrampur|Katihar|10|25.537|87.566|0
+HASIMPUR|Katihar|10|25.783|87.443|0
+Harirahi|Purnia|10|25.783|87.463|0
+Harda|Purnia|10|25.709|87.443|0
+HKala|Madhepura|10|25.929|86.791|0
+Hariharpur|Supaul|10|26.132|86.611|0
+Hansa|Samastipur|10|25.863|85.781|0
+Hirni|Darbhanga|10|25.863|85.781|0
+Harail|Samastipur|10|25.863|85.781|0
+Hatha|Muzaffarpur|10|25.863|85.781|0
+Hasulahi Deoria|Saran|10|25.807|84.686|0
+H Chandei|Sitamarhi|10|26.466|85.714|0
+H Dumma|Sheohar|10|26.587|85.240|0
+Harnahiya|Sheohar|10|26.587|85.240|0
+H Dularpur|Sitamarhi|10|26.522|85.524|1
+HARDIA|Siwan|10|26.319|84.459|0
+Hussaipurnand|Siwan|10|26.227|84.356|0
+Hakam|Siwan|10|26.220|84.358|0
+Harpur|Pashchim Champaran|10|27.103|84.211|0
+Hottebetta|Sri Sathya Sai|14|14.117|77.671|1
+Hattibelagallu|Kurnool|14|15.770|77.671|1
+Hebbatam|Kurnool|14|15.770|77.671|1
+Hampa|Kurnool|14|15.770|77.671|1
+Hosuru|Kurnool|14|15.770|77.671|1
+H.Khairvadi|Kurnool|14|15.770|77.671|1
+H.Kottala|Nandyal|14|15.420|78.456|1
+Hussainapuram|Kurnool|14|15.770|77.671|1
+Himakunta|Y.S.R.|14|14.577|78.130|0
+Harpur Tola|Pashchim Champaran|10|26.866|84.688|0
+Hathiara|Aurangabad|10|19.876|75.343|0
+Harihar Urdana|Aurangabad|10|19.876|75.343|1
+Hasai|Banka|10|24.855|86.324|1
+Harpur|Bhagalpur|10|24.776|86.917|0
+Harpur|Buxar|10|25.352|83.933|0
+Hathilpur|Buxar|10|25.632|84.329|0
+Hathiawan|Gaya|10|25.243|84.690|0
+Hathia|Jamui|10|24.920|86.225|0
+Heru Diyara|Munger|10|25.346|86.463|0
+Hassari|Sheikhpura|10|25.142|85.863|0
+Hazipur|Mancherial|6|18.865|79.306|0
+Hanumanthapur|Jangoan|6|17.789|79.138|0
+Habshipur|Jagitial|6|18.879|78.987|0
+Hasthalpur|Na|36|19.268|80.991|1
+Hanumapuram|Yadadri Bhuvanagiri|6|17.542|78.853|0
+Hotai|Palamu|18|24.036|84.478|0
+Hutar|Palamu|18|24.190|83.397|0
+Hesatu|Garhwa|18|24.188|83.808|1
+Henjed|Ranchi|18|23.344|85.310|0
+Hotlo|Ranchi|18|23.184|85.586|0
+Hakedag|Ranchi|18|23.436|85.785|0
+Haramlohar|Ranchi|18|23.047|85.813|0
+Hulhundu|Ranchi|18|23.257|85.292|0
+Hatinghore|Simdega|18|22.615|84.496|0
+Hurda|Simdega|18|22.505|85.036|0
+Hesal|Lohardaga|18|23.538|84.821|0
+Hirhi|Lohardaga|18|23.491|84.725|0
+Hatu Ghaghra|Ranchi|18|23.344|85.310|0
+Hanwara|Godda|18|25.026|87.319|0
+Hariyari|Godda|18|24.675|87.230|0
+Harokha Aswari|Dumka|18|24.580|87.011|0
+Hathiyapathar|Dumka|18|24.299|87.238|0
+Hesalkuti|West Singhbhum|18|22.712|85.669|0
+Hurangda|West Singhbhum|18|22.771|85.590|0
+Harila|West Singhbhum|18|22.555|85.574|1
+Hariniya|East Singhbum|18|22.618|86.405|1
+Hartopa|East Singhbum|18|22.695|86.258|0
+Hurlung|East Singhbum|18|22.787|86.296|0
+Hejjala|Ramanagara|2|12.860|77.420|0
+Hosur|Ramanagara|2|12.740|77.450|0
+Hulikal|Ramanagara|2|13.140|77.150|0
+Hindiganala|Bengaluru Rural|2|13.220|77.910|0
+Harobele|Ramanagara|2|12.400|77.430|0
+Hadagalli|Bagalkot|2|16.120|75.750|0
+Hebballi|Bagalkot|2|15.892|75.605|0
+Hosur|Bagalkot|2|16.121|76.006|0
+Hallur|Bagalkot|2|16.185|75.696|0
+Hirekodagali|Bagalkot|2|16.061|76.055|0
+Hirepadasalagi|Bagalkot|2|16.504|75.292|0
+Hosur|Vijayapura|2|16.418|75.438|0
+Halingali|Bagalkot|2|16.504|75.292|0
+Hoolikatti (KTR)|Belagavi|2|15.660|74.750|0
+Hirenandihalli|Belagavi|2|15.660|74.820|0
+Holehosur|Belagavi|2|15.740|74.740|0
+Hoolikatti|Belagavi|2|15.820|75.220|0
+Hulikunta|Vijaynagar|2|14.763|76.531|0
+Herkal|Ballari|2|15.577|76.843|0
+Harakabhavi|Vijaynagar|2|14.723|76.418|0
+Hampadevanahalli|Ballari|2|15.328|76.677|0
+Hiremallanakere|Vijaynagar|2|15.083|75.979|0
+Harakanahalu|Vijaynagar|2|14.847|75.847|0
+Hudem|Vijaynagar|2|14.629|76.580|0
+Holagundi|Vijaynagar|2|15.036|76.005|0
+Hulsoor Khed|Bidar|2|17.907|77.343|1
+Hattarga|Bidar|2|17.907|77.343|1
+Harkud|Bidar|2|17.907|77.343|1
+Hipparga Bagh|Bidar|2|17.907|77.343|1
+Hippalgaon(A)|Bidar|2|17.907|77.343|1
+Hingani|Vijayapura|2|17.335|75.900|0
+Hunsyal (SDG)|Vijayapura|2|16.705|76.332|0
+Hulagbal|Vijayapura|2|16.409|76.244|0
+Hullur Lt|Vijayapura|2|16.351|75.999|0
+Hulagbali|Belagavi|2|16.660|75.000|0
+Hunnargi|Belagavi|2|16.493|74.423|0
+Hanchinal K.S.|Belagavi|2|16.523|74.364|0
+Hadnal|Belagavi|2|16.490|74.267|0
+Harobelvadi|Dharwad|2|15.622|75.072|0
+Harti|Gadag|2|15.332|75.565|0
+Hiremannur|Gadag|2|15.707|75.663|0
+Hirebommanhal|Koppal|2|15.598|76.273|0
+Halagera|Koppal|2|15.370|76.080|0
+Heroor|Koppal|2|15.493|76.509|0
+Hirebidnal|Koppal|2|15.427|76.174|0
+Hireanadihal|Koppal|2|15.772|76.083|0
+Hiremannapur|Koppal|2|15.766|76.280|0
+Hosahalli|Koppal|2|15.314|76.313|0
+Honakuppi|Belagavi|2|16.224|75.014|0
+Hunshyal P.Y|Belagavi|2|16.310|75.035|0
+Hallisalgar|Kalaburagi|2|17.470|76.630|0
+Hagargundagi|Kalaburagi|2|17.160|76.740|0
+Hirapur|Kalaburagi|2|17.330|76.800|0
+Harsoor|Kalaburagi|2|17.430|76.970|0
+Harwal|Kalaburagi|2|17.060|76.690|0
+Hipparga J|Kalaburagi|2|16.980|76.590|0
+Hittal Siroor|Kalaburagi|2|17.340|76.590|0
+Hudebeeranahalli|Kalaburagi|2|17.390|77.310|0
+Hangarga K|Kalaburagi|2|16.480|76.560|0
+Hemnoor|Yadgir|2|16.510|76.850|0
+Hoskera|Yadgir|2|16.660|76.720|0
+Harangera|Kalaburagi|2|16.728|76.693|0
+Hebbal B|Yadgir|2|16.480|76.600|0
+Hirebetgera|Kalaburagi|2|17.130|77.300|0
+Hayyal B|Yadgir|2|16.560|76.960|0
+Hayyal K|Yadgir|2|16.610|76.940|0
+Halagera|Yadgir|2|16.640|77.120|0
+Hongera|Yadgir|2|16.820|77.190|0
+Hedigonda|Haveri|2|14.693|75.388|0
+Hommaradi|Haveri|2|14.733|75.427|0
+Hirekanagi|Haveri|2|14.764|75.072|0
+Hathanikala|Mungeli|20|22.069|81.686|0
+Harratola|Na|36|19.268|80.991|1
+Hasda11|Raipur|20|19.600|81.510|1
+Harinbhatta|Baloda Bazar|20|21.500|81.500|0
+Hoda|Banas Kantha|5|24.136|72.328|0
+Hathijan|Ahmadabad|5|23.009|72.450|1
+Hirpura|Mahesana|5|23.587|72.370|0
+Hansapur|Patan|5|15.593|72.329|1
+Hunj|Sabar Kantha|5|23.641|73.164|0
+Hathrol|Sabar Kantha|5|23.507|73.102|0
+Hathigadh|Amreli|5|21.578|71.429|0
+Hahtsani|Amreli|5|21.312|71.236|0
+Hipavadli|Bhavnagar|5|21.379|71.592|0
+Hadida|Amreli|5|21.201|71.508|0
+Haddad|Botad|5|22.188|71.620|0
+Hapa RS|Jamnagar|5|22.470|70.110|0
+Hanumapur|Haveri|2|14.752|75.611|0
+Hirebendigeri|Haveri|2|15.084|75.204|0
+Hiremallur|Haveri|2|15.020|75.278|0
+Hosaniralagi|Haveri|2|14.977|75.288|0
+Hireanaji|Haveri|2|14.609|75.330|0
+Hirebasur|Haveri|2|14.677|75.298|0
+Hallur|Haveri|2|14.333|75.622|0
+Hosali|Uttara Kannada|2|14.883|74.131|0
+Hotegali|Uttara Kannada|2|14.882|74.177|0
+Hadavalli|Uttara Kannada|2|14.032|74.630|0
+Hadil|Uttara Kannada|2|13.981|74.593|0
+Hirekottanakal|Raichur|2|15.960|76.950|0
+Hirebudur|Raichur|2|16.190|77.360|0
+Hirelakkihal|Raichur|2|16.042|76.325|0
+Hanchinal Camp|Raichur|2|15.663|76.696|0
+Hembarhal|Raichur|2|16.259|77.354|0
+Hudsa|Uttara Kannada|2|14.492|74.463|1
+Herur|Uttara Kannada|2|14.492|74.463|1
+Hunsekoppa|Uttara Kannada|2|14.492|74.463|1
+Halgeri|Uttara Kannada|2|14.492|74.463|1
+Harsikatta|Uttara Kannada|2|14.492|74.463|1
+Havagi|Uttara Kannada|2|14.492|74.463|1
+Heggudlu|Chikkamagaluru|2|13.167|75.535|0
+Hosahallipet|Chikkamagaluru|2|13.311|75.705|0
+Huligere|Chikkamagaluru|2|13.560|76.198|0
+Hirenallur|Chikkamagaluru|2|13.672|76.041|0
+Huigere|Chikkamagaluru|2|13.276|75.503|0
+Halasur|Chikkamagaluru|2|13.708|75.684|0
+Hunsaghatta|Chikkamagaluru|2|13.739|75.918|0
+Hampanur|Chitradurga|2|14.352|76.164|0
+Hirekandawadi|Chitradurga|2|14.515|75.864|0
+Hireyemmiganur|Chitradurga|2|14.119|76.057|0
+Huvinahole|Chitradurga|2|13.984|76.756|0
+Harthikote|Chitradurga|2|14.072|76.639|0
+Honnur|Davangere|2|14.908|77.088|0
+Hanagawadi|Davangere|2|14.476|75.798|0
+Hucchavvanahalli|Davangere|2|14.284|75.920|1
+Honnavara|Hassan|2|13.120|76.180|0
+Hirisadarahalli|Hassan|2|13.460|76.310|0
+Honnavalli|Hassan|2|12.770|76.090|0
+Haradanahalli|Hassan|2|12.850|76.200|0
+Hanumanthapura|Hassan|2|12.950|76.090|0
+Harihalli|Hassan|2|12.840|75.860|0
+Hemmige|Hassan|2|12.830|75.890|0
+Harihara|Kodagu|2|12.063|75.992|0
+Hakathur|Kodagu|2|12.352|75.760|0
+Halligattu|Kodagu|2|12.145|75.937|0
+Hanagallu|Kodagu|2|12.612|75.835|0
+Huduguru|Chikkaballapura|2|13.649|77.571|0
+H. Nagasandra|Chikkaballapura|2|13.653|77.497|0
+Halehalli|Chikkaballapura|2|13.466|77.571|0
+Honnayakanahalli|Mandya|2|12.535|76.870|1
+Huskur|Mandya|2|12.535|76.870|1
+Hodaghatta|Mandya|2|12.535|76.870|1
+Haralakere|Mandya|2|12.535|76.870|1
+Hosagavi|Mandya|2|12.535|76.870|1
+Hullenahalli|Mandya|2|12.535|76.870|1
+Hosahalli|Mandya|2|12.535|76.870|1
+Harekala|Dakshina Kannada|2|12.847|74.921|0
+Hadya|Mysuru|2|12.308|76.637|1
+Hosur|Mysuru|2|12.308|76.637|1
+Hebbalaguppe|Mysuru|2|12.308|76.637|1
+Hareenahalli|Mysuru|2|12.308|76.637|1
+Harave|Mysuru|2|12.308|76.637|1
+Hebbalu|Mysuru|2|12.308|76.637|1
+Hitnehebbagilu|Mysuru|2|12.308|76.637|1
+Hanchipura|Mysuru|2|12.308|76.637|1
+Honganur|Chamarajanagara|2|12.047|77.110|1
+Haripur|Junagadh|5|21.151|70.536|0
+Haripar|Morbi|5|22.982|70.723|0
+Hadmatia|Rajkot|5|22.219|70.934|0
+Harbatiyali|Morbi|5|22.589|70.648|0
+Hadalbhal|Ahmadabad|5|22.725|71.627|0
+Hamidpura|Anand|5|22.664|73.114|0
+Haladva|Surat|5|20.905|73.254|0
+Hajat|Bharuch|5|21.576|72.913|0
+Haldarva|Bharuch|5|21.495|73.124|0
+Hathnoli|Kheda|5|22.700|72.988|1
+Hathaj|Kheda|5|22.700|72.867|0
+Hond|Navsari|5|20.740|73.030|0
+Harangam|Navsari|5|20.790|73.150|0
+Hansapore|Navsari|5|20.910|72.920|0
+Heavan|Baramulla|15|34.140|74.020|0
+HUSSANGAM|Bandipora|15|34.560|75.137|0
+Haril|Kupwara|15|34.370|74.300|0
+Hayan|Kupwara|15|34.457|74.120|0
+Hardas|Kargil|33|34.477|76.277|1
+Harichuma|Rajouri|15|33.323|74.418|1
+Hakura Badasgam|Anantnag|15|33.731|75.150|0
+Hirapora|Shopian|15|33.824|74.853|1
+Haripari|Pulwama|15|33.870|74.890|1
+Harwan|Srinagar|15|34.159|74.904|0
+Hanjura|Budgam|15|34.077|74.670|1
+Hajibal|Baramulla|15|34.162|74.420|1
+Hariharpur|Dhanbad|18|23.796|86.430|0
+Haram|Hazaribagh|18|23.893|85.312|0
+Harhadkander|Ramgarh|18|23.660|85.468|1
+Hesagarha|Ramgarh|18|23.855|85.443|0
+Hoor|Garhwa|18|24.176|83.814|0
+Hethpochra|Latehar|18|23.744|84.504|0
+Harigarh Kingan|Kaithal|12|29.800|76.417|0
+Harsola|Kaithal|12|29.800|76.417|0
+Hassanpur|Kurukshetra|12|29.956|76.813|0
+Hasanpur|Jhajjar|12|28.729|76.932|0
+Halalpur|Sonipat|12|28.880|77.100|0
+Hadsar|Chamba|26|32.455|76.613|0
+Hudan Bhatori|Chamba|26|33.107|76.485|0
+Hori Devi|Kangra|26|32.165|75.910|0
+Haded|Kangra|26|32.056|76.632|0
+Himmer|Hamirpur|26|31.661|76.658|0
+Harabagh|Mandi|26|31.980|76.820|0
+Halanidhar|Shimla|26|31.250|77.450|0
+Harlog|Sirmaur|26|30.696|77.426|0
+Harot|Una|26|31.603|76.305|0
+Hamboli|Una|26|31.587|76.183|0
+Hareda|Panch Mahals|5|22.062|73.811|0
+Harkundi|Panch Mahals|5|22.734|73.571|0
+Harakhapur|Chhotaudepur|5|15.593|73.586|0
+Hanumatmal|Valsad|5|20.552|73.330|0
+Hangoli|Yamunanagar|12|30.530|77.012|0
+Haibatpur|Yamunanagar|12|30.316|77.235|0
+Hetampura|Bhiwani|12|28.700|75.871|0
+Haroli|Fatehabad|12|29.685|75.576|0
+Hanziran|Sirsa|12|29.546|74.975|1
+HARI SINGH PUNDRI|Karnal|12|29.590|76.110|0
+Hatti|Nashik|0|20.295|74.123|0
+Hipparga Mal.|Nanded|0|18.780|77.555|0
+Hatrundi (Peint)|Nashik|0|20.300|73.490|0
+Hipperga Kajala|Latur|0|18.700|76.933|0
+Honali|Latur|0|18.262|77.082|0
+Hatterga Halsi|Latur|0|18.129|76.750|0
+Harwadi|Latur|0|18.107|75.777|0
+Hismabad|Latur|0|18.371|76.750|1
+Hippalgaon|Latur|0|18.371|76.750|1
+Harangul BK|Latur|0|18.378|76.503|0
+Handargulli|Latur|0|18.393|77.113|0
+Harwargaon|Osmanabad|0|18.572|76.018|0
+Hipperga Sayad|Osmanabad|0|18.185|75.450|0
+Hatola|Osmanabad|0|18.460|75.657|0
+Helas|Jalna|0|19.660|76.436|0
+Hamdapur|Parbhani|0|19.137|76.537|0
+Hatnoor|Parbhani|0|19.400|76.386|0
+Hengshi|Chandel|24|24.045|93.988|0
+Haorang Kairel|Imphal West|24|24.758|93.896|0
+H. Goda|Imphal East|24|24.888|94.326|0
+Haraorou|Imphal East|24|24.914|93.980|0
+Hanship|Pherzawl|24|24.159|93.212|0
+Haoreibi|Imphal West|24|24.704|93.914|0
+Hnahlan|Champhai|22|23.697|93.379|0
+Hruaikawn|Champhai|22|23.294|93.356|0
+Haulawng|Lunglei|22|23.730|92.773|0
+Hirapur|Gondia|0|21.284|80.093|0
+Hausitola|Gondia|0|21.480|80.210|0
+Hamdapur|Wardha|0|20.638|78.964|0
+Haru|Yavatmal|0|20.216|78.908|0
+Hiradgaon|Ahmednagar|0|18.570|74.660|0
+Hivare Zare|Ahmednagar|0|19.060|74.820|0
+Hatid|Solapur|0|17.285|75.033|0
+Hingangaon|Pune|0|18.102|75.095|0
+Hivare BK|Pune|0|19.202|73.970|0
+Hatve BK|Pune|0|18.235|73.837|0
+Halepura|Mysuru|2|12.308|76.637|1
+Hariharapallathadka|Dakshina Kannada|2|12.612|75.606|0
+Hanagawadi|Shivamogga|2|14.090|75.720|0
+Hunasakatte Junction|Shivamogga|2|13.740|75.990|0
+Haronahalli|Davangere|2|14.284|75.920|1
+Hiremalali|Davangere|2|14.050|75.860|0
+Hirekogalur|Davangere|2|14.200|75.970|0
+Hanumanahalli|Davangere|2|14.170|75.750|0
+Hosahalli|Davangere|2|14.120|75.770|0
+Hirenallur|Shivamogga|2|14.270|74.990|0
+Harathalu|Shivamogga|2|14.020|75.180|0
+Haridravathi|Shivamogga|2|14.030|75.130|0
+Hirejambur|Shivamogga|2|14.360|75.300|0
+Heche|Shivamogga|2|14.390|74.110|0
+Haralahalli|Davangere|2|14.190|75.660|0
+Hanumasagara|Davangere|2|14.280|75.630|0
+Hiregonigere|Davangere|2|14.320|75.640|0
+Humchadakatte|Shivamogga|2|13.880|75.230|0
+Huruli|Shivamogga|2|13.610|75.110|0
+Hoisalakatte|Tumakuru|2|13.330|76.388|0
+Hosahalli|Tumakuru|2|13.666|76.647|0
+Huthri|Tumakuru|2|13.355|76.983|1
+Hunseghatta|Tumakuru|2|13.165|76.555|0
+Halkurike|Tumakuru|2|12.983|76.863|0
+Honsigere|Tumakuru|2|13.122|77.455|0
+Halebijjanabella|Tumakuru|2|13.582|76.871|0
+Hanchihalli|Tumakuru|2|13.519|77.235|0
+Haralur|Tumakuru|2|13.253|77.167|0
+Honnagondanahalli|Tumakuru|2|13.695|77.316|0
+Huildore|Tumakuru|2|13.695|77.316|0
+Haladi76|Udupi|2|13.579|74.864|0
+Hemmadi|Udupi|2|13.677|74.696|0
+Hakladi|Udupi|2|13.705|74.707|0
+Halladiharkadi|Udupi|2|13.546|74.799|0
+Hirebettu|Udupi|2|13.320|74.821|0
+Herur92|Udupi|2|13.244|74.792|0
+Hatwakhas|Sidhi|9|24.460|82.070|0
+Himmatpur|Vidisha|9|23.701|78.160|0
+Hinotia|Vidisha|9|23.983|76.615|0
+Hasalpur|Indore|9|22.558|75.756|0
+Hatod|Dhar|9|22.793|75.739|0
+Harduli|Jabalpur|9|23.218|80.343|0
+Hardua|Katni|9|23.779|80.387|1
+Hathkuri|Katni|9|23.865|80.212|0
+Harsinghi|Jabalpur|9|23.180|79.954|1
+Harraiya|Katni|9|24.042|80.660|0
+Hinota|Jabalpur|9|23.180|79.954|1
+Hardwara|Katni|9|23.942|80.182|0
+Hatbavadi|Barwani|9|21.818|74.764|0
+Hatyadeli|Jhabua|9|22.900|74.540|0
+Harthali|Ratlam|9|23.330|75.030|0
+Hanumaniya|Ratlam|9|23.330|75.030|0
+Hanmant Vadiye|Sangli|0|17.320|74.400|0
+Hiwale|Sindhudurg|0|16.197|73.601|0
+Humgaon|Raigad|0|18.920|73.320|0
+Hatond|Raigad|0|18.688|73.238|0
+Hivra BK|Washim|0|20.260|77.500|0
+Hirur|Amravati|0|21.200|77.630|0
+Harisal|Amravati|0|21.540|77.120|0
+Hatni|Buldhana|0|20.398|76.235|0
+Hikameta|Gadchiroli|0|19.370|80.780|0
+Hol|Pune|0|18.105|74.353|0
+Helgaon|Satara|0|17.403|74.202|0
+Hateghar|Satara|0|17.880|74.590|0
+Humgaon|Satara|0|17.880|74.590|0
+Hingangaon|Satara|0|18.072|74.137|0
+Hasanapur|Ahmednagar|0|19.556|74.442|0
+Hivargaon Pathar|Ahmednagar|0|19.356|74.259|0
+Hanjagi|Solapur|0|17.510|76.191|0
+Hattikanbus|Solapur|0|17.510|76.191|0
+Hatnoor|Aurangabad|0|20.267|75.133|0
+Hiswan|Jalna|0|19.181|75.754|0
+Hiwara|Beed|0|19.292|76.095|0
+Harkinnimgaon|Beed|0|19.184|76.095|0
+Hatgaon|Jalgaon|0|20.397|74.850|0
+Harnul|Nashik|0|20.298|74.440|0
+Hidayathnagar|Kasaragod|19|12.540|75.014|0
+Hajiarpalli|Malappuram|19|11.055|76.059|0
+Hatta Road|Balaghat|9|21.780|80.214|1
+Harrabhat|Mandla|9|22.941|80.456|1
+Hinotiya|Seoni|9|22.371|79.552|1
+Harduwa Camp|Panna|9|24.543|80.030|0
+HirapurKhas|Tikamgarh|9|24.761|79.231|0
+Hirdi|Betul|9|21.743|78.159|0
+Hiwara Senadwar|Chhindwara|9|22.187|78.846|1
+Hiwarkhedi|Chhindwara|9|22.187|78.846|1
+Hardi Badi|Rewa|9|24.537|81.304|0
+Hardi Saon|Rewa|9|24.537|81.304|0
+Hatwa|Rewa|9|24.537|81.304|0
+Hinauta Kala|Satna|9|24.579|80.832|0
+Hinauti|Satna|9|24.579|80.832|0
+Hardua Mudar|Damoh|9|23.830|79.501|1
+Hardua Mangarh|Damoh|9|23.641|79.610|0
+Hinota Kalan|Damoh|9|24.207|79.746|0
+Hathidol|Damoh|9|23.223|78.795|0
+Hathpura|Shahdol|9|23.233|81.242|0
+Haluhedikalan|Rajgarh|9|23.686|76.679|0
+Hathiya Kheda|Sehore|9|23.659|77.215|0
+Harnawada|Agar Malwa|9|23.208|75.487|0
+Harnawada|Ujjain|9|23.208|75.487|0
+Haripur|Guna|9|24.650|77.240|0
+Hamirpur|Guna|9|24.770|76.850|0
+Harsi|Gwalior|9|25.758|77.894|0
+Hinotia|Datia|9|25.762|78.299|0
+Heera Lalka Pura|Bhind|9|26.517|78.895|0
+Hetampur|Morena|9|26.603|77.938|0
+Hadwansi|Morena|9|26.449|77.878|0
+Haroli|Kolhapur|0|16.685|74.251|1
+Hindgaon|Kolhapur|0|16.685|74.251|1
+Halkarni (Chandgad)|Kolhapur|0|16.685|74.251|1
+Hanimnal|Kolhapur|0|16.685|74.251|1
+Hamidwada|Kolhapur|0|16.685|74.251|1
+Hari Ke Kalan|Sri Muktsar Sahib|11|30.478|74.732|0
+Husner|Sri Muktsar Sahib|11|30.214|74.650|0
+Haku Wala|Sri Muktsar Sahib|11|30.142|75.190|0
+Himmatpura|Moga|11|30.816|75.172|0
+Haripura|Fazilka|11|30.927|74.614|0
+Haraj|Firozepur|11|30.918|74.616|0
+Himatpura|Fazilka|11|30.927|74.614|0
+Hardo Chhani|Gurdaspur|11|32.060|75.250|0
+Haryal|Pathankot|11|32.330|75.800|0
+Hussain Pur Lalowal|Hoshiarpur|11|31.300|75.330|0
+Harsipind|Hoshiarpur|11|31.630|75.840|0
+Hakumatpur|Hoshiarpur|11|30.290|74.980|0
+Haripur|Jalandhar|11|31.126|75.473|0
+Hatikhera|Ajmer|8|26.450|74.576|0
+Hukumpura|Bhilwara|8|25.346|74.636|0
+Harnathpura|Banswara|8|23.536|74.726|0
+Hemda|Jhalawar|8|24.250|75.990|0
+Harichandrapuram|Thiruvallur|4|13.167|79.748|0
+Hillgrove|The Nilgiris|4|11.340|76.840|0
+Hatikhulia|Baleshwar|13|21.398|86.665|0
+Hatapur|Bhadrak|13|20.896|86.841|0
+Haripur Hat|Jajapur|13|20.803|86.236|0
+Haladidiha|Jajapur|13|20.741|86.518|0
+Haripur Jemadeipur|Jajapur|13|20.878|85.942|0
+Hajipur|Jagatsinghapur|13|20.354|86.043|0
+Hatijhari|Mayurbhanj|13|21.679|86.895|0
+Haldia|Mayurbhanj|13|21.812|86.714|1
+Haldiapada|Khordha|13|20.185|85.622|1
+Haladia|Khordha|13|20.179|85.637|0
+Haripur|Khordha|13|19.977|85.491|0
+Halanbhata|Balangir|13|20.599|82.780|0
+Hokiye|Zunheboto|27|25.762|94.562|0
+Holakhet|Gomati|25|23.541|91.492|1
+Halaikrong|Anjaw|31|27.573|96.412|0
+Hote|Kurung Kumey|31|27.422|93.302|0
+HARI|Lower Subansiri|31|27.583|93.843|0
+HARIMANGALPARA|Dhalai|25|23.876|91.905|0
+Hiracherra|Unakoti|25|24.379|92.160|1
+Hingaria|East Jaintia Hills|28|25.109|92.247|0
+Hatumling|Ri Bhoi|28|25.897|91.902|1
+Hangshapal|South Garo Hills|28|25.326|90.833|0
+Halchati|West Garo Hills|28|25.297|90.070|0
+Haldibari|West Garo Hills|28|25.653|90.320|1
+Hatugaon|West Garo Hills|28|25.653|90.320|1
+Himitira|Anugul|13|20.924|84.483|0
+Hundapalasapal|Kendujhar|13|21.313|85.690|0
+Hardipali|Sambalpur|13|21.784|84.322|0
+Hariharpur|Sundargarh|13|22.173|84.538|1
+Hamirpur|Sundargarh|13|22.213|84.124|0
+Hutupani|Sundargarh|13|22.392|84.161|0
+Hukuma|Ganjam|13|19.756|84.396|0
+Harigada|Ganjam|13|20.118|84.577|0
+Haladiapadar|Ganjam|13|19.276|84.777|0
+Hatimunda|Kalahandi|13|19.900|82.952|1
+Hirapur|Kalahandi|13|19.413|82.768|0
+Hafiya @ Sankhli|Barmer|8|26.070|70.561|0
+Hadwa|Barmer|8|26.237|71.213|0
+Hudon Ki Dhani|Barmer|8|25.908|71.534|0
+Hanuman Nagar|Bikaner|8|28.347|72.757|0
+Hadan|Bikaner|8|27.671|72.863|0
+Hamusar|Churu|8|28.179|74.470|0
+Hudera|Churu|8|28.103|74.585|0
+Harasar|Churu|8|28.495|74.912|1
+Heerawaa|Jhunjhunu|8|28.165|75.686|0
+Hansasar|Jhunjhunu|8|28.178|75.298|0
+Hukampura|Jhunjhunu|8|27.909|75.533|0
+Harnau|Jaisalmer|8|26.747|69.919|0
+Hapa|Jaisalmer|8|26.517|70.776|0
+Hamira|Jaisalmer|8|26.916|70.908|1
+Hingolewala|Jaisalmer|8|26.916|70.908|1
+Hungaon Kallan|Jodhpur|8|26.132|73.454|0
+Hiradesar|Jodhpur|8|26.646|73.493|0
+Hatundi|Jodhpur|8|27.140|73.053|0
+Hudeel|Nagaur|8|27.365|75.082|0
+Hathidilod|Baran|8|24.770|76.630|0
+Huria Kalan|Alwar|8|28.158|76.337|0
+Helak|Bharatpur|8|27.230|77.381|0
+Hingota|Bharatpur|8|27.088|76.797|0
+Hingotia|Dausa|8|26.827|76.323|1
+Harsoli|Jaipur|8|27.141|75.414|0
+Hanutia|Jaipur|8|27.335|75.839|0
+Hathnoda|Jaipur|8|26.809|75.073|0
+Hadoti|Karauli|8|26.207|76.612|0
+Hatibandha|Nuapada|13|20.098|82.743|0
+Hatabharandi|Nabarangpur|13|20.026|81.954|0
+Haladikund|Koraput|13|18.753|82.434|0
+Hirapur|Nabarangpur|13|19.661|82.152|0
+Hatibari|Koraput|13|18.309|82.625|0
+Hafizabad|Rupnagar|11|30.692|76.698|0
+Hans Kalan|Ludhiana|11|30.761|75.555|0
+Hoal|Ludhiana|11|30.802|75.832|1
+Hambowal|Ludhiana|11|30.964|76.246|0
+Heddon|Ludhiana|11|30.802|75.832|1
+Harchandpura|Patiala|11|30.030|76.190|0
+Harpalpur|Patiala|11|30.390|76.590|0
+Harigarh|Barnala|11|30.362|75.491|1
+Harsha Chhina|Amritsar|11|31.750|74.790|0
+Hodla Kalan|Mansa|11|30.052|75.611|0
+Hariyamali|Pali|8|25.923|73.666|0
+Hansapur|Sikar|8|27.483|75.620|0
+Hariyali|Jalore|8|24.877|71.828|0
+Hotigaon|Jalore|8|24.866|71.578|0
+Hardaspur|Pilibhit|7|28.871|79.804|0
+Heerakhal|Pauri Garhwal|21|29.893|78.670|0
+Hathnoor|Pauri Garhwal|21|29.999|78.579|0
+Himtarh|Pithoragarh|21|29.480|80.180|0
+Hachila|Pithoragarh|21|29.739|80.094|0
+Hokra|Pithoragarh|21|30.029|80.094|0
+Hitanubhalshi|Uttar Kashi|21|30.709|78.354|0
+Hishabi|24 Paraganas North|3|22.848|88.530|0
+Habra Srinagar|24 Paraganas North|3|22.839|88.660|0
+Hatthuba|24 Paraganas North|3|22.857|88.665|0
+Hakimpur|24 Paraganas North|3|22.845|88.956|0
+Harishpur|24 Paraganas North|3|22.682|88.839|0
+Haridaspur|Birbhum|3|24.254|87.746|0
+Hatserandi|Birbhum|3|23.631|87.822|0
+Haraipur|Birbhum|3|23.876|87.563|0
+Hazratpur|Birbhum|3|23.781|87.236|0
+Hatgacha|24 Paraganas North|3|22.556|88.471|0
+Huda Herampur|Murshidabad|3|24.204|88.154|0
+Harekrishnapur|Murshidabad|3|23.596|88.224|0
+Hazarpur Nabagram|Murshidabad|3|24.059|88.120|0
+Haukana|Kheri|7|28.070|81.100|0
+Hisawda|Baghpat|7|28.970|77.360|0
+Harthala|Sambhal|7|28.826|78.677|0
+Hathipur Chittu|Moradabad|7|28.663|78.353|0
+Hajratnagar Garhi|Sambhal|7|29.044|78.751|0
+Harsauli|Muzaffarnagar|7|29.286|77.420|0
+Hiranwara|Shamli|7|29.517|77.437|0
+Hasanpur Luhari|Shamli|7|29.597|77.477|0
+Hassanpur|Muzaffarnagar|7|29.256|77.975|0
+Husainpur|Muzaffarnagar|7|29.298|78.047|0
+Hassanpur Madanpur|Haridwar|21|30.003|77.801|0
+Haripur|Pilibhit|7|27.884|79.912|0
+Hasanpur|Shahjahanpur|7|27.884|79.912|0
+Hafiz Pur|Azamgarh|7|25.950|82.650|1
+Haidarabad|Azamgarh|7|25.950|82.650|1
+Halima Bad|Mau|7|25.949|83.550|1
+Hasnapur|Shravasti|7|27.704|81.930|0
+Hariharpur|Ballia|7|25.830|84.270|0
+Halpur|Ballia|7|25.920|84.170|0
+Harish Nagar|Basti|7|26.793|82.470|0
+Harra|Mirzapur|7|24.767|82.417|0
+Hariharpur|Mirzapur|7|25.085|82.679|1
+Harana Kachhaar|Sonbhadra|7|24.251|83.366|0
+Harakhpur|Pratapgarh|7|21.255|81.647|0
+Handaur|Pratapgarh|7|21.455|81.365|0
+Hetampur|Chandauli|7|25.388|83.377|0
+Harshosh|Varanasi|7|25.450|82.870|0
+Hiramanpur|Varanasi|7|25.530|82.930|0
+Himmatpur|Bareilly|7|28.614|79.468|0
+Hardaspur|Bareilly|7|28.106|79.106|0
+Harrai|Pilibhit|7|28.260|79.781|0
+Harganpur|Bijnor|7|29.164|78.375|1
+Hazarat Ganj|Budaun|7|28.009|78.976|0
+Harha Malikapur|Hardoi|7|27.557|79.757|0
+Hazaratpur|Kheri|7|28.170|80.460|0
+Harna Tayar|Gonda|7|26.983|82.237|0
+Hardi Chak|Gorakhpur|7|26.645|83.305|0
+Harhamafi|Banda|7|25.242|80.648|0
+Harsinghpur|Farrukhabad|7|27.370|79.577|1
+Hariharpur|Kannauj|7|27.135|79.438|0
+Hathin|Kannauj|7|27.150|79.500|0
+Haraipur|Kannauj|7|26.962|79.791|0
+Hathigaon|Kanpur Nagar|7|26.284|80.489|0
+Hansemau|Kanpur Dehat|7|26.255|79.869|0
+Harikesavanallur|Tirunelveli|4|8.710|77.513|0
+Haringhat River Research Insti|Nadia|3|22.961|88.567|0
+Habibpur|Nadia|3|23.170|88.516|0
+Hotor|24 Paraganas South|3|22.307|88.397|0
+Harendranagar|24 Paraganas South|3|21.869|88.321|0
+Hatidhura|Alipurduar|3|26.320|89.850|0
+Hatiram Salbari|Coochbehar|3|26.190|89.320|0
+Haidarpara|Jalpaiguri|3|26.727|88.448|0
+Huntapara|Alipurduar|3|26.750|89.260|0
+Hatinda|Maldah|3|25.011|88.141|0
+Harishchandrapur Bazar|Maldah|3|25.404|87.868|0
+Haripur|Maldah|3|25.011|88.141|0
+Hamidpur|Maldah|3|25.011|88.141|0
+Harkharkha|Maldah|3|25.163|88.340|0
+Hatkholasahapur|Dinajpur Uttar|3|26.016|88.107|0
+Hili Aftair|Dinajpur Dakshin|3|25.220|88.770|0
+Hatwar|Dinajpur Uttar|3|25.870|87.840|0
+Hirbandh|Bankura|3|23.062|86.815|0
+Hatagram|Bankura|3|23.163|86.934|0
+Hatkrishnanagar|Bankura|3|23.191|87.545|0
+Helna Susunia|Bankura|3|23.131|87.185|0
+Hunsepur|Barabanki|7|26.851|81.461|0
+Hassaur|Barabanki|7|26.979|81.590|0
+Hajipur|Ayodhya|7|26.768|81.923|0
+Hasanpur Keoli|Lucknow|7|26.845|80.946|0
+Harpur Halla|Rae Bareli|7|26.234|81.233|0
+Haswa|Amethi|7|25.870|80.910|0
+Hayatnagar|Sultanpur|7|26.255|82.158|0
+Harkhumau|Amethi|7|26.154|81.814|0
+Harbarh|Bageshwar|21|29.839|79.776|0
+Harkote|Bageshwar|21|29.883|79.903|0
+Hanumanthapuram|Mayiladuthurai|4|11.330|79.740|0
+Hirudayapuram|Pudukkottai|4|10.240|78.780|0
+Hironda|Agra|7|26.919|77.945|0
+Habibganj|Aligarh|7|27.917|78.442|0
+Hasona Jagmohanpur|Aligarh|7|27.835|78.372|0
+Hasanpur|Gautam Buddha Nagar|7|28.193|77.675|0
+Haidarpur|Auraiya|7|26.552|79.391|0
+Hardoi Guzar|Jalaun|7|26.047|79.336|0
+Hathpau|Mainpuri|7|27.122|78.458|1
+Hatana|Mathura|7|27.470|77.690|0
+Hasanpur|Kaushambi|7|25.453|81.827|0
+Handia TI|Prayagraj|7|25.453|81.827|0
+Harabhanga|Boudh|13|20.621|84.602|0
+Halwara Aerodrome|Ludhiana|11|30.764|75.651|0
+H R Sangrur|Sangrur|11|30.242|75.808|0
+Hajipur|Hoshiarpur|11|31.977|75.753|0
+Hmt Ajmer Dtso|Ajmer|8|26.415|74.632|0
+Hindoli|Bundi|8|25.581|75.499|0
+Halena|Bharatpur|8|27.115|77.153|0
+Harmada|Jaipur|8|26.900|75.790|1
+Hadecha|Jalore|8|24.815|71.660|0
+Hindumalkote|Ganganagar|8|30.156|74.182|0
+Hakeemnagar|Ranipet|4|12.925|79.367|0
+Hosur Cattle Farm|Krishnagiri|4|12.488|78.082|0
+Hatkhamba|Ratnagiri|0|17.016|73.418|0
+Haffkin Institute|Mumbai|0|19.002|72.844|0
+H.M.P. School|Mumbai Suburban|0|19.127|72.834|0
+Hindinagar|Wardha|0|20.736|78.588|0
+Harigaon|Ahmednagar|0|19.660|74.705|0
+Harsool|Aurangabad|0|19.923|75.353|0
+Hnahthial|Hnahthial|22|22.867|92.767|0
+Harachandi Sahi|Khordha|13|20.240|85.833|0
+Hulurisinga|Anugul|13|20.841|85.097|0
+Hemgir|Sundargarh|13|21.951|83.701|0
+Haldharvas|Kheda|5|22.938|72.867|0
+Hargolal|Ambala|12|30.335|76.845|0
+Hansi City|Hisar|12|28.687|76.930|0
+Hisar Cantt|Hisar|12|29.112|75.818|0
+Holi|Chamba|26|32.331|76.550|0
+Haripur|Kangra|26|31.997|76.158|0
+HPSectt|Shimla|26|31.087|77.181|0
+Hawl|Pulwama|15|33.797|74.861|0
+Hazaribagh Court|Hazaribagh|18|23.997|85.369|0
+Hatia SO Ranchi|Ranchi|18|23.451|84.951|0
+Hinoo|Ranchi|18|23.329|85.316|0
+Harmu Housing Colony|Ranchi|18|23.361|85.304|0
+Hata Chowk|East Singhbum|18|22.618|86.161|0
+Hampinagar|Bengaluru Urban|2|12.965|77.538|0
+Hungund Bazar|Bagalkot|2|16.056|76.080|0
+Hudli|Belagavi|2|15.852|74.511|0
+Hagaribommanahalli|Vijaynagar|2|15.051|76.210|0
+Hoodgi|Bidar|2|17.762|77.179|0
+Humnabad|Bidar|2|17.770|77.130|0
+Horti|Vijayapura|2|17.118|75.787|0
+Harugeri|Belagavi|2|16.519|74.952|0
+Hubballi Moorsavirmath|Dharwad|2|15.347|75.139|0
+Hubballi Navanagar|Dharwad|2|15.394|75.079|0
+Hiresindogi|Koppal|2|15.296|76.096|0
+Hidkal Dam|Belagavi|2|16.135|74.652|0
+Hadinbal|Uttara Kannada|2|14.287|74.510|0
+Hegde|Uttara Kannada|2|14.464|74.423|0
+Horanadu|Chikkamagaluru|2|13.275|75.343|0
+Halebeedu|Hassan|2|13.217|75.992|0
+Hagare|Hassan|2|13.126|75.994|0
+Hossur|Chikkaballapura|2|13.587|77.437|0
+Halagur|Mandya|2|12.427|77.229|0
+Hebbal Layout|Mysuru|2|12.347|76.615|0
+H A L II Stage|Bengaluru Urban|2|12.968|77.643|0
+Halia|Nalgonda|6|16.780|79.320|0
+Hillcolony|Nalgonda|6|16.603|79.301|0
+Humayunnagar|Hyderabad|6|17.399|78.448|0
+Hanumesh Nagar|Anantapur|14|15.159|77.376|0
+Herial|Anantapur|14|15.013|76.832|0
+Hindupur Sevamandir|Sri Sathya Sai|14|13.856|77.480|0
+Halvi|Kurnool|14|15.887|77.120|0
+Holmespet|Y.S.R.|14|14.752|78.552|0
+H.M.Padu|Prakasam|14|15.460|79.407|0
+Haripuram|Srikakulam|14|18.849|84.504|0
+Hampapura (K R Nagar)|Mysuru|2|12.122|76.481|0
+Hanur|Chamarajanagara|2|12.090|77.302|0
+Harave|Chamarajanagara|2|11.939|76.806|0
+Hodikere|Davangere|2|14.284|75.920|1
+Humcha|Shivamogga|2|13.959|75.587|0
+Handanakere|Tumakuru|2|13.317|77.109|0
+Huliyar|Tumakuru|2|13.583|76.542|0
+Hatta S.O (Balaghat)|Balaghat|9|21.723|80.274|0
+Harda|Harda|9|22.337|77.090|0
+Hatta Bazariya|Damoh|9|24.136|79.601|0
+Hindoriya|Damoh|9|23.903|79.570|0
+High Court S.O (Jabalpur)|Jabalpur|9|23.160|79.954|0
+Holagarh|Prayagraj|7|25.641|81.770|0
+Hanumanghat|Varanasi|7|25.319|83.013|0
+Hindu Vishwa Vidhyalaya|Varanasi|7|25.319|83.013|0
+HARTMAN ROAD|Bareilly|7|28.404|79.325|0
+Halwai Chawk|Budaun|7|28.042|79.119|0
+Hakikat Nagar|Saharanpur|7|29.947|77.552|0
+H Road|Shahjahanpur|7|27.884|79.912|0
+Huzoorpur|Bahraich|7|27.354|81.665|0
+Hamirpur DB|Hamirpur|7|25.955|80.153|0
+Hari Nagar SO Kannauj|Kannauj|7|27.205|79.580|0
+Hathgaon|Fatehpur|7|25.866|81.127|0
+Husainganj SO Fatehpur|Fatehpur|7|25.917|80.798|0
+Hindon Air Field|Ghaziabad|7|28.692|77.450|0
+Hasnain Market|Lucknow|7|26.868|80.908|0
+Hahchara|Sivasagar|17|26.593|94.371|0
+Hoogrijan|Tinsukia|17|27.400|95.313|0
+Howly|Barpeta|17|26.429|90.969|0
+Haribhanga|Nalbari|17|26.262|91.171|0
+Hazarapar|Sonitpur|17|26.651|92.773|0
+Hussaini|Purbi Champaran|10|26.383|84.763|0
+Hussainganj|Siwan|10|26.302|84.367|0
+HAZARATSAIN|Patna|10|25.715|85.532|0
+Hirri Mines|Bilaspur|20|22.024|82.084|0
+Hirmi|Baloda Bazar|20|21.533|81.933|0
+Hauz Qazi|North|1|28.650|77.226|0
+Hauz Khas Market|South|1|28.551|77.208|0
+Hardoi|Rae Bareli|7|26.409|81.183|0
+Hathi Barkala|Dehradun|21|30.340|78.051|0
+High Court SO Nainital|Nainital|21|29.376|79.435|0
+Habra Prafulla Nagar|24 Paraganas North|3|22.838|88.644|0
+Hindustan Building|Kolkata|3|22.566|88.354|0
+Health Institute|24 Paraganas North|3|22.639|88.412|0
+Hut Bay|South Andamans|29|10.591|92.538|0
+Harishchandrapur|Maldah|3|25.416|87.875|0
+Hooghly|Hooghly|3|22.911|88.397|0
+Hura SO Puruliya|Purulia|3|23.332|86.365|0
+Haldia TS|Medinipur East|3|22.027|88.065|0
+Habaspur|Purba Bardhaman|3|23.130|88.010|0
+Hedogora|Purba Bardhaman|3|23.560|87.560|0
+Hargram|Purba Bardhaman|3|23.390|87.950|0
+Haipur|Medinipur East|3|21.750|87.660|0
+Hanraldaspur|Hooghly|3|22.390|88.390|0
+Hazipur|Hooghly|3|22.910|88.060|0
+Hoera|Hooghly|3|22.950|88.390|0
+Hanral|Hooghly|3|22.950|88.390|0
+Hawakhana|Hooghly|3|22.534|88.291|0
+Hijli Cooperative|Medinipur West|3|22.314|87.309|0
+Hematpur|Medinipur West|3|22.706|87.616|0
+Hurumda|Purulia|3|23.161|85.974|0
+Hargara|Purulia|3|23.446|86.168|0
+Hadalda|Purulia|3|23.316|86.755|0
+Hensahatu|Purulia|3|23.461|85.885|0
+Haridaspur|Medinipur East|3|22.059|87.804|1
+Harijhama|Medinipur East|3|22.459|87.775|0
+Hyderabad G.|Hyderabad|6|17.388|78.477|0
+Halimpur|Munger|10|25.335|86.473|0
+Hasani|Nalanda|10|25.365|85.407|0
+Hathini|Rohtas|10|25.076|84.064|0
+Hurka|Rohtas|10|24.929|84.209|0
+Hatkachora|Raipur|20|19.425|82.216|0
+hallur|Bijapur|20|19.005|81.046|0
+HURRAGAWALI|Bijapur|20|19.005|81.132|0
+Harrakoder|Dantewada|20|19.200|81.440|0
+Hitawar|Dantewada|20|18.902|81.339|0
+Hurtarai|Kanker|20|19.930|81.140|0
+Hetale|Na|36|20.077|80.915|0
+Hamatwahi|Kanker|20|20.155|80.154|0
+Hangwa|Kondagaon|20|20.322|81.154|0
+Hariya Thanda|Bhadradri Kothagudem|6|17.626|80.654|0
+Hassannabad|Palnadu|14|16.513|80.056|0
+Hussainpalli|Jayashankar Bhupalapally|6|18.137|79.746|0
+Hanumanpalem|Guntur|14|16.338|80.441|1
+Haripuram|Anakapalli|14|17.507|82.896|0
+Hasanapuram|Prakasam|14|15.890|79.380|0
+Haddubangi|Parvathipuram Manyam|14|18.779|83.882|0
+Hanumanthunaidupeta|Srikakulam|14|18.545|84.272|0
+Hapotia|Lakhimpur|17|27.410|94.550|0
+Hindugaon|Lakhimpur|17|27.450|95.010|0
+Honkram|West Karbi Anglong|17|25.807|92.466|0
+Hidipi|Karbi Anglong|17|26.024|93.772|0
+Hatbor|Nagaon|17|26.636|92.984|0
+Hanmajipet|Rajanna Sircilla|6|18.500|78.801|0
+Hindupur|Narayanpet|6|16.414|77.348|0
+Hazipur|Yadadri Bhuvanagiri|6|17.561|78.770|0
+Hasanpalli|Kamareddy|6|18.226|77.968|0
+Hasnabad|Sangareddy|6|17.804|77.833|0
+Harpur Pusa|Samastipur|10|25.863|85.781|0
+Hardia|Samastipur|10|25.863|85.781|0
+HKarah|Saran|10|26.000|84.689|0
+Harpur|Saran|10|25.965|84.535|0
+Harpurwa|Sitamarhi|10|26.503|85.646|0
+Harpurkala|Sitamarhi|10|26.503|85.512|0
+Hanuman Nagar|Sitamarhi|10|26.522|85.524|1
+Humayupur|Sitamarhi|10|26.455|85.665|0
+Hiramma|Sheohar|10|26.570|85.230|0
+Harpur Tengrahi|Gopalganj|10|26.335|84.666|0
+Harsardhanauti|Siwan|10|26.091|84.462|0
+Hahwa|Siwan|10|26.227|84.356|0
+Habibnagar|Siwan|10|26.221|84.356|1
+Hirambhi|Banka|10|24.031|86.397|0
+Harpur|Munger|10|25.256|86.474|1
+Haradiya|Bhojpur|10|25.551|84.491|0
+Horil Chhapra|Bhojpur|10|25.615|84.388|0
+Hathiyar|Gaya|10|24.687|84.944|0
+Hythabad|Ranga Reddy|6|17.295|78.486|1
+Haridasapalli|Vikarabad|6|17.311|77.786|0
+Hanakanahal|Anantapur|14|14.670|77.220|0
+Handepalli|Anantapur|14|14.270|77.280|0
+Horsely Hills|Annamayya|14|14.099|78.331|0
+Hallikera|Sri Sathya Sai|14|14.117|77.671|1
+Hirethurpi|Sri Sathya Sai|14|14.117|77.671|1
+Halebidu|Kurnool|14|15.770|77.671|1
+Hardageri|Kurnool|14|15.770|77.671|1
+Hardia|Begusarai|10|25.511|86.477|0
+Hardia|Purbi Champaran|10|26.657|84.544|0
+Hanspur|Begusarai|10|25.417|86.129|0
+Hariharpur|Begusarai|10|25.417|86.129|0
+Harsinghpur|Darbhanga|10|26.050|86.218|0
+Hathauri|Darbhanga|10|25.959|85.975|0
+Habi Bhuar|Darbhanga|10|26.012|86.054|0
+Hisardeorhi|Madhubani|10|26.257|86.084|0
+Hasna|Muzaffarpur|10|26.149|85.492|0
+Harkhauli|Muzaffarpur|10|26.171|85.691|0
+Hussepur|Muzaffarpur|10|26.195|84.395|0
+HManshahi|Muzaffarpur|10|26.121|85.365|0
+Hanswara|Muzaffarpur|10|26.269|85.429|0
+Hemkunj|Katihar|10|25.363|87.636|0
+Hansa|Araria|10|26.093|87.317|0
+Hariraha|Supaul|10|26.301|86.838|0
+Hanuman Nagar Chouraha|Madhepura|10|25.929|86.791|0
+Hasanpur|Samastipur|10|25.863|85.781|0
+Hansopur|Samastipur|10|25.863|85.781|0
+Harpur Rewari|Samastipur|10|25.863|85.781|0
+Hemlai|Jorhat|17|26.732|94.468|0
+Hatipoti Grant|Sivasagar|17|26.591|94.375|1
+Hamuk Jan|Tinsukia|17|27.280|95.680|0
+Hakama|Dhubri|17|26.251|90.251|0
+Harimura|Goalpara|17|26.028|90.463|1
+Hashdoba|Goalpara|17|26.028|90.463|1
+Helaguri|Kokrajhar|17|26.440|90.228|1
+Haraputa|Kokrajhar|17|26.484|90.051|0
+Hahara|Kamrup Metro|17|26.072|91.581|0
+Hekra|Kamrup|17|25.263|92.182|0
+Haziragaon|Baksa|17|26.265|91.265|0
+Hatinamati|Nalbari|17|26.262|91.464|0
+Harishnagar|Hailakandi|17|24.450|92.550|0
+Hasanpur|Karimganj|17|24.870|92.560|0
+Hatikhali|Dima Hasao|17|24.650|92.690|0
+Hajang|Dima Hasao|17|25.300|93.130|0
+Haticherra Grant PT VII|Cachar|17|24.840|92.810|0
+Helemguri|Biswanath|17|26.827|93.518|0
+Hasnapur|Adilabad|6|19.418|78.810|0
+Harli|Hazaribagh|18|23.818|85.247|0
+Hewai|Hazaribagh|18|23.818|85.247|0
+Hendegarha|Hazaribagh|18|23.994|85.369|1
+Hesalong|Ramgarh|18|23.687|85.414|0
+Hariharpur|Ramgarh|18|23.582|85.296|0
+Holong|Latehar|18|23.835|84.781|0
+Humbu|Latehar|18|23.882|84.705|0
+Hutap|Latehar|18|23.669|84.738|0
+Hisri|Latehar|18|23.939|84.751|0
+Hutap|Ranchi|18|23.647|84.992|0
+Hesalong|Latehar|18|23.590|84.862|0
+Hariharpur|Garhwa|18|24.188|83.808|1
+Hurlaung|Palamu|18|24.037|84.346|0
+Harinamar|Palamu|18|23.427|85.184|0
+HardagKalan|Garhwa|18|24.230|83.608|0
+Hindgir|Hazaribagh|18|23.692|85.076|0
+Hundru|Ranchi|18|23.321|85.330|0
+Hesadih|West Singhbhum|18|23.118|85.803|0
+Hahap|Ranchi|18|23.330|85.367|0
+Hathudani|Khunti|18|23.344|85.310|0
+Haphu|Gumla|18|23.044|84.538|0
+Harup|Gumla|18|23.044|84.567|1
+Harmu|Lohardaga|18|23.445|84.713|0
+Hesway|Lohardaga|18|23.423|84.521|0
+Hisri|Gumla|18|23.326|84.128|0
+Hethma|Simdega|18|22.612|84.205|0
+Hanhat|Lohardaga|18|23.484|84.914|0
+Hariharpur|Dumka|18|24.493|86.784|0
+Haripur|Dumka|18|24.191|86.955|0
+Heth Shilangi|Dumka|18|24.316|87.268|0
+Hatbari|Dumka|18|24.207|87.241|0
+Hathia|West Singhbhum|18|22.712|85.669|0
+Hatnatorang|West Singhbhum|18|22.677|85.626|0
+Hendaljuri|East Singhbum|18|22.649|86.416|0
+Haldar|Bharuch|5|21.793|73.017|0
+Hariala|Kheda|5|22.700|72.988|1
+Himala|Dohad|5|22.872|74.426|0
+Hirola|Dohad|5|23.099|74.158|0
+Hindolia|Dohad|5|23.128|73.983|0
+Haveli|Panch Mahals|5|22.313|73.645|0
+Hathivan|Mahisagar|5|23.000|73.559|0
+Hathoda|Surat|5|21.420|72.989|0
+Hareshwar|Chhotaudepur|5|15.593|73.379|0
+Himmatpura|Vadodara|5|15.593|73.260|1
+Haria|Valsad|5|20.531|72.920|0
+Hamidpur|Ambala|12|30.694|76.861|0
+Holi|Ambala|12|30.243|77.059|0
+Haveli|Yamunanagar|12|30.378|76.776|0
+Harodi|Charki Dadri|12|28.507|76.070|0
+Hitku|East Singhbum|18|22.707|86.244|0
+Hesalbil|East Singhbum|18|22.618|86.161|0
+Hesal|East Singhbum|18|22.618|86.161|0
+Huskur|Bengaluru Urban|2|12.861|77.707|0
+Haragadde|Bengaluru Urban|2|12.763|77.656|0
+Honnayakanahalli|Ramanagara|2|12.680|77.080|0
+Heggunda|Bengaluru Rural|2|13.250|77.260|0
+Hosahalli|Bengaluru Rural|2|13.440|77.460|0
+Helagahalli|Ramanagara|2|12.370|77.410|0
+Heggadahalli|Bengaluru Rural|2|13.360|77.650|0
+Handenahalli|Bengaluru Urban|2|12.820|77.770|0
+Honniganahalli|Ramanagara|2|12.430|77.280|0
+Hagalahalli|Ramanagara|2|12.840|77.330|0
+Hullenahalli|Ramanagara|2|13.070|77.090|0
+Hulaginal|Bagalkot|2|16.093|75.929|0
+Hullikeri|Bagalkot|2|15.915|75.677|0
+Hanapur|Bagalkot|2|16.036|75.766|0
+Hirebadwadgi|Bagalkot|2|16.056|76.080|0
+Halagali|Bagalkot|2|16.451|75.362|0
+Hanagandi|Bagalkot|2|16.504|75.292|0
+Hiremanoli|Belagavi|2|15.670|74.630|0
+Hirebudnur|Belagavi|2|15.970|74.880|0
+Hanabaratti|Belagavi|2|15.950|74.780|0
+Hireulligeri|Belagavi|2|15.680|75.090|0
+Haraginadoni|Ballari|2|15.266|76.883|1
+Hirehadligi|Ballari|2|15.356|77.038|0
+H Hosahalli|Ballari|2|15.402|76.967|0
+Hakkandi|Vijaynagar|2|15.121|75.981|0
+Harvi|Vijaynagar|2|14.733|75.711|0
+Hyarada|Vijaynagar|2|14.821|75.780|0
+Hulikere|Vijaynagar|2|14.624|76.450|0
+Haralu|Vijaynagar|2|14.819|76.160|0
+Hyalya|Vijaynagar|2|14.851|76.223|0
+Hokarana|Bidar|2|17.907|77.343|1
+Halli|Bidar|2|17.907|77.343|1
+Hirenagaon|Bidar|2|17.907|77.343|1
+Hajnal|Bidar|2|17.907|77.343|1
+Honnalli|Vijayapura|2|16.945|75.921|0
+Hebbalatti|Vijayapura|2|16.660|75.565|0
+Havinal|Vijayapura|2|17.349|75.679|0
+Halagunaki|Vijayapura|2|17.224|75.865|0
+Hanamapur|Vijayapura|2|16.438|75.755|0
+Hanchli|Vijayapura|2|16.654|76.227|0
+Hadalgeri|Vijayapura|2|16.321|76.104|0
+Hirur|Vijayapura|2|16.538|76.246|0
+Hiremasali|Vijayapura|2|17.061|76.053|0
+Hittinhalli (LT)|Vijayapura|2|16.935|75.984|0
+Honawad|Vijayapura|2|16.807|75.420|0
+Hidkal|Belagavi|2|16.472|74.393|0
+Hanamapur|Belagavi|2|16.783|74.982|0
+Hirekudi|Belagavi|2|16.462|74.591|0
+Honnapur|Dharwad|2|15.439|74.848|0
+Hirehonnihalli|Dharwad|2|15.239|75.003|0
+Harogeri|Gadag|2|15.269|75.831|0
+Holemannur|Gadag|2|15.825|75.624|0
+Holehadagali|Gadag|2|15.824|75.685|0
+Hosahalli|Gadag|2|15.409|75.512|0
+Hallikeri|Gadag|2|15.389|75.719|0
+Honniganur|Gadag|2|15.783|75.804|0
+Hasgal|Koppal|2|15.530|76.295|0
+Habbalkatti|Koppal|2|15.755|76.188|0
+Hirekhed|Koppal|2|15.570|76.424|0
+Hitnal|Koppal|2|15.337|76.295|0
+Hanwal|Koppal|2|15.512|76.543|0
+Hoskera|Koppal|2|15.492|76.563|0
+Hulloli|Belagavi|2|16.265|74.654|0
+Hukeri Kutchery Road|Belagavi|2|16.095|74.726|1
+Hitni|Belagavi|2|16.331|74.404|0
+Hadiginal|Belagavi|2|16.201|74.917|0
+Hallur|Belagavi|2|16.368|75.004|0
+Haragapur|Belagavi|2|16.281|74.463|0
+Hinchgera|Kalaburagi|2|17.150|76.390|0
+Hirealgi|Kalaburagi|2|17.210|76.300|0
+Hagargi|Kalaburagi|2|17.350|76.910|0
+Haliyad|Bhavnagar|5|21.911|71.787|0
+Hothijikhadba|Jamnagar|5|21.970|69.990|0
+Habardi|Devbhumi Dwarka|5|22.230|69.380|0
+Hadmatiya|Gir Somnath|5|21.005|70.640|0
+Hajipir|Kachchh|5|23.688|69.206|0
+HARODA|Kachchh|5|23.669|69.012|0
+Hirapar|Kachchh|5|23.318|70.032|0
+Hathla|Devbhumi Dwarka|5|21.852|69.621|0
+Halenda|Rajkot|5|22.086|71.051|0
+Hebatpur|Surendranagar|5|23.051|71.980|0
+Hampar|Surendranagar|5|22.906|71.572|0
+Hindla|Tapi|5|20.976|73.835|0
+Hara|Mandi|26|31.708|76.931|0
+Hansa|Lahul And Spiti|26|32.619|77.378|0
+Hull|Lahul And Spiti|26|32.619|77.378|0
+Himri|Shimla|26|31.210|77.129|0
+Haihama|Kupwara|15|34.707|74.373|0
+Hardushiva|Baramulla|15|34.374|74.451|0
+Hathlangoo|Baramulla|15|34.347|74.506|0
+Hamirpur Sidhar|Jammu|15|32.603|74.808|0
+Haripur Patil|Kathua|15|32.468|75.449|1
+Horzey|Leh Ladakh|33|34.205|77.070|0
+Hunder|Leh Ladakh|33|34.575|77.499|0
+Hemiya|Leh Ladakh|33|34.153|77.577|1
+Harni|Poonch|15|33.474|74.309|1
+Hef Shermal|Shopian|15|33.824|74.853|1
+Hapatnar|Anantnag|15|33.746|75.220|0
+Hayatpora|Budgam|15|34.077|74.670|1
+Hardudalwan|Budgam|15|34.077|74.670|1
+Hardichhloo|Baramulla|15|34.162|74.420|1
+Hariwatnoo|Baramulla|15|34.162|74.420|1
+Hossir|Bokaro|18|23.460|85.480|0
+Handadih|Giridih|18|24.120|86.150|0
+Hemrodih|Giridih|18|24.200|85.550|0
+Hamirpur|Raigarh|20|22.027|83.548|0
+Hasuwa|Baloda Bazar|20|21.238|81.705|0
+Hareveli|North|1|28.800|77.038|0
+Hirankudna|West|1|28.673|76.998|0
+Hadad|Banas Kantha|5|24.266|72.976|0
+Hirapura|Ahmadabad|5|23.160|72.150|0
+Hajipur|Gandhinagar|5|23.863|72.192|0
+Hajipur|Mahesana|5|23.605|72.447|1
+Hapa|Sabar Kantha|5|23.567|72.921|0
+Himmatpur|Sabar Kantha|5|23.642|73.129|0
+Hirapur|Arvalli|5|23.486|73.300|1
+Hatharva|Sabar Kantha|5|23.946|72.986|0
+Hathoj|Sabar Kantha|5|23.951|72.940|0
+Haripura|Amreli|5|21.685|71.281|0
+Hoolagera|Kalaburagi|2|17.430|77.080|0
+Halchera|Kalaburagi|2|17.350|77.250|0
+Hangarga B|Kalaburagi|2|16.850|76.600|0
+Hadnoor|Yadgir|2|16.730|76.540|0
+Habal|Kalaburagi|2|17.230|77.360|0
+Hurusgundagi|Yadgir|2|16.810|76.910|0
+Hirekonati|Haveri|2|14.559|75.330|0
+Halagi|Haveri|2|14.940|75.615|0
+Handiganur|Haveri|2|14.924|75.530|0
+Haranagiri|Haveri|2|14.741|75.707|0
+Hattimattur|Haveri|2|14.945|75.425|0
+Hiremaralihalli|Haveri|2|14.925|75.485|0
+Hattikeri|Uttara Kannada|2|14.716|74.293|0
+Hanehalli|Uttara Kannada|2|14.573|74.317|0
+Hosakuli|Uttara Kannada|2|14.318|74.482|0
+Handigon|Uttara Kannada|2|14.399|74.407|0
+Huda|Raichur|2|15.690|76.800|0
+Hirenaganur|Raichur|2|16.160|76.690|0
+Honnahalli|Raichur|2|16.160|76.690|0
+Herundi|Raichur|2|16.410|76.840|0
+Hokrani|Raichur|2|16.110|77.150|0
+Hanumandoddi|Raichur|2|16.336|77.392|0
+Hogarnal|Raichur|2|15.823|76.526|0
+Hukli|Uttara Kannada|2|14.492|74.463|1
+Hasargod|Uttara Kannada|2|14.492|74.463|1
+Hanumapur|Uttara Kannada|2|14.492|74.463|1
+Hegnoor|Uttara Kannada|2|14.492|74.463|1
+Hegadekatta|Uttara Kannada|2|14.492|74.463|1
+Hutkhanda|Uttara Kannada|2|14.492|74.463|1
+Hirekolale|Chikkamagaluru|2|13.364|75.712|0
+Hangaravalli|Chikkamagaluru|2|13.301|75.628|0
+Hanthur|Chikkamagaluru|2|13.063|75.638|0
+Hochihalli|Chikkamagaluru|2|13.614|76.239|0
+Herur|Chikkamagaluru|2|13.366|75.405|0
+Hosur(Koppa)|Chikkamagaluru|2|13.447|75.399|0
+Haluvalli|Chikkamagaluru|2|13.251|75.388|0
+Halandur|Chikkamagaluru|2|13.436|75.288|0
+Hullehal|Chitradurga|2|14.396|76.303|0
+Hottappanahalli|Chitradurga|2|14.781|75.987|0
+Holalkere R.S|Chitradurga|2|14.054|76.196|0
+Hanumanthanahally|Chitradurga|2|14.152|76.400|1
+Hangal|Chitradurga|2|14.152|76.400|1
+Heggere|Chitradurga|2|13.607|76.438|0
+Haikal|Chitradurga|2|14.344|76.497|0
+Hemadala|Chitradurga|2|14.019|76.655|0
+Halagaladdi|Chitradurga|2|14.080|76.898|0
+Hiremallanahole|Davangere|2|14.535|76.451|0
+Hosakere|Davangere|2|14.615|76.294|0
+Hanike|Hassan|2|13.230|75.870|0
+Heragu|Hassan|2|13.060|76.270|0
+Hangal|Hassan|2|12.640|76.150|0
+Hurudi|Hassan|2|13.030|75.700|0
+Halebelur|Hassan|2|12.920|75.820|0
+Heggadde|Hassan|2|12.890|75.720|0
+Halekoppalu|Hassan|2|13.080|76.100|0
+Hosur(SWP)|Hassan|2|12.690|75.840|0
+Heravanadu|Kodagu|2|12.380|75.707|0
+Herur|Kodagu|2|12.463|75.889|0
+Hattihole|Kodagu|2|12.487|75.795|0
+Hoddur|Kodagu|2|12.320|75.724|0
+Hodavada|Kodagu|2|12.349|75.854|1
+Handli|Kodagu|2|12.735|75.919|0
+Hancode|Kodagu|2|12.623|75.871|0
+Halaganahalli|Chikkaballapura|2|13.677|77.481|0
+Haleupparahalli|Chikkaballapura|2|13.580|77.447|0
+Hudukula|Kolar|2|13.073|78.153|0
+H.Hosakote|Kolar|2|13.003|77.942|0
+Hogalagere|Kolar|2|13.334|78.293|0
+Hagalahalli|Mandya|2|12.535|76.870|1
+Hulivana|Mandya|2|12.535|76.870|1
+Hebbaralu|Mandya|2|12.535|76.870|1
+Honnalagere|Mandya|2|12.535|76.870|1
+Holalu|Mandya|2|12.535|76.870|1
+Hidur|Na|36|19.963|81.840|0
+Hirri|Kondagaon|20|19.791|81.601|0
+Hatchapai|Kondagaon|20|19.900|81.405|0
+Heerapur|Kondagaon|20|19.740|81.040|0
+Hardi|Bemetara|20|21.948|81.579|0
+Haldi|Rajnandgaon|20|21.188|80.759|0
+Hardi|Rajnandgaon|20|21.142|80.920|0
+Haidalkodo|Rajnandgaon|20|20.955|80.696|0
+Hattapali|Raigarh|20|21.430|83.249|0
+Hati|Raigarh|20|22.302|83.091|0
+Harradand|Jashpur|20|22.759|83.884|0
+Hudina|Mahendragarh|12|28.044|76.118|0
+Handalwala|Fatehabad|12|29.675|75.730|0
+Hamzapur|Fatehabad|12|29.685|75.576|0
+Hassanga|Fatehabad|12|29.685|75.576|0
+Haripura|Kaithal|12|29.675|76.256|0
+Habri|Kaithal|12|29.762|76.560|0
+Harsana Kalan|Sonipat|12|29.010|76.960|0
+Hobar|Chamba|26|32.453|75.977|0
+Harnota|Kangra|26|32.197|75.948|0
+Harsar|Kangra|26|32.106|76.036|0
+Hatwas|Kangra|26|32.112|76.398|0
+Hathol|Hamirpur|26|31.693|76.370|0
+Hari Behna|Mandi|26|31.708|76.931|0
+Halda|Nanded|0|18.890|77.378|0
+Halli|Nanded|0|18.391|77.522|0
+Hatkayal|Nanded|0|18.720|77.090|0
+Honwadaj|Nanded|0|18.666|77.394|0
+Hatgad|Nashik|0|20.561|73.637|0
+Halgara|Latur|0|18.116|76.753|0
+Hadolti|Latur|0|18.371|76.750|1
+Holi|Latur|0|18.378|76.503|0
+Hadgaon|Parbhani|0|19.317|76.323|0
+Handi|Parbhani|0|19.785|76.510|0
+Hiyanglam|Thoubal|24|24.504|93.921|0
+Heinoumakhong|Imphal East|24|24.835|93.971|0
+Haoreibi Mayai Leikai|Thoubal|24|24.697|93.925|0
+Heingang|Imphal East|24|24.841|93.939|0
+Heibong Makhong|Kakching|24|24.610|93.910|0
+Haokha|Thoubal|24|24.660|93.984|0
+Heirok Part 2|Thoubal|24|24.585|94.073|0
+Hiyangthang|Imphal West|24|24.727|93.904|0
+Heinganglok|Kangpokpi|24|24.608|94.123|0
+Hmunhmeltha|Champhai|22|23.496|93.323|0
+Hnahchang|Lunglei|22|22.938|92.763|0
+Hukpang|Longleng|27|26.473|94.807|0
+Halebeedu|Mysuru|2|12.308|76.637|1
+Hanasoge|Mysuru|2|12.308|76.637|1
+Hosa Agrahara|Mysuru|2|12.308|76.637|1
+Hirehalli|Mysuru|2|12.308|76.637|1
+Hadajana|Mysuru|2|12.308|76.637|1
+Heggotara|Chamarajanagara|2|12.047|77.110|1
+Honnahalli|Chamarajanagara|2|12.047|77.110|1
+Hondarabalu|Chamarajanagara|2|12.047|77.110|1
+Hasaguli|Chamarajanagara|2|12.047|77.110|1
+Heggadahalli|Mysuru|2|12.308|76.637|1
+Hediyala|Mysuru|2|12.308|76.637|1
+Hadinaru|Mysuru|2|12.308|76.637|1
+Hiriangady|Udupi|2|13.213|74.995|0
+Haleneranky|Dakshina Kannada|2|12.832|75.333|0
+Hakkere Maradavalli|Shivamogga|2|14.000|75.280|1
+Hosur anandapuram|Shivamogga|2|13.900|74.960|0
+Harige|Shivamogga|2|13.910|75.600|0
+Harogoppa|Shivamogga|2|14.180|75.420|0
+Hathurbalmuri|Davangere|2|14.240|75.600|0
+Heggodu|Shivamogga|2|13.630|75.180|0
+Hindiskere|Tumakuru|2|13.152|76.885|0
+Herur|Tumakuru|2|13.027|77.026|0
+Haradagere|Tumakuru|2|13.029|76.909|0
+Handikunte|Tumakuru|2|13.103|76.981|0
+Hosur|Tumakuru|2|13.749|76.898|0
+Hiredoddavadi|Tumakuru|2|13.547|77.048|0
+Heranjal|Udupi|2|13.808|74.659|0
+Haladi28|Udupi|2|13.576|74.850|0
+Herikudru|Udupi|2|13.639|74.701|0
+Harkur|Udupi|2|13.719|74.703|0
+Hosala|Udupi|2|13.481|74.752|0
+Haluvalli|Udupi|2|13.419|74.860|0
+Halasinakatte|Udupi|2|13.179|74.834|0
+Harcheri|Ratnagiri|0|16.990|73.312|0
+Harpude|Ratnagiri|0|17.074|73.651|0
+Hardakhale|Ratnagiri|0|16.862|73.549|0
+Hatade|Ratnagiri|0|16.656|73.518|0
+Hedul|Sindhudurg|0|16.149|73.630|0
+Hindale|Sindhudurg|0|16.282|73.425|0
+Hashiware|Raigad|0|18.767|72.939|0
+Hamrapur|Raigad|0|18.793|73.073|0
+Holi Bazar|Palghar|0|19.354|72.799|0
+Hingani KD|Akola|0|21.100|76.840|0
+Hatgaon|Akola|0|20.710|77.390|0
+Haral|Washim|0|19.980|76.870|0
+Hatrun|Akola|0|20.840|76.890|0
+Hiwarkhed|Amravati|0|21.390|78.080|0
+Haturna|Amravati|0|21.340|78.240|0
+Hantoda|Amravati|0|21.140|77.300|0
+Halda|Chandrapur|0|20.117|79.410|0
+Hardoli|Chandrapur|0|20.625|79.935|0
+Haramba|Chandrapur|0|19.969|79.922|0
+HIRAPUR|Chandrapur|0|19.800|79.110|0
+Hardoli|Bhandara|0|21.351|79.673|0
+Hardoli|Gondia|0|21.210|80.390|0
+Heti (Girola)|Gondia|0|21.160|80.090|0
+Hiwra Hiwri|Nagpur|0|21.152|79.080|1
+Hiwari|Yavatmal|0|20.385|78.119|0
+Hatola|Yavatmal|0|20.105|78.119|1
+Harshi|Yavatmal|0|19.898|77.551|0
+Hangirge|Solapur|0|17.239|75.311|0
+Huljanti|Solapur|0|17.350|75.552|0
+Harnas|Pune|0|18.198|73.838|0
+Hivare KH|Pune|0|19.280|73.994|0
+Hargude|Pune|0|18.213|74.104|0
+Haidargarh|Vidisha|9|23.927|77.806|1
+Harsola|Indore|9|22.570|75.817|0
+Hinotia Bhoi|Jabalpur|9|23.180|79.954|1
+Harrai|Jabalpur|9|23.036|79.877|0
+Hirapur Kaudia|Katni|9|23.714|80.494|0
+Hasinabad|Burhanpur|9|21.294|76.404|0
+Harsud R.S.|East Nimar|9|21.964|76.707|0
+Helapadawa|Khargone|9|21.549|75.900|0
+Helababar|Khargone|9|22.364|75.583|0
+Hindolagwadi|Khargone|9|22.355|75.602|0
+Hanumantia|Neemuch|9|24.443|75.289|0
+Hamirgarh|Jhabua|9|22.777|74.590|1
+Hatnara|Ratlam|9|23.360|75.420|0
+Hirankhedi|Rajgarh|9|23.842|76.760|1
+Holichagaon|Satara|0|17.654|74.368|0
+Hivare|Satara|0|17.698|74.165|0
+Harchandi|Satara|0|17.880|74.590|0
+Hatlot|Satara|0|17.922|73.656|0
+Hiraj|Solapur|0|18.107|75.777|0
+Haidra|Solapur|0|17.521|76.201|0
+Hagloor|Solapur|0|17.683|75.895|0
+Hingoni|Aurangabad|0|19.929|74.718|0
+Hanumantkheda|Aurangabad|0|20.517|75.345|0
+Harankheda|Jalgaon|0|20.882|75.250|1
+Hambardi|Jalgaon|0|20.882|75.250|1
+Hatti KH|Dhule|0|21.229|74.436|0
+Hendrun|Dhule|0|20.904|74.775|0
+Hol Pimpri|Jalgaon|0|20.951|75.099|0
+Hatale|Jalgaon|0|20.442|75.108|0
+Hedave|Jalgaon|0|21.011|75.100|0
+Hiwarkheda|Nashik|0|20.330|74.244|0
+Hiswal BK|Nashik|0|20.635|74.793|0
+Hariharapuram|Thiruvananthapuram|19|8.788|76.703|0
+Haripuram|Kasaragod|19|12.232|75.125|0
+hathoda|Balaghat|9|21.780|80.214|1
+Hratikur|Mandla|9|23.254|80.906|0
+Harisingori Mal|Dindori|9|23.042|80.371|0
+Haasrod|Rajgarh|9|23.842|76.760|1
+Hargankhedi|Agar Malwa|9|23.598|76.146|0
+Hatai|Ujjain|9|23.449|75.436|0
+Harsodhan|Ujjain|9|23.188|75.906|0
+Haru Khedi|Ashoknagar|9|24.389|77.957|0
+Hatwari|Guna|9|25.077|77.107|0
+Haryal|Ashoknagar|9|25.071|77.380|0
+Hingona|Morena|9|26.539|77.950|0
+Husainpur|Morena|9|26.405|77.610|0
+Hasur|Kolhapur|0|16.685|74.251|1
+Herla|Kolhapur|0|16.685|74.251|1
+Hasur Dumala|Kolhapur|0|16.685|74.251|1
+Hativade|Kolhapur|0|16.685|74.251|1
+Hajgoli|Kolhapur|0|16.685|74.251|1
+Hebbal Jaldyal|Kolhapur|0|16.685|74.251|1
+Honyali|Kolhapur|0|16.685|74.251|1
+Hardwahi|Panna|9|24.571|80.176|0
+Hatawaha|Chhatarpur|9|24.522|79.499|0
+Hinota|Chhatarpur|9|25.043|80.252|0
+Hirawadi|Chhindwara|9|22.187|78.846|1
+Hiwarkhed|Betul|9|21.837|77.923|1
+Hathanapur|Betul|9|21.837|77.923|1
+Hirapur|Betul|9|21.837|77.923|1
+Hathi Khoh|Chhindwara|9|22.682|79.284|0
+Harda Khurd|Harda|9|22.330|77.090|1
+Heerapur|Narsinghpur|9|22.946|79.188|1
+Hardoli|Rewa|9|24.537|81.304|0
+Handia|Rewa|9|24.537|81.304|0
+Hinauti|Rewa|9|24.537|81.304|0
+Hilaundha|Satna|9|24.579|81.832|0
+Hathni|Damoh|9|23.741|79.481|0
+Hinoti Putrighat|Damoh|9|23.564|79.173|0
+Hardua Panji|Damoh|9|23.246|79.685|0
+Harrai Khari Deori|Damoh|9|23.192|79.395|0
+Haldi|Sagar|9|23.761|79.070|0
+Hudraha|Shahdol|9|23.591|81.091|0
+Haradaput|Koraput|13|18.993|82.505|0
+Hardoli|Koraput|13|19.045|82.551|0
+Hatamuniguda|Rayagada|13|19.251|83.641|1
+Hatikhamba|Rayagada|13|19.245|83.641|0
+Hoshiarpur Taqipur|S.A.S Nagar|11|30.692|76.698|0
+Hawas|Ludhiana|11|30.960|75.950|0
+Hissowal|Ludhiana|11|30.804|75.666|0
+Hamaunpura|Ludhiana|11|30.802|75.832|1
+Haider Nagar|Malerkotla|11|30.563|75.881|1
+Heir|Amritsar|11|31.700|74.820|0
+Hamirgarh Dhaipai|Mansa|11|30.062|75.556|0
+Hingna|Mansa|11|30.140|74.939|0
+Hakam Singh Wala|Bathinda|11|30.566|75.149|0
+Hazara Singh Wala|Firozepur|11|30.843|74.397|0
+Hemrajpur|Gurdaspur|11|32.060|75.370|0
+Hardo Khund Pur|Hoshiarpur|11|31.910|76.110|0
+Hardokhanpur|Hoshiarpur|11|31.550|75.560|0
+Hamelon Ki Bar|Rajsamand|8|25.650|73.980|0
+Harshawara|Udaipur|8|24.040|73.430|0
+Harsana|Alwar|8|27.316|76.844|0
+Haldeena|Alwar|8|27.428|76.682|0
+Hamirpur|Alwar|8|27.719|76.485|0
+Hazipur|Alwar|8|27.688|76.448|0
+Holawas|Alwar|8|27.638|76.342|0
+Hatizar|Bharatpur|8|27.099|77.246|0
+Hantra|Bharatpur|8|27.123|77.246|0
+Harjupura|Dholpur|8|26.710|77.513|0
+Hurla|Dausa|8|26.827|76.323|1
+Hapawas|Dausa|8|26.739|76.124|0
+Heengwa|Dausa|8|26.827|76.323|1
+Hirnoda|Jaipur|8|26.877|75.335|0
+Hasanpura|Karauli|8|26.114|76.887|0
+Harnagar|Karauli|8|26.436|77.074|0
+Hathdoli|Sawai Madhopur|8|26.242|76.462|1
+Harsani|Barmer|8|25.955|70.785|0
+Harkhali|Barmer|8|25.908|71.534|0
+Hathitala|Barmer|8|25.493|71.414|0
+Hathala|Barmer|8|24.985|71.074|0
+Haridaspur|Baleshwar|13|21.706|87.454|0
+Harekrishnapur|Bhadrak|13|20.808|86.828|0
+Hengupati|Bhadrak|13|20.897|86.695|0
+Hempur|Mayurbhanj|13|21.613|86.950|0
+Hirapur|Mayurbhanj|13|21.690|86.596|0
+Hinjili|Mayurbhanj|13|21.812|86.714|1
+Hill Block 24|Mayurbhanj|13|21.522|86.421|0
+Haripursasan|Khordha|13|19.825|85.311|0
+Hirapur|Balangir|13|20.834|83.523|0
+Haldi|Balangir|13|20.346|83.044|0
+Hamamira|Anugul|13|20.706|85.111|0
+Handidhua|Anugul|13|20.942|85.197|0
+Hariharpur|Anugul|13|21.015|85.153|0
+Haleseebam|Krishnagiri|4|12.585|77.966|0
+Hubbathalai|The Nilgiris|4|11.359|76.769|0
+Hullathi|The Nilgiris|4|11.477|76.698|0
+Hanumantharayankottai|Dindigul|4|10.300|77.910|0
+Hukkran|Hoshiarpur|11|31.470|75.980|0
+Haripur Sirowal|Jalandhar|11|31.388|75.246|0
+Hanutia|Ajmer|8|25.940|75.000|0
+Hingonia|Ajmer|8|26.090|75.220|0
+Haled|Bhilwara|8|25.295|74.722|0
+Hadon Ki Morvan|Chittorgarh|8|24.769|75.228|0
+Hathiyana|Chittorgarh|8|24.793|74.389|0
+Harnathpur|Chittorgarh|8|25.020|74.344|0
+Handi|Banswara|8|23.194|74.181|0
+Hadmala|Dungarpur|8|23.645|74.018|0
+Halgana|Baran|8|24.750|76.790|0
+Harnawda Shaji ED|Baran|8|24.430|76.700|0
+Haripura|Kota|8|25.290|76.090|0
+Hingonia|Bundi|8|25.568|75.766|1
+Hedri Pura|Tonk|8|25.968|76.087|0
+Hosephu|Zunheboto|27|25.900|94.555|0
+Harina Bazar|South Tripura|25|23.541|91.492|1
+Haging Konia|Upper Subansiri|31|28.124|94.550|0
+Hawa Camp|Papum Pare|31|27.145|93.353|1
+Hirong|Shi Yomi|31|28.343|94.235|0
+Hiya|Kurung Kumey|31|27.752|93.456|0
+Hachi|Kurung Kumey|31|27.435|93.421|0
+Hiba|Kurung Kumey|31|27.527|93.301|0
+Haina|Kurung Kumey|31|28.649|93.474|0
+Halwa Atong|South Garo Hills|28|25.249|90.749|0
+Haripur|West Garo Hills|28|25.653|90.320|1
+Hidigaon|Baleshwar|13|21.462|86.988|0
+Hansasar|Bikaner|8|27.477|73.312|0
+Hasalsar|Jhunjhunu|8|28.045|75.522|0
+Hatar|Jaisalmer|8|26.916|70.908|1
+Hariyar|Jaisalmer|8|27.603|71.406|0
+Harsh|Sikar|8|27.517|75.195|0
+Hirna|Sikar|8|27.952|75.064|0
+Hardaskabas|Sikar|8|27.502|75.903|0
+Hirlipali|Bargarh|13|21.371|83.784|0
+Halupali|Bargarh|13|21.797|83.592|0
+Hatisar|Bargarh|13|21.468|83.537|0
+H. Katapali|Jharsuguda|13|21.868|84.029|0
+HUMA|Sambalpur|13|21.523|84.270|1
+Hatibari|Sambalpur|13|21.332|84.099|0
+Humuki|Ganjam|13|19.595|84.716|0
+Humuri|Ganjam|13|19.370|85.003|0
+Haramal|Kalahandi|13|19.535|82.877|0
+Hatipadar|Malkangiri|13|18.230|82.058|1
+Hadetar|Jalore|8|24.770|71.808|0
+Hakamabada|Ganganagar|8|29.938|74.070|0
+Hanumanthapuram|Chengalpattu|4|12.684|79.983|0
+Hatisala|24 Paraganas South|3|22.545|88.525|0
+Haribhanga|Murshidabad|3|24.511|87.900|0
+Harudanga|Murshidabad|3|25.023|87.939|0
+Harishchandrapur|Murshidabad|3|24.192|87.989|1
+Hridaypur|Nadia|3|23.630|88.580|0
+Haripur Chhitka|Nadia|3|23.840|88.550|0
+Harinarayanpur|Nadia|3|23.690|88.400|0
+Hinghnara|Nadia|3|23.048|88.645|0
+Harinkhola|24 Paraganas South|3|22.005|88.272|0
+Hasimnagar|24 Paraganas South|3|22.309|88.253|0
+Heramba Gopalpur|24 Paraganas South|3|21.867|88.445|0
+Haripur|24 Paraganas South|3|22.587|88.636|0
+Harinbari|24 Paraganas South|3|21.741|88.087|0
+Hemkumari|Coochbehar|3|26.260|88.840|0
+Hazarat Jalalpur|Maldah|3|25.011|88.141|0
+Hathiya Gazipur|Sitapur|7|27.595|80.988|0
+Husainganj|Sitapur|7|27.285|80.837|0
+Hamzabad|Sultanpur|7|26.261|82.074|0
+Hargaon|Amethi|7|26.369|81.667|0
+Hardon|Amethi|7|26.207|81.682|0
+Hari Mau|Amethi|7|26.317|81.647|0
+Harkaranpur|Amethi|7|26.374|81.770|0
+Hussainganj Kala|Amethi|7|26.269|82.001|0
+Harsila|Bageshwar|21|29.910|79.828|0
+Haldiyani|Almora|21|29.643|79.432|0
+Haretikhal|Rudra Prayag|21|30.436|79.384|0
+Hairakhan|Nainital|21|29.291|79.546|0
+Harishtal|Nainital|21|29.258|79.757|0
+Hartola|Nainital|21|29.477|79.559|0
+Hupuli|Pithoragarh|21|29.906|80.182|0
+Hajeti|Pithoragarh|21|29.812|80.138|0
+Hanuman Chatti|Uttar Kashi|21|30.932|78.399|0
+Hatwalgaon|Tehri Garhwal|21|30.338|78.250|0
+Hardu|Auraiya|7|26.810|79.645|0
+Heonra|Etawah|7|26.939|78.965|0
+Hasari|Jhansi|7|25.468|79.047|1
+Hasarkalan|Lalitpur|7|24.580|78.420|1
+Husainpur|Firozabad|7|24.458|78.334|1
+Himaunpur|Mainpuri|7|27.122|78.458|1
+Halpura|Mainpuri|7|27.565|78.570|0
+Hasanpur|Mathura|7|27.470|77.690|0
+Handia Manpur|Prayagraj|7|25.269|82.035|0
+Hardaspur Kalan|Ghazipur|7|25.576|83.573|1
+Harhari|Ghazipur|7|25.576|83.573|1
+Holipur|Ghazipur|7|25.576|83.573|1
+Hussainpur|Mirzapur|7|25.637|83.673|0
+Hathiyar|Sonbhadra|7|23.987|82.985|0
+Hinauti|Sonbhadra|7|24.740|83.087|0
+Hathiyani|Chandauli|7|25.260|83.265|0
+Hasthinapuram|Ariyalur|4|11.110|79.140|0
+Harautha|Aligarh|7|27.695|77.891|0
+Hattmabad|Bulandshahr|7|28.345|77.860|0
+Hingwara|Bulandshahr|7|28.674|77.982|0
+Hirondi|Etah|7|27.440|78.830|0
+Harveypatti|Madurai|4|9.877|78.017|0
+Hiranyamangalam|Karur|4|10.870|78.440|0
+Hariharpur|Farrukhabad|7|27.370|79.577|1
+Hamirpur|Kannauj|7|26.962|79.791|0
+Harsinghpur Goa|Farrukhabad|7|27.551|79.344|0
+Hardon|Fatehpur|7|25.756|81.164|0
+HILAULI|Unnao|7|26.450|80.947|0
+Hathuma|Kanpur Dehat|7|26.450|79.832|0
+Hathai|Kanpur Dehat|7|26.247|80.081|0
+Hafizabad|Unnao|7|26.851|80.242|0
+Hetmapur|Barabanki|7|27.237|81.358|0
+Haridaspur|Ambedkar Nagar|7|26.629|82.164|0
+Hisamuddinpur Pipra|Ambedkar Nagar|7|26.487|82.854|0
+Hajlapur|Ambedkar Nagar|7|26.543|82.665|0
+Hunhuna|Ayodhya|7|26.776|81.623|0
+Harauni|Lucknow|7|26.706|80.748|0
+HASNAPUR|Lucknow|7|26.811|80.912|0
+Hasnapur|Rae Bareli|7|26.210|81.170|1
+Hathini|Mau|7|25.980|83.620|0
+Harchanda|Bahraich|7|27.581|81.436|0
+Handa Basehri|Bahraich|7|27.854|81.522|0
+Hardutt Nagar|Bahraich|7|27.776|81.706|0
+Husainabad|Ballia|7|25.890|84.290|0
+Harraiya Nankar|Siddharth Nagar|7|27.176|82.930|0
+Harraiya|Siddharth Nagar|7|27.277|83.085|0
+Horlapur|Kushi Nagar|7|26.700|83.800|0
+Harpur Mafi|Kushi Nagar|7|26.730|83.290|0
+Hathini Bhopatpur|Gonda|7|27.066|81.969|1
+Hemdhapur|Gorakhpur|7|26.829|83.529|0
+Hafizganj|Bareilly|7|28.493|79.579|0
+Harharpur|Bareilly|7|28.537|79.630|0
+Haldi|Bareilly|7|28.725|79.337|0
+Heempur Buzurg|Bijnor|7|29.129|78.319|0
+Habibwala|Aligarh|7|27.914|78.079|1
+Harbanspur Dharam|Bijnor|7|29.164|78.375|1
+Hatra|Budaun|7|28.235|79.066|0
+Hazipur|Hardoi|7|27.163|80.775|0
+Hathaura Raj|Hardoi|7|27.358|80.135|1
+Haiderabad|Kheri|7|28.050|80.420|0
+Halalpur|Meerut|7|29.190|77.190|0
+Hajarpur Jamania|Amroha|7|28.904|78.467|0
+Haryana|Moradabad|7|28.663|78.353|0
+Hayatnagar|Sambhal|7|28.549|78.565|0
+Hussainabad Bhanwara|Muzaffarnagar|7|29.247|77.559|0
+Hussainpur Bhopara|Muzaffarnagar|7|29.352|77.697|0
+Hassanpur|Saharanpur|7|29.929|77.611|0
+Hath Choya|Shamli|7|29.622|77.301|0
+Harpal|Saharanpur|7|29.881|77.417|0
+Hatia|Dinajpur Uttar|3|25.220|88.770|0
+Haptiagachh|Dinajpur Uttar|3|25.250|88.770|0
+Hassan|Dinajpur Uttar|3|25.870|87.840|0
+Hirapur|Paschim Bardhaman|3|23.666|87.164|1
+Hetia|Bankura|3|23.047|87.447|0
+Hamirpur|Bankura|3|23.222|87.534|0
+Hetyagora|Bankura|3|22.922|87.074|0
+Hadal Narayanpur|Bankura|3|23.131|87.185|0
+Hossainpur|Purba Bardhaman|3|23.420|88.050|0
+Hatsridharpur|Purba Bardhaman|3|23.240|88.160|0
+Huria|Purba Bardhaman|3|23.180|87.820|0
+Handlarajgarh|Medinipur West|3|22.150|87.399|0
+Haridaspur|Hooghly|3|22.950|88.390|0
+Harinagar|Medinipur West|3|22.706|87.616|0
+Hatsultanpur|Medinipur West|3|22.381|87.440|0
+Hedavi|Ratnagiri|0|17.360|73.230|0
+Hadi|Sindhudurg|0|16.058|73.515|0
+Holiday Camp|Mumbai|0|18.914|72.812|0
+Hitavada|Nagpur|0|21.133|79.078|0
+H.E. Factory|Pune|0|18.514|73.907|1
+H P T College|Nashik|0|19.988|73.721|0
+Harsul|Nashik|0|19.988|73.721|0
+Hatte Road Latur|Latur|0|18.426|77.082|0
+Hill Top|East Siang|31|28.278|95.107|0
+Happy Valley|East Khasi Hills|28|25.560|91.918|0
+HALLIDAYGANJ|Na|36|19.268|80.991|1
+Holalagondi|Kurnool|14|15.488|77.048|0
+Haiborgaon|Nagaon|17|26.352|92.678|0
+Hahimbazar|Kamrup|17|26.068|91.393|0
+Hardi SO Muzaffarpur|Muzaffarpur|10|26.126|85.382|0
+Hathwa|Gopalganj|10|26.358|84.300|0
+Harnaut|Patna|10|25.371|85.533|0
+Harisankar Road|Balangir|13|20.622|82.766|0
+Hindol Road R.S.|Dhenkanal|13|20.610|85.267|0
+Hospital Road S.O Gajapati|Gajapati|13|18.983|84.168|1
+High Court SO Chandigarh|Chandigarh|16|30.757|76.807|0
+Halwara|Ludhiana|11|30.725|75.641|0
+Hide Market|Amritsar|11|31.630|74.880|0
+Hs College|Amritsar|11|31.619|74.860|0
+Harindra Nagar Faridkot|Faridkot|11|30.666|74.740|0
+Hamirgarh|Bhilwara|8|25.187|74.632|0
+Hurda|Bhilwara|8|25.904|74.688|0
+H.B.Colony Alwar|Alwar|8|27.547|76.601|0
+Hnuman circle Alwar|Alwar|8|27.581|76.633|0
+Hindaun City|Karauli|8|26.731|77.035|0
+Hindaun Mandi|Karauli|8|26.780|77.033|0
+Himatsar|Bikaner|8|27.672|73.668|0
+Hanumangarh Town|Hanumangarh|8|29.578|74.336|0
+Hehal|Ranchi|18|23.385|85.287|0
+HSR Layout|Bengaluru Urban|2|12.914|77.637|0
+H B Halli Town|Ballari|2|15.043|76.199|0
+Hampi Power House|Vijaynagar|2|15.310|76.495|0
+Harapanahalli Joshi Street|Ballari|2|14.793|75.990|0
+Harapanahalli|Vijaynagar|2|14.785|75.987|0
+Hosapete J P Nagar|Ballari|2|15.266|76.396|0
+Hosapete N C C|Vijaynagar|2|15.263|76.384|0
+Hulsoor|Bidar|2|17.912|77.519|0
+Halsangi|Vijayapura|2|17.324|75.860|0
+Hubballi Keshwapur|Dharwad|2|15.362|75.151|0
+Hubballi Nekarnagar|Dharwad|2|15.324|75.126|0
+Hubballi Akashaya Colony|Dharwad|2|15.360|75.127|0
+Hanumanhal|Koppal|2|15.860|75.891|0
+Habbuwada|Uttara Kannada|2|14.812|74.145|0
+Hirebyle|Chikkamagaluru|2|13.198|75.411|0
+Hadadi|Davangere|2|14.469|75.920|0
+Hanbalu|Hassan|2|13.118|75.641|0
+Hethur|Hassan|2|12.797|75.787|0
+Hadli|Mandya|2|12.400|77.136|0
+Haleangady|Dakshina Kannada|2|13.043|74.796|0
+Heggadedevana Kote|Mysuru|2|12.296|76.635|0
+Hanagodu|Mysuru|2|12.303|76.631|0
+Huliyur Durga|Tumakuru|2|12.824|77.035|0
+Hebbur|Tumakuru|2|13.355|76.983|1
+Hattiangadi|Udupi|2|13.647|74.733|0
+Haripad|Alappuzha|19|9.283|76.458|0
+Hariharpur|Sant Kabeer Nagar|7|26.667|83.004|0
+Hal Colony|Kanpur Nagar|7|26.409|80.390|0
+Hatia SO Kanpur Nagar|Kanpur Nagar|7|26.461|80.344|0
+Hapur Mandi|Hapur|7|28.668|77.428|0
+Harchandpur SO Raebareli|Rae Bareli|7|26.235|81.241|0
+Haliapur|Sultanpur|7|26.516|81.781|0
+Hijalpukuria|24 Paraganas North|3|22.838|88.656|0
+Haroa|24 Paraganas North|3|22.601|88.632|0
+Hatgachha|24 Paraganas North|3|22.253|88.031|0
+Harinavi|24 Paraganas South|3|22.416|88.407|0
+Hamiltonganj|Alipurduar|3|26.687|89.429|0
+Hatipotha|Alipurduar|3|26.111|89.595|0
+Hili|Dinajpur Dakshin|3|25.278|88.992|0
+Hill View|Paschim Bardhaman|3|24.151|87.624|0
+Hindustan Cables|Paschim Bardhaman|3|23.829|86.900|0
+Hutton Road|Paschim Bardhaman|3|23.666|87.164|1
+Haripur SO Bardhaman|Paschim Bardhaman|3|23.678|87.195|0
+Hatasuria|Bankura|3|23.394|87.305|0
+Hatgobindapur|Purba Bardhaman|3|23.162|87.564|0
+Haria|Medinipur East|3|21.968|87.803|0
+Haripal|Hooghly|3|22.534|88.291|0
+Hindmotor|Hooghly|3|22.686|88.351|0
+Hijli|Medinipur West|3|22.340|87.308|0
+Hoomgarh|Medinipur West|3|22.828|87.248|0
+Hutmura|Purulia|3|23.211|86.284|0
+Hanschara|Medinipur East|3|21.997|87.816|0
+Harsh Vihar|North East|1|28.702|77.324|0
+Hamdard Nagar|South|1|28.513|77.251|0
+Hazrat Nizamuddin|South|1|28.588|77.251|0
+Himatnagar Station Road|Sabar Kantha|5|23.593|72.966|0
+Halu Bajar Bhiwani|Bhiwani|12|28.775|75.993|0
+HTM Hisar|Hisar|12|29.162|75.751|0
+Hassangarh|Rohtak|12|28.681|76.903|0
+HOUSING BOARD COLONY SONIPAT|Sonipat|12|28.990|77.010|0
+Hareta|Hamirpur|26|31.608|76.484|0
+Humhama|Budgam|15|34.021|74.770|0
+Housing Colony|Dhanbad|18|23.760|86.425|0
+Hura Keshabpur|Purulia|3|23.343|86.603|0
+Hetyakole|Purulia|3|22.943|86.473|0
+Hanubhunia|Medinipur East|3|22.538|88.021|0
+Hadia|Medinipur East|3|22.130|88.048|0
+Hogla|Medinipur East|3|23.121|87.817|0
+Hanamkonda|Hanumakonda|6|18.006|79.558|0
+Huzurabad|Karimnagar|6|18.203|79.399|0
+Howrah|Howrah|3|22.582|88.337|0
+Hunwada|Mahabubnagar|6|16.811|77.919|0
+Husnabad|Vikarabad|6|17.057|77.656|0
+Himayathnagar|Hyderabad|6|17.403|78.485|0
+Hydershahkote|Ranga Reddy|6|17.366|78.395|0
+Hanojipet|Nizamabad|6|18.536|78.386|0
+Hulgera|Sangareddy|6|17.860|77.687|0
+Hussainabad|Suryapet|6|17.182|79.814|0
+Hussain Puram|Kakinada|14|17.030|82.140|0
+Hussainpuram|Parvathipuram Manyam|14|18.761|83.632|1
+Hauzpura|Vaishali|10|25.414|85.513|0
+Husaina Khurd|Vaishali|10|25.860|85.300|0
+HANDAWADA|Dantewada|20|18.982|81.329|0
+HIDPAL|Dantewada|20|18.972|81.349|0
+Hanker|Kanker|20|20.052|81.025|1
+Hatkondal|Kanker|20|20.370|81.010|0
+Hepurkasha|Na|36|20.351|80.819|0
+Hirri|Bilaspur|20|21.977|82.043|0
+Hasod|Janjgir-Champa|20|21.750|82.915|0
+Hanoda|Durg|20|21.133|81.303|0
+Hadgahan|Balod|20|20.961|81.244|0
+Haripur|Pashchim Champaran|10|27.022|84.688|0
+Hardwan|Gaya|10|24.457|85.139|0
+Hridaychak|Arwal|10|25.161|84.800|1
+HARIPUR|Banka|10|25.756|86.456|0
+Habibpur|Bhagalpur|10|25.223|86.733|1
+Haridaspur|Bhagalpur|10|25.369|86.356|0
+Hathiyok|Bhagalpur|10|25.223|86.733|1
+Hariyana Cattle Farm|Buxar|10|25.551|84.188|0
+Hematpur|Gaya|10|24.624|84.944|0
+Harkhar|Jamui|10|24.861|86.207|0
+Hussain Pur|Nalanda|10|25.250|85.620|0
+Habbibpur|Nalanda|10|25.210|85.430|1
+HULASHI TOLA|Patna|10|25.639|84.876|0
+Haridasupuram|Srikakulam|14|18.666|84.369|0
+Hiloidhari|Dibrugarh|17|27.480|94.940|0
+Hatkhula|Dibrugarh|17|27.450|95.000|0
+Haribor Naharoni|Lakhimpur|17|27.120|93.930|0
+Hidibonglong|Karbi Anglong|17|25.841|93.425|0
+Hawaipur|Hojai|17|26.349|92.701|0
+Habibarangabari|Marigaon|17|26.252|92.342|0
+Herapatty|Nagaon|17|26.352|92.678|0
+Huzrangagarah|Nagaon|17|26.352|92.678|0
+Hatipara|Nagaon|17|26.350|92.692|0
+Hatiamukh|Marigaon|17|26.350|92.692|0
+Halmira Te|Golaghat|17|26.500|93.972|0
+Howtoly|Golaghat|17|26.500|93.972|0
+Hatikhuli|Golaghat|17|26.535|94.321|0
+Hatigarh|Jorhat|17|26.444|94.150|0
+Hulalbari|Jorhat|17|26.474|94.191|0
+Halowapathar|Jorhat|17|26.732|94.468|0
+Hatighuli|Sivasagar|17|26.563|94.321|0
+Hologuri|Charaideo|17|26.989|94.632|1
+Hamidabad|Dhubri|17|25.957|90.072|0
+Hastakaveri|Spsr Nellore|14|14.037|79.702|0
+Himamnagar (E)|Khammam|6|17.355|80.460|0
+Hydersaipeta|Khammam|6|17.350|80.007|0
+Hasnabad|Khammam|6|17.326|79.902|0
+Hamsaladeevi|Krishna|14|16.403|80.915|1
+Halogaon|Kamrup|17|26.175|91.340|0
+Habidongra Bazar|Barpeta|17|26.317|91.005|0
+Hidilatari|Nalbari|17|26.180|91.084|0
+Helacha|Nalbari|17|26.224|91.175|0
+Hailakandi Bazar|Hailakandi|17|24.080|92.150|0
+Harinagar Pt IV|Cachar|17|24.880|92.570|0
+Hawaithang|Cachar|17|24.680|92.830|0
+Haflong Bazar|Dima Hasao|17|24.867|92.843|0
+Hangrum|Dima Hasao|17|25.180|93.110|0
+Hatikhal Bazar|Cachar|17|24.650|92.890|0
+Haticherra T E|Cachar|17|24.880|92.880|0
+Hatinga|Sonitpur|17|26.880|93.052|0
+Habidih|Darbhanga|10|26.006|86.110|0
+Harhachcha|Darbhanga|10|25.749|85.651|0
+Hariath|Darbhanga|10|26.241|86.177|0
+Harpur Nag|Purbi Champaran|10|26.357|85.265|0
+Harnatha|Purbi Champaran|10|26.691|85.169|0
+Hazipur|Purbi Champaran|10|26.389|84.909|0
+Hardiya|Purbi Champaran|10|26.956|84.666|0
+Hatni|Madhubani|10|26.359|86.495|0
+Hata Rupauli|Madhubani|10|26.359|86.495|0
+Harlakhi|Madhubani|10|26.359|86.495|0
+HKhanpur|Muzaffarpur|10|26.124|85.365|1
+Hulhuli|Kishanganj|10|26.420|88.132|0
+Haryabara|Araria|10|26.134|87.467|0
+Hingua|Araria|10|25.777|87.475|0
+Haldia Bokra|Araria|10|26.166|87.359|0
+Hatwaria|Supaul|10|26.157|86.796|0
+Haripur|Supaul|10|26.132|86.611|0
+Harewa|Saharsa|10|25.883|86.601|0
+Hajpurwa Karua|Samastipur|10|25.863|85.781|0
+Harilochanpur|Samastipur|10|25.863|85.781|0
+Harpur Barhetta|Samastipur|10|25.863|85.781|0
+Hariharpur|Saran|10|26.000|84.689|0
+Hardiya|Sitamarhi|10|26.522|85.524|1
+Hakam|Gopalganj|10|26.262|84.745|0
+Hatimpur|Siwan|10|26.308|84.567|0
+Hulesra|Siwan|10|26.178|84.082|0
+Harihar Pur Lalgarh|Siwan|10|26.256|84.603|0
+Harnathpur|Siwan|10|26.227|84.356|0
+Haludi|Sri Sathya Sai|14|14.117|77.671|1
+Halaharvi|Kurnool|14|15.770|77.671|1
+Hatini|Kumuram Bheem Asifabad|6|19.162|79.656|0
+House burg|Mulugu|6|18.101|79.796|0
+HANMAJIPET|Kamareddy|6|18.435|78.004|0
+Hurdag|Ranchi|18|23.368|85.313|1
+Harra|Gumla|18|23.044|84.567|1
+Hutar|Gumla|18|23.223|84.488|0
+HATHABHANRI|Simdega|18|22.750|84.275|0
+Hotwar|Ranchi|18|23.373|85.393|0
+Hendevelli|Ranchi|18|23.344|85.310|0
+Hussainabad|Deoghar|18|24.267|86.650|0
+Hathibathan|Pakur|18|24.810|87.562|0
+Hasdiha|Dumka|18|24.508|87.153|0
+Hadimara|West Singhbhum|18|22.677|85.626|0
+Hendung|West Singhbhum|18|22.507|85.379|0
+Harta|West Singhbhum|18|22.555|85.574|1
+Haldajuri|East Singhbum|18|22.620|86.515|0
+Hathibinda|East Singhbum|18|22.712|86.309|0
+Hirachuni|East Singhbum|18|22.748|86.340|0
+Hulimangala|Bengaluru Urban|2|12.819|77.638|0
+Hasigala|Bengaluru Rural|2|13.130|77.770|0
+Horalagallu|Ramanagara|2|12.480|77.400|0
+Hegganur|Ramanagara|2|12.327|77.412|0
+Hanchaguli|Ramanagara|2|12.490|77.520|0
+Hukunda|Ramanagara|2|12.410|77.460|0
+Hullegowdanahalli|Bengaluru Urban|2|13.050|77.410|0
+Harthi|Ramanagara|2|13.020|77.240|0
+Hadonahalli|Bengaluru Rural|2|13.370|77.550|0
+Honnasandra|Bengaluru Rural|2|13.040|77.330|0
+Hiremagi|Bagalkot|2|16.093|75.928|0
+Herkal|Bagalkot|2|16.185|75.620|0
+Haligeri|Bagalkot|2|16.039|75.536|0
+Hiregulbal|Bagalkot|2|16.185|75.696|0
+Honnihal|Bagalkot|2|16.338|75.641|0
+Hebbal|Bagalkot|2|16.333|75.287|0
+Hannikeri|Belagavi|2|15.840|74.710|0
+Holenaglapur|Belagavi|2|15.710|74.790|0
+Hirehattiholi|Belagavi|2|15.690|74.640|0
+Honaga|Belagavi|2|15.950|74.520|0
+Haletorgal|Belagavi|2|15.960|75.270|0
+Hoskoti|Belagavi|2|16.170|75.270|0
+Halakundi|Ballari|2|15.083|76.885|0
+H Veerapura|Ballari|2|15.809|76.706|0
+Hansi|Vijaynagar|2|14.947|76.305|0
+Haripar|Kachchh|5|23.516|69.040|0
+Hamripar|Kachchh|5|23.601|70.813|0
+Haripar|Surendranagar|5|23.003|71.517|0
+Haripura|Surat|5|21.117|73.108|0
+Haripura|Bharuch|5|21.782|73.269|0
+Hadeva|Anand|5|22.489|72.658|0
+Harnera|Kangra|26|32.174|76.152|0
+Harrot|Kangra|26|31.931|76.590|0
+Haler|Kangra|26|31.892|76.620|0
+Harsi|Kangra|26|31.877|76.646|0
+Harnora|Bilaspur|26|31.386|76.875|0
+Hawan|Bilaspur|26|31.481|76.765|0
+Habban|Sirmaur|26|30.850|77.299|0
+Hallan|Sirmaur|26|30.850|77.299|0
+Haripur Sandoli|Solan|26|30.904|77.097|0
+Hanuman Barog|Solan|26|30.904|77.097|0
+Haripur|Solan|26|30.904|77.097|0
+Hatli|Una|26|31.647|76.340|0
+Haigam|Baramulla|15|34.242|74.499|0
+Hajitarah|Kupwara|15|34.400|73.862|0
+Hutt|Kathua|15|32.708|75.816|0
+Huttar|Kathua|15|32.468|75.449|1
+Hokrana (K)|Bidar|2|17.907|77.343|1
+Hunsnal|Bidar|2|17.907|77.343|1
+Honalli|Bidar|2|17.907|77.343|1
+Hirebevanur|Vijayapura|2|17.219|76.045|0
+Hegadihal|Vijayapura|2|16.733|75.836|0
+Halahalli|Vijayapura|2|17.361|75.691|0
+Halligeri|Dharwad|2|15.351|74.918|0
+Hebballi|Dharwad|2|15.486|75.128|0
+Hallikeri|Dharwad|2|15.499|75.447|0
+Harlapur|Dharwad|2|15.122|75.416|0
+Hireharakuni|Dharwad|2|15.172|75.276|0
+Huilgol|Gadag|2|15.520|75.655|0
+Hungundi|Gadag|2|15.787|75.692|0
+Halligudi|Gadag|2|15.402|75.834|0
+Harlapur|Gadag|2|15.422|75.775|0
+Hesrur|Gadag|2|15.071|75.886|0
+Hirehal|Gadag|2|15.799|75.766|0
+Hunsihal|Koppal|2|15.600|76.196|0
+Handral|Koppal|2|15.315|76.051|0
+Hulihyder|Koppal|2|15.661|76.391|0
+Huliyapur|Koppal|2|15.731|76.331|0
+Hunshyal PG|Belagavi|2|16.232|74.908|0
+Hebli|Kalaburagi|2|17.590|76.510|0
+Hirekawalga|Kalaburagi|2|17.170|76.700|0
+Hire Heroor|Kalaburagi|2|17.090|76.670|0
+Harnoor|Kalaburagi|2|16.960|76.710|0
+Hodlur|Kalaburagi|2|17.710|76.630|0
+Heroor K|Kalaburagi|2|17.450|77.030|0
+Hunsi Hadgil|Kalaburagi|2|17.420|76.540|0
+Hosalli|Kalaburagi|2|17.370|77.230|0
+Hothpeth|Yadgir|2|16.760|76.820|0
+Hegganadoddi|Yadgir|2|16.590|76.630|0
+Hallisagar|Yadgir|2|16.710|76.850|0
+Hattikuni|Yadgir|2|16.850|77.150|0
+Hedgimadra|Yadgir|2|16.810|77.020|0
+Hediyal|Haveri|2|14.538|75.536|0
+Hadrihalli|Haveri|2|14.485|75.379|0
+Herur|Haveri|2|14.722|75.265|0
+Huvinashigli|Haveri|2|15.035|75.434|0
+Heggar R.C.|Uttara Kannada|2|14.812|74.618|0
+Hankon|Uttara Kannada|2|14.896|74.192|0
+Halge Joog|Uttara Kannada|2|14.881|74.211|0
+Holegadde|Uttara Kannada|2|14.365|74.418|0
+Halkar|Uttara Kannada|2|14.450|74.412|0
+Halapur|Raichur|2|16.010|76.710|0
+Huvinbhavi|Raichur|2|16.030|76.630|0
+Hirapur|Raichur|2|16.000|77.290|0
+Halkawatgi|Raichur|2|16.124|76.276|0
+Harapur|Raichur|2|15.859|76.693|0
+Heggasanahalli|Raichur|2|16.281|77.348|0
+Hostota|Uttara Kannada|2|14.492|74.463|1
+Heepnalli|Uttara Kannada|2|14.492|74.463|1
+Hemmadi|Uttara Kannada|2|14.740|74.879|0
+Hulgol|Uttara Kannada|2|14.740|74.879|0
+Husri|Uttara Kannada|2|14.740|74.879|0
+Hunswad|Uttara Kannada|2|14.492|74.463|1
+Hesgal|Chikkamagaluru|2|13.149|75.646|0
+Halasumane|Chikkamagaluru|2|13.226|75.717|0
+Hiregouza|Chikkamagaluru|2|13.370|75.876|0
+Halmathur|Chikkamagaluru|2|13.577|75.241|0
+Honnavalli|Chikkamagaluru|2|13.438|75.242|0
+Haravigondanahalli|Chitradurga|2|14.352|76.837|0
+Hulikunte|Chitradurga|2|14.139|76.719|0
+Hullur|Chitradurga|2|14.185|76.300|0
+Hebbali|Chitradurga|2|13.884|76.196|0
+Hemmanabethur|Davangere|2|14.497|76.119|0
+Hulikatte|Davangere|2|14.462|76.102|0
+Hirethogaleri|Davangere|2|14.466|75.924|0
+Halivana|Davangere|2|14.322|75.765|0
+Halebelagola|Hassan|2|12.900|76.490|0
+Haralakatte|Hassan|2|13.450|76.340|0
+Handralu|Hassan|2|13.280|76.130|0
+Hirihalli|Hassan|2|12.980|76.310|0
+Hethagodanahalli|Hassan|2|12.760|76.150|0
+Hullangala|Hassan|2|12.780|76.120|0
+Hosakoppalu|Hassan|2|12.980|76.110|0
+Hariharapura|Hassan|2|12.860|76.240|0
+Halgunda|Kodagu|2|12.276|75.791|0
+Hebbale|Kodagu|2|12.531|75.980|0
+Harangi Project|Kodagu|2|12.493|75.910|0
+Horoor|Kodagu|2|12.420|75.808|0
+Hathur|Kodagu|2|12.173|75.886|0
+Heggala|Kodagu|2|12.153|75.771|0
+Hulkur|Kolar|2|13.029|78.354|0
+Holur|Kolar|2|13.247|78.213|0
+Hunkunda|Kolar|2|13.047|78.245|0
+Hanumanahalli|Kolar|2|13.172|78.287|0
+Hurulagere|Kolar|2|13.003|77.942|0
+Huladenahalli|Kolar|2|12.936|78.036|0
+Honnaikanahalli|Mandya|2|12.535|76.870|1
+Huthagere|Mandya|2|12.535|76.870|1
+Halehalli|Mandya|2|12.760|76.967|0
+Hebbani|Mandya|2|12.535|76.870|1
+H Malligere|Mandya|2|12.535|76.870|1
+Hullikere|Mandya|2|12.535|76.870|1
+Haradanahalli|Mandya|2|12.535|76.870|1
+Hebbadihundi|Mandya|2|12.380|76.661|0
+Haralahalli|Mandya|2|12.535|76.870|1
+Harohalli|Mysuru|2|12.308|76.637|1
+Hanchya|Mysuru|2|12.308|76.637|1
+Haleyur|Mysuru|2|12.308|76.637|1
+Halaganahalli|Mysuru|2|12.308|76.637|1
+Honnapura|Mysuru|2|12.308|76.637|1
+Hosur Kallahalli|Mysuru|2|12.308|76.637|1
+Heggur|Mysuru|2|12.308|76.637|1
+Horalahalli|Mysuru|2|12.308|76.637|1
+Hiriyur|Mysuru|2|12.308|76.637|1
+Horeyala|Chamarajanagara|2|12.047|77.110|1
+Haginavalu|Mysuru|2|12.308|76.637|1
+Hallare|Mysuru|2|12.308|76.637|1
+Hemmaragala|Mysuru|2|12.308|76.637|1
+Hadiangady|Udupi|2|13.327|75.037|0
+Hirgana|Udupi|2|13.270|74.983|0
+Hebbalagere|Davangere|2|14.030|76.020|0
+Hebbarige|Shivamogga|2|14.060|75.080|0
+Hebbige|Shivamogga|2|14.000|75.280|1
+Hosur(Shikaaripur)|Shivamogga|2|14.260|75.470|0
+Hirekasavi|Shivamogga|2|14.350|75.230|0
+Halesorab|Shivamogga|2|14.380|75.080|0
+Harishi|Shivamogga|2|14.500|74.940|0
+Hiremane|Shivamogga|2|14.200|74.870|0
+Harogulige|Shivamogga|2|13.630|75.250|0
+Heddur|Shivamogga|2|13.690|75.350|0
+Haramaghatta|Shivamogga|2|14.040|75.650|0
+Holeharalahalli|Davangere|2|14.310|75.630|0
+Holebenavalli|Shivamogga|2|13.940|75.630|0
+Haihole|Shivamogga|2|13.890|75.480|0
+Heggere|Tumakuru|2|13.256|76.519|0
+Halisa|Gandhinagar|5|22.420|72.040|0
+Hadol|Mahesana|5|23.943|72.808|0
+Himmatpura|Mahesana|5|24.021|72.725|0
+Hadiol|Sabar Kantha|5|23.549|72.991|0
+Himatpur|Sabar Kantha|5|23.643|73.130|0
+Hudli|Amreli|5|21.350|71.139|0
+Harsurpur|Amreli|5|21.740|71.317|0
+Hemal|Amreli|5|20.917|71.261|0
+Hathasani|Bhavnagar|5|21.438|71.723|0
+Hadmatiya|Bhavnagar|5|21.716|71.652|0
+HAJIPUR|Bhavnagar|5|21.307|71.970|0
+Hadamtala Shemla|Rajkot|5|22.040|70.808|0
+Hariyasan|Rajkot|5|21.849|70.128|0
+Harshadpur|Jamnagar|5|22.360|70.120|0
+Haripar|Devbhumi Dwarka|5|22.240|69.640|0
+Habay|Kachchh|5|23.351|69.852|0
+Haripura|Chhotaudepur|5|15.593|73.471|0
+Handod|Vadodara|5|15.590|73.320|0
+Husepura|Vadodara|5|15.590|73.200|0
+Hangola|Panchkula|12|30.531|77.030|0
+Haripur|Panchkula|12|30.570|76.835|0
+Hafizpur|Yamunanagar|12|30.378|76.777|0
+Hurithal|Palwal|12|28.041|77.282|1
+Harita|Hisar|12|29.188|75.784|1
+Hathira|Kurukshetra|12|29.956|76.813|0
+Hardi|Balod|20|20.821|81.334|0
+Hathra|Na|36|19.268|80.991|1
+Hirri|Raigarh|20|21.522|83.324|0
+Hasda|Gariyaband|20|21.500|81.500|0
+Hebatpur|Ahmadabad|5|22.360|71.940|0
+Hatli|Kathua|15|32.420|75.584|0
+HUNDER DOK|Leh Ladakh|33|34.153|77.577|1
+Hutmarah|Anantnag|15|33.890|74.240|0
+Hugam|Anantnag|15|33.805|75.134|1
+Halsidar|Anantnag|15|33.805|75.134|1
+Honipora|Pulwama|15|34.105|74.609|0
+Hardobora|Baramulla|15|34.087|74.501|0
+Hardushora|Baramulla|15|34.084|74.502|0
+Halla|Ramban|15|33.193|75.140|1
+Hathal|Rajouri|15|33.323|74.418|1
+Hardiamo|Bokaro|18|23.480|85.500|0
+Hearanganj|Hazaribagh|18|23.994|85.393|0
+Harlipeto|Hazaribagh|18|23.997|85.369|0
+HALMATA|Chatra|18|24.299|85.170|0
+Hurnali|Chatra|18|24.061|84.937|0
+Hafua|Ramgarh|18|23.635|85.303|0
+Herhanj|Latehar|18|23.835|84.781|0
+Huttar Coliewary|Latehar|18|23.847|84.112|0
+Hartua|Palamu|18|24.083|84.190|0
+Hami|Latehar|18|23.744|84.504|0
+Hetarkala|Garhwa|18|24.285|83.502|0
+Hardag Khurd|Garhwa|18|24.611|83.641|0
+Humta|Ranchi|18|23.210|85.590|0
+Hakadua|Khunti|18|23.106|85.456|0
+Haldikareli|Dindori|9|22.605|81.093|0
+Hathnapur|Seoni|9|22.371|79.552|1
+Hardoli|Seoni|9|22.371|79.552|1
+Harra Kheda|Bhopal|9|23.510|77.410|0
+Hathkuri|Panna|9|24.244|80.064|0
+Himmatpura|Chhatarpur|9|24.777|79.546|0
+Hiranagar|Tikamgarh|9|24.833|78.269|0
+Hirapur|Tikamgarh|9|24.817|79.150|0
+Hatoda|Chhindwara|9|22.238|79.187|0
+Hirdagarh|Chhindwara|9|22.135|78.472|0
+Hivara Mana|Akola|0|20.260|77.500|0
+Hanwadi|Akola|0|20.930|76.950|0
+Hiwara BK|Amravati|0|20.660|77.700|0
+Hirpur|Amravati|0|20.710|78.210|0
+Haram|Amravati|0|21.250|77.460|0
+Hiwarkhed|Buldhana|0|20.700|76.568|0
+HINGANA KAREGAON|Buldhana|0|20.348|76.113|0
+Halewar|Gadchiroli|0|19.390|80.292|0
+Hemalkasa|Gadchiroli|0|19.420|80.560|0
+Hiratola|Gondia|0|21.450|80.190|0
+Hantala|Katni|9|23.963|80.669|0
+Hirapur|Khargone|9|21.861|76.700|0
+Hingoria|Mandsaur|9|24.283|74.991|0
+Hadi Piplia|Neemuch|9|24.453|75.153|0
+Husaintekri|Ratlam|9|23.640|75.120|0
+Hirapura|Rajgarh|9|23.929|76.739|0
+Hinotiya|Rajgarh|9|23.842|76.760|1
+Hinotya|Rajgarh|9|24.107|76.760|0
+Hariyani|Agar Malwa|9|23.678|76.596|0
+Hyder|Ashoknagar|9|24.660|77.870|0
+Hirawal|Ashoknagar|9|24.797|78.185|0
+Hinotiya Khurd|Ashoknagar|9|24.665|77.579|0
+Himmatpur|Shivpuri|9|25.330|78.250|0
+Hindora Khedi|Shivpuri|9|24.875|77.999|0
+Hateda|Shivpuri|9|25.680|78.110|0
+Harikhsa|Bhind|9|26.581|78.391|0
+Hatdi|Jalna|0|19.515|76.162|0
+Hiwarkheda|Hingoli|0|19.641|77.094|1
+Haotak Khullen|Churachandpur|24|24.352|93.805|0
+Hengbung|Kangpokpi|24|25.224|94.000|0
+Huidrom|Imphal East|24|24.824|93.958|0
+Hayel Hangoon|Kakching|24|24.559|93.901|0
+Heikrujam|Imphal West|24|24.730|93.822|0
+Huining|Ukhrul|24|25.173|94.321|0
+Heirok Part 1|Thoubal|24|24.590|94.061|0
+Hortoki|Kolasib|22|24.064|92.596|0
+HNAHVA|Mamit|22|23.643|92.516|1
+Hualtu|Serchhip|22|23.528|92.916|0
+Humtsu|Wokha|27|26.098|94.253|0
+Heyamara|Upper Subansiri|31|28.103|94.637|0
+Haring Kamsar|Upper Subansiri|31|28.154|94.711|0
+Halla|Anjaw|31|27.575|96.575|0
+Hanglik|Kurung Kumey|31|28.044|93.293|0
+Haimachi|Kurung Kumey|31|28.125|93.385|0
+Hapuk|Kurung Kumey|31|27.592|93.442|0
+Hunli|Lower Dibang Valley|31|28.335|95.951|0
+HukaniPengo|Dibang Valley|31|28.210|96.594|0
+Hote Veo|East Kameng|31|27.162|93.593|0
+Harsul|Yavatmal|0|20.105|77.714|0
+Hudi|Yavatmal|0|20.385|78.119|0
+Hiwra Majra|Yavatmal|0|20.099|78.832|0
+Hiwara|Yavatmal|0|19.909|77.572|0
+Hingangaon|Ahmednagar|0|19.060|74.500|0
+Hiware Korda|Ahmednagar|0|19.050|74.560|0
+Hangewadi|Ahmednagar|0|18.270|74.300|0
+Hunnur|Solapur|0|17.284|75.392|0
+Hirdoshi|Pune|0|18.116|73.671|0
+Hol|Satara|0|17.680|73.974|0
+Hiwargaon Pawasa|Ahmednagar|0|19.511|74.215|0
+Hiware|Solapur|0|18.278|75.076|0
+Honsal|Solapur|0|17.826|75.946|0
+Hiradpuri|Aurangabad|0|19.421|75.526|0
+Harshi|Aurangabad|0|19.436|75.479|0
+Halepalya|Tumakuru|2|12.983|76.863|0
+Hullenahalli|Tumakuru|2|13.455|77.256|0
+Hanumanthapura|Tumakuru|2|13.831|77.199|0
+Hussainpura|Tumakuru|2|14.171|77.480|0
+Hiliyana|Udupi|2|13.558|74.888|0
+Hosadu|Udupi|2|13.689|74.676|0
+Hallihole|Udupi|2|13.744|74.898|0
+Hanehalli|Udupi|2|13.462|74.790|0
+Haradi|Udupi|2|13.429|74.711|0
+Herga|Udupi|2|13.374|74.800|0
+Hejmadikodi|Udupi|2|13.096|74.773|0
+Handia|Harda|9|22.330|77.090|1
+Hingpani|Narsinghpur|9|22.946|79.188|1
+Hinauta|Rewa|9|24.537|81.304|0
+Harraigujran|Rewa|9|24.596|81.745|0
+Hata|Rewa|9|24.537|81.304|0
+Hiraundi|Satna|9|24.579|80.832|0
+Harrai|Satna|9|24.579|80.832|0
+Hathana|Damoh|9|23.797|79.383|0
+Harduya Sadak|Damoh|9|23.641|79.610|0
+Hilgan|Sagar|9|23.773|78.912|0
+Hirankheda|Sagar|9|23.712|78.292|0
+Harad|Anuppur|9|23.130|81.910|0
+Hadbado|Sidhi|9|24.300|81.960|0
+Hanumangarh|Sidhi|9|24.360|81.640|0
+Hansua|Vidisha|9|23.458|77.885|0
+Harangaon|Dewas|9|22.758|76.967|0
+Harnoada|Dewas|9|22.833|76.350|1
+Hoal|Beed|0|18.704|76.236|0
+Hartala|Jalgaon|0|21.011|76.023|0
+Hol|Dhule|0|21.209|74.779|0
+Holnantha|Dhule|0|21.682|74.760|0
+Haldani|Nandurbar|0|21.158|73.960|0
+Hadoli J|Nanded|0|18.881|77.110|0
+Hatral|Nanded|0|18.519|77.293|0
+Hastara|Nanded|0|19.551|77.557|0
+Haregaon|Latur|0|18.250|76.500|0
+Hipalner|Latur|0|17.957|76.650|0
+Halli|Latur|0|18.393|77.113|0
+Hipparga Rava|Osmanabad|0|18.185|75.450|0
+Hangarga (NLD)|Osmanabad|0|17.805|76.216|0
+Hatala|Hingoli|0|19.906|76.980|0
+Heerapura (Beerpur)|Sheopur|9|26.055|76.955|0
+Hathariya|Morena|9|26.359|77.895|0
+Hirapura (Sabalgarh)|Morena|9|26.335|77.463|0
+Hanmantwadi|Kolhapur|0|16.685|74.251|1
+Harali BK|Kolhapur|0|16.685|74.251|1
+Hosur|Kolhapur|0|16.685|74.251|1
+Hedawade|Kolhapur|0|16.685|74.251|1
+Humbri|Ratnagiri|0|17.336|74.034|0
+Haral|Ratnagiri|0|16.656|73.518|0
+Hatnoli|Sangli|0|17.030|74.600|0
+Hivtad|Sangli|0|17.420|74.730|0
+Humbrat|Sindhudurg|0|16.325|73.717|0
+Hirlok|Sindhudurg|0|16.076|73.770|0
+Hodavade|Sindhudurg|0|15.888|73.698|0
+Harkol|Raigad|0|18.136|73.254|0
+Hawara Kalan|Fatehgarh Sahib|11|30.830|76.370|0
+Hussainpura|Malerkotla|11|30.957|75.816|0
+Hamirgarh|Sangrur|11|30.132|75.884|1
+Hamidi|Barnala|11|30.362|75.491|1
+Hoshiar Nagar|Amritsar|11|31.580|74.680|0
+Hothian|Tarn Taran|11|31.400|75.120|0
+Hamirgarh|Bathinda|11|30.209|75.082|1
+Hayat Nagar|Gurdaspur|11|32.040|75.360|0
+Harta|Hoshiarpur|11|31.650|75.840|0
+Hayatpur Rurki|Hoshiarpur|11|31.320|75.850|0
+Herian|Shahid Bhagat Singh Nagar|11|30.867|76.259|0
+Haripur Khalsa|Jalandhar|11|31.032|75.823|0
+Hellor|Jalandhar|11|31.214|75.592|0
+Herran|Jalandhar|11|31.375|75.384|0
+Hatundi|Ajmer|8|26.366|74.649|0
+Harpura|Ajmer|8|26.300|74.730|0
+Haldijharan|Sundargarh|13|22.447|84.120|0
+Haripur|Ganjam|13|19.176|84.732|0
+Hugulapata|Ganjam|13|19.382|84.849|0
+Habaspur|Kalahandi|13|19.738|82.879|0
+Hirli|Nabarangpur|13|19.448|82.569|0
+Hadia|Koraput|13|18.967|82.552|0
+Hakimput|Koraput|13|18.536|82.707|0
+H.Donga|Rayagada|13|19.251|83.641|1
+Hassanpur|Ludhiana|11|30.802|75.832|1
+Heeran|Ludhiana|11|30.802|75.832|1
+Hati Duba|Lohit|31|27.506|95.576|0
+Hija|Lower Subansiri|31|27.346|93.520|1
+HONG|Lower Subansiri|31|27.558|93.848|0
+Hong - I|Lower Subansiri|31|27.346|93.520|1
+Huroi|East Jaintia Hills|28|25.280|92.435|1
+Haluapara|North Garo Hills|28|25.849|90.695|1
+Halloidanga|West Garo Hills|28|25.653|90.320|1
+Hatsahi|Baleshwar|13|21.419|86.759|0
+Haripur|Puri|13|20.116|85.865|0
+Haripur|Jajapur|13|20.716|86.277|0
+Hatsahi|Jajapur|13|20.885|86.207|0
+Hatibari|Jajapur|13|20.889|85.950|0
+Hanumanthagudi|Sivaganga|4|9.920|78.870|0
+Hanumanthanpatti|Theni|4|9.766|77.310|0
+Hale Dharmapuri|Dharmapuri|4|12.160|78.160|0
+Hanumanthapuram|Dharmapuri|4|12.120|78.480|0
+Hogenakkal|Dharmapuri|4|12.140|78.019|0
+Hettakal|The Nilgiris|4|11.440|76.940|0
+Halakkarai|The Nilgiris|4|11.397|76.848|0
+Hingota|Dausa|8|26.827|76.323|1
+Harsulia|Jaipur|8|26.676|75.645|0
+Hadota|Jaipur|8|26.739|76.124|0
+Hasteda|Jaipur|8|26.739|76.124|0
+Hukmikheda|Karauli|8|26.807|77.101|0
+Hindupura|Sawai Madhopur|8|26.243|76.254|0
+Hathma|Barmer|8|25.710|71.139|0
+Hothoyoniyon Ki Basti|Barmer|8|25.742|71.186|0
+Haphasar|Bikaner|8|28.375|73.406|0
+Hadlan Bhatiyan|Bikaner|8|27.806|73.082|0
+Harpalu Tal|Churu|8|28.559|75.453|0
+Haminpur|Jhunjhunu|8|28.433|75.627|0
+Haripura|Jhunjhunu|8|28.265|75.293|0
+Hetamsar|Jhunjhunu|8|28.065|75.236|0
+Hakra|Jaisalmer|8|27.074|69.806|0
+Hatikote|Mayurbhanj|13|21.861|86.735|0
+Haldibani|Mayurbhanj|13|22.019|86.614|0
+Hatia|Mayurbhanj|13|21.812|86.714|1
+Hesda|Mayurbhanj|13|21.812|86.714|1
+Hatibari|Mayurbhanj|13|21.812|86.714|1
+Hatigoda|Mayurbhanj|13|21.812|86.714|1
+Harakrushnapur|Nayagarh|13|20.110|85.150|1
+Hakapada|Puri|13|20.014|85.783|0
+Handapa|Anugul|13|20.951|84.688|0
+Hinjirida|Anugul|13|20.997|84.712|0
+Harbha|Jaisalmer|8|26.916|70.908|1
+Hada|Jaisalmer|8|26.916|70.908|1
+Harlaya|Jodhpur|8|26.436|73.024|1
+Hopardi|Jodhpur|8|26.436|73.024|1
+Heerani|Nagaur|8|27.202|73.754|0
+Hudas|Nagaur|8|27.494|74.234|0
+Husainpura|Nagaur|8|27.586|74.732|0
+Harnawa|Nagaur|8|26.901|74.526|0
+Hingola Khurd|Pali|8|25.746|73.565|1
+Hajiwas|Pali|8|25.746|73.565|1
+Hingawas|Pali|8|26.007|73.606|0
+Hamirpura|Sikar|8|27.768|75.006|0
+Hardayalpura|Sikar|8|27.631|75.216|0
+Holikabas|Sikar|8|27.485|75.676|0
+Haripura|Sikar|8|27.488|75.832|0
+Hathideh|Sikar|8|27.519|75.871|0
+Harjanpura|Sikar|8|27.614|75.714|0
+Harji|Jalore|8|25.290|72.860|0
+Hemguda|Jalore|8|25.029|71.780|0
+Haliwara|Sirohi|8|24.866|72.503|0
+Hardayalpura|Hanumangarh|8|29.288|74.636|1
+Hirnawali|Hanumangarh|8|29.709|74.249|0
+Harkhewala|Ganganagar|8|29.659|73.737|1
+Hirata|Dungarpur|8|23.783|73.798|0
+Harnawda Gaja|Jhalawar|8|24.040|75.990|0
+Hani Heda|Baran|8|24.800|76.670|0
+Hingwahera|Alwar|8|27.950|76.804|0
+Hamidpur|Alwar|8|27.719|76.485|0
+Hathodi|Bharatpur|8|26.916|77.079|0
+Hathika|Kanpur Dehat|7|26.531|80.022|0
+Hansuwapara|Barabanki|7|27.189|81.061|0
+Hasanpur Tanda|Barabanki|7|27.201|81.208|0
+Hath Pakar|Ambedkar Nagar|7|26.543|82.406|0
+Hajpura|Ambedkar Nagar|7|26.365|82.644|0
+Husainpur Girant|Ambedkar Nagar|7|26.543|82.665|0
+Hariharpur Kayasthan|Ayodhya|7|26.747|81.835|0
+Hathnasa|Rae Bareli|7|26.132|80.868|0
+Hazipur|Rae Bareli|7|26.231|81.241|0
+Hardaspur|Rae Bareli|7|26.210|81.170|1
+Hathia|Sitapur|7|27.654|80.476|0
+Hindaura|Sitapur|7|27.285|80.837|0
+Harha|Sultanpur|7|26.256|82.077|0
+Hatiyawan|Sultanpur|7|26.272|82.473|0
+Hamidpur|Sultanpur|7|26.250|82.228|0
+Hamjapur Pathan|Sultanpur|7|26.250|82.228|0
+Hardoia|Amethi|7|26.374|81.770|0
+Harsingiabaghar|Bageshwar|21|29.848|79.776|1
+Horali|Bageshwar|21|29.946|79.903|0
+Hazipur Khera|Agra|7|27.297|78.000|0
+Hansela|Agra|7|27.229|77.659|0
+Hatisa Bhagwantpur|Hathras|7|27.586|78.017|0
+Harha|Firozabad|7|24.014|78.033|0
+Himmatpur|Firozabad|7|24.112|78.221|0
+Hata|Prayagraj|7|25.453|81.827|0
+Hanuman Chatti|Chamoli|21|30.695|79.514|0
+Haripur|Dehradun|21|30.266|78.056|0
+Horrawala|Dehradun|21|30.468|77.775|0
+Haripur Harsan|Udam Singh Nagar|21|29.232|79.333|0
+Haldiyani|Nainital|21|29.573|79.435|0
+Hinsriyakhal|Tehri Garhwal|21|30.260|78.668|0
+Hill Campus Pantnagar|Tehri Garhwal|21|30.200|78.530|0
+Hingli|24 Paraganas North|3|22.969|88.689|0
+Harowa|Murshidabad|3|24.520|87.989|0
+Hatia|Birbhum|3|23.863|87.739|0
+Haripur|Murshidabad|3|24.650|87.965|0
+Habaspur|Murshidabad|3|24.330|88.060|0
+Hanumanta Nagar|Murshidabad|3|24.332|88.058|0
+Harhari|Murshidabad|3|24.314|87.945|0
+Haranagar|Nadia|3|23.680|88.270|0
+Hiya|Hardoi|7|27.395|80.135|0
+Hans Barauli|Hardoi|7|27.305|80.378|0
+Harraiya|Hardoi|7|27.358|80.135|1
+Harrai|Hardoi|7|27.714|79.968|0
+Hindustan Farm|Kheri|7|28.350|80.420|0
+Hewa|Meerut|7|29.240|77.210|0
+Husainpur Hamir|Moradabad|7|28.830|78.770|0
+Hussainpur Kalan|Muzaffarnagar|7|29.329|77.463|0
+Hariharpursimra|Shahjahanpur|7|27.884|79.912|0
+Haraia|Azamgarh|7|25.950|82.650|1
+Hemai|Mau|7|25.949|83.550|1
+Hardas Pur|Mau|7|25.860|83.520|0
+Haiveriya|Bahraich|7|27.310|81.658|0
+Harkhapur|Bahraich|7|28.152|81.213|0
+Hatkirtinagar|Purba Bardhaman|3|23.440|87.690|0
+Hapania|Purba Bardhaman|3|23.540|88.220|0
+Haldinawapara|Purba Bardhaman|3|23.470|88.220|0
+Hatgopalpur|Medinipur East|3|22.069|87.566|0
+Hirapur|Medinipur East|3|21.673|87.538|0
+Hirapur|Hooghly|3|22.700|87.810|0
+Hatbasantapur|Hooghly|3|22.860|87.870|0
+Hirapur|Howrah|3|22.522|88.201|0
+Hallyan|Howrah|3|22.602|88.111|0
+Harali|Howrah|3|22.745|87.952|0
+Harda|Jhargram|3|22.504|86.991|0
+Harinarayanpur Dharampur|Bankura|3|22.504|86.991|0
+Hariatara|Medinipur West|3|22.338|87.269|0
+Harirampur|Medinipur West|3|22.607|87.725|0
+Haldia Port|Medinipur East|3|22.020|88.062|0
+Haribanshpur|Siddharth Nagar|7|27.374|83.153|0
+Harkauli|Siddharth Nagar|7|27.346|83.124|0
+Hathiagarh|Basti|7|26.920|82.736|0
+Hata Banuadih|Deoria|7|25.630|84.710|0
+Hallaura|Balrampur|7|27.431|82.181|0
+Hasanpur|Balrampur|7|27.693|82.250|0
+Husaina Bad Grant|Balrampur|7|27.224|82.301|0
+Harsinghwa Chauhan|Gonda|7|27.363|82.365|0
+Harpur|Gorakhpur|7|26.397|83.304|0
+Haraiya|Gorakhpur|7|26.583|83.586|0
+Hariharpur|Banda|7|25.205|80.655|0
+Hastam|Banda|7|25.356|80.524|0
+Hasaupur|Fatehpur|7|25.949|81.055|0
+Harduwa|Prayagraj|7|25.432|81.837|0
+Hisambad|Kaushambi|7|25.378|81.509|0
+Haripur Marron|Prayagraj|7|25.455|81.827|0
+Harisenganj|Prayagraj|7|25.453|81.827|0
+Hathigahan|Prayagraj|7|25.538|81.872|0
+Hajipur Baresar|Ghazipur|7|25.576|83.573|1
+Hansrajpur|Ghazipur|7|25.576|83.573|1
+Hussainpur|Ghazipur|7|25.576|83.573|1
+Hurmuzpur|Ghazipur|7|25.576|83.573|1
+Hariharpur|Jaunpur|7|26.690|81.550|0
+Haripur|Jaunpur|7|25.360|82.690|0
+Hauz|Jaunpur|7|26.360|82.550|0
+Hinauti|Mirzapur|7|25.108|82.883|0
+Harra|Sonbhadra|7|24.460|83.207|0
+Hinauta|Mirzapur|7|24.735|82.658|0
+Hinauta|Sonbhadra|7|24.477|83.114|1
+Hainshi Parji|Pratapgarh|7|21.255|81.365|0
+Hariharganj|Pratapgarh|7|21.541|81.651|0
+Horila|Chandauli|7|25.281|83.119|1
+Hasanpur Biraon|Varanasi|7|25.450|82.730|0
+Hridaipur|Bhadohi|7|25.390|82.560|0
+Harraipur|Pilibhit|7|28.795|79.769|0
+Hardaspur Garhi|Bijnor|7|29.164|78.115|0
+Harganpur Sajauli|Bijnor|7|29.164|78.375|1
+Haldua Mafi|Bijnor|7|29.164|78.375|1
+Haibatpur|Budaun|7|28.131|78.942|0
+Haripukuria|Nadia|3|22.950|88.613|0
+Haritala|Nadia|3|23.322|88.654|0
+Halalpurkrishnapur|Nadia|3|23.202|88.589|0
+Hijuli|Nadia|3|23.188|88.575|0
+Harbhangi|24 Paraganas South|3|22.218|88.646|0
+Herobhanga|24 Paraganas South|3|22.226|88.610|0
+Harishpur Ramnagar|24 Paraganas South|3|22.234|88.836|0
+Hathilevel|North And Middle Andaman|29|12.615|92.909|1
+Herbertabad|South Andamans|29|11.666|92.741|1
+Hokadaha|Coochbehar|3|26.315|89.340|1
+Haribhanga|Coochbehar|3|26.315|89.340|1
+Holongerkuthi|Coochbehar|3|26.380|89.390|0
+Harirhat|Coochbehar|3|26.250|89.670|0
+Hatighisa|Darjeeling|3|27.036|88.263|0
+Hardigachh|Darjeeling|3|27.036|88.263|0
+Helapakri|Jalpaiguri|3|26.430|88.860|0
+Haruchak|Maldah|3|25.011|88.141|0
+Hatirampur|Bankura|3|23.062|86.878|0
+Hijlitilabani|Bankura|3|22.856|86.787|0
+Hetiasole|Bankura|3|22.978|86.851|0
+Harmasra|Bankura|3|23.017|87.108|0
+Hanumangarh Jn.|Hanumangarh|8|29.932|73.866|0
+Hal|Medchal Malkajgiri|6|17.393|78.476|0
+Hemavathi|Sri Sathya Sai|14|14.027|76.993|0
+Hukumpeta|East Godavari|14|16.986|81.801|0
+Hiramandalam|Srikakulam|14|18.671|83.950|0
+Hansara|Tinsukia|17|27.553|95.550|0
+Harisinga|Udalguri|17|26.700|91.949|0
+Howajan|Biswanath|17|26.711|92.901|0
+Hasanpura|Siwan|10|26.076|84.357|0
+Haspura|Aurangabad|10|19.876|75.343|0
+Hitawarajpur|Buxar|10|25.509|84.107|1
+Haweli Kharagpur|Munger|10|25.122|86.550|0
+Hasua|Nawada|10|24.894|85.550|0
+Harihar Ganj SO Rohtas|Rohtas|10|25.052|84.329|0
+Housing Complex Loni Road|North East|1|28.695|77.295|0
+Haiderpur|North|1|28.725|77.147|0
+Hari Nagar Dadb Block|West|1|28.623|77.108|0
+Hajipura|Sabar Kantha|5|23.604|72.963|0
+Hajira|Surat|5|21.198|72.834|0
+Haillymandi|Gurugram|12|28.335|76.756|0
+Ha U Hisar|Hisar|12|29.150|75.708|0
+Hisar City|Hisar|12|29.155|75.723|0
+Hardaspura|Chamba|26|32.544|76.136|0
+Harchakian|Kangra|26|32.151|76.100|0
+Hatwar|Bilaspur|26|31.577|76.694|0
+Hunterganj|Chatra|18|24.434|84.814|0
+Haidar Nagar|Palamu|18|24.214|83.887|0
+Harihar Ganj SO Palamau|Palamu|18|24.038|84.064|0
+HEC Colony|Ranchi|18|23.299|85.272|0
+HEC Expert Hostel|Ranchi|18|23.318|85.301|0
+Hindpiri|Ranchi|18|23.361|85.320|0
+Hiranpur|Pakur|18|24.245|87.242|0
+HighCourt|Bengaluru Urban|2|12.968|77.569|0
+Horamavu|Bengaluru Urban|2|13.025|77.660|0
+Herohalli|Bengaluru Urban|2|12.991|77.488|0
+Hessarghatta Lake|Bengaluru Urban|2|13.134|77.491|0
+Hindalga|Belagavi|2|15.852|74.511|0
+Hirekumbi|Belagavi|2|15.852|74.511|0
+Halavagalu|Vijaynagar|2|14.710|75.774|0
+Hampasagara|Vijaynagar|2|15.122|76.034|0
+Hirehadagali|Vijaynagar|2|14.927|75.830|0
+Holalu|Vijaynagar|2|14.841|75.713|0
+Hosahalli|Vijaynagar|2|14.651|76.469|0
+Huvinahadagali|Vijaynagar|2|15.017|75.935|0
+Hebsur|Dharwad|2|15.452|75.302|0
+Hubballi Siddharoodnagar|Dharwad|2|15.335|75.121|0
+Hubballi Udyamnagar|Dharwad|2|15.351|75.114|0
+Hubballi Vijayanagar|Dharwad|2|15.368|75.138|0
+Hombal|Gadag|2|15.516|75.557|0
+Hulkoti|Gadag|2|15.420|75.543|0
+Haveri Bazar|Haveri|2|14.793|75.404|0
+Haveri R.N.|Haveri|2|14.797|75.399|0
+Hosaritti|Haveri|2|14.899|75.552|0
+Halge|Uttara Kannada|2|14.886|74.224|0
+Heggarni|Uttara Kannada|2|14.492|74.463|1
+Hulekal|Uttara Kannada|2|14.420|74.460|0
+H.D.Pura|Chitradurga|2|14.469|75.920|0
+Hariyabbe|Chitradurga|2|14.222|76.397|0
+Hiriyur Sugar Factory|Chitradurga|2|14.222|76.397|0
+Haranahalli|Hassan|2|13.248|76.226|0
+Hirisave|Hassan|2|12.952|76.574|0
+Hemavathinagar|Hassan|2|12.990|76.120|1
+Holenarsipur|Hassan|2|12.786|76.245|0
+Holalur|Shivamogga|2|14.039|75.678|0
+Holavanahalli|Tumakuru|2|13.533|77.300|0
+Hamidia Road|Bhopal|9|23.265|77.404|0
+Harda R.S.|Harda|9|22.330|77.100|0
+Hatta S.O (Damoh)|Damoh|9|24.129|79.598|0
+Hanumantal|Jabalpur|9|23.181|79.938|0
+Housing Colony Bhind|Bhind|9|26.556|78.780|0
+Hupari|Kolhapur|0|16.625|74.398|0
+Haji Ali|Mumbai|0|18.981|72.815|0
+Hiwarkhed Ruprao|Akola|0|21.132|76.859|0
+Hinganghat Town|Wardha|0|20.547|78.832|0
+Halflongcherra|North Tripura|25|23.721|91.745|0
+Haldipada|Baleshwar|13|21.585|87.010|0
+Hadagarh|Kendujhar|13|21.278|86.302|0
+Harichandanpur|Kendujhar|13|21.344|85.786|0
+Hemgir Road|Sundargarh|13|21.878|83.741|0
+Hinjlicut College Road|Ganjam|13|19.479|84.746|0
+Hillpatna|Ganjam|13|19.301|84.798|0
+Handiaya|Barnala|11|30.331|75.506|0
+Harchowal|Gurdaspur|11|31.784|75.450|0
+High Court S.O (Jaipur)|Jaipur|8|26.900|75.801|0
+Hamirwas|Churu|8|28.165|75.330|0
+Hanumangarh Jn. Court|Hanumangarh|8|29.616|74.300|0
+High Court Building S.O (Chennai)|Chennai|4|13.087|80.288|0
+Hasanamapettai|Tiruvannamalai|4|12.235|79.077|0
+Hasthampatti|Salem|4|11.664|78.158|0
+Heavy Water Project Colony|Tuticorin|4|8.735|78.122|0
+Haridwaramangalam|Thiruvarur|4|10.670|79.430|0
+Hathras Jn RS|Hathras|7|27.625|78.138|0
+Hindi Sahitya Sammelan|Prayagraj|7|25.437|81.843|0
+Hanuman Phathak|Varanasi|7|25.279|83.382|0
+Harhua|Varanasi|7|25.380|82.908|0
+Hathi Bazar|Varanasi|7|25.370|82.910|0
+Hardoi R S|Hardoi|7|27.400|80.147|0
+Hariyawan|Hardoi|7|27.528|80.171|0
+Hasanpur SO Jyotiba Phule Nagar|Amroha|7|28.838|78.373|0
+Hindu Pattil|Shahjahanpur|7|27.892|79.917|0
+Harjinder Nagar|Kanpur Nagar|7|26.415|80.393|0
+Hal SO Lucknow|Lucknow|7|26.872|80.983|0
+Hawalbagh|Almora|21|29.650|79.633|0
+Hasnabad|24 Paraganas North|3|22.567|88.916|0
+Hingalganj|24 Paraganas North|3|22.790|89.634|0
+Hastings|Kolkata|3|22.545|88.328|0
+Halishahar|24 Paraganas North|3|22.940|88.420|0
+Howrah RS|Howrah|3|22.583|88.343|0
+Hooghly Dock|Howrah|3|22.594|88.346|0
+Habibpur SO West Midnapore|Medinipur West|3|22.429|87.329|0
+Hour|Medinipur East|3|22.365|87.656|0
+Hegdoli|Nizamabad|6|18.603|77.775|0
+Hathnura|Sangareddy|6|17.739|78.167|0
+Hanmanthraopet|Sangareddy|6|18.038|77.827|0
+Haripirala|Hanumakonda|6|17.511|79.642|0
+H Sodanapalli|Anantapur|14|14.580|77.540|0
+Hazipuram|Prakasam|14|15.434|79.405|0
+Hamsavaram|Kakinada|14|17.290|82.490|0
+Hansikewal|Vaishali|10|25.860|85.300|0
+Hasanpur Gurda|Vaishali|10|25.614|85.494|0
+Hetanpur|Samastipur|10|25.614|85.494|0
+Hasapur Bhadwas|Vaishali|10|25.827|85.391|0
+Harpur Belwa|Vaishali|10|25.800|85.461|0
+Heeranar|Dantewada|20|19.000|81.350|0
+HAURNAR|Dantewada|20|18.921|81.373|0
+Hitameta|Dantewada|20|19.181|81.397|0
+Hitameta-2|Na|36|19.248|81.427|0
+Hindu Binapal|Kanker|20|20.144|80.156|0
+Honhed|Raipur|20|20.184|81.513|0
+HalamiMunjmeta|Na|36|19.665|81.315|0
+Huchadi|Na|36|19.651|80.915|0
+Hardi J|Janjgir-Champa|20|22.001|82.650|0
+Harischandrapuram|Srikakulam|14|18.285|83.896|0
+Hazelbank|Dibrugarh|17|27.450|95.080|0
+Haladhibari|Dibrugarh|17|27.270|94.890|0
+Hamarathan|Lakhimpur|17|27.010|93.920|0
+Honlokrok|West Karbi Anglong|17|25.253|92.463|0
+Hojai R.S.|Hojai|17|26.349|92.701|0
+Hatlaokhowa|Nagaon|17|26.350|92.692|0
+Hatizuzua|Nagaon|17|26.350|92.692|0
+Hadau|Marigaon|17|25.969|92.286|0
+Halowagaon|Nagaon|17|26.373|92.794|0
+Hukurakhat|Golaghat|17|26.509|93.969|0
+Hatigarh Balichapori|Jorhat|17|26.483|94.143|0
+Hazarikagaon|Majuli|17|26.984|94.156|0
+Halouating Grant|Sivasagar|17|26.591|94.375|1
+Hatighuli|Tinsukia|17|27.390|95.557|1
+Hapachara|Chirang|17|26.486|90.646|0
+Haloadal|Kokrajhar|17|26.556|90.254|0
+H Bigha|Aurangabad|10|19.876|75.343|1
+Hario|Bhagalpur|10|25.223|86.733|1
+Harchandi|Banka|10|24.855|86.324|1
+Hanswadih|Bhojpur|10|25.408|84.401|0
+Hadiabad|Bhojpur|10|25.446|84.542|0
+Hemara|Gaya|10|25.235|84.669|0
+Hasanpur|Arwal|10|24.750|84.950|0
+Hilsa|Jamui|10|24.861|86.283|1
+Husaina|Nalanda|10|25.210|85.430|1
+Hathiyama|Sheikhpura|10|25.171|85.823|0
+Hajiur Bellor|Patna|10|25.447|85.748|0
+Haraltari|Dhubri|17|26.299|90.138|0
+Helecha|Kamrup|17|26.422|91.731|0
+Hathinapur|Bajali|17|26.500|91.179|0
+Hailakandi East|Hailakandi|17|24.080|92.150|0
+Hazarigram Bazar|Cachar|17|24.880|92.550|0
+Hiyairbond|Cachar|17|24.681|93.057|0
+Hussaina|Begusarai|10|25.417|86.129|0
+Hathwan B.O (Alauli S.O)|Khagaria|10|25.511|86.477|1
+Hiropatti|Madhubani|10|25.840|86.212|0
+Harpur|Purbi Champaran|10|26.356|85.366|0
+Harbhanga|Madhubani|10|26.318|86.152|0
+Haripur Dih Tol|Madhubani|10|26.318|86.152|0
+Hudra|Madhubani|10|26.257|86.084|0
+Hariyahi|Supaul|10|26.347|86.072|0
+Husainpur|Madhubani|10|26.257|86.084|0
+Hanumanthunigudem|Eluru|14|16.860|80.840|0
+Harischandrapuram|Guntur|14|16.570|80.439|0
+Haridaspur|Muzaffarpur|10|26.122|85.379|0
+Harser|Muzaffarpur|10|26.285|85.254|0
+Hafania|Purnia|10|25.964|87.575|0
+Haripur Madi|Purnia|10|25.777|87.475|1
+Haldharahat|Araria|10|26.111|87.302|0
+Hulas|Supaul|10|26.132|86.611|0
+Haripur|Samastipur|10|25.863|85.781|0
+Harpur Bhindi|Samastipur|10|25.863|85.781|0
+Hafijpur|Saran|10|26.040|84.688|0
+Harihar Kshetra|Saran|10|25.694|85.178|0
+H Barharwa|Sitamarhi|10|26.503|85.646|0
+Hassanpur Mathiya|Gopalganj|10|26.406|84.590|0
+Hasua|Siwan|10|26.354|84.297|0
+Harihans|Siwan|10|26.227|84.356|0
+Hariharpur Kala|Siwan|10|26.256|84.603|0
+Hasanapuram|Y.S.R.|14|14.604|78.643|1
+Hottethimmanahalli|Sri Sathya Sai|14|14.117|77.671|1
+Haresamudram|Sri Sathya Sai|14|14.117|77.671|1
+Hulikunta|Sri Sathya Sai|14|14.117|77.671|1
+Harivanam|Kurnool|14|15.770|77.671|1
+Hussainapuram|Nandyal|14|15.420|78.456|1
+Hanumantharayunipalli|Prakasam|14|15.290|79.000|0
+Hanumanagutti|Y.S.R.|14|14.680|78.574|0
+Hudkuli|Kumuram Bheem Asifabad|6|19.423|79.785|0
+Hesal|Ranchi|18|23.399|85.467|0
+Hussir|Ranchi|18|23.453|85.440|0
+Hundur|Ranchi|18|23.473|85.404|0
+Hilaway|Godda|18|24.826|87.173|0
+Hansuadih|Deoghar|18|24.520|86.512|0
+Hoyahatu|West Singhbhum|18|22.677|85.626|0
+Heben|Saraikela Kharsawan|18|22.957|86.053|0
+Hudu|Saraikela Kharsawan|18|22.815|86.028|0
+Haludbani|East Singhbum|18|22.751|86.213|0
+Haludpukur|East Singhbum|18|22.805|86.203|0
+Harhargutu|East Singhbum|18|22.796|86.200|0
+Harina|East Singhbum|18|22.618|86.161|0
+Hoodi|Bengaluru Urban|2|12.992|77.716|0
+Hennagara|Bengaluru Urban|2|12.789|77.673|0
+Hanabe|Bengaluru Rural|2|13.320|77.470|0
+H.Kothanuru|Ramanagara|2|12.580|77.340|0
+Herandyappanahalli|Ramanagara|2|12.470|77.530|0
+Hosadurga|Ramanagara|2|12.410|77.550|0
+Harisandra|Ramanagara|2|12.800|77.320|0
+Harohalli|Bengaluru Rural|2|13.310|77.750|0
+Honnakatti|Bagalkot|2|16.185|75.696|0
+Hiremalgavi|Bagalkot|2|16.185|75.696|0
+Huvanur|Bagalkot|2|16.185|75.696|0
+Haladoor|Bagalkot|2|16.036|75.766|0
+Havaragi|Bagalkot|2|16.056|76.080|0
+Hireotageri|Bagalkot|2|16.061|76.055|0
+Hiresingangutti|Bagalkot|2|16.061|76.055|0
+Hangaragi|Bagalkot|2|16.058|75.648|0
+Hunshikatti|Belagavi|2|15.700|74.780|0
+Handignur|Belagavi|2|15.970|74.450|0
+Hanchinal|Belagavi|2|15.680|75.240|0
+Hirekop|Belagavi|2|16.120|75.110|0
+Hanamasagar|Belagavi|2|15.853|74.511|0
+Hooli|Belagavi|2|15.800|75.190|0
+Horalkatti|Belagavi|2|15.790|75.260|0
+Handihal Gududur|Ballari|2|15.330|76.994|0
+Halli Kere|Vijaynagar|2|14.604|75.952|0
+Hiremagalagere|Vijaynagar|2|14.543|75.977|0
+Hagarigudihalli|Vijaynagar|2|14.733|76.150|0
+Hagaranur|Vijaynagar|2|14.946|75.855|0
+Hirekumblagunta|Vijaynagar|2|14.635|76.397|0
+Hireheggadahal|Vijaynagar|2|14.931|76.328|0
+Hatdi|Kachchh|5|22.941|69.937|0
+Hodka|Kachchh|5|23.667|69.601|0
+Husenabad|Junagadh|5|21.100|70.169|0
+Hadmatiya|Rajkot|5|22.437|70.454|0
+Haripar|Rajkot|5|22.101|70.976|0
+Hadgood|Anand|5|22.528|72.978|0
+Handia|Mahisagar|5|22.750|72.682|0
+Haldharu|Surat|5|21.270|72.962|0
+Hathuka|Tapi|5|21.049|73.260|0
+Hinglot|Bharuch|5|21.700|72.896|0
+Hardaspur|Mahisagar|5|23.144|73.571|0
+Horandi|Bidar|2|17.907|77.343|1
+Hunsgera|Bidar|2|17.907|77.343|1
+Hipparga Ghat|Bidar|2|17.907|77.343|1
+Hikkangutti|Vijayapura|2|16.333|75.900|0
+Honaganhalli|Vijayapura|2|16.680|75.733|0
+Hattalli|Vijayapura|2|17.368|75.709|0
+Harnal|Vijayapura|2|16.877|76.101|0
+Hangargi B.O 586210|Vijayapura|2|16.473|75.929|0
+Hattarkihal|Vijayapura|2|16.655|75.894|0
+Hitinhalli|Vijayapura|2|16.748|75.750|0
+Hiremural|Vijayapura|2|16.259|76.259|0
+Hadagali|Vijayapura|2|16.811|75.937|0
+Hachyal|Vijayapura|2|16.934|76.110|0
+Hirerugi|Vijayapura|2|16.753|75.975|1
+Hunakunti|Vijayapura|2|16.206|76.184|0
+Hangargi|Vijayapura|2|16.486|75.865|0
+Hallihal|Belagavi|2|16.645|75.025|0
+Handigund|Belagavi|2|16.412|75.047|0
+Hattarwat|Belagavi|2|16.354|74.503|0
+Hallihal|Dharwad|2|15.318|75.206|0
+Hirenarthi|Dharwad|2|15.281|75.295|0
+Hiregunjal|Dharwad|2|15.239|75.405|0
+Hebbal|Gadag|2|14.999|75.722|0
+Hirewaddatti|Gadag|2|15.349|75.858|0
+Hammigi|Gadag|2|15.049|75.830|0
+Hadli|Gadag|2|15.732|75.515|0
+Hirewaddarkal|Koppal|2|15.617|76.310|0
+Hulkihal|Koppal|2|15.574|76.604|0
+Hirebannigol|Koppal|2|15.728|76.091|0
+Hirearlihalli|Koppal|2|15.701|76.165|0
+Hattialur|Belagavi|2|16.131|74.681|0
+Hunshyal P.G. Cross|Belagavi|2|16.244|74.895|0
+Hire Jewargi|Kalaburagi|2|17.330|76.320|0
+Hiregour|Kalaburagi|2|17.250|76.300|0
+Hullur|Kalaburagi|2|17.110|76.450|0
+Hebbal|Kalaburagi|2|17.300|77.110|0
+Hireaurad|Kalaburagi|2|17.440|76.890|0
+Hosurwadi|Kalaburagi|2|17.370|76.120|0
+Hadalagi|Kalaburagi|2|17.400|76.440|0
+Hirenandur|Kalaburagi|2|17.250|76.900|0
+Hagaratgi|Yadgir|2|16.400|76.370|0
+Halkatta|Kalaburagi|2|17.020|77.010|0
+Haveri V.N.|Haveri|2|14.804|75.391|0
+Halebankapur|Haveri|2|14.911|75.229|0
+Hosur|Haveri|2|15.003|75.141|0
+Havanur|Haveri|2|14.865|75.691|0
+Hirur|Haveri|2|14.723|75.100|0
+Hiremugadur|Haveri|2|14.899|75.447|0
+Hiremorab|Haveri|2|14.399|75.477|0
+Hanumanamatti|Haveri|2|14.664|75.561|0
+Honnatti|Haveri|2|14.748|75.639|0
+Hirehullal|Haveri|2|14.737|75.242|0
+Hesarur|Haveri|2|15.020|75.502|0
+Hirekabbar|Haveri|2|14.349|75.574|0
+Halvalli|Uttara Kannada|2|14.732|74.597|0
+Hadav|Uttara Kannada|2|14.620|74.318|0
+Hichkad|Uttara Kannada|2|14.614|74.337|0
+Hubbangeri|Uttara Kannada|2|14.487|74.381|0
+Herangadi|Uttara Kannada|2|14.233|74.584|0
+Hosapattan|Uttara Kannada|2|14.248|74.457|0
+Hillur|Uttara Kannada|2|14.632|74.431|0
+Hireraikumpi|Raichur|2|16.430|77.150|0
+Hutti Village|Raichur|2|16.200|76.660|0
+Hirehanagi|Raichur|2|16.120|76.850|0
+Hampanahal|Raichur|2|15.880|76.590|0
+Hadagali|Raichur|2|15.916|76.493|0
+Hediginahal|Raichur|2|15.805|76.972|0
+Heera|Raichur|2|16.193|76.820|0
+Hosalli|Uttara Kannada|2|14.492|74.463|1
+Hittlalli|Uttara Kannada|2|14.492|74.463|1
+Hungund|Uttara Kannada|2|14.492|74.463|1
+Hebbatti|Uttara Kannada|2|14.492|74.463|1
+Hunshettikoppa|Uttara Kannada|2|14.492|74.463|1
+Hosahalli|Chikkamagaluru|2|13.166|75.565|0
+Hogarehalli|Chikkamagaluru|2|13.574|75.889|0
+Hiregadde|Chikkamagaluru|2|13.391|75.427|0
+Hadikere|Chikkamagaluru|2|13.754|75.831|0
+Hatli|Kangra|26|32.323|75.938|0
+Hadal Uparli|Kangra|26|32.374|75.884|0
+Hango|Kinnaur|26|31.829|78.540|0
+Harduchanam|Baramulla|15|34.310|74.320|0
+Hadipora|Baramulla|15|34.270|74.330|0
+Hakbara|Bandipora|15|34.280|74.629|0
+Hamirpur|Kathua|15|32.777|74.525|0
+Halmadenahalli|Chitradurga|2|14.152|76.400|1
+Honnenahalli|Chitradurga|2|13.845|76.300|0
+Hunavinadu|Chitradurga|2|13.823|76.323|0
+Hirehally|Chitradurga|2|14.526|76.663|0
+Hiremadhure|Chitradurga|2|14.219|76.606|0
+Hirekerehally|Chitradurga|2|14.706|76.708|0
+Halavadara|Chitradurga|2|14.303|76.195|0
+Hunsekatte|Chitradurga|2|12.974|75.277|0
+Helekallu|Davangere|2|14.284|75.920|1
+Hlebathi|Davangere|2|14.284|75.920|1
+Hanumanthapura|Davangere|2|14.564|76.358|0
+Huchhavvanahalli|Davangere|2|14.284|75.920|1
+Hiriyur|Hassan|2|13.340|76.190|0
+Hosahalli|Hassan|2|13.020|76.580|0
+Hullekere|Hassan|2|13.190|76.370|0
+Holalkere|Hassan|2|13.440|76.360|0
+Hunsavalli|Hassan|2|13.000|76.010|0
+Hullugundi|Hassan|2|13.100|75.970|0
+Hadige|Hassan|2|13.010|75.720|0
+Hadlahalli|Hassan|2|12.840|75.790|0
+Handarangi|Hassan|2|12.640|76.000|0
+Hanchur|Hassan|2|12.920|75.990|0
+Hebbasale|Hassan|2|12.950|75.760|0
+Hosur(Ammathi)|Kodagu|2|12.218|75.891|0
+Hoskote|Kodagu|2|12.438|75.877|0
+Hirebidanur|Chikkaballapura|2|13.602|77.526|0
+H.Gollahalli|Kolar|2|13.260|78.381|0
+Harati|Kolar|2|13.071|78.211|0
+Huthur|Kolar|2|13.131|78.256|0
+Halepalya|Kolar|2|13.015|78.102|0
+Halakere|Mandya|2|12.535|76.870|1
+Hittanahalli|Mandya|2|12.535|76.870|1
+Hiremarali|Mandya|2|12.535|76.870|1
+Hubbanahalli|Mandya|2|12.535|76.870|1
+Hyrige|Mysuru|2|12.308|76.637|1
+Hosaholalu|Mysuru|2|12.308|76.637|1
+Hundimala|Mysuru|2|12.308|76.637|1
+Hosamalangi|Chamarajanagara|2|12.047|77.110|1
+Hoogiam|Chamarajanagara|2|12.047|77.110|1
+Hemmige|Mysuru|2|12.308|76.637|1
+Honnur|Chamarajanagara|2|12.047|77.110|1
+Heggadahalli|Chamarajanagara|2|12.047|77.110|1
+Hundipura|Chamarajanagara|2|12.047|77.110|1
+Hosakadajetty|Mysuru|2|12.308|76.637|1
+Hedathale|Mysuru|2|12.308|76.637|1
+Horalavadi|Mysuru|2|12.308|76.637|1
+Hermunde|Udupi|2|13.280|75.016|0
+Hosmar|Udupi|2|13.139|75.127|0
+Hiriyur|Shivamogga|2|13.800|75.680|0
+Hamsagaru|Shivamogga|2|14.160|74.990|0
+Hulidevarabana|Shivamogga|2|14.020|75.000|0
+Haniya|Shivamogga|2|13.860|75.080|0
+Hosagodnakoppa|Shivamogga|2|14.310|75.370|0
+Halagalale|Shivamogga|2|14.350|75.110|0
+Hosabale|Shivamogga|2|14.320|75.050|0
+Hosagadde|Shivamogga|2|14.130|74.770|0
+Hansawadi|Shivamogga|2|13.970|75.620|0
+Halaga|Shivamogga|2|13.780|75.450|0
+Hosudi|Shivamogga|2|13.920|75.640|0
+Halugadde|Shivamogga|2|14.030|75.230|0
+Hosahalli|Shivamogga|2|13.880|75.550|0
+Halagere|Tumakuru|2|12.922|76.949|0
+Holalagunda|Tumakuru|2|12.922|76.933|0
+Hullekere|Tumakuru|2|13.256|76.710|0
+Hardi Jhariya|Jashpur|20|21.933|83.259|0
+Harri|Jashpur|20|23.130|84.046|0
+Harradipa|Jashpur|20|23.147|83.800|0
+Holambi Kalan|North|1|28.772|77.119|0
+Harniav|Ahmadabad|5|22.922|72.750|0
+Hirapur|Ahmadabad|5|23.009|72.450|1
+Hathidra|Banas Kantha|5|24.227|72.598|0
+Hemis Shukpacahan|Leh Ladakh|33|34.153|77.577|1
+Hemis Changa|Leh Ladakh|33|33.273|78.429|0
+Hanjana Thakra|Rajouri|15|33.323|74.418|1
+HCGam|Kulgam|15|34.077|74.673|0
+Herman|Shopian|15|33.824|74.853|1
+H Panzu|Budgam|15|34.077|74.670|1
+Haran|Ganderbal|15|33.890|74.240|0
+Hartriyan|Udhampur|15|32.926|75.144|1
+Humble|Doda|15|33.141|75.473|1
+Hoochak|Ramban|15|33.193|75.140|1
+Hissim|Bokaro|18|23.610|86.175|0
+Harladih|Giridih|18|23.500|85.560|0
+Hazari|Bokaro|18|24.470|85.500|0
+Harhara|Giridih|18|24.678|86.080|0
+Hurlung|Bokaro|18|23.993|85.789|0
+Hiring|Chatra|18|24.437|84.814|0
+Humajam|Chatra|18|23.664|85.144|0
+Hedum|Chatra|18|24.061|85.144|0
+Hesla|Ramgarh|18|23.670|85.465|0
+Hesapora|Ramgarh|18|23.660|85.468|1
+Husru|Garhwa|18|24.474|83.444|0
+Harhu|Ranchi|18|23.599|84.965|0
+Hasandag|Garhwa|18|24.188|83.808|1
+Halwanta Kala|Garhwa|18|24.200|83.538|0
+Harhe|Garhwa|18|24.188|83.808|1
+Homia|Garhwa|18|24.188|83.808|1
+Hesatu|Latehar|18|23.931|84.443|0
+Harigawan|Garhwa|18|24.167|83.810|0
+Halmad|Ranchi|18|23.450|85.762|0
+Hurua|Ranchi|18|23.330|85.367|0
+Handod|Chhotaudepur|5|15.593|73.323|0
+Hamidpur|Mahendragarh|12|28.044|76.118|0
+Hartan|Yamunanagar|12|30.111|77.105|0
+Hasanpur|Nuh|12|28.248|77.066|1
+Hajrawan Kalan|Fatehabad|12|29.508|75.454|0
+Hajampur|Hisar|12|29.098|75.969|0
+Haripura|Sirsa|12|29.546|74.975|1
+Hamir Garh|Jind|12|29.475|76.191|1
+Hadwa|Jind|12|29.353|76.497|0
+Hatt|Jind|12|29.475|76.191|1
+Hajwana|Kaithal|12|29.762|76.560|0
+Haripur|Kurukshetra|12|29.973|76.830|0
+Humayunpur|Rohtak|12|28.736|76.511|0
+Hansalpur|Ahmadabad|5|23.100|72.060|0
+Hilol|Gandhinagar|5|23.040|72.880|0
+Harkhji Na Muvada|Gandhinagar|5|22.400|72.050|0
+Harsoli|Gandhinagar|5|22.340|72.010|0
+Helodar|Arvalli|5|23.298|73.506|0
+Hajipur|Sabar Kantha|5|23.791|73.023|1
+Hathipura|Arvalli|5|23.150|73.352|0
+Hamapur|Amreli|5|21.484|71.253|1
+Halariya|Amreli|5|21.432|71.062|0
+HadalaS|Amreli|5|21.556|70.951|0
+Haripar|Botad|5|21.991|71.534|0
+Hanol|Bhavnagar|5|21.622|71.751|0
+Hadamtala Kolithad|Rajkot|5|22.046|70.659|0
+Hathasani|Rajkot|5|22.131|71.366|0
+Hadmatiya Khajuri|Junagadh|5|21.621|70.740|0
+Harmadiya|Gir Somnath|5|20.926|70.838|0
+Hingani|Hingoli|0|19.632|77.200|0
+Hatta B.O SENGAON|Hingoli|0|19.773|76.800|0
+Haipi|Kangpokpi|24|25.122|93.948|0
+Heibongpokpi|Imphal West|24|24.845|93.823|0
+Heinoumakhong|Thoubal|24|24.707|93.948|0
+Haotakphailen|Churachandpur|24|24.318|93.832|0
+Haochong|Noney|24|24.883|93.684|0
+Hengtam|Churachandpur|24|24.032|93.571|0
+Huime|Ukhrul|24|25.253|94.317|0
+Haokhongching|Kangpokpi|24|24.659|94.110|0
+Huikap|Kangpokpi|24|24.708|94.003|0
+Hmuifang|Aizawl|22|23.450|92.757|0
+Hualngohmun|Aizawl|22|23.658|92.728|0
+Hmunpui|Mamit|22|23.862|92.581|0
+HMUNZAWL|Serchhip|22|23.341|92.943|1
+Hriphaw|Aizawl|22|24.198|92.419|0
+Hutsu|Phek|27|25.719|94.722|0
+Hakchang|Tuensang|27|26.302|94.849|0
+Harishnagar T.E.|Sepahijala|25|23.492|91.279|1
+Harendranagar T.|West Tripura|25|23.833|91.287|1
+Harbatali|South Tripura|25|23.541|91.492|1
+Hirri|Balaghat|9|21.780|80.214|1
+Hirnachhapr|Dindori|9|23.409|81.301|0
+Hinotiya Jagir|Bhopal|9|23.290|77.406|1
+Haripur|Bhopal|9|23.805|77.368|0
+Hardi|Panna|9|24.932|80.358|0
+Hathohan|Chhatarpur|9|25.130|80.003|0
+Hanukhera|Chhatarpur|9|25.249|80.239|0
+Hirapur|Panna|9|24.212|79.868|0
+Hidli|Betul|9|21.521|77.942|0
+Harnakhedi|Chhindwara|9|21.849|78.278|0
+Hareshwar|Raigad|0|17.994|73.016|0
+Hinganwadi|Washim|0|20.690|77.620|0
+Hatola|Akola|0|20.510|77.200|0
+Hirpur|Akola|0|20.770|77.400|0
+Hata|Akola|0|20.900|76.810|0
+Hivara Rohila|Washim|0|20.110|77.040|0
+Hatedi|Buldhana|0|20.467|76.096|0
+Harsoda|Buldhana|0|20.890|76.204|0
+Harankhed|Buldhana|0|20.890|76.204|0
+Haldimal|Gadchiroli|0|19.761|80.115|1
+Heti|Gadchiroli|0|19.761|80.115|1
+Hirapur|Gadchiroli|0|20.254|79.657|0
+Hiwara|Gondia|0|21.490|80.160|0
+Hiwra Bazar|Nagpur|0|21.367|79.282|0
+Hingna Barabhai|Nagpur|0|21.264|79.165|0
+Hathiagarh|Katni|9|23.471|80.045|0
+Hirday Nagar|Jabalpur|9|23.180|79.954|1
+Haraswada|East Nimar|9|21.806|76.204|0
+Haribad|Barwani|9|21.991|75.140|0
+Hatunia|Mandsaur|9|23.879|76.198|0
+Harkia Khal|Neemuch|9|24.282|74.866|0
+Harwar|Neemuch|9|24.465|74.871|0
+Harsol|Mandsaur|9|24.283|74.991|0
+Hirapur Badi|Alirajpur|9|22.153|74.310|1
+Hasanpalia|Ratlam|9|23.450|75.060|0
+Harrajkhedi|Sehore|9|22.923|76.771|0
+Heerapur|Sehore|9|23.067|77.143|1
+Hadlaya Kala|Shajapur|9|23.423|76.540|0
+Hansari|Ashoknagar|9|24.830|78.150|0
+Harinagar|Shivpuri|9|25.190|78.190|0
+Hathnora|Gwalior|9|25.893|78.333|0
+Hodalur|Tumakuru|2|13.056|76.908|0
+Hulikunte|Tumakuru|2|13.453|77.656|0
+Hunjanal|Tumakuru|2|13.439|77.062|0
+Hemdore|Tumakuru|2|14.334|77.397|0
+Hunsehalli|Tumakuru|2|13.749|76.898|0
+Hengavalli|Udupi|2|13.567|74.941|0
+Hunsemakki|Udupi|2|13.590|74.783|0
+Hadavu|Udupi|2|13.710|74.653|0
+Hoode|Udupi|2|13.409|74.699|0
+Havanje|Udupi|2|13.395|74.803|0
+Haileyburia|Idukki|19|9.646|77.017|0
+Hajarmachi|Satara|0|17.287|74.181|0
+Halduge|Solapur|0|18.199|75.682|0
+Hannur|Solapur|0|17.642|76.200|0
+Hattij|Solapur|0|18.471|75.479|0
+Honmurgi|Solapur|0|17.509|75.894|0
+Hasnabad|Jalna|0|19.839|75.785|1
+Harakpura|Chhindwara|9|22.575|78.741|0
+Hasalpur|Hoshangabad|9|22.706|77.767|1
+Harrai|Narsinghpur|9|22.946|79.188|1
+Harrai Badi|Rewa|9|24.537|81.304|0
+Hardua Kala|Satna|9|24.579|80.832|0
+Hinauti|Damoh|9|23.907|79.777|0
+Harri Dol|Shahdol|9|23.506|81.390|1
+Harrwah|Umaria|9|23.520|80.840|0
+Harrai|Singrauli|9|23.862|82.068|0
+Hardot|Raisen|9|23.516|78.266|0
+Hinotia Mahalpur|Raisen|9|23.323|78.028|0
+Haldi|Dhar|9|22.601|75.300|1
+Halda|Aurangabad|0|20.300|75.650|0
+Hivra Kabli|Jalna|0|19.839|75.785|1
+Hastepimpalgaon|Jalna|0|20.333|75.714|0
+Hatola|Beed|0|18.655|76.556|0
+Hirapur|Beed|0|19.118|75.744|0
+Halam|Beed|0|18.769|76.631|0
+Hiwarkheda|Jalgaon|0|20.882|75.250|1
+Hated|Jalgaon|0|20.882|75.250|1
+Hanamantkheda|Jalgaon|0|20.868|75.297|0
+Hingona BK|Jalgaon|0|20.988|75.341|0
+Hiswal KH|Nashik|0|20.635|74.793|0
+Hawarga|Nanded|0|18.561|77.614|0
+Hussa|Nanded|0|18.900|77.632|0
+Hadsani|Nanded|0|19.806|77.865|0
+Halsi|Latur|0|18.116|76.753|0
+Hangarga|Latur|0|18.116|76.753|0
+Hosur|Latur|0|18.116|76.753|0
+Hari Javalga|Latur|0|18.129|76.750|0
+Hasori BK|Latur|0|18.129|76.750|0
+Her|Latur|0|18.371|77.135|0
+Horti|Osmanabad|0|17.805|76.216|0
+Hingalajwadi|Osmanabad|0|18.193|76.055|0
+Hagloor|Osmanabad|0|18.020|76.065|0
+Hasur Champu|Kolhapur|0|16.685|74.251|1
+Hebbal|Kolhapur|0|16.685|74.251|1
+Hasur Khurd|Kolhapur|0|16.685|74.251|1
+Halsawade|Kolhapur|0|16.685|74.251|1
+Hedali|Ratnagiri|0|17.213|73.609|0
+Harche|Ratnagiri|0|16.862|73.549|0
+Hativ|Ratnagiri|0|17.094|73.658|0
+Hasol Tarf Saundal|Ratnagiri|0|16.622|73.543|0
+Hingangaon|Sangli|0|17.300|74.330|0
+Hatnur|Sangli|0|17.080|74.620|0
+Hivare|Sangli|0|17.260|74.700|0
+Halval|Sindhudurg|0|16.265|73.475|0
+Harkul Budruk|Sindhudurg|0|16.275|73.741|0
+Harkul Khurd|Sindhudurg|0|16.328|73.776|0
+Hadpid|Sindhudurg|0|16.378|73.593|0
+Harchandpur|Sangrur|11|30.132|75.884|1
+Hathan|Malerkotla|11|30.451|75.821|0
+Hardo Maura|Amritsar|11|31.750|74.680|0
+Harrai Pur|Bathinda|11|30.302|74.821|0
+Hari Nau|Faridkot|11|30.542|74.783|0
+Hakimpur|Gurdaspur|11|31.970|75.180|0
+Haruwal e|Gurdaspur|11|32.040|75.060|0
+Habit Pindi e|Pathankot|11|32.200|75.420|0
+Hardo Neknama|Hoshiarpur|11|31.420|74.890|0
+Haibowal|Hoshiarpur|11|31.560|75.450|0
+Heon|Shahid Bhagat Singh Nagar|11|31.192|75.946|0
+Hiala|Shahid Bhagat Singh Nagar|11|31.044|76.112|0
+Hansron|Shahid Bhagat Singh Nagar|11|31.101|76.038|0
+Hardasspur|Kapurthala|11|31.240|75.711|0
+Haridapadar|Ganjam|13|19.600|84.668|0
+Hatiota|Ganjam|13|19.687|84.775|0
+HALDI|Nabarangpur|13|19.942|82.226|0
+HATIGAM|Nabarangpur|13|20.028|82.079|0
+Hadiguda|Rayagada|13|19.132|83.024|0
+Hanumanthpur|Rayagada|13|19.251|83.641|1
+Halva|Rayagada|13|19.021|83.374|0
+Hallomajra|Chandigarh|16|30.692|76.698|0
+Heeran Hans|Ludhiana|11|30.802|75.832|1
+Harion Kalan|Ludhiana|11|30.118|75.629|0
+Habia|East Kameng|31|27.643|93.184|0
+Hanoko|Lower Subansiri|31|27.322|93.520|0
+Huruah|North Tripura|25|24.379|92.165|1
+Hmunpui|North Tripura|25|24.379|92.165|1
+Howaibari|Khowai|25|23.979|91.596|1
+Holidayganj|West Garo Hills|28|25.653|90.320|1
+Hatisia|South Garo Hills|28|25.203|90.867|0
+Hatiadiha|Baleshwar|13|21.607|87.027|0
+Haladia|Bhadrak|13|20.922|86.785|0
+HARIRAJPUR|Cuttack|13|20.468|86.253|0
+HALADIA|Cuttack|13|20.553|86.264|0
+Hatasahi Kutchery|Jajapur|13|20.742|86.572|0
+Hasinpur|Jajapur|13|20.784|86.286|0
+Hanumanthapuram|Tiruppur|4|10.973|77.454|1
+Hassanur|Erode|4|11.672|77.139|0
+Hinota|Dholpur|8|26.845|77.902|0
+Hodayali|Dausa|8|26.528|76.187|0
+Haildena|Dausa|8|27.167|76.845|0
+Hemlyawala|Dausa|8|26.827|76.323|1
+Hanutpura|Jaipur|8|27.376|75.792|0
+Harpalia|Barmer|8|24.985|71.074|0
+Hakim Ki Basti|Barmer|8|26.175|71.363|0
+Hire Ki Dhani|Barmer|8|26.248|71.816|0
+Hadyal R.S.|Churu|8|28.532|75.268|0
+Hardia|Jhunjhunu|8|27.865|75.740|0
+Hamiri|Jhunjhunu|8|28.175|75.389|0
+Hanumanpura|Jhunjhunu|8|28.034|75.201|0
+Hanumanthandalam|Kanchipuram|4|12.614|79.757|0
+Hemerjickz centre|Villupuram|4|12.020|79.760|0
+High Forest|Coimbatore|4|11.018|76.983|1
+Hansuwa|Jaisalmer|8|26.916|70.908|1
+Hindalgore|Jodhpur|8|26.436|73.024|1
+Hariyajun|Nagaur|8|27.021|74.843|0
+Hudia|Nagaur|8|27.034|74.677|0
+Hanuman Nagar|Na|36|19.268|80.991|1
+Hemliyawas Khurd|Pali|8|25.749|73.625|0
+Harsawa|Sikar|8|27.917|74.983|0
+Hapas|Sikar|8|27.747|74.954|0
+Hod|Sikar|8|27.584|75.583|0
+Hasampur|Sikar|8|27.763|76.023|0
+Hardaswali|Hanumangarh|8|29.288|74.636|1
+Haripura|Hanumangarh|8|29.923|74.480|0
+Hatisahi|Mayurbhanj|13|21.636|86.593|0
+Hindala|Mayurbhanj|13|21.812|86.714|1
+Haja|Khordha|13|20.049|85.467|0
+Harirajpur|Puri|13|20.148|85.733|0
+Hadapada|Khordha|13|20.039|85.586|0
+Hantuka|Puri|13|19.871|85.755|0
+Hillung|Sonepur|13|20.890|84.058|0
+Hikudi|Sonepur|13|20.871|83.905|0
+Hensamul|Anugul|13|20.969|85.157|0
+Hanumanpur|Anugul|13|21.147|85.068|0
+Handibhanga|Kendujhar|13|21.784|85.630|0
+Hingoria|Chittorgarh|8|24.943|74.412|0
+Himmatgarh|Banswara|8|23.111|74.360|0
+Himmat Garh|Jhalawar|8|24.290|76.730|0
+Hingonia|Baran|8|25.250|76.470|0
+Hatiya Kheri|Kota|8|24.760|75.880|0
+Hisampur|Tonk|8|25.993|75.344|0
+Hatuna|Tonk|8|26.206|75.688|1
+Hatoondi|Alwar|8|27.868|76.448|0
+Hatheni|Bharatpur|8|27.228|77.504|0
+Hardauli|Kanpur Nagar|7|26.321|80.274|0
+Harbansh Pur|Kanpur Nagar|7|26.304|80.269|0
+Haramau|Kanpur Dehat|7|26.265|79.836|0
+Hariyapur|Unnao|7|26.961|80.180|0
+Hydrabad|Unnao|7|26.822|80.492|0
+Hadha|Barabanki|7|26.979|81.590|0
+Hasanpur|Barabanki|7|26.612|81.254|0
+Hariharpur|Ambedkar Nagar|7|26.435|82.992|0
+Hiri Pakaria|Ambedkar Nagar|7|26.475|82.399|0
+Husainpur Sudnaha|Ambedkar Nagar|7|26.573|82.608|0
+Haripur Jalalabad|Ayodhya|7|26.743|82.071|0
+Harakhpur|Ayodhya|7|26.674|81.837|0
+Haiderganj|Ayodhya|7|26.461|82.236|0
+Hansrajpur|Ayodhya|7|26.689|81.672|0
+Hewtaha Nedia|Rae Bareli|7|26.080|81.280|0
+Humaunpur|Sitapur|7|27.532|80.899|0
+Husainpur Khani|Sitapur|7|27.499|80.994|0
+Hazaratpur|Sitapur|7|27.499|80.994|0
+Haripur|Sultanpur|7|26.064|82.429|0
+Hinduabad|Sultanpur|7|26.256|82.122|1
+HARPUR|Sultanpur|7|25.602|82.528|0
+Harara|Almora|21|29.643|79.432|0
+Harishankar|Chamoli|21|30.354|79.170|0
+Harmani|Chamoli|21|30.383|79.355|0
+Harchadpur Nizampur|Haridwar|21|29.703|77.850|0
+Harjoli Jatt|Haridwar|21|29.712|77.849|0
+Harsil|Uttar Kashi|21|31.038|78.738|0
+Hatkurulia|24 Paraganas North|3|23.179|88.934|0
+Hasnabad Rampur|24 Paraganas North|3|22.247|88.989|0
+Hemnagar|24 Paraganas North|3|22.214|88.982|0
+Hansra|Birbhum|3|23.718|87.550|0
+Hareknagar|Murshidabad|3|24.023|87.926|0
+Harharia Chak|Murshidabad|3|24.204|88.155|0
+Hastinapur|Murshidabad|3|24.125|87.956|0
+Hogal Beria|Nadia|3|24.040|88.700|0
+Hathia|Mathura|7|27.470|77.690|0
+Hasanpur Baru|Hathras|7|27.490|78.010|0
+Hinauta|Kaushambi|7|25.303|81.812|0
+Hetapatti|Prayagraj|7|25.496|81.933|0
+Hisampur|Jaunpur|7|26.580|82.330|0
+Hindi Baghaila|Jaunpur|7|26.690|82.100|0
+Hathigawan|Pratapgarh|7|21.469|81.256|0
+Hanumanganj|Pratapgarh|7|21.566|81.654|0
+Hariadih|Varanasi|7|25.494|83.013|0
+Hingutarjagdishpur|Chandauli|7|25.281|83.013|0
+Hazipur Khazuria B|Bareilly|7|28.590|79.579|0
+Heempur Deepa|Bijnor|7|29.228|78.221|0
+Haloowali|Bijnor|7|29.687|78.469|0
+Hidayatpur|Bijnor|7|29.164|78.375|1
+Hafizabad|Bijnor|7|29.164|78.375|1
+Haraivli|Bijnor|7|29.164|78.375|1
+Harphari|Sambhal|7|28.313|78.471|0
+Hirauni|Sambhal|7|28.358|78.450|0
+Husainpur Pukhta|Budaun|7|27.960|78.948|0
+Hasanpur Katauli|Kheri|7|27.860|80.480|0
+Hasanpur Kadim|Meerut|7|28.940|77.790|0
+Harra|Meerut|7|29.130|77.490|0
+Hasanpur Katia|Moradabad|7|28.830|78.770|0
+Hiran Khera|Moradabad|7|28.805|78.933|0
+Hasanpur Manjapta|Sambhal|7|29.044|78.751|0
+Hamirpur|Rampur|7|28.610|79.160|0
+Harar Fatehpur|Shamli|7|29.550|77.394|0
+Hathel|Shahjahanpur|7|27.884|79.912|0
+Harra Ki Chungi|Azamgarh|7|25.950|82.650|1
+Haraura|Azamgarh|7|25.950|82.650|1
+Hubbi Ganj|Azamgarh|7|25.990|82.760|0
+Huse Pur|Azamgarh|7|25.950|82.650|1
+Haji Pur|Azamgarh|7|25.950|82.650|1
+Harkhpura Khas|Azamgarh|7|25.950|82.650|1
+Hariharpur Rani|Shravasti|7|27.695|81.880|0
+Hardattpur|Ballia|7|25.920|84.210|0
+Haldi Rampur|Ballia|7|26.140|83.820|0
+Haradham|Nadia|3|23.150|88.526|0
+Hatbahirgachi|Nadia|3|23.243|88.611|0
+Haripurnadia|Nadia|3|23.416|88.504|1
+Haranandapur|24 Paraganas South|3|22.311|88.325|0
+Hadia|24 Paraganas South|3|22.526|88.471|0
+Humferygunj|South Andamans|29|11.666|92.741|1
+Hatiduba|Coochbehar|3|26.400|89.480|0
+Hemaguri|Alipurduar|3|26.550|89.810|0
+Haihaipathar|Jalpaiguri|3|26.830|88.740|0
+Habibpur|Maldah|3|25.011|88.141|0
+Hatimari|Maldah|3|25.011|88.141|0
+Hee Gaon|Soreng|34|27.250|88.190|0
+Hasua Samadhimath|Dinajpur Uttar|3|25.520|88.160|0
+Harigram|Dinajpur Uttar|3|25.600|88.120|0
+Hijalgora|Paschim Bardhaman|3|23.718|87.128|0
+Haludkanali|Bankura|3|22.846|86.785|0
+Hamirhati|Bankura|3|23.330|87.352|0
+Hijalna|Purba Bardhaman|3|23.190|87.910|0
+Hatkalua|Murshidabad|3|23.750|87.930|0
+Harinkhola|Hooghly|3|22.850|87.900|0
+Hati|Hooghly|3|22.830|87.930|0
+Haripur Chak|Hooghly|3|22.828|88.166|0
+Harop|Howrah|3|22.507|87.971|0
+Hiradihi|Medinipur West|3|22.346|87.232|0
+Hiradharpur|Medinipur West|3|22.706|87.616|0
+Hodal Srirampur|Medinipur West|3|22.706|87.616|0
+Hariharpur|Medinipur West|3|22.446|87.630|0
+Hatsarberia|Medinipur West|3|22.537|87.714|0
+Hatikundar|Purulia|3|23.289|86.587|0
+Herbona|Purulia|3|23.017|86.408|0
+Haramjanga|Purulia|3|23.323|86.466|0
+Hetgugui|Purulia|3|23.337|86.091|0
+Harasankar|Medinipur East|3|22.459|87.775|0
+Hinsel|Aligarh|7|28.030|77.919|0
+Harnaut|Aligarh|7|27.952|78.468|0
+Harbanspur|Auraiya|7|26.749|79.575|0
+Haiwatpura|Jhansi|7|25.253|79.135|0
+Hatheri|Jalaun|7|26.123|79.293|0
+Harauli|Jalaun|7|26.272|79.149|0
+Hirangaon|Firozabad|7|24.659|78.966|0
+Hazipur Nera|Mainpuri|7|27.122|78.458|1
+Hata|Deoria|7|26.830|83.790|0
+Hariyagara|Gonda|7|27.103|81.907|0
+Hathiagarh|Gonda|7|27.066|81.969|1
+Haribanshpur|Gonda|7|26.886|82.194|0
+Harakpur|Maharajganj|7|27.104|83.653|0
+Hathaura|Banda|7|25.479|80.481|0
+Hardauli|Banda|7|25.496|80.330|0
+Hanna Vinaika|Chitrakoot|7|25.308|81.293|0
+Hatwa|Chitrakoot|7|25.470|81.700|0
+Hardoli|Chitrakoot|7|25.339|80.943|0
+Harsinghpur|Hapur|7|28.645|77.770|0
+Haseran|Kannauj|7|27.032|79.490|0
+Harischandrapuram|Thiruvarur|4|10.700|79.580|0
+Hosapete|Vijaynagar|2|15.271|76.391|0
+Hubballi|Dharwad|2|15.352|75.145|0
+Hanumanpura|Mahabubnagar|6|16.732|77.985|0
+Huzurnagar|Suryapet|6|16.894|79.873|0
+High Court|Hyderabad|6|17.368|78.471|0
+Hyderguda|Ranga Reddy|6|17.362|78.427|0
+Hayatnagar|Ranga Reddy|6|17.327|78.606|0
+Hindustan Cables|Medchal Malkajgiri|6|17.472|78.603|0
+Hasthinapuram|Ranga Reddy|6|17.325|78.554|0
+Hakimpet|Hyderabad|6|17.539|78.518|0
+HMT Township|Medchal Malkajgiri|6|17.503|78.441|0
+Hanumantharaopeta|West Godavari|14|16.751|81.691|0
+Hanuman Junction|Krishna|14|16.403|80.915|1
+Hwp Aswapur Colony|Bhadradri Kothagudem|6|17.829|80.830|0
+H B Colony|Visakhapatanam|14|17.745|83.323|0
+Howraghat|Karbi Anglong|17|25.841|93.425|0
+Hijiguri|Tinsukia|17|27.285|95.196|0
+Haflong Ptc|Dima Hasao|17|24.824|92.802|0
+Halem|Biswanath|17|26.654|92.801|0
+Hassanpur S Mill|Samastipur|10|25.863|85.781|0
+Harinagar|Pashchim Champaran|10|27.170|84.326|0
+Hajipur IndArea|Vaishali|10|25.694|85.240|0
+Hardi Bazar|Korba|20|22.306|82.548|0
+Hasdeo Project Korba|Korba|20|22.604|82.125|0
+Haldibadi|Korea|20|23.191|82.355|0
+Himmatpuri|East|1|28.605|77.307|0
+Hauz Khas|South|1|28.546|77.201|0
+Hari Nagar S.O (West Delhi)|West|1|28.625|77.111|0
+Harsol|Sabar Kantha|5|23.368|73.014|0
+Hadiana|Jamnagar|5|22.616|70.293|0
+Hathuran|Surat|5|21.198|72.834|0
+H.M.T.Pinjore|Panchkula|12|30.783|76.910|0
+Hassanpur|Palwal|12|27.969|77.493|0
+Hathin|Palwal|12|28.041|77.041|0
+Hisar Nai Mandi|Hisar|12|29.175|75.717|0
+Haripurdhar|Sirmaur|26|30.768|77.529|0
+Handwara|Kupwara|15|34.404|74.281|0
+HEC Adm Bldg|Ranchi|18|23.292|85.291|0
+Hindustan Steel Colony|Ranchi|18|23.336|85.312|0
+Hatgamaria|West Singhbhum|18|22.274|85.740|0
+HIPPARGI|Bagalkot|2|16.555|75.166|0
+Hirebagewadi|Belagavi|2|15.852|74.511|0
+Hatcholi|Ballari|2|15.792|76.991|0
+Hosapete Ranipet|Ballari|2|15.275|76.387|0
+Hubballi Gandhi Nagar|Dharwad|2|15.357|75.093|0
+Hubballi Mv Galli|Dharwad|2|15.345|75.140|0
+Hubballi Tarihal Indl. Estate|Dharwad|2|15.358|75.045|0
+Hubballii Traffic Island|Dharwad|2|15.350|75.154|0
+Hubballi Unkal|Dharwad|2|15.378|75.118|0
+Hubballi Vidyanagar|Dharwad|2|15.360|75.127|0
+Holealur|Gadag|2|15.825|75.647|0
+Halageri|Haveri|2|14.553|75.610|0
+Haunsabhavi|Haveri|2|14.566|75.360|0
+Haldipur|Uttara Kannada|2|14.349|74.423|0
+Herwatta|Uttara Kannada|2|14.417|74.423|0
+Hosadurga|Chitradurga|2|13.797|76.287|0
+Hampankatta|Dakshina Kannada|2|12.869|74.841|0
+Hullahalli|Mysuru|2|12.097|76.557|0
+Hura S.O (Mysuru)|Mysuru|2|12.314|76.657|0
+Hebri|Udupi|2|13.461|74.993|0
+Honnesara|Shivamogga|2|13.959|75.587|0
+Honnavalli|Tumakuru|2|13.333|76.367|0
+Honnudike|Tumakuru|2|13.211|77.130|0
+Hirehalli|Tumakuru|2|13.317|77.109|0
+Hanglur|Udupi|2|13.604|74.694|0
+Hiriadka|Udupi|2|13.351|74.864|0
+Hungarcutta|Udupi|2|13.446|74.705|0
+Harpalpur|Chhatarpur|9|24.900|79.600|0
+Hanumana|Rewa|9|24.775|82.090|0
+Hatpipliya|Dewas|9|22.774|76.303|0
+Halkarni|Kolhapur|0|16.165|74.468|0
+High Court Building SO Mumbai|Mumbai|0|18.977|72.834|1
+H. V. Nagar|Amravati|0|20.940|77.740|0
+H.L.C.|Chandrapur|0|19.960|79.313|0
+Hanuman Nagar|Nagpur|0|21.130|79.105|0
+Hingna|Nagpur|0|21.072|78.968|0
+Hadapsar|Pune|0|18.503|73.931|0
+High Court Building S.O (Chhatrapati Sambhajinaga|Aurangabad|0|19.929|75.337|1
+Hirapur|Jalgaon|0|20.420|74.929|0
+Himayatnagar|Nanded|0|19.426|77.875|0
+Hatbadra|Mayurbhanj|13|22.189|86.150|0
+Hatpadapara|Balangir|13|20.343|83.195|0
+Hakimpada|Anugul|13|20.841|85.097|0
+Hindol|Dhenkanal|13|20.639|85.267|0
+Hatadihi|Kendujhar|13|21.170|86.246|0
+Hatibari|Sundargarh|13|22.404|84.859|0
+Hinjilicut|Ganjam|13|19.482|84.749|0
+Hoshiarpur Road|Jalandhar|11|31.346|75.597|0
+Harmara|Ajmer|8|26.655|74.939|0
+Hanumangarh Town Bazar|Hanumangarh|8|29.582|74.324|0
+Hosur East|Krishnagiri|4|12.733|77.830|0
+Hosur Indl. Complex|Krishnagiri|4|12.761|77.797|0
+Haridranathi|Thiruvarur|4|10.680|79.440|0
+Hasayan|Hathras|7|27.355|78.155|0
+Hathras City|Hathras|7|27.594|78.050|0
+Harchandpur SO Auraiya|Auraiya|7|26.701|79.504|0
+Hanumanganj|Prayagraj|7|25.483|81.979|0
+HPS|Varanasi|7|25.323|82.997|0
+Harpalpur SO Hardoi|Hardoi|7|27.315|79.839|0
+Hallaur|Siddharth Nagar|7|27.174|82.653|0
+Hanumanganj|Basti|7|26.960|82.816|0
+Haswa|Fatehpur|7|25.554|80.482|0
+Haidergarh|Barabanki|7|26.617|81.367|0
+Harakh|Barabanki|7|26.932|81.202|0
+Hakeem Pur|Ambedkar Nagar|7|26.567|82.619|0
+Harringtonganj|Ayodhya|7|26.558|82.010|0
+Harmukhpuri|Ghaziabad|7|28.726|77.454|1
+Hallaur SO Raebareli|Rae Bareli|7|26.235|81.241|0
+HS Mills|Sitapur|7|27.781|80.730|0
+Herbertpur|Dehradun|21|30.407|77.736|0
+Hariawala Chauraha|Udam Singh Nagar|21|29.395|79.126|0
+Hindolakhal|Tehri Garhwal|21|30.172|78.300|0
+Haripur SO North 24 Parganas|24 Paraganas North|3|22.663|88.871|0
+Helencha Colony|24 Paraganas North|3|23.187|88.857|0
+Hatjanbazar|Birbhum|3|23.662|87.704|0
+Harirampur|Dinajpur Dakshin|3|25.382|88.270|0
+Harisava|Purba Bardhaman|3|23.238|87.861|0
+Helan|Hooghly|3|22.765|87.901|0
+Howrah Loco Depot|Howrah|3|22.604|88.343|0
+Howrah VicCotMill|Howrah|3|22.616|88.355|0
+HIT|Medinipur East|3|22.031|88.043|0
+Haldia OR|Medinipur East|3|22.053|88.105|0
+Herat||39|34.348|62.200|0
+Hrazdan||42|40.497|44.766|0
+Huambo||43|-12.776|15.739|0
+Hurlingham||44|-34.590|-58.629|0
+Hotting||45|47.268|11.369|0
+Hietzing||45|48.186|16.297|0
+Hernals||45|48.233|16.267|0
+Hornsby||46|-33.702|151.099|0
+Hobart||46|-42.879|147.329|0
+Hawthorn South||46|-37.833|145.037|0
+Hawthorn||46|-37.820|145.036|0
+Hampton Park||46|-38.033|145.250|0
+Hervey Bay||46|-25.288|152.769|0
+Hoppers Crossing||46|-37.883|144.700|0
+Hurstville||46|-33.968|151.101|0
+Hacıqabul||48|40.039|48.943|0
+Hovsan||48|40.374|50.085|0
+Habiganj||51|24.380|91.413|0
+Hajiganj||51|23.252|90.855|0
+Houthalen||52|51.034|5.374|0
+Hoboken||52|51.176|4.348|0
+Heusden||52|51.037|5.280|0
+Herstal||52|50.664|5.623|0
+Herentals||52|51.177|4.832|0
+Helchteren||52|51.056|5.382|0
+Heist-op-den-Berg||52|51.075|4.728|0
+Hasselt||52|50.931|5.338|0
+Harelbeke||52|50.853|3.309|0
+Hamme||52|51.098|4.137|0
+Halle||52|50.734|4.235|0
+Hounde||53|11.500|-3.517|0
+Haskovo||54|41.934|25.556|0
+Horizonte||60|-4.100|-38.483|0
+Hortolandia||60|-22.858|-47.220|0
+Humaita||60|-7.517|-63.031|0
+Horad Zhodzina||64|54.099|28.333|0
+Hrodna||64|53.688|23.826|0
+Horki||64|54.286|30.986|0
+Homyel'||64|52.434|30.975|0
+Hlybokaye||64|55.138|27.691|0
+Hamilton||66|43.250|-79.850|0
+Halifax||66|44.646|-63.573|0
+Hacienda La Calera||72|-32.783|-71.217|0
+Hotan||74|37.108|79.935|0
+Hoxtolgay||74|46.519|86.002|0
+Hami||74|42.834|93.506|0
+Heyuan||74|23.733|114.683|0
+Hancheng||74|32.519|112.352|0
+Haining||74|30.536|120.686|0
+Huangshan||74|29.711|118.313|0
+Huai'an||74|33.589|119.019|0
+Hongqiao||74|26.768|112.108|0
+Huzhou||74|30.870|120.093|0
+Hutang||74|31.534|119.490|0
+Huoqiu Chengguanzhen||74|32.355|116.294|0
+Humen||74|22.819|113.673|0
+Huizhou||74|23.111|114.415|0
+Huilong||74|31.811|121.655|0
+Huicheng||74|23.038|116.290|0
+Huazhou||74|21.633|110.583|0
+Huayin||74|34.565|110.066|0
+Huangzhou||74|30.450|114.800|0
+Huangyan||74|28.650|121.266|0
+Huangshi||74|30.247|115.048|0
+Huangpi||74|30.885|114.378|0
+Huangmei||74|30.192|116.025|0
+Huanggang||74|23.677|117.000|0
+Huaiyuan Chengguanzhen||74|32.959|117.166|0
+Huainan||74|32.626|116.997|0
+Huaicheng||74|23.920|112.176|0
+Huaihua||74|27.563|110.004|0
+Huaidian||74|33.433|115.033|0
+Huaibei||74|33.974|116.792|0
+Hongjiang||74|27.110|109.996|0
+Heze||74|35.239|115.474|0
+Hechuan||74|29.992|106.265|0
+Hepo||74|23.431|115.830|0
+Hengyang||74|26.889|112.619|0
+Hengshui||74|37.732|115.701|0
+Hefei||74|31.864|117.281|0
+Hede||74|33.772|120.262|0
+Hecun||74|36.533|114.111|0
+Hebi||74|35.899|114.192|0
+Hanzhong||74|33.075|107.022|0
+Hanting||74|36.771|119.211|0
+Hangzhou||74|30.294|120.161|0
+Hangu||74|39.249|117.789|0
+Handan||74|36.601|114.468|0
+Hanchuan||74|30.650|113.767|0
+Haizhou||74|34.582|119.129|0
+Haimen||74|23.193|116.612|0
+Haikou||74|24.780|102.575|0
+Hepingjie||74|42.060|126.916|0
+Hushitai||74|41.942|123.503|0
+Hunchun||74|42.867|130.358|0
+Hulan Ergi||74|47.204|123.633|0
+Hulan||74|45.983|126.600|0
+Huinan||74|42.623|126.261|0
+Huanren||74|41.265|125.367|0
+Huangnihe||74|43.558|128.024|0
+Huanan||74|46.221|130.525|0
+Huadian||74|42.963|126.748|0
+Honggang||74|46.401|124.883|0
+Hohhot||74|40.811|111.652|0
+Helong||74|42.540|128.997|0
+Heishan||74|41.689|122.113|0
+Heihe||74|50.244|127.490|0
+Hegang||74|47.351|130.300|0
+Harbin||74|45.750|126.650|0
+Hailun||74|47.456|126.954|0
+Hailin||74|44.571|129.385|0
+Hailar||74|49.200|119.700|0
+Haicheng||74|40.852|122.748|0
+Huocheng||74|44.053|80.872|0
+Honda||75|5.209|-74.736|0
+Heredia||76|10.002|-84.117|0
+Havana||77|23.133|-82.383|0
+Holguin||77|20.887|-76.263|0
+Hradec Kralove||81|50.209|15.833|0
+Hodonin||81|48.849|17.132|0
+Havlickuv Brod||81|49.607|15.579|0
+Havirov||81|49.780|18.437|0
+Hannoversch Munden||82|51.415|9.650|0
+Husum||82|54.486|9.052|0
+Hurth||82|50.871|6.868|0
+Huckelhoven||82|51.056|6.227|0
+Hoyerswerda||82|51.438|14.235|0
+Hoxter||82|51.775|9.382|0
+Horb am Neckar||82|48.444|8.691|0
+Homburg||82|49.326|7.339|0
+Holzminden||82|51.828|9.445|0
+Hohen Neuendorf||82|52.676|13.278|0
+Hofheim am Taunus||82|50.090|8.449|0
+Hof||82|50.313|11.913|0
+Hockenheim||82|49.323|8.552|0
+Hildesheim||82|52.151|9.951|0
+Hilden||82|51.168|6.931|0
+Hiddenhausen||82|52.167|8.617|0
+Heusweiler||82|49.336|6.930|0
+Hessisch Oldendorf||82|52.173|9.249|0
+Herzogenrath||82|50.869|6.093|0
+Herzogenaurach||82|49.568|10.886|0
+Herten||82|51.596|7.144|0
+Herrenberg||82|48.595|8.866|0
+Herne||82|51.539|7.226|0
+Herford||82|52.115|8.673|0
+Herdecke||82|51.400|7.436|0
+Herborn||82|50.681|8.304|0
+Heppenheim an der Bergstrasse||82|49.641|8.632|0
+Hennigsdorf||82|52.636|13.204|0
+Hennef||82|50.776|7.283|0
+Hemer||82|51.387|7.770|0
+Helmstedt||82|52.228|11.010|0
+Hellersdorf||82|52.533|13.609|0
+Heinsberg||82|51.064|6.100|0
+Heiligenhaus||82|51.327|6.971|0
+Heilbronn||82|49.140|9.221|0
+Heidenheim an der Brenz||82|48.678|10.152|0
+Heidelberg||82|49.408|8.691|0
+Heide||82|54.196|9.099|0
+Hattingen||82|51.399|7.186|0
+Hattersheim||82|50.069|8.486|0
+Haßloch||82|49.363|8.258|0
+Harsewinkel||82|51.962|8.228|0
+Haren||82|52.793|7.241|0
+Harburg||82|53.461|9.984|0
+Hannover||82|52.371|9.733|0
+Hanau am Main||82|50.134|8.914|0
+Hamminkeln||82|51.733|6.590|0
+Hamm||82|51.680|7.821|0
+Hameln||82|52.104|9.356|0
+Hamburg-Mitte||82|53.550|10.017|0
+Hamburg||82|53.551|9.993|0
+Haltern am See||82|51.743|7.182|0
+Halle||82|52.060|8.361|0
+Halle (Saale)||82|51.482|11.979|0
+Haldensleben I||82|52.289|11.410|0
+Halberstadt||82|51.896|11.056|0
+Hakenfelde||82|52.559|13.208|0
+Haiger||82|50.742|8.208|0
+Hagen||82|51.361|7.472|0
+Haan||82|51.194|7.013|0
+Halle Neustadt||82|51.479|11.916|0
+Hamburg-Nord||82|53.589|9.984|0
+Hvidovre||84|55.657|12.474|0
+Horsens||84|55.861|9.850|0
+Hørsholm||84|55.881|12.501|0
+Holstebro||84|56.360|8.616|0
+Holbæk||84|55.718|11.713|0
+Hjørring||84|57.464|9.982|0
+Hillerød||84|55.928|12.301|0
+Herning||84|56.136|8.977|0
+Helsingør||84|56.036|12.614|0
+Haderslev||84|55.249|9.488|0
+Hato Mayor del Rey||85|18.763|-69.257|0
+Hennaya||86|34.951|-1.368|0
+Heliopolis||86|36.504|7.443|0
+Hassi Messaoud||86|31.680|6.073|0
+Hammamet||86|35.449|7.952|0
+Hammam Bou Hadjar||86|35.379|-0.968|0
+Hamma Bouziane||86|36.412|6.596|0
+Hadjout||86|36.513|2.414|0
+Huaquillas||87|-3.475|-80.231|0
+Halwan||89|29.841|31.301|0
+Hihya||89|30.671|31.588|0
+Hawsh ‘Isa||89|30.913|30.290|0
+Hurghada||89|27.257|33.813|0
+Huelva||92|37.266|-6.940|0
+Hellin||92|38.511|-1.701|0
+Huesca||92|42.136|-0.409|0
+Hortaleza||92|40.474|-3.641|0
+Horta||92|41.436|2.157|0
+Horta-Guinardo||92|41.418|2.168|0
+Hosa’ina||93|7.550|37.854|0
+Harar||93|9.314|42.118|0
+Hagere Hiywet||93|8.983|37.850|0
+Hawassa||93|7.062|38.476|0
+Hagere Maryam||93|5.634|38.236|0
+Hyvinge||94|60.633|24.867|0
+Hollola||94|61.050|25.433|0
+Helsinki||94|60.170|24.935|0
+Heinola||94|61.206|26.038|0
+Hamina||94|60.570|27.198|0
+Hameenlinna||94|60.996|24.464|0
+Hyeres||96|43.120|6.129|0
+Houilles||96|48.922|2.193|0
+Herouville-Saint-Clair||96|49.211|-0.307|0
+Herblay||96|48.990|2.170|0
+Henin-Beaumont||96|50.414|2.965|0
+Hazebrouck||96|50.724|2.537|0
+Halluin||96|50.786|3.126|0
+Haguenau||96|48.816|7.791|0
+Hythe||98|50.860|-1.402|0
+Hyde||98|53.451|-2.079|0
+Huyton||98|53.411|-2.839|0
+Huntingdon||98|52.330|-0.187|0
+Huddersfield||98|53.649|-1.784|0
+Hucknall||98|53.033|-1.200|0
+Hove||98|50.831|-0.167|0
+Hounslow||98|51.468|-0.361|0
+Houghton-Le-Spring||98|54.840|-1.464|0
+Horsham||98|51.063|-0.328|0
+Horley||98|51.174|-0.159|0
+Hoddesdon||98|51.761|-0.011|0
+Hitchin||98|51.949|-0.285|0
+Hindley||98|53.533|-2.583|0
+Hinckley||98|52.539|-1.376|0
+High Wycombe||98|51.629|-0.749|0
+Heswall||98|53.327|-3.096|0
+Hertford||98|51.796|-0.079|0
+Herne Bay||98|51.373|1.129|0
+Hereford||98|52.057|-2.715|0
+Hemel Hempstead||98|51.754|-0.450|0
+Heanor||98|53.014|-1.354|0
+Haywards Heath||98|50.998|-0.103|0
+Hayes||98|51.516|-0.423|0
+Hawarden||98|53.185|-3.026|0
+Haverhill||98|52.082|0.439|0
+Havant||98|50.857|-0.986|0
+Hatfield||98|51.763|-0.224|0
+Hastings||98|50.855|0.573|0
+Harwich||98|51.942|1.284|0
+Hartlepool||98|54.686|-1.210|0
+Harrogate||98|53.991|-1.537|0
+Harpenden||98|51.817|-0.357|0
+Harlow||98|51.777|0.112|0
+Hamilton||98|55.767|-4.033|0
+Halifax||98|53.717|-1.850|0
+Halesowen||98|52.449|-2.049|0
+Hornchurch||98|51.557|0.217|0
+Heywood||98|53.592|-2.219|0
+Heavitree||98|50.720|-3.496|0
+Hadley Wood||98|51.667|-0.170|0
+High Peak||98|53.368|-1.845|0
+Holloway||98|51.552|-0.125|0
+Hohoe||101|7.152|0.474|0
+Ho||101|6.601|0.471|0
+Huehuetenango||108|15.319|-91.472|0
+Hong Kong||112|22.278|114.175|0
+Hodmezovasarhely||116|46.417|20.333|0
+Hajduszoboszlo||116|47.450|21.400|0
+Hajduboszormeny||116|47.667|21.517|0
+Hatvan||116|47.667|19.683|0
+Holon||119|32.010|34.779|0
+Hod HaSharon||119|32.159|34.893|0
+Herzliya||119|32.166|34.825|0
+Haifa||119|32.818|34.989|0
+Hadera||119|32.442|34.904|0
+Hit||121|33.637|42.828|0
+Halabjah||121|35.178|45.986|0
+Hadithah||121|34.137|42.377|0
+Hashtpar||122|37.797|48.905|0
+Harsin||122|34.272|47.586|0
+Hamadan||122|34.799|48.515|0
+Hafnarfjorður||123|64.067|-21.938|0
+Hayy al Quwaysimah||127|31.910|35.950|0
+Honmachi||128|32.504|130.600|0
+Hotaka||128|36.340|137.883|0
+Horyuji||128|34.612|135.738|0
+Honjo||128|36.238|139.190|0
+Hondomachi-hondo||128|32.460|130.167|0
+Hofu||128|34.050|131.567|0
+Hitoyoshi||128|32.217|130.750|0
+Hita||128|33.321|130.941|0
+Hisai-motomachi||128|34.667|136.467|0
+Hiroshima||128|34.400|132.450|0
+Hiratsuka||128|35.328|139.337|0
+Hiratacho||128|35.433|132.817|0
+Hirara||128|24.804|125.302|0
+Hirakata||128|34.814|135.649|0
+Hirado||128|33.369|129.552|0
+Hino||128|35.673|139.400|0
+Himimachi||128|36.856|136.988|0
+Himeji||128|34.817|134.700|0
+Hikone||128|35.250|136.250|0
+Hiji||128|33.371|131.530|0
+Hekinan||128|34.883|136.983|0
+Hayama||128|35.277|139.577|0
+Hatsukaichi||128|34.350|132.333|0
+Hatogaya-honcho||128|35.833|139.743|0
+Hashimoto||128|34.317|135.617|0
+Hanyu||128|36.167|139.533|0
+Hanno||128|35.852|139.318|0
+Handa||128|34.883|136.933|0
+Hamanoichi||128|31.717|130.733|0
+Hamamatsu||128|34.700|137.733|0
+Hamakita||128|34.800|137.783|0
+Hamada||128|34.883|132.083|0
+Hakui||128|36.883|136.783|0
+Hagi||128|34.400|131.417|0
+Hadano||128|35.371|139.224|0
+Hachioji||128|35.656|139.324|0
+Honcho||128|35.701|139.986|0
+Hikari||128|33.955|131.950|0
+Hasuda||128|35.971|139.649|0
+Hojo||128|33.977|132.778|0
+Hobaramachi||128|37.817|140.550|0
+Hitachi||128|36.600|140.650|0
+Higashine||128|38.439|140.401|0
+Hasaki||128|35.733|140.833|0
+Hanamaki||128|39.383|141.117|0
+Hirosaki||128|40.593|140.472|0
+Hanawa||128|40.184|140.787|0
+Hakodate||128|41.776|140.737|0
+Hachinohe||128|40.500|141.500|0
+Hitachi-Naka||128|36.397|140.535|0
+Higashimurayama||128|35.755|139.469|0
+Hokuto||128|35.835|138.396|0
+Homa Bay||129|-0.527|34.457|0
+Hwangju-up||134|38.670|125.776|0
+Hungnam||134|39.832|127.619|0
+Hukkyo-ri||134|38.799|125.792|0
+Hoeyang||134|38.710|127.598|0
+Hamhung||134|39.918|127.536|0
+Haeju||134|38.041|125.715|0
+Hyesan-dong||134|41.395|128.188|0
+Hyesan||134|41.402|128.178|0
+Hongwon||134|40.025|127.956|0
+Hoeryong||134|42.441|129.746|0
+Heunghae||135|36.109|129.345|0
+Hwasun||135|35.061|126.987|0
+Hwaseong-si||135|37.207|126.817|0
+Hwacheon||135|38.107|127.706|0
+Hongseong||135|36.601|126.665|0
+Hongch’on||135|37.692|127.886|0
+Hayang||135|35.913|128.820|0
+Haenam||135|34.571|126.599|0
+Hanam||135|37.540|127.206|0
+Hwado||135|37.653|127.308|0
+Hwawon||135|35.802|128.501|0
+Hawalli||136|29.333|48.029|0
+Habbouch||140|33.407|35.482|0
+Homagama||142|6.844|80.002|0
+Hendala||142|6.991|79.883|0
+Hanwella Ihala||142|6.901|80.085|0
+Harper||143|4.378|-7.711|0
+Hell-Ville||153|-13.397|48.267|0
+Hpa-An||157|16.890|97.635|0
+Hinthada||157|17.649|95.457|0
+Hakha||157|22.645|93.611|0
+Hovd||158|44.670|102.175|0
+Heroica Matamoros||167|25.880|-97.504|0
+Hunucma||167|21.017|-89.876|0
+Huixtla||167|15.139|-92.464|0
+Huimanguillo||167|17.834|-93.389|0
+Huejutla de Reyes||167|21.140|-98.419|0
+Huejotzingo||167|19.159|-98.408|0
+Huauchinango||167|20.174|-98.055|0
+Huatusco||167|19.149|-96.968|0
+Huamantla||167|19.315|-97.925|0
+Huixquilucan||167|19.360|-99.350|0
+Huetamo de Nunez||167|18.629|-100.897|0
+Huatabampo||167|26.826|-109.642|0
+Heroica Zitacuaro||167|19.436|-100.357|0
+Heroica Caborca||167|30.718|-112.158|0
+Hermosillo||167|29.103|-110.977|0
+Heroica Guaymas||167|27.919|-110.898|0
+Hacienda Santa Fe||167|20.518|-103.381|0
+Hadejia||173|12.453|10.041|0
+Huizen||175|52.299|5.242|0
+Hoorn||175|52.642|5.060|0
+Hoogvliet||175|51.863|4.362|0
+Hoogezand||175|53.162|6.761|0
+Hoogeveen||175|52.722|6.476|0
+Hoofddorp||175|52.303|4.689|0
+Hoensbroek||175|50.924|5.925|0
+Hilversum||175|52.223|5.176|0
+Hengelo||175|52.266|6.793|0
+Hendrik-Ido-Ambacht||175|51.844|4.639|0
+Helmond||175|51.482|5.661|0
+Hellevoetsluis||175|51.833|4.133|0
+Heiloo||175|52.603|4.688|0
+Heerlen||175|50.884|5.982|0
+Heerhugowaard||175|52.671|4.849|0
+Heerenveen||175|52.959|5.919|0
+Heemstede||175|52.350|4.623|0
+Heemskerk||175|52.511|4.672|0
+Harderwijk||175|52.342|5.621|0
+Hardenberg||175|52.576|6.619|0
+Haarlem||175|52.381|4.637|0
+Haaksbergen||175|52.157|6.739|0
+Haugesund||176|59.414|5.268|0
+Hamar||176|60.794|11.068|0
+Halden||176|59.125|11.388|0
+Hetauda||177|27.428|85.032|0
+Hastings||178|-39.638|176.849|0
+Hamilton||178|-37.783|175.283|0
+Huaraz||181|-9.528|-77.528|0
+Huanuco||181|-9.931|-76.242|0
+Huamachuco||181|-7.800|-78.067|0
+Huaura||181|-11.070|-77.599|0
+Huaral||181|-11.495|-77.208|0
+Huancayo||181|-12.065|-75.205|0
+Huancavelica||181|-12.783|-74.973|0
+Hualmay||181|-11.096|-77.614|0
+Huacho||181|-11.107|-77.605|0
+Hinigaran||184|10.271|122.851|0
+Himamaylan||184|10.099|122.871|0
+Hermosa||184|14.831|120.508|0
+Hagonoy||184|14.834|120.733|0
+Hyderabad||185|25.392|68.374|0
+Hujra Shah Muqim||185|30.742|73.823|0
+Hingorja||185|27.211|68.416|0
+Hazro City||185|33.910|72.492|0
+Havelian||185|34.053|73.160|0
+Haveli Lakha||185|30.451|73.694|0
+Hasilpur||185|29.692|72.546|0
+Harunabad||185|29.612|73.138|0
+Haripur||185|33.998|72.935|0
+Hangu||185|33.532|71.059|0
+Hala||185|25.815|68.422|0
+Hafizabad||185|32.071|73.688|0
+Hadali||185|32.640|74.569|0
+Hajnowka||186|52.743|23.581|0
+Humacao||187|18.150|-65.827|0
+Halhul||188|31.580|35.102|0
+Hebron||188|31.529|35.094|0
+Husi||193|46.674|28.059|0
+Hunedoara||193|45.750|22.900|0
+Ha'il||197|27.522|41.691|0
+Hafar Al-Batin||197|28.433|45.971|0
+Honiara||198|-9.433|159.950|0
+Huskvarna||201|57.786|14.302|0
+Huddinge||201|59.237|17.982|0
+Helsingborg||201|56.047|12.694|0
+Haninge||201|59.168|18.145|0
+Halmstad||201|56.674|12.857|0
+Humenne||204|48.937|21.916|0
+Hlohovec||204|48.432|17.803|0
+Hargeysa||207|9.560|44.065|0
+Homs||212|34.727|36.723|0
+Harasta||212|33.559|36.365|0
+Hamah||212|35.132|36.758|0
+Halfaya||212|35.260|36.606|0
+Hajin||212|34.695|40.831|0
+Hua Hin||216|12.571|99.959|0
+Hat Yai||216|7.008|100.477|0
+Hisor||217|38.525|68.551|0
+Houmt El Souk||220|33.876|10.857|0
+Hammam Sousse||220|35.861|10.603|0
+Hammam-Lif||220|36.729|10.342|0
+Hammamet||220|36.400|10.617|0
+Hınıs||222|39.358|41.693|0
+Hadim||222|36.988|32.457|0
+Hacılar||222|38.646|35.449|0
+Hakkari||222|37.574|43.741|0
+Hendek||222|40.799|30.748|0
+Havza||222|40.971|35.662|0
+Hualien City||224|23.977|121.604|0
+Hsinchu||224|24.804|120.969|0
+Hengchun||224|22.004|120.744|0
+Hedaru||225|-4.500|37.900|0
+Horlivka||226|48.336|38.053|0
+Hlukhiv||226|51.678|33.916|0
+Heniches’k||226|46.176|34.803|0
+Haisyn||226|48.811|29.390|0
+Hadyach||226|50.371|33.991|0
+Horishni Plavni||226|49.010|33.636|0
+Hoima||227|1.433|31.352|0
+Homewood||228|33.472|-86.801|0
+Hoover||228|33.405|-86.811|0
+Huntsville||228|34.730|-86.586|0
+Hot Springs||228|34.504|-93.055|0
+Haines City||228|28.114|-81.620|0
+Hallandale Beach||228|25.981|-80.148|0
+Hialeah||228|25.858|-80.278|0
+Hialeah Gardens||228|25.865|-80.325|0
+Holiday||228|28.188|-82.740|0
+Hollywood||228|26.011|-80.149|0
+Homestead||228|25.469|-80.478|0
+Hinesville||228|31.847|-81.596|0
+Hays||228|38.879|-99.327|0
+Hutchinson||228|38.061|-97.930|0
+Henderson||228|37.836|-87.590|0
+Hopkinsville||228|36.866|-87.491|0
+Hammond||228|30.505|-90.463|0
+Harvey||228|29.904|-90.077|0
+Houma||228|29.596|-90.720|0
+Hagerstown||228|39.642|-77.720|0
+Hanover||228|39.193|-76.724|0
+Hunt Valley||228|39.500|-76.641|0
+Hazelwood||228|38.771|-90.371|0
+Hattiesburg||228|31.327|-89.290|0
+Horn Lake||228|34.955|-90.035|0
+Havelock||228|34.879|-76.901|0
+Hickory||228|35.733|-81.341|0
+High Point||228|35.956|-80.005|0
+Holly Springs||228|35.651|-78.834|0
+Huntersville||228|35.411|-80.843|0
+Hamilton||228|39.400|-84.561|0
+Huber Heights||228|39.844|-84.125|0
+Hilton Head Island||228|32.194|-80.738|0
+Hilton Head||228|32.216|-80.753|0
+Hendersonville||228|36.305|-86.620|0
+Haltom City||228|32.800|-97.269|0
+Harker Heights||228|31.084|-97.660|0
+Harlingen||228|26.191|-97.696|0
+Houston||228|29.763|-95.363|0
+Hurst||228|32.823|-97.171|0
+Hutto||228|30.543|-97.547|0
+Hampton||228|37.030|-76.345|0
+Harrisonburg||228|38.450|-78.869|0
+Herndon||228|38.970|-77.386|0
+Hopewell||228|37.304|-77.287|0
+Huntington||228|38.419|-82.445|0
+Hamden||228|41.396|-72.897|0
+Hartford||228|41.764|-72.685|0
+Hanover Park||228|41.999|-88.145|0
+Highland Park||228|42.182|-87.800|0
+Hoffman Estates||228|42.043|-88.080|0
+Homer Glen||228|41.600|-87.938|0
+Huntley||228|42.168|-88.428|0
+Hyde Park||228|41.794|-87.594|0
+Highland||228|41.554|-87.452|0
+Hobart||228|41.532|-87.255|0
+Haverhill||228|42.776|-71.077|0
+Holyoke||228|42.204|-72.616|0
+Hamtramck||228|42.393|-83.050|0
+Holland||228|42.788|-86.109|0
+Holt||228|42.641|-84.515|0
+Hastings||228|44.743|-92.852|0
+Hackensack||228|40.886|-74.043|0
+Hillside||228|40.701|-74.230|0
+Hoboken||228|40.744|-74.032|0
+Harlem||228|40.808|-73.945|0
+Harrison||228|40.969|-73.713|0
+Hauppauge||228|40.826|-73.203|0
+Hell's Kitchen||228|40.765|-73.991|0
+Hempstead||228|40.706|-73.619|0
+Hicksville||228|40.768|-73.525|0
+Holbrook||228|40.812|-73.078|0
+Hollis||228|40.713|-73.767|0
+Howard Beach||228|40.658|-73.836|0
+Huntington Station||228|40.853|-73.412|0
+Hunts Point||228|40.813|-73.884|0
+Hilliard||228|40.033|-83.158|0
+Hudson||228|41.240|-81.441|0
+Harrisburg||228|40.274|-76.884|0
+Hazleton||228|40.958|-75.975|0
+Hacienda Heights||228|33.993|-117.969|0
+Hanford||228|36.327|-119.646|0
+Hawthorne||228|33.916|-118.353|0
+Hayward||228|37.669|-122.081|0
+Hemet||228|33.748|-116.973|0
+Hercules||228|38.017|-122.289|0
+Hesperia||228|34.426|-117.301|0
+Hollister||228|36.852|-121.402|0
+Huntington Beach||228|33.660|-117.999|0
+Huntington Park||228|33.982|-118.225|0
+Highlands Ranch||228|39.554|-104.969|0
+Hobbs||228|32.703|-103.136|0
+Helena||228|46.593|-112.036|0
+Hillsboro||228|45.523|-122.990|0
+Herriman||228|40.514|-112.033|0
+Holladay||228|40.669|-111.825|0
+Hilo||228|19.730|-155.091|0
+Honolulu||228|21.307|-157.858|0
+Hot Springs National Park||228|34.532|-93.064|0
+Haqqulobod||230|40.917|72.117|0
+Ho Chi Minh City||234|10.823|106.630|0
+Hung Yen||234|20.646|106.051|0
+Hue||234|16.462|107.595|0
+Ha Long||234|20.950|107.073|0
+Hoi An||234|15.879|108.335|0
+Hoa Binh||234|20.817|105.338|0
+Ha Tinh||234|18.343|105.906|0
+Ha Tien||234|10.383|104.488|0
+Hanoi||234|21.024|105.841|0
+Haiphong||234|20.865|106.683|0
+Hai Duong||234|20.941|106.333|0
+Ha Giang||234|22.823|104.984|0
+Ha Đong||234|20.971|105.779|0
+Hajjah||238|15.694|43.606|0
+Howick||240|-29.478|30.231|0
+Hennenman||240|-27.977|27.024|0
+Heilbron||240|-27.281|27.971|0
+Heidelberg||240|-26.505|28.359|0
+Harrismith||240|-28.273|29.129|0
+Hermanus||240|-34.419|19.234|0
+Hwange||242|-18.364|26.499|0
+Harare||242|-17.828|31.053|0

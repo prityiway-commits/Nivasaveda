@@ -1,0 +1,2329 @@
+Ulhasnagar|Thane|0|19.217|73.150|0
+Ujjain|Ujjain|9|23.182|75.776|0
+Udaipur|Udaipur|8|24.586|73.713|0
+Udupi|Udupi|2|13.335|74.746|0
+Unnao|Unnao|7|26.547|80.488|0
+Uppal Kalan|Medchal Malkajgiri|6|17.406|78.559|0
+Udgir|Latur|0|18.393|77.118|0
+Udhampur|Udhampur|15|32.924|75.136|0
+Ullal|Dakshina Kannada|2|12.806|74.861|0
+Udumalaippettai|Tiruppur|4|10.588|77.248|0
+Una|Gir Somnath|5|20.823|71.038|0
+Upleta|Rajkot|5|21.740|70.283|0
+Ujhani|Budaun|7|28.003|79.008|0
+Unjha|Mahesana|5|23.804|72.391|0
+Umred|Nagpur|0|20.854|79.325|0
+Umarkhed|Yavatmal|0|19.601|77.689|0
+Uravakonda|Anantapur|14|14.943|77.255|0
+Umreth|Anand|5|22.699|73.116|0
+Umarga|Osmanabad|0|17.838|76.623|0
+Usilampatti|Madurai|4|9.969|77.786|0
+Un|Banas Kantha|5|23.887|71.770|0
+Udaipur|Jhunjhunu|8|27.723|75.472|0
+Umaria|Umaria|9|23.525|80.837|0
+Utraula|Balrampur|7|27.319|82.419|0
+Umarkot|Nabarangpur|13|19.665|82.206|0
+Uran|Raigad|0|18.878|72.939|0
+Uttiramerur|Kanchipuram|4|12.614|79.757|0
+Udaipur|Gomati|25|23.533|91.483|0
+Uttamapalaiyam|Theni|4|9.807|77.327|0
+Udangudi|Tuticorin|4|8.429|78.030|0
+Una|Una|26|31.465|76.269|0
+Uttarkashi|Uttar Kashi|21|30.730|78.443|0
+Udalguri|Udalguri|17|26.754|92.102|0
+Unhel|Ujjain|9|23.338|75.559|0
+Udaipura|Raisen|9|23.074|78.511|0
+Usehat|Budaun|7|27.798|79.238|0
+Un|Shamli|7|29.585|77.255|0
+Utran|Surat|5|21.233|72.867|0
+Uklana|Karnal|12|29.511|75.878|0
+Umrala|Bhavnagar|5|21.844|71.803|0
+Uniara|Ajmer|8|26.153|75.215|0
+Udayagiri|Kandhamal|13|20.124|84.369|0
+Udpura|Kota|8|24.734|75.975|0
+Umri|Bhind|9|26.511|78.937|0
+Uttukkuli|Tiruppur|4|11.169|77.454|0
+Ukwa|Gondia|0|21.971|80.466|0
+Uppiliyapuram|Tiruchirappalli|4|11.264|78.514|0
+Uri|Baramulla|15|34.081|74.051|0
+Ugu|Unnao|7|26.797|80.321|0
+Ula|24 Paraganas North|3|22.723|88.556|0
+Uppugal|Jangoan|6|17.880|79.423|0
+Ujjali|Narayanpet|6|16.570|77.442|0
+Utlapally|Nalgonda|6|16.633|79.175|0
+Uploor|Nizamabad|6|18.835|78.511|0
+Ummeda|Nizamabad|6|18.877|78.148|0
+Uppalwai|Kamareddy|6|18.418|78.328|0
+Udayapuram|Parvathipuram Manyam|14|18.761|83.632|1
+Uttarapalli|Vizianagaram|14|17.895|83.198|0
+Uriagaon|Nagaon|17|26.350|92.692|0
+Umpanai|West Karbi Anglong|17|26.350|92.692|0
+Usirikayalapalli|Bhadradri Kothagudem|6|17.602|80.316|0
+Uppalapadu|Spsr Nellore|14|14.573|79.972|0
+Ummanapalli|Prakasam|14|15.495|79.274|0
+Ulichi|Prakasam|14|15.544|80.157|0
+Uppakapadu|West Godavari|14|16.799|81.469|0
+Upper Mallial|Karimnagar|6|18.532|78.987|0
+Uderoo|Anakapalli|14|17.759|82.999|0
+Uber|Jehanabad|10|25.214|84.990|0
+Utarsarthu|Jehanabad|10|25.214|84.990|0
+Urain|Lakhisarai|10|25.217|86.074|1
+Uttarthu|Nalanda|10|25.260|85.640|0
+Upet|Dantewada|20|18.979|81.379|0
+Ulimella|Y.S.R.|14|14.445|78.264|0
+Udamalakudithi|Chittoor|14|13.360|79.362|0
+Utasamudram|Eluru|14|17.017|80.993|0
+Uppalapadu|Eluru|14|16.935|81.155|0
+Uchur|Tirupati|14|13.697|80.079|0
+Uppalapadu|Guntur|14|16.307|80.513|0
+Uppaka|Bhadradri Kothagudem|6|17.932|80.827|0
+Uppanapalligattu|East Godavari|14|17.742|81.181|0
+Uppalapahad|Mahabubabad|6|17.618|80.129|0
+Uchhati|Darbhanga|10|25.910|86.035|1
+Udaypur Bithwar|Madhubani|10|26.589|86.136|0
+Uttra|Madhubani|10|26.405|85.987|0
+UR Bangra|Gopalganj|10|26.570|84.346|0
+Uchkagaon|Gopalganj|10|26.360|84.357|0
+Urdina|Aurangabad|10|19.876|75.343|0
+Umga|Aurangabad|10|19.876|75.343|0
+Uparchakmarhia|Banka|10|24.755|86.265|0
+Udhadih|Bhagalpur|10|25.223|86.733|1
+Uuyyalwada|Nagarkurnool|6|16.443|78.360|1
+Upparapally|Nagarkurnool|6|16.443|78.360|1
+Urichintala|Anantapur|14|14.932|77.910|0
+Uddihal|Anantapur|14|15.000|76.380|0
+Undabanda|Anantapur|14|15.320|76.540|0
+Upparapalli|Y.S.R.|14|14.545|78.783|0
+Uppatur|Y.S.R.|14|14.560|79.030|0
+Utukur|Y.S.R.|14|14.604|78.643|1
+Uppalapadu|Sri Sathya Sai|14|14.117|77.671|1
+Utakonda|Nandyal|14|15.420|78.456|1
+Ultajaan|Golaghat|17|26.500|93.972|0
+Uttar Dulia|Jorhat|17|26.495|94.242|0
+Ujanikuri|Charaideo|17|27.064|95.094|0
+Udai Pur|Tinsukia|17|27.280|95.680|0
+Ulup Gaon|Tinsukia|17|27.290|95.660|0
+Uttarbarsiral|Nalbari|17|26.332|91.285|0
+Uttar Lalpani|Cachar|17|25.172|93.052|0
+Unta|Chatra|18|24.204|84.871|0
+Udaigarh|Palamu|18|24.251|83.266|0
+Ulilohar|Ranchi|18|23.153|85.751|0
+Ulihatu|Khunti|18|22.976|85.492|0
+Upar Pujadih|Dumka|18|24.479|87.485|0
+Upparbahal|Dumka|18|24.602|87.022|0
+Uppersitwa|Dumka|18|24.348|87.149|0
+Umtar|Belagavi|2|16.010|75.410|0
+Uluvathi|Vijaynagar|2|15.006|76.156|0
+Uppanayakanahalli|Vijaynagar|2|14.963|75.890|0
+Uppaladinni|Vijayapura|2|16.665|75.477|0
+Umrani|Vijayapura|2|17.393|75.731|0
+Ugarbudruk|Belagavi|2|16.648|74.795|0
+Urmapal|Raipur|20|18.588|81.806|0
+Umradah|Raipur|20|20.405|81.543|0
+Uliya|Na|36|19.801|80.571|0
+Umargaon|Kondagaon|20|19.600|81.664|1
+Upertonaka|Na|36|20.201|81.211|0
+Urtum|Bilaspur|20|22.128|82.223|0
+Urtuli|Rajnandgaon|20|21.555|80.968|0
+Uraidabri|Rajnandgaon|20|21.306|80.916|0
+Udari|Surguja|20|22.958|83.303|1
+Urdara|Surguja|20|23.094|83.438|0
+Udhanapur|Korea|20|23.107|82.276|0
+Urdana Camp|Raigarh|20|21.925|83.414|0
+Ududa|Raigarh|20|22.495|83.125|0
+Ulkhar|Raigarh|20|21.660|83.072|0
+UCHAPIND|Kathua|15|32.468|75.449|1
+Ukma|Dhanbad|18|23.796|86.430|0
+Uttasara|Bokaro|18|23.390|85.520|0
+Ugla|Gir Somnath|5|20.930|71.041|0
+Umrali|Rajkot|5|22.147|70.997|0
+Upariyala|Surendranagar|5|23.154|71.889|0
+Umarvavdoor|Tapi|5|20.858|73.368|0
+Udachan|Kalaburagi|2|17.210|76.170|0
+Ukkinal|Yadgir|2|16.760|76.670|0
+Ukkadagatri|Davangere|2|14.442|75.646|0
+Uppinapattan|Uttara Kannada|2|14.468|74.491|0
+Urubage|Chikkamagaluru|2|13.005|75.597|0
+Uluguli|Kodagu|2|12.447|75.821|0
+Ummadahalli|Mandya|2|12.535|76.870|1
+Undava|Narmada|5|21.932|73.744|0
+Undhela|Kheda|5|22.700|72.988|1
+Ukardina Muvada|Kheda|5|22.700|72.988|1
+Udhavala|Dohad|5|22.716|73.942|0
+Umber|Panch Mahals|5|23.122|73.905|0
+Uchet|Panch Mahals|5|22.297|73.653|0
+Ucharpi|Mahisagar|5|23.117|73.465|0
+Umargot|Surat|5|21.475|73.643|0
+Umarzar|Surat|5|21.440|73.515|0
+Utraj|Vadodara|5|15.593|73.020|0
+Uncha Chandna|Yamunanagar|12|30.199|77.146|0
+Urba|Raigarh|20|22.092|83.480|0
+Urmal|Gariyaband|20|21.500|81.500|0
+Utelia|Ahmadabad|5|22.470|72.340|0
+Udalpur|Mahesana|5|23.562|72.482|0
+Undani|Mahesana|5|23.864|72.791|0
+Umru|Patan|5|15.593|72.952|0
+Ubharan|Arvalli|5|23.368|73.364|0
+Undava|Arvalli|5|23.486|73.300|1
+Ujedia|Sabar Kantha|5|23.318|72.952|0
+Ukhala Dungri|Sabar Kantha|5|24.004|73.186|0
+Ujina|Nuh|12|28.248|77.066|1
+Ugalan|Hisar|12|29.190|76.225|0
+Uchana|Karnal|12|29.529|75.997|0
+Ugra Kheri|Panipat|12|29.393|76.900|1
+Utlodha|Jhajjar|12|28.633|76.694|0
+Ulansa|Chamba|26|32.452|76.453|0
+Udaipur|Chamba|26|32.590|76.099|0
+Ukhalu|Kolhapur|0|16.685|74.251|1
+Umbarle|Ratnagiri|0|17.753|73.188|0
+Umroli|Ratnagiri|0|17.533|73.517|0
+Utagi|Sangli|0|17.270|75.600|0
+Upale Mayani|Sangli|0|17.310|74.400|0
+Ubhadanda|Sindhudurg|0|15.844|73.639|0
+Usarghar|Raigad|0|18.171|73.302|0
+Umarwadi|Akola|0|21.191|76.833|0
+Ugawa|Akola|0|20.800|76.990|0
+UMAPUR|Buldhana|0|20.537|76.181|0
+Uti|Buldhana|0|20.151|76.568|0
+Uttamballi|Chamarajanagara|2|12.047|77.110|1
+Ullur|Shivamogga|2|14.140|75.110|0
+Uliyannoor|Ernakulam|19|10.102|76.344|0
+Urulanthanni|Ernakulam|19|10.127|76.760|0
+Urakkanadu|Kottayam|19|9.596|76.851|0
+Upputhode|Idukki|19|9.884|77.007|0
+Ullannur|Pathanamthitta|19|9.260|76.680|0
+Umardari|Nanded|0|18.707|77.374|0
+Umrala|Nashik|0|20.204|73.827|0
+Usthale|Nashik|0|20.300|73.490|0
+Umbrad|Nashik|0|20.205|73.467|0
+Uti (BK)|Latur|0|18.250|76.500|0
+Urup|Imphal East|24|24.723|93.970|0
+Udaisury|Aizawl|22|23.726|92.719|1
+Udalthana|Aizawl|22|22.589|92.599|0
+Ummannur|Kollam|19|8.930|76.820|0
+Urdur|Kasaragod|19|12.550|75.245|0
+Ummanazhi|Palakkad|19|10.864|76.487|1
+Urallur|Kozhikode|19|11.490|75.730|0
+UMARI|Balaghat|9|21.780|80.214|1
+UDADANA|Balaghat|9|21.780|80.214|1
+Umaria|Mandla|9|22.941|80.456|1
+Udaipura|Chhatarpur|9|24.600|79.545|0
+Ulahikhurd|Rewa|9|24.537|81.304|0
+Udaypura Tiwari|Sagar|9|23.698|78.855|0
+Uchehara (Abad)|Shahdol|9|23.360|81.021|0
+Uchehra|Shahdol|9|23.120|81.170|0
+Umariya Alis Kachniya Tola|Umaria|9|23.477|80.961|0
+Umaria|Sidhi|9|24.370|81.730|1
+Uhar|Vidisha|9|24.017|77.808|0
+Unarsikala|Vidisha|9|23.927|77.806|1
+Unarsikhurd|Vidisha|9|24.304|77.343|0
+Urdua Kala|Jabalpur|9|23.283|79.991|0
+Udna|Jabalpur|9|22.535|79.412|0
+Usarani|Burhanpur|9|21.229|76.505|0
+Udaygarh Kanas|Alirajpur|9|22.153|74.310|1
+Umda|Alirajpur|9|22.153|74.310|1
+Umrali|Alirajpur|9|22.110|74.370|0
+Uparwada|Ratlam|9|23.640|75.120|0
+Uplai|Ratlam|9|23.640|75.120|0
+UNI|Ratlam|9|23.720|75.370|0
+USHRALA CHAK|Chandrapur|0|20.150|79.660|0
+UTHALPETH|Chandrapur|0|19.960|79.640|0
+Umari|Gondia|0|21.380|79.880|0
+Uparwahi|Nagpur|0|21.152|79.080|1
+Ungaon|Nagpur|0|21.188|79.290|0
+Ukkadgaon|Ahmednagar|0|18.710|74.600|0
+Umbra|Ahmednagar|0|19.390|74.730|0
+Umrad|Solapur|0|18.318|75.077|0
+Uplai Budruk|Solapur|0|17.986|75.466|0
+Uplai Khurd|Solapur|0|17.969|75.491|0
+Utchil|Pune|0|19.223|73.719|0
+Udhewadi|Pune|0|18.826|73.394|0
+Uruli Devachi|Pune|0|18.456|73.956|0
+Umbre Navlakh|Pune|0|18.793|73.687|0
+Undale|Satara|0|17.162|74.089|0
+Upalave|Satara|0|17.984|74.436|0
+Udadawane|Ahmednagar|0|19.602|73.770|0
+Umbarge|Solapur|0|18.343|75.719|0
+Ujani|Beed|0|18.710|76.689|0
+Umarde|Dhule|0|21.546|74.935|0
+Udadya|Nandurbar|0|21.987|74.397|0
+Umarde KH|Nandurbar|0|21.391|74.305|0
+Upkhed|Jalgaon|0|20.053|74.817|0
+Uljhawan|Sehore|9|23.101|77.182|0
+Uchod|Shajapur|9|23.376|76.566|1
+Umarthana|Guna|9|24.200|76.960|0
+Udi|Datia|9|25.975|78.776|0
+Ummegarh|Gwalior|9|25.867|77.802|0
+Usaith|Morena|9|26.831|78.337|0
+Ummedgarh Bansi|Morena|9|26.474|77.875|0
+Utorda|South Goa|30|15.292|73.971|1
+Usgao|South Goa|30|15.292|73.971|1
+Uchgaon|Kolhapur|0|16.685|74.251|1
+Usman Khera|Fazilka|11|30.045|73.981|0
+Uchathara|Pathankot|11|32.440|75.760|0
+Umarpur|Hoshiarpur|11|31.150|75.120|0
+Usmanpur|Shahid Bhagat Singh Nagar|11|31.064|76.180|0
+Uma Ji Ka Kheda|Bhilwara|8|25.346|74.636|0
+Uncha|Bhilwara|8|25.736|75.347|0
+Ullela|Bhilwara|8|25.513|75.233|0
+Umari|Bhilwara|8|25.460|74.058|0
+Ubli|Dungarpur|8|23.506|74.015|0
+Umaria|Jhalawar|8|24.630|76.400|0
+Utharana|Bundi|8|25.603|76.115|0
+Ulba|Balangir|13|20.716|83.177|0
+Ugi|Anugul|13|20.846|84.877|0
+Ushra Colony|Sundargarh|13|22.241|84.692|0
+Umuri|Koraput|13|18.858|82.559|0
+Uttar Dasgharia|West Tripura|25|23.833|91.287|1
+Upper Bhalukpong HQ|West Kameng|31|27.056|92.382|0
+Upper Borajan|Lower Siang|31|27.364|94.364|0
+Udaipur|Namsai|31|27.526|96.044|0
+Umsyiem|West Jaintia Hills|28|25.585|91.400|1
+Umkiang|East Jaintia Hills|28|25.280|92.435|1
+Umshakhon Mathon|Ri Bhoi|28|25.897|91.902|1
+Urkhli|West Jaintia Hills|28|25.690|91.402|0
+Umwein|West Jaintia Hills|28|25.609|91.180|0
+Umjakoid|West Jaintia Hills|28|25.565|91.471|0
+Umkdait|East Khasi Hills|28|25.574|91.879|1
+Umsawwar|East Khasi Hills|28|25.376|92.063|0
+Umdiangsiar|West Khasi Hills|28|25.815|91.320|0
+Upper Kalaichar|South West Garo Hills|28|25.449|89.867|0
+Upper Jambal|West Garo Hills|28|25.854|90.901|0
+Uitikiri|Baleshwar|13|21.617|87.084|0
+Undriyasara|Barmer|8|25.742|71.828|0
+Utmamdesar|Bikaner|8|28.028|73.359|1
+Utalad|Churu|8|28.495|74.912|1
+Udamandi|Jhunjhunu|8|28.225|75.987|0
+Udas|Jhunjhunu|8|28.088|75.428|0
+Utwaliya|Jodhpur|8|26.436|73.024|1
+Udat|Jodhpur|8|26.436|73.024|1
+Umed Nagar|Jodhpur|8|26.536|72.967|0
+Utamber|Jodhpur|8|26.239|73.024|0
+Ubasi|Nagaur|8|27.143|74.400|1
+Unri|Jalore|8|25.236|72.250|0
+Umedpur|Jalore|8|25.321|72.912|0
+Ungaranahalli|Dharmapuri|4|12.120|78.200|0
+Unjanai|Namakkal|4|11.398|77.869|0
+Unanthangal|Namakkal|4|11.452|78.380|0
+Ulli|Vellore|4|12.889|78.841|0
+Uppupalayam|Tiruppur|4|10.963|77.694|0
+Usilampatti|Dindigul|4|10.580|78.030|0
+Udambar|Baleshwar|13|21.554|86.898|0
+Uttampur|Cuttack|13|20.441|85.869|0
+Uttarkulhat|Jajapur|13|20.771|86.483|0
+Ufalgadia|Mayurbhanj|13|22.023|86.975|0
+Ukiapalli|Koraput|13|19.150|82.277|0
+Udilibeda|Malkangiri|13|18.780|83.140|0
+Upperdural|Koraput|13|18.753|82.434|0
+Upargadala|Koraput|13|19.105|82.912|0
+Upermiting|Koraput|13|18.902|83.059|0
+Ugani|Patiala|11|30.530|76.540|0
+Ubhewal|Sangrur|11|30.213|75.776|0
+Uddoke|Amritsar|11|31.716|75.097|0
+Uppal|Amritsar|11|31.500|75.180|0
+Udit Bhagat Ram|Mansa|11|29.903|75.331|0
+Udaipuria Jagir|Udaipur|8|24.190|73.900|0
+Upreta|Udaipur|8|24.410|73.370|0
+Uncha Gaom|Bharatpur|8|27.129|77.473|0
+Unbadagaon|Dausa|8|26.827|76.323|1
+Uplibor|Sirohi|8|24.416|72.899|0
+Ulianallore|Ranipet|4|12.917|79.583|0
+Uriyur|Ranipet|4|13.050|79.756|0
+Ullavur|Kanchipuram|4|12.834|79.704|0
+Ulundai|Thiruvallur|4|12.967|79.942|0
+Upper Tirutani|Thiruvallur|4|13.164|79.582|0
+Uchauri|Rae Bareli|7|26.210|81.170|1
+Unchakhera Ajai|Sitapur|7|27.281|80.924|0
+Ulara|Sitapur|7|27.595|80.988|0
+Uturi|Sultanpur|7|26.202|82.063|0
+Umarpur|Sultanpur|7|26.272|82.473|0
+Ulangra|Chamoli|21|30.070|79.595|0
+Ustoli|Chamoli|21|30.248|79.457|0
+Urgam|Chamoli|21|30.565|79.392|0
+Ufaraikhal|Pauri Garhwal|21|29.913|79.087|0
+Uragi|Pauri Garhwal|21|30.067|78.821|0
+Urai|Pithoragarh|21|29.709|80.227|0
+Uniyalgaon|Tehri Garhwal|21|30.347|78.397|0
+Uludanga|24 Paraganas North|3|22.857|88.737|0
+Uttarkhayerbuni|Birbhum|3|23.840|87.619|0
+Udaynagar Colony|Murshidabad|3|23.596|88.224|0
+Upar Fatepur|Murshidabad|3|24.358|88.083|0
+Uzirpukuria|Nadia|3|23.124|88.655|0
+Uchhepota|24 Paraganas South|3|22.503|88.419|0
+Uttar Mukundapur|24 Paraganas South|3|22.143|88.210|0
+Uttar Kusum|24 Paraganas South|3|22.227|88.302|0
+Uttar Falimari|Coochbehar|3|26.390|89.810|0
+Unishbisha|Coochbehar|3|26.090|89.880|0
+Uttar Simlabari|Alipurduar|3|26.530|89.360|0
+Uchalpukuri|Coochbehar|3|26.180|88.990|0
+Uttar Saptibari|Jalpaiguri|3|26.510|88.920|0
+Uttar Dhantala|Jalpaiguri|3|26.400|88.720|0
+Utras|Pratapgarh|7|21.552|81.255|0
+Upadhyaypur|Pratapgarh|7|21.455|81.365|0
+Umri|Bijnor|7|29.164|78.375|1
+Unola|Budaun|7|28.041|79.052|0
+Ugpur|Hardoi|7|27.230|80.442|0
+Udpur|Shamli|7|29.608|77.124|0
+Unali|Saharanpur|7|29.954|77.488|0
+Udaipurbhoor|Shahjahanpur|7|27.884|79.912|0
+Umarsar|Shahjahanpur|7|27.884|79.912|0
+Ullia|Shahjahanpur|7|27.884|79.912|0
+Uchahuwan|Azamgarh|7|25.950|82.650|1
+Uchagaon|Azamgarh|7|25.950|82.650|1
+Umapur|Mau|7|25.960|83.690|0
+Ukachhi|Ballia|7|25.900|83.990|0
+Uskar|Ballia|7|26.080|83.760|0
+Umari Kalan|Sant Kabeer Nagar|7|26.790|83.076|0
+Udaipur|Balrampur|7|27.678|82.190|0
+USRAINA|Gonda|7|27.230|81.907|0
+Ummedjot|Gonda|7|27.102|81.999|0
+Umakantatola|Maldah|3|25.289|88.384|0
+Uttarey|West District|34|27.260|88.090|0
+Upper Dalapchand|Pakyong|34|27.190|88.670|0
+Uttar Para|Dinajpur Dakshin|3|25.360|88.520|0
+Uttartajpur|Medinipur East|3|21.850|87.600|0
+Uttar Gobindapur|Medinipur East|3|23.058|88.559|0
+Uttar Kanpur|Medinipur East|3|21.707|87.572|0
+Uttarbil|Medinipur West|3|22.863|87.354|0
+Umarahni|Banda|7|25.572|80.641|0
+Urdana|Hamirpur|7|25.624|80.177|0
+Uchita|Barabanki|7|26.734|81.402|0
+Umari Jalal|Ambedkar Nagar|7|26.468|82.935|0
+Upadhyapur|Ayodhya|7|26.779|82.137|0
+Udai Rampur Nangla|Hapur|7|28.638|77.582|0
+Umrawal|Lucknow|7|26.845|80.946|0
+Uranganpatti|Madurai|4|10.000|78.431|0
+Uthayakudi|Ramanathapuram|4|9.560|78.760|0
+Uluthimadai|Sivaganga|4|9.730|78.330|0
+Urkad|Tirunelveli|4|8.706|77.469|0
+Uttupatti|Karur|4|10.700|77.940|0
+Ullur|Thanjavur|4|10.980|79.400|0
+Umayalpuram|Mayiladuthurai|4|11.110|79.780|0
+Umayalpathi|Mayiladuthurai|4|11.270|79.770|0
+Umattanad|Thanjavur|4|10.250|79.250|0
+Ureng|Etawah|7|26.676|79.251|0
+Usrahar|Etawah|7|26.953|79.291|0
+Umarsenda|Etawah|7|26.803|79.232|0
+Ujyan|Jhansi|7|25.412|78.713|0
+Urgaon|Jalaun|7|26.133|79.398|0
+Urawarhastref|Firozabad|7|24.124|78.328|0
+Ummargarh|Firozabad|7|24.458|78.334|1
+Unchgaon|Jaunpur|7|26.880|82.580|0
+Ukkadai|Thanjavur|4|10.800|79.350|0
+Uthamadhanapuram|Thanjavur|4|10.920|79.280|0
+Udayanatham|Ariyalur|4|11.150|79.410|0
+Uppur|Kallakurichi|4|11.740|78.680|0
+Uncha|Agra|7|27.305|78.091|0
+Usram|Aligarh|7|27.910|77.956|0
+Union Christian College|Ernakulam|19|10.123|76.336|0
+Uliyakovil|Kollam|19|8.900|76.610|0
+Ugli|Seoni|9|22.088|79.552|0
+Umaranala|Chhindwara|9|22.210|79.265|0
+Unchehara|Satna|9|24.393|80.785|0
+Ujjain M.L.Nagar|Ujjain|9|23.177|75.795|0
+UJJAIN RAMGHATMARG|Ujjain|9|23.181|75.783|0
+Udyog Nagar Ichalkaranji|Kolhapur|0|16.691|74.659|0
+Upper Tudil|Raigad|0|18.063|73.359|0
+Ulhasnagar 5|Thane|0|19.199|73.161|0
+Uppalwadi|Nagpur|0|21.192|79.104|0
+Ujwal Nagar S.O (Nagpur)|Nagpur|0|21.152|79.080|1
+Umred Project|Nagpur|0|20.847|79.323|0
+Umbraj|Satara|0|17.404|74.100|0
+Upnagar|Nashik|0|20.005|73.786|0
+Udaipur|Surguja|20|22.911|82.948|0
+Uttam Nagar|West|1|28.627|77.884|0
+Uvarsad|Gandhinagar|5|23.160|72.614|0
+Unava|Mahesana|5|23.758|72.358|0
+Unjha Kotkuva|Mahesana|5|23.796|72.396|0
+Ugamedi|Botad|5|21.991|71.629|0
+Umbhel|Surat|5|21.180|72.962|0
+Uttarsanda|Kheda|5|22.610|72.896|0
+Udhna|Surat|5|21.170|72.843|0
+Umarpada|Surat|5|21.198|72.834|0
+Urban Estate Gurgaon|Gurugram|12|28.466|77.017|0
+Udhampur District Court|Udhampur|15|32.927|75.157|0
+Udrana|Doda|15|33.141|75.556|0
+Udala|Mayurbhanj|13|21.575|86.565|0
+Udayapur|Kendujhar|13|21.701|85.857|0
+Urmar|Hoshiarpur|11|31.681|75.637|0
+Urapar|Shahid Bhagat Singh Nagar|11|31.051|75.961|0
+Uniara|Tonk|8|25.919|76.022|0
+Udaipur Fatehpura|Udaipur|8|24.609|73.689|0
+Udaipur Palace Road|Udaipur|8|24.574|73.687|0
+Udaipur Pratapnagar|Udaipur|8|24.590|73.748|0
+Uchain|Bharatpur|8|27.178|77.289|1
+Ummedabad|Jalore|8|25.377|72.435|0
+Upper Bazar|Pauri Garhwal|21|30.151|78.776|0
+Ultadanga Main Road|Kolkata|3|22.594|88.384|0
+Udaipur|24 Paraganas North|3|22.660|88.400|0
+Uchalan|Purba Bardhaman|3|23.059|88.309|0
+Uddanapalli|Krishnagiri|4|12.527|78.216|0
+Udayamarthandam|Kanniyakumari|4|8.207|77.217|0
+Uthumalai|Tenkasi|4|8.980|77.516|0
+Uthamapalayam|Theni|4|9.805|77.329|0
+Usilampatti Pettai|Madurai|4|9.965|77.788|0
+Udangudi Christianagaram|Tuticorin|4|8.429|78.027|0
+Udi|Etawah|7|26.714|78.960|0
+Umarpur|Jaunpur|7|25.729|82.682|0
+Undi|West Godavari|14|16.586|81.464|0
+Ulavapadu|Prakasam|14|15.167|80.007|0
+Udarbond|Cachar|17|24.824|92.802|0
+Umrangshu|Dima Hasao|17|24.824|92.802|0
+Umgaon kothi|Madhubani|10|26.347|86.072|0
+Uttamdih|Purulia|3|23.208|85.985|0
+Uparjari|Purulia|3|23.304|86.099|0
+Uparkahan|Purulia|3|23.382|86.194|0
+Upar Sankra|Purulia|3|23.548|86.700|0
+Uttarkotebarh|Medinipur East|3|22.059|87.804|1
+Upalda|Medinipur West|3|22.459|87.775|0
+Urivi|Krishna|14|16.370|81.180|0
+Unikili|Eluru|14|16.530|81.110|0
+Ummadivaram|Alluri Sitharama Raju|14|17.680|82.130|1
+Uppalapadu|Palnadu|14|16.386|79.997|0
+Ulavapalle|Spsr Nellore|14|14.540|79.584|0
+Upplapadu|Spsr Nellore|14|14.533|79.360|0
+Utukur B.O-VD|Spsr Nellore|14|14.520|79.825|1
+Uppaledinne|Prakasam|14|15.319|79.802|0
+Umamaheswarapuram|Prakasam|14|15.402|79.507|0
+USMANCHAK|Patna|10|25.215|85.231|0
+UDTAMALLA|Raipur|20|18.552|80.743|0
+Umaradah|Raipur|20|20.159|81.523|0
+Urumadla|Nalgonda|6|17.192|79.092|0
+Ugrawai|Kamareddy|6|18.326|78.391|0
+Urkondapeta|Nagarkurnool|6|16.443|78.360|1
+Upparguda|Mahabubabad|6|17.452|80.033|0
+Upparapalli|Anantapur|14|14.640|77.630|0
+Uzanpetla|Kokrajhar|17|26.440|90.228|1
+Uzankuri|Kamrup|17|26.249|91.524|0
+Ulabari|Nalbari|17|26.206|91.284|0
+Ulubari|Baksa|17|26.607|91.581|0
+Unsar|Muzaffarpur|10|26.149|85.492|0
+Urjam|Srikakulam|14|18.375|84.105|0
+Uddavolu|Vizianagaram|14|18.526|83.632|0
+Ushapur|Dibrugarh|17|27.280|95.240|0
+Uttar Petboha|Nagaon|17|26.263|92.642|0
+Umlapher|Ri Bhoi|28|26.124|92.199|0
+Umlapher|Marigaon|17|25.784|92.209|0
+Udari|Marigaon|17|26.253|92.336|0
+Ujani Rajabari|Jorhat|17|26.708|94.396|0
+Upper Nazira|Sivasagar|17|26.989|94.632|0
+Uzirahar|Barpeta|17|26.318|91.010|1
+Ultapani|Kokrajhar|17|26.452|90.302|0
+Uppalapadu|Bapatla|14|16.188|80.024|0
+Uppumagulur|Bapatla|14|16.075|80.068|0
+Uppalaguptam|Konaseema|14|16.780|81.966|1
+Urlakulapadu|Alluri Sitharama Raju|14|17.411|82.158|0
+Ufrauli|Muzaffarpur|10|26.121|85.365|0
+Uteshra|Saharsa|10|25.883|86.601|0
+Ujan|Samastipur|10|25.863|85.781|0
+Ujua|Darbhanga|10|25.863|85.781|0
+Usari Kala|Saran|10|25.957|84.786|0
+Upparlapalli|Kurnool|14|15.770|77.671|1
+U.Kothapalle|Nandyal|14|15.420|78.456|1
+Upparapalle|Y.S.R.|14|14.750|78.614|0
+Ustikayalapenta|Tirupati|14|13.958|79.865|1
+Ullamparru|West Godavari|14|16.533|81.726|0
+Uradallapalem LWE|West Godavari|14|16.700|81.590|0
+Uphara|Aurangabad|10|19.876|75.343|0
+Utrain|Gaya|10|24.721|84.857|0
+Umedpur|Buxar|10|25.634|84.343|0
+Upadhyapandeypur|Buxar|10|25.628|84.107|0
+Umta|Jehanabad|10|25.243|84.673|0
+Umri|Prakasam|14|15.513|79.511|1
+Ushegaon|Kumuram Bheem Asifabad|6|19.398|78.867|0
+Udamalgidda|Narayanpet|6|16.819|77.505|0
+Umedanda|Ranchi|18|23.624|85.161|0
+Udhwa|Sahebganj|18|25.190|87.606|0
+Ulirajbasa|West Singhbhum|18|22.555|85.574|1
+Urkia|West Singhbhum|18|22.580|85.214|0
+Urming|West Singhbhum|18|22.375|85.193|0
+Uragapura|Ramanagara|2|12.740|77.380|0
+Uganavadi|Bengaluru Rural|2|13.240|77.660|0
+Ugalwat|Bagalkot|2|16.039|75.536|0
+Uttur|Bagalkot|2|16.333|75.287|0
+Uppara Hosahalli|Ballari|2|15.537|76.931|0
+Ujlam|Bidar|2|17.907|77.343|1
+Utnal|Vijayapura|2|16.719|75.805|0
+Urabinatti|Belagavi|2|16.076|74.717|0
+Ukkund|Haveri|2|14.601|75.527|0
+Umreli|Korba|20|22.081|82.720|0
+Urla|Durg|20|21.319|81.609|0
+Udaipur|Rajnandgaon|20|21.553|80.956|0
+Umarwahi|Rajnandgaon|20|20.936|80.843|0
+Ughaon|Korea|20|23.721|82.500|0
+Umko|Balrampur|20|23.327|83.816|0
+Umargaon|Dhamtari|20|21.500|81.200|0
+Upardal|Ahmadabad|5|22.860|72.150|0
+Ubsal|Arvalli|5|23.824|73.274|0
+Untvad|Amreli|5|21.924|71.222|0
+Umloti|Raichur|2|15.734|76.476|0
+Umblekoppa|Uttara Kannada|2|14.492|74.463|1
+Upparigenahalli|Chitradurga|2|14.008|76.362|0
+Uduvally|Chitradurga|2|13.882|76.581|0
+Ugane|Hassan|2|13.070|76.020|0
+Ullappanahalli|Chikkaballapura|2|13.437|77.962|0
+UTHANUR|Kolar|2|13.207|78.287|0
+Uddur|Mysuru|2|12.308|76.637|1
+Umej|Gir Somnath|5|20.886|71.156|0
+Untvada|Gir Somnath|5|20.885|71.157|0
+Ukheda|Kachchh|5|23.350|69.121|0
+Ugedi|Kachchh|5|23.464|69.138|0
+Umrapar|Kachchh|5|23.378|70.140|0
+Umeta|Anand|5|22.330|73.050|0
+Untkhari|Anand|5|22.660|73.050|0
+Unchamala|Tapi|5|21.110|73.397|0
+Umarkutch|Tapi|5|20.960|73.282|0
+Ukhalda|Tapi|5|21.227|73.495|0
+Uva|Surat|5|21.117|73.108|0
+Umran|Narmada|5|22.093|72.792|0
+Umarva|Narmada|5|21.837|73.316|0
+Umargam|Bharuch|5|21.543|73.220|0
+Ukamar|Latehar|18|23.818|84.194|0
+Ursugi|Garhwa|18|24.195|83.834|0
+Ukhal Channa|Jhajjar|12|28.681|76.748|0
+Uteep|Chamba|26|32.568|76.154|0
+Upper Lambagaon|Kangra|26|31.911|76.550|0
+Uttrala|Kangra|26|32.107|76.642|0
+Ukhali|Hamirpur|26|31.544|76.620|0
+Utpur|Hamirpur|26|31.785|76.609|0
+Urla|Mandi|26|31.708|76.931|0
+Upper Behli|Mandi|26|31.708|76.931|0
+Umaraya|Vadodara|5|15.590|72.920|0
+Ukta|Valsad|5|20.508|73.251|0
+Udhamgarh|Yamunanagar|12|30.479|77.226|0
+Unchamajra|Gurugram|12|28.326|76.778|0
+Ujhana|Jind|12|29.590|76.110|0
+Uplana|Karnal|12|29.529|76.961|1
+Umraj|Nanded|0|18.838|77.125|0
+Umri(J)|Nanded|0|19.075|77.560|1
+Ukkadgaon|Parbhani|0|18.898|76.893|0
+Ukha|Churachandpur|24|24.476|93.587|0
+Ungar|Mokokchung|27|26.488|94.660|0
+Ubali|Nagpur|0|21.267|78.868|0
+Uttarwadhona|Yavatmal|0|20.490|77.869|0
+Umari Road|Yavatmal|0|20.023|78.546|0
+Upalwate|Solapur|0|18.132|75.255|0
+Upari|Solapur|0|17.664|75.222|0
+Udanwadi|Solapur|0|17.333|75.051|0
+Undawadi Supa|Pune|0|18.536|74.265|0
+Udapur|Pune|0|19.209|73.873|0
+Ultoor|Udupi|2|13.547|74.721|0
+Uliyaragoli|Udupi|2|13.250|74.734|0
+Uliyanadu|Kollam|19|8.940|76.720|0
+Ufrikala|Anuppur|9|22.820|81.560|0
+Umaria Bakeli|Umaria|9|23.370|81.320|0
+Untiyakala|Raisen|9|23.252|78.233|1
+Umarkhoh|Raisen|9|23.540|78.314|0
+Uradmau|Raisen|9|23.114|78.529|0
+Unhel|Dewas|9|22.708|75.879|0
+Umarban|Dhar|9|22.328|75.270|0
+Umaria Kudari|Jabalpur|9|23.096|80.052|0
+Umaria Choubey|Jabalpur|9|23.283|79.991|0
+Umaria Pathra|Jabalpur|9|23.283|79.991|0
+Umaria Chowki|Khargone|9|22.400|76.300|0
+Umar|Ratlam|9|23.231|74.880|0
+Upalavi|Sangli|0|16.980|74.670|0
+Usap|Sindhudurg|0|15.673|74.041|0
+Usar|Raigad|0|18.561|72.980|0
+Urse|Palghar|0|19.992|72.744|0
+Udhale|Palghar|0|19.752|73.412|0
+Usarani|Palghar|0|19.577|72.719|0
+Umara Balapur|Akola|0|20.430|76.720|0
+Ukali Jahangir|Washim|0|19.990|77.190|0
+Uttamsara|Amravati|0|20.860|77.660|0
+Umari Potdar|Chandrapur|0|19.877|79.558|0
+USEGAON (KHAMBADA)|Chandrapur|0|20.430|79.460|0
+Urul|Satara|0|17.363|74.031|0
+Undirgaon|Ahmednagar|0|19.683|74.655|0
+Utwad|Jalna|0|20.333|75.714|0
+Usmali|Jalgaon|0|21.379|75.689|0
+Umarti|Jalgaon|0|20.882|75.250|1
+Untavad|Dhule|0|21.323|74.863|0
+UDMA Padinhare|Kasaragod|19|12.440|75.017|0
+ULIYATHADKA|Na|36|19.268|80.991|1
+Udyavara|Kasaragod|19|12.740|74.886|0
+Uppukulam|Palakkad|19|10.864|76.487|1
+Uliyil|Kannur|19|11.950|75.670|0
+Umarwada|Mandla|9|22.941|80.456|1
+Umardih|Mandla|9|22.941|80.456|1
+Udepani|Seoni|9|22.371|79.552|1
+Ujara|Chhatarpur|9|25.054|79.625|0
+Umari|Panna|9|24.482|80.433|0
+Ubora|Niwari|9|26.038|78.956|0
+Urdora|Niwari|9|25.247|78.789|1
+Umari|Betul|9|21.598|77.818|0
+Umaria Isra|Chhindwara|9|22.042|79.090|0
+Umradha|Hoshangabad|9|22.706|77.767|1
+Usri|Narsinghpur|9|22.946|79.188|1
+Umari Govindpur|Rewa|9|24.537|81.304|0
+Unchi Auni|Rewa|9|24.537|81.304|0
+Umarahat|Satna|9|24.579|81.832|0
+Uldan|Sagar|9|24.057|78.787|0
+Umra|Sagar|9|23.859|79.096|0
+Umania|Anuppur|9|22.850|81.660|0
+Umri|Guna|9|24.740|77.310|0
+Udgawan|Datia|9|25.534|78.367|0
+Uchad|Datia|9|25.877|78.461|0
+Udina|Datia|9|25.886|78.685|0
+Ugvem|South Goa|30|15.292|73.971|1
+Umgaon|Kolhapur|0|16.685|74.251|1
+Ujgaon|Ratnagiri|0|17.094|73.658|0
+Urang|Sri Muktsar Sahib|11|30.189|74.505|0
+Udhowal|Jalandhar|11|31.126|75.473|0
+Umarwal Billa|Jalandhar|11|31.527|75.807|0
+Usrol|Chittorgarh|8|24.888|74.212|0
+Udpura|Chittorgarh|8|24.741|74.760|0
+Umbada|Banswara|8|23.692|74.193|0
+Unkala|Banswara|8|23.152|74.403|0
+Uthandikandigai|Thiruvallur|4|13.310|80.212|0
+Ulagampattu|Tiruvannamalai|4|12.493|79.444|0
+Unai Vaniyambadi|Vellore|4|12.872|78.978|0
+Upparapatti|Krishnagiri|4|12.260|78.488|0
+Uppupalayam|Namakkal|4|11.303|77.913|0
+Udayendiram|Tirupathur|4|12.699|78.622|0
+Ugratara|Bhadrak|13|20.828|86.761|0
+Uttangara|Jajapur|13|20.786|86.432|0
+Uttar Brojendranagar|Gomati|25|23.541|91.492|1
+Upendranagar|Gomati|25|23.541|91.492|1
+Urrat Takmacherra|South Tripura|25|23.541|91.492|1
+Upper Ngaba|Upper Subansiri|31|28.126|94.104|0
+Ujan Dodhpur|Unakoti|25|24.379|92.160|1
+Uptakhali|North Tripura|25|24.379|92.165|1
+Ugalcherra|Unakoti|25|24.379|92.160|1
+Umpung|South West Khasi Hills|28|25.432|91.442|1
+Umrang Nongbah|Ri Bhoi|28|26.000|92.060|0
+Umsaw|West Jaintia Hills|28|25.857|91.580|0
+Umphyrnai|East Khasi Hills|28|25.574|91.879|1
+Umsning|East Khasi Hills|28|25.574|91.879|1
+Umran|Ri Bhoi|28|25.897|91.902|1
+Umsohlait|Ri Bhoi|28|25.897|91.902|1
+Umdang|West Khasi Hills|28|25.602|91.003|0
+Udiapali|Balangir|13|20.754|82.920|0
+Uchhabali|Kendujhar|13|21.935|85.775|0
+Upalaputti|Ganjam|13|19.281|84.910|0
+Udesurung|Kalahandi|13|20.097|82.824|0
+Udgaon|Sawai Madhopur|8|26.414|76.231|0
+Uparla|Barmer|8|25.484|71.071|0
+Udasar|Barmer|8|25.322|71.538|0
+Udrasar|Bikaner|8|27.562|73.265|0
+Udwala|Churu|8|28.495|74.912|1
+Ustran|Jodhpur|8|26.646|73.493|0
+Udaliyawas|Jodhpur|8|26.181|73.706|0
+Utharda|Udaipur|8|24.340|74.000|0
+Utarda|Bharatpur|8|27.167|77.128|0
+Usrani|Bharatpur|8|27.355|77.274|0
+Unchera|Bharatpur|8|27.733|77.271|0
+Ubhaka|Bharatpur|8|27.678|77.157|0
+Udaipuria|Dausa|8|26.827|76.323|1
+Umbel|Koraput|13|18.630|81.820|0
+Untsar|Patiala|11|30.360|76.680|0
+Ugrahan|Sangrur|11|30.051|75.768|0
+Ubha|Mansa|11|30.107|75.360|0
+Unn|Jalore|8|25.079|72.288|1
+Udd|Sirohi|8|24.967|72.774|0
+Uthman|Sirohi|8|25.028|72.967|0
+Ujjalwas|Hanumangarh|8|29.186|74.979|0
+Uppupettai|Ranipet|4|12.864|79.295|0
+Uttarsu|Rudra Prayag|21|30.416|78.996|0
+Uniyana|Rudra Prayag|21|30.578|79.142|0
+Uttamnagar|Udam Singh Nagar|21|28.890|79.555|0
+Udayrajpur|24 Paraganas North|3|22.702|88.463|0
+Uttar Kashipur|24 Paraganas South|3|22.563|88.593|0
+Uchildah|24 Paraganas North|3|22.603|88.695|0
+Ujirpur|Birbhum|3|24.264|87.990|0
+Ukrandi|Birbhum|3|23.676|87.873|0
+Ulkunda|Birbhum|3|23.892|87.814|0
+Uttarbonogram|Birbhum|3|23.840|87.619|0
+Uttar Gopinathpur|Murshidabad|3|24.171|87.975|0
+Umarpur|Muzaffarnagar|7|29.328|77.508|0
+Unkalan|Shahjahanpur|7|27.884|79.912|0
+Usmanpur Sarfra|Shahjahanpur|7|27.884|79.912|0
+Uchaunlia|Shahjahanpur|7|27.884|79.912|0
+Uliapur|Shahjahanpur|7|27.884|79.912|0
+Ubarpur|Azamgarh|7|25.950|82.650|1
+Utarizpur|Mau|7|25.949|83.550|1
+Udharan|Ballia|7|26.080|83.760|0
+Unji|Basti|7|26.754|82.852|0
+Umaria|Basti|7|26.639|82.683|0
+Unchgaon|Basti|7|26.864|82.414|0
+Umari|Jaunpur|7|26.880|82.580|0
+Umari Kala|Sonbhadra|7|24.750|82.970|0
+Umari|Pratapgarh|7|21.543|81.233|0
+Udaipur|Varanasi|7|25.494|83.013|0
+Udaikaranpur|Pilibhit|7|28.514|80.149|0
+Uledha|Bijnor|7|29.483|78.313|0
+Umrauli|Hardoi|7|27.569|80.055|0
+Usha Form|Kheri|7|28.170|80.490|0
+Ujjaini Kalan|Gonda|7|27.210|82.231|0
+Usrair|Gonda|7|27.110|81.738|0
+Urdi|Gonda|7|27.221|81.749|0
+Umariya|Hamirpur|7|25.880|80.549|0
+Ukathu|Fatehpur|7|25.697|81.169|0
+Utmaanpur|Unnao|7|26.848|80.260|0
+Ugayanur|Tiruppur|4|11.018|77.354|0
+Uralipatti|Dindigul|4|10.200|78.260|0
+Undarpatti|Dindigul|4|10.460|77.970|0
+Uthupatti|Tuticorin|4|9.097|77.834|0
+UTHANGULAM|Tenkasi|4|9.061|77.494|0
+Uthangudi|Madurai|4|9.951|78.169|0
+Uchinatham|Ramanathapuram|4|9.160|78.290|0
+Ulaiyur|Ramanathapuram|4|9.380|78.640|0
+Uppoor|Ramanathapuram|4|9.850|78.930|0
+Upparpatti|Theni|4|9.961|77.422|0
+Unnankulam|Tirunelveli|4|8.521|77.707|0
+Udayarkulam|Tuticorin|4|8.736|77.807|0
+Umarikottai|Tuticorin|4|8.824|77.990|0
+Ulagudi|Virudhunagar|4|9.630|78.300|0
+Uttar Moukhali|24 Paraganas South|3|22.318|88.368|0
+Uttar Lakshminarayanpur|24 Paraganas South|3|22.069|88.368|0
+Uttar Kankandighi|24 Paraganas South|3|21.974|88.464|0
+Uttar Shibkhata|Alipurduar|3|26.430|89.840|0
+Uttar Andaranfulbari|Coochbehar|3|26.315|89.340|1
+Uttar Ghogarkuthi|Coochbehar|3|26.170|89.280|0
+Upen Chowki Kuchlibari|Coochbehar|3|26.250|89.020|0
+Uttar Dariapur|Maldah|3|25.289|88.384|0
+Uttar Lakshmipur|Maldah|3|25.011|88.141|0
+Upper Martam|East District|34|27.260|88.550|0
+Umarpur|Kanpur Dehat|7|26.374|79.632|0
+Upera|Hapur|7|28.730|77.897|0
+Udwa Hemrajpur|Amethi|7|26.272|81.717|1
+Undwa|Rae Bareli|7|26.230|81.241|0
+Utarpara|Rae Bareli|7|26.320|81.430|0
+Unchgaon|Sultanpur|7|26.900|80.948|0
+Umara|Sultanpur|7|26.512|81.782|0
+Usrauli|Sultanpur|7|26.079|82.478|0
+Unyura|Almora|21|29.463|79.629|0
+Uprara|Bageshwar|21|29.771|79.871|0
+Uprari ED|Almora|21|29.597|79.458|0
+Ugalia|Almora|21|29.643|79.432|0
+Unjividuthi|Thanjavur|4|10.520|79.190|0
+Uvoimedu|Nagapattinam|4|10.410|79.650|0
+Uthukuli|Tiruchirappalli|4|10.500|78.550|0
+Unniyur|Tiruchirappalli|4|11.000|78.180|0
+Urakkarai|Tiruchirappalli|4|11.140|78.420|0
+Umayalpuram|Thanjavur|4|10.950|79.280|0
+Ulliakudi|Ariyalur|4|11.080|79.160|0
+Udayarpalayam West|Ariyalur|4|11.180|79.290|0
+Uttangal|Cuddalore|4|11.530|79.420|0
+Umretha|Agra|7|26.843|78.424|0
+Utasani|Aligarh|7|27.926|77.613|0
+Udaipura|Etah|7|27.510|78.940|0
+Umrain|Auraiya|7|26.919|79.370|0
+Ujhiani|Etawah|7|26.633|79.214|0
+Uncha|Jalaun|7|26.314|79.231|0
+Ukhrend|Firozabad|7|24.458|78.579|0
+Unchagaon|Etah|7|27.490|78.010|0
+Upraura|Prayagraj|7|25.259|82.043|0
+Uchauri|Ghazipur|7|25.576|83.573|1
+Udaipur H Magri|Udaipur|8|24.567|73.726|0
+Udaipur Railway Station|Udaipur|8|24.582|73.743|0
+Udairamsar|Bikaner|8|27.768|73.616|0
+Udaipurwati|Jhunjhunu|8|27.729|75.474|0
+Unjalur|Erode|4|11.122|77.877|0
+Udagamandalam Market|The Nilgiris|4|11.408|76.703|0
+Uppatti|The Nilgiris|4|11.349|76.803|0
+Uthukuli Zamin|Coimbatore|4|10.652|76.979|0
+Ulipuram|Salem|4|11.670|78.115|0
+Udhiyur|Tiruppur|4|10.893|77.528|0
+Urun Islampur|Sangli|0|17.050|74.268|0
+Ugaon|Nashik|0|20.554|74.512|0
+Upper Shillong|East Khasi Hills|28|25.574|91.885|0
+Udala College|Mayurbhanj|13|21.587|86.571|0
+Ullunda|Sonepur|13|20.957|83.885|0
+Ujalpur|Sundargarh|13|22.083|83.920|0
+Uppalada|Gajapati|13|18.833|84.168|0
+Ukai Dam|Tapi|5|21.224|73.580|0
+Ugat|Navsari|5|20.960|73.060|0
+Udvada RS|Valsad|5|20.463|72.917|0
+Uhal|Hamirpur|26|31.754|76.610|0
+Ullalu Upanagar|Bengaluru Urban|2|12.958|77.476|0
+Uppuguda|Hyderabad|6|17.343|78.478|0
+Uyyalawada|Nandyal|14|15.629|78.075|0
+Uppada|Kakinada|14|17.082|82.336|0
+Udayagiri S.O (Mysuru)|Mysuru|2|12.314|76.657|0
+Uppinangady|Dakshina Kannada|2|12.840|75.248|0
+Uppunda|Udupi|2|13.826|74.633|0
+Udyavara|Udupi|2|13.302|74.744|0
+Udayamperoor|Ernakulam|19|9.752|76.551|0
+Umayanallur I E|Kollam|19|8.870|76.660|0
+Uchakada|Thiruvananthapuram|19|8.318|77.084|0
+Uppala|Kasaragod|19|12.672|74.912|0
+Ulikkal|Kannur|19|11.753|75.491|0
+Ummenchira|Kannur|19|11.753|75.491|0
+Umaria Pan|Katni|9|23.779|80.387|1
+UJJAIN NANAKHEDA|Ujjain|9|23.157|75.790|0
+Unnao|Datia|9|26.179|78.145|0
+Uchipuli|Ramanathapuram|4|9.311|79.015|0
+Uthamapalayam Bazar|Theni|4|9.806|77.329|0
+Ullikottai|Thiruvarur|4|10.595|79.417|0
+Uncha Gaon|Bulandshahr|7|28.291|78.091|0
+UP Collage|Varanasi|7|25.353|82.974|0
+Ujhari|Amroha|7|28.663|78.353|0
+Utraula Road|Gonda|7|27.132|81.971|0
+Uruwa Bazar|Gorakhpur|7|26.456|83.253|0
+Uttaripura|Kanpur Nagar|7|26.740|80.096|0
+Usmanpur|Barabanki|7|26.753|81.326|0
+Uzanbazar|Kamrup Metro|17|26.192|91.755|0
+Udawant Nagar|Bhojpur|10|25.515|84.611|0
+Umraonganj|Bhojpur|10|25.559|84.667|0
+Usari|Arwal|10|25.244|84.663|0
+Ujwa|South West|1|28.571|76.908|0
+Un SO Banaskantha|Banas Kantha|5|23.888|71.770|0
+Umta|Mahesana|5|23.777|72.555|0
+Upleta Lati Plot|Rajkot|5|22.299|70.800|0
+Ukhrid|Purba Bardhaman|3|23.170|87.720|0
+Uttarharaschak|Medinipur East|3|21.840|87.810|0
+Uttar Badalpur|Medinipur East|3|22.059|87.804|1
+Unsani|Howrah|3|22.575|88.140|1
+Ula|Howrah|3|22.528|88.199|0
+Uttarjianda|Medinipur East|3|22.059|87.804|1
+Uttar Sautanchak|Medinipur East|3|22.259|87.881|0
+Ur Bishunpur|Gaya|10|24.687|84.944|0
+Usas Deora|Gaya|10|24.624|84.944|0
+Uttarnama|Nalanda|10|25.240|85.570|0
+USFA|Patna|10|25.436|85.215|1
+Umapur Saraiya|Kaimur (Bhabua)|10|24.987|83.588|0
+Ubhaon|Kaimur (Bhabua)|10|25.046|83.793|0
+USKAPATNAM|Bijapur|20|19.015|81.412|0
+Usari|Kondagaon|20|19.250|81.860|0
+Uppalachelka|Khammam|6|17.212|80.663|0
+Utukur B.O-VJ|Spsr Nellore|14|14.520|79.825|1
+Upputuru|Bapatla|14|15.952|80.289|0
+Unagatla|West Godavari|14|16.959|81.656|0
+Usulumarru|West Godavari|14|16.817|81.729|0
+Uppaluru|Krishna|14|16.485|80.776|0
+Ugginapalem|Visakhapatanam|14|17.645|82.896|0
+Uddandapuram|Anakapalli|14|17.389|82.642|0
+Ulchala|Kurnool|14|15.770|77.671|1
+Uppalapadu|Kurnool|14|15.770|77.671|1
+U.Govindinne|Nandyal|14|15.420|78.456|1
+U Rajupalem|Y.S.R.|14|14.439|78.517|0
+Upanishadvihar|Tirupati|14|13.958|79.865|1
+Unikili|West Godavari|14|16.527|81.108|0
+Umamaheswarapuram|Krishna|14|16.029|81.292|0
+Udathavaripalem|Tirupati|14|14.131|79.865|0
+Upperu|Eluru|14|17.534|81.174|0
+Uppusaka|Bhadradri Kothagudem|6|17.645|80.754|0
+Upparigudem|Mulugu|6|17.456|80.017|0
+Uttarakanchi|Kakinada|14|17.300|82.210|0
+Unduru|Kakinada|14|17.030|82.200|0
+Umilada|Srikakulam|14|18.285|83.896|0
+UG Puram|Srikakulam|14|18.651|84.374|0
+Ukhamati|Lakhimpur|17|27.460|94.230|0
+Udalani Bazar|Hojai|17|26.349|92.701|0
+Uttar Khatowal|Nagaon|17|26.349|92.701|0
+Upper Lengtha|Golaghat|17|26.281|93.884|0
+Unikicherla|Hanumakonda|6|18.000|79.532|0
+Udandapur|Jogulamba Gadwal|6|16.070|77.804|0
+Undekode|Narayanpet|6|16.514|77.680|0
+Ullampalli|Karimnagar|6|18.181|79.223|0
+Usri|Darbhanga|10|25.863|85.781|0
+Unehchak|Saran|10|25.768|85.034|0
+Uchka Gaon|Gopalganj|10|26.180|84.356|0
+UJJAINA|Na|36|19.268|80.991|1
+Uprama|Banka|10|24.855|86.324|1
+Unwas|Buxar|10|25.426|84.021|0
+Utkoor|Nalgonda|6|17.284|79.422|0
+Umapur|Nagarkurnool|6|16.443|78.360|1
+Udimilla|Nagarkurnool|6|16.443|78.360|1
+Upparapalli|Warangal|6|17.708|79.921|0
+UMERKHANGUDA|Ranga Reddy|6|17.272|78.670|0
+Uppidipalli|Anantapur|14|14.721|77.400|1
+Utukuru|Sri Sathya Sai|14|14.117|77.671|1
+Urukunda|Kurnool|14|15.770|77.671|1
+Uchhal|Madhubani|10|26.589|86.136|0
+Umari|Madhubani|10|26.589|86.136|0
+Urlaha|Araria|10|26.249|87.606|0
+Urongial|Jorhat|17|26.265|94.076|0
+Ukiam|Kamrup|17|26.050|91.393|0
+Udiana|Kamrup|17|26.189|91.746|0
+Uttarkuchi|Baksa|17|26.313|91.211|0
+Ujan Tarapur|Cachar|17|24.830|93.020|0
+Uttar Amloga|Sonitpur|17|26.621|92.799|0
+Uaraili|Chatra|18|24.434|84.814|0
+UPER BARGA|Ramgarh|18|23.660|85.468|1
+Udaipura|Latehar|18|23.744|84.504|0
+Udaipur|Palamu|18|23.429|85.236|0
+Utaki|Palamu|18|24.183|84.146|0
+Uldanda|Palamu|18|24.190|83.397|0
+Ulidih|Ranchi|18|23.030|85.738|0
+Uldag|Gumla|18|23.652|84.632|0
+Ulughutu|Sahebganj|18|25.021|87.652|0
+Urmal|Saraikela Kharsawan|18|22.954|85.874|0
+Umraj|Bharuch|5|21.734|72.972|0
+Ubharia|Narmada|5|21.456|73.793|0
+Ukhreli|Mahisagar|5|23.239|73.933|0
+Ujeti|Panch Mahals|5|22.447|73.450|0
+Unn|Surat|5|21.143|72.840|0
+Umarva|Chhotaudepur|5|15.593|73.369|0
+Undera|Vadodara|5|15.590|73.110|0
+Ulda|East Singhbum|18|22.618|86.405|1
+Ugarkhod|Belagavi|2|15.630|74.770|0
+Udpudi|Belagavi|2|16.080|75.260|0
+Uttanur|Ballari|2|15.437|77.005|0
+Upparagatta|Vijaynagar|2|14.991|76.269|0
+Ujani|Bidar|2|17.907|77.343|1
+Umarani|Belagavi|2|16.397|74.632|0
+Umachagi|Dharwad|2|15.333|75.370|0
+Ugginakeri|Dharwad|2|15.252|75.034|0
+Ugalvan|Bhavnagar|5|21.210|71.600|0
+Unchadi|Bhavnagar|5|21.246|72.038|0
+Umrali|Junagadh|5|21.518|70.771|0
+Ukadiya|Gir Somnath|5|21.029|70.433|0
+Ustiya|Kachchh|5|23.388|68.960|0
+Unchi Mandal|Morbi|5|23.084|70.396|0
+Unteva|Surat|5|21.254|73.302|0
+Umra|Surat|5|20.919|73.224|0
+Urtu|Kullu|26|31.958|77.109|0
+Udaina Kathwar|Sirmaur|26|30.850|77.299|0
+Ushkura|Baramulla|15|34.140|74.020|0
+Ujjan|Rajouri|15|33.323|74.418|1
+Utersoo|Anantnag|15|33.805|75.134|1
+Udnabad|Giridih|18|24.900|86.210|0
+Undrel|Ahmadabad|5|22.955|72.773|0
+Uchosan|Banas Kantha|5|24.100|71.450|0
+Umbari|Banas Kantha|5|24.063|71.938|0
+Unchadi|Ahmadabad|5|23.160|72.030|0
+Ukardi|Ahmadabad|5|23.340|72.070|0
+Umrela|Botad|5|22.910|72.100|0
+Unad|Mahesana|5|23.841|72.720|0
+Umari|Mahesana|5|24.041|72.718|0
+Ujleshvar|Arvalli|5|23.346|73.253|0
+Umedpura|Sabar Kantha|5|23.854|72.944|0
+Ullesugur|Yadgir|2|16.650|77.080|0
+Ulga|Uttara Kannada|2|14.885|74.238|0
+Uppal|Raichur|2|15.730|76.910|0
+Upparhal|Raichur|2|16.040|77.360|0
+Unchalli|Uttara Kannada|2|14.492|74.463|1
+Ulvi|Uttara Kannada|2|14.492|74.463|1
+Udeva|Chikkamagaluru|2|13.559|75.833|0
+Undiganalu|Hassan|2|13.260|76.130|0
+Uduvare|Hassan|2|12.840|76.080|0
+Umariyadadar|Bilaspur|20|22.403|82.163|0
+Umarpal|Rajnandgaon|20|20.495|80.761|0
+Urjhe|Rajnandgaon|20|20.427|80.726|0
+Urwahi|Na|36|19.268|80.991|1
+Umeshwarpur|Surajpur|20|23.010|82.802|0
+Usrot|Raigarh|20|21.897|83.301|0
+Umra|Nuh|12|28.248|77.066|1
+Umra|Hisar|12|28.682|76.931|0
+Uncha Samana|Karnal|12|29.396|76.961|0
+Urlana Kalan|Panipat|12|29.590|76.110|0
+Umri|Kurukshetra|12|29.973|76.830|0
+Upper Bhambla|Mandi|26|31.708|76.931|0
+Umbarkhed|Nashik|0|20.370|73.769|0
+Undri|Nanded|0|18.592|77.485|0
+Unchegaon|Nanded|0|19.548|77.622|0
+Umbarthan|Nashik|0|20.579|73.505|0
+Ujani|Latur|0|18.250|76.500|0
+Undegaon|Hingoli|0|19.502|76.892|0
+Uswad|Jalna|0|19.830|76.485|0
+Uchekon|Imphal East|24|24.802|93.939|0
+Uttuvalli|Chamarajanagara|2|12.047|77.110|1
+Uddanur|Chamarajanagara|2|12.047|77.110|1
+Ubbaradka Mithur|Dakshina Kannada|2|12.575|75.439|0
+Ujirpade|Dakshina Kannada|2|12.748|75.184|0
+Udugani|Shivamogga|2|14.340|75.260|0
+Urgadur|Shivamogga|2|13.910|75.580|0
+Uppukandam|Idukki|19|9.789|77.112|0
+Ulanad|Pathanamthitta|19|9.240|76.700|0
+Ukshi|Ratnagiri|0|17.125|73.445|0
+Upale|Ratnagiri|0|16.901|73.503|0
+Umarani|Sangli|0|17.130|75.220|0
+Usroli|Raigad|0|18.404|72.909|0
+Unegaon|Raigad|0|18.192|73.280|0
+Usar Khurd|Raigad|0|18.482|73.213|0
+Umela|Palghar|0|19.358|72.832|0
+Uplat|Palghar|0|20.116|72.919|0
+Umara|Akola|0|21.130|77.000|0
+Umari|Washim|0|20.090|77.600|0
+Ukali Bazar|Akola|0|20.970|76.800|0
+Umri Mamadabad|Amravati|0|20.920|77.250|0
+Umbarkhed|Buldhana|0|20.005|76.001|0
+Umrad|Buldhana|0|19.954|76.124|0
+UNDRI|Buldhana|0|20.348|76.113|0
+Ushral Mendha|Chandrapur|0|19.142|79.596|0
+Umri Wagh|Nagpur|0|21.152|79.080|1
+Umarwada|Bhandara|0|21.387|79.799|0
+Ukni|Yavatmal|0|20.056|78.952|0
+Undargaon|Solapur|0|18.028|75.579|0
+Ughadewadi|Solapur|0|17.795|75.090|0
+Uttamnagar|Pune|0|18.522|73.763|0
+Undawadi K P|Pune|0|18.536|74.265|0
+Uralgaon|Pune|0|18.564|74.434|0
+Urdani|Umaria|9|23.489|80.713|0
+Upni|Sidhi|9|24.380|81.940|0
+Umraoganj|Raisen|9|23.252|78.233|1
+Udaipur|Vidisha|9|23.927|77.806|1
+Ucher|Raisen|9|23.252|78.233|1
+Umariya|Dewas|9|22.833|76.350|1
+Ukala|Dhar|9|22.552|74.823|0
+Umaria Jujhari|Jabalpur|9|23.180|79.954|1
+Umarkhali|Khargone|9|21.759|75.596|0
+Upla|Barwani|9|21.862|75.032|0
+Udpura|Mandsaur|9|24.082|75.606|1
+Umria Baloda|Mandsaur|9|24.180|75.606|0
+Undari|Alirajpur|9|22.153|74.310|1
+Urse|Pune|0|18.769|73.404|0
+Upalai ( Thonge )|Solapur|0|18.200|75.622|0
+Ukadgaon|Solapur|0|18.644|75.764|0
+Umarkheda|Aurangabad|0|20.267|75.133|0
+Utkheda|Jalgaon|0|20.882|75.250|1
+Umarpatta|Dhule|0|20.965|73.936|0
+Umbharti|Dhule|0|20.887|74.188|0
+Utran|Jalgaon|0|20.754|75.377|0
+Umbarkhed|Jalgaon|0|20.539|74.910|0
+Umale|Jalgaon|0|20.916|75.642|0
+Uswad|Nashik|0|20.298|74.440|0
+Utrane|Nashik|0|20.591|74.199|0
+Urukunnu|Kollam|19|8.990|77.020|0
+Udayagiri|Kannur|19|12.241|75.482|0
+Ukkinadka|Kasaragod|19|12.631|75.093|0
+Ujjain Factory|Ujjain|9|23.224|75.802|0
+Udwaha|Shivpuri|9|25.459|78.257|0
+Uchia|Datia|9|25.890|78.458|0
+Udhotpura (N.Z.)|Bhind|9|26.600|78.760|0
+Umalwad|Kolhapur|0|16.685|74.251|1
+Ujalaiwadi|Kolhapur|0|16.685|74.251|1
+Umrad|Chhindwara|9|21.898|79.065|0
+Umari Khurd|Chhindwara|9|22.602|79.090|0
+Uda|Harda|9|22.330|77.090|1
+Umaria(Chinki)|Narsinghpur|9|22.946|79.188|1
+Umari|Rewa|9|24.537|81.304|0
+Usrar|Satna|9|24.579|81.832|0
+Ujneth|Sagar|9|24.126|78.464|0
+Ushigaon|Nabarangpur|13|19.346|82.573|0
+Uparmadhuguda|Kandhamal|13|20.134|84.129|1
+Uppal|Ludhiana|11|30.802|75.832|1
+Uppli|Sangrur|11|30.210|75.823|0
+Ugoke|Barnala|11|30.362|75.491|1
+Uggar Aulakh|Amritsar|11|31.800|74.700|0
+Udekaran|Sri Muktsar Sahib|11|30.495|74.549|0
+Udhanwal|Gurdaspur|11|31.730|75.370|0
+Umarwas|Rajsamand|8|25.340|73.720|0
+Udaikalan|Sawai Madhopur|8|26.550|76.767|0
+Uttarl R.S.|Barmer|8|25.813|71.483|0
+Unroad|Barmer|8|25.839|71.327|0
+Undkha|Barmer|8|25.633|71.377|0
+Uchhupur|Puri|13|20.016|85.895|0
+Unchagaon|Mayurbhanj|13|21.812|86.714|1
+Udar|Balangir|13|20.552|83.442|0
+Urigam|Krishnagiri|4|12.285|77.684|0
+Unjavelampatti|Coimbatore|4|11.018|76.983|1
+Udukkampalayam|Tiruppur|4|10.564|77.136|0
+Umayalpuram|Salem|4|11.635|78.467|0
+Unathur|Salem|4|11.667|78.788|0
+Uthamasolapuram|Salem|4|11.613|78.103|0
+Udayamuthur|Tirupathur|4|12.436|78.580|0
+Undarapatti|Tiruppur|4|10.650|77.534|0
+Ukkaram|Erode|4|11.411|77.233|0
+Uthupatti|Dindigul|4|10.240|77.910|0
+Urambu|Kanniyakumari|4|8.230|77.260|0
+Udhanwal|Shahid Bhagat Singh Nagar|11|31.420|75.540|0
+Uggi|Jalandhar|11|31.375|75.384|0
+Uppal Jagir|Jalandhar|11|31.527|75.807|0
+Untra|Ajmer|8|26.284|74.700|1
+Udaipur Kalan|Ajmer|8|26.492|74.857|0
+Ullai|Bhilwara|8|25.249|74.160|0
+Unthel|Pratapgarh|8|23.628|74.830|0
+Upla Ghantala|Banswara|8|23.587|74.461|0
+Ummadgarhi|Banswara|8|23.413|74.239|0
+Upergaon|Dungarpur|8|23.840|73.813|0
+Undwa|Kota|8|24.590|75.890|0
+Udpura|Baran|8|25.290|76.330|0
+Ummedpura|Kota|8|25.350|76.270|0
+Uttar debendranagar|West Tripura|25|23.833|91.287|1
+Uttar Sonaicherri|South Tripura|25|23.541|91.492|1
+Uttar Chellagonj|Gomati|25|23.541|91.492|1
+Uttar Debipur|South Tripura|25|23.541|91.492|1
+Uli|Upper Subansiri|31|28.540|94.135|0
+Uli|Lower Siang|31|27.345|94.312|0
+Uttar Radhanagar|Unakoti|25|24.379|92.160|1
+Uttat Pulinpur|Khowai|25|23.979|91.596|1
+Um Satai|East Jaintia Hills|28|25.283|92.320|0
+Umjarain|South West Khasi Hills|28|25.432|91.442|1
+Umsawnongbri|Ri Bhoi|28|25.897|91.902|1
+Umdohlun|West Khasi Hills|28|25.600|91.028|1
+Umsohpieng|West Khasi Hills|28|25.600|91.028|1
+Umiong|West Jaintia Hills|28|25.698|91.400|0
+Umiang|West Jaintia Hills|28|25.465|91.154|0
+Umladang|West Jaintia Hills|28|25.585|91.400|1
+Ummulong|West Jaintia Hills|28|25.585|91.400|1
+Udasar|Bikaner|8|27.983|72.314|0
+Upni|Bikaner|8|27.952|73.968|0
+Udsar|Churu|8|28.427|74.545|0
+Ujlan|Jaisalmer|8|26.916|70.908|0
+Umara|Sikar|8|27.225|75.254|0
+Urumunda|Kendujhar|13|21.665|85.459|0
+Ubuda|Jharsuguda|13|21.744|83.833|0
+Uttargaon|Sambalpur|13|21.954|84.423|0
+Udusu|Sundargarh|13|22.292|85.015|0
+Uskuda|Sundargarh|13|22.173|84.538|1
+U. Dantilingi|Ganjam|13|19.786|84.336|0
+Utraj|Sirohi|8|24.591|72.712|0
+Udwaria|Sirohi|8|24.709|72.725|0
+Udsar|Ganganagar|8|29.518|73.460|0
+Uttukadu|Kanchipuram|4|12.834|79.704|0
+Ural|Villupuram|4|12.280|79.630|0
+Ulundai|Tiruvannamalai|4|12.951|80.003|0
+Unai|Vellore|4|12.881|78.974|0
+Unai Pallathur|Vellore|4|12.891|78.982|0
+Uchkaran|Birbhum|3|23.676|87.873|0
+Uchpur|Birbhum|3|23.924|87.775|0
+Ujunia|Murshidabad|3|23.771|88.102|0
+Ushidpur|Nadia|3|23.400|88.410|0
+Udaychandrapur|Nadia|3|23.560|88.310|0
+Uttar Kasthamahal|24 Paraganas South|3|22.135|88.402|0
+Uttar Rajarampur|24 Paraganas South|3|22.138|88.240|0
+Urel Chandpur|24 Paraganas South|3|22.220|88.400|0
+Uttarsitaram Pur|24 Paraganas South|3|21.631|88.408|0
+Uttara|North And Middle Andaman|29|12.615|92.909|1
+Uttar Mendabari|Alipurduar|3|26.680|89.360|0
+Uttar Daribash|Coochbehar|3|26.330|88.860|0
+Ulladabri|Jalpaiguri|3|26.540|88.800|0
+Umari Ganeshpur|Sitapur|7|27.532|80.837|1
+Unurkha|Sultanpur|7|26.149|82.551|0
+Ugharpur Bhatpura|Sultanpur|7|26.256|82.077|0
+Ugharpur|Sultanpur|7|26.348|82.387|0
+Unchgaon|Amethi|7|26.069|82.510|0
+Ujjwal Pur|Chamoli|21|30.277|79.382|1
+Uchhola|Rudra Prayag|21|30.484|79.463|0
+Umatta Chatti|Chamoli|21|30.638|79.453|0
+Ubhreau|Dehradun|21|30.795|77.848|0
+Unchakote|Nainital|21|29.740|80.340|0
+Uziyari|Pauri Garhwal|21|30.147|78.775|0
+Uchhaiti|Pithoragarh|21|30.099|80.288|0
+Uncha|Auraiya|7|26.569|79.420|0
+Uldan|Jhansi|7|25.251|79.062|0
+Umariya|Lalitpur|7|24.580|78.420|1
+Usneedha|Firozabad|7|24.215|79.365|0
+Udhar|Mathura|7|27.470|77.690|0
+Uruwa|Prayagraj|7|25.453|81.827|0
+Udhinbuzurg|Kaushambi|7|25.436|81.846|0
+Umariasari|Prayagraj|7|25.436|81.846|0
+Ukraon|Ghazipur|7|25.576|83.573|1
+Utrauli|Ghazipur|7|25.576|83.573|1
+Usari Khamaria|Mirzapur|7|24.903|82.946|0
+Umari Kotila|Pratapgarh|7|21.656|81.555|0
+Uri Ka Dih|Pratapgarh|7|21.255|81.647|0
+Uranipuram|Thanjavur|4|10.490|79.200|0
+Ujarai|Agra|7|27.087|77.875|0
+Undera|Agra|7|27.072|77.705|0
+Umri|Aligarh|7|27.897|78.088|0
+Ukhlana|Aligarh|7|27.983|78.171|0
+Utwara|Aligarh|7|27.910|77.956|0
+Utrouly|Bulandshahr|7|28.407|77.850|0
+Uamrara|Bulandshahr|7|28.159|78.297|0
+Ubhai Asadnagar|Etah|7|27.420|79.210|0
+Unjanai|Sivaganga|4|10.024|78.822|0
+Urmelalagian|Tenkasi|4|9.009|77.334|0
+Urappanur|Madurai|4|9.858|77.991|0
+Urapuli|Ramanathapuram|4|9.580|78.550|0
+Udayathur|Tirunelveli|4|8.259|77.720|0
+Uyarathukudiyiruppu|Tuticorin|4|8.367|77.988|0
+Uppidamangalam|Karur|4|10.900|78.160|0
+Umari|Hamirpur|7|25.710|79.926|0
+Ugarpur|Farrukhabad|7|27.370|79.577|1
+Usri|Kanpur Dehat|7|26.712|79.754|0
+Unnwa|Unnao|7|26.955|80.459|0
+Udhauli|Barabanki|7|26.932|81.202|0
+Udharna|Ayodhya|7|26.363|82.271|0
+Ukhlinawada|Shahjahanpur|7|27.884|79.912|0
+Urra Bazar|Bahraich|7|28.052|81.333|0
+Ubhaon|Ballia|7|26.160|83.850|0
+Uchera|Ballia|7|25.860|83.840|0
+Ujjarpar|Gorakhpur|7|26.674|83.358|1
+Unaula|Gorakhpur|7|26.829|83.529|0
+Ugapur|Bhadohi|7|25.390|82.560|0
+Uchetha|Bhadohi|7|25.340|82.580|0
+Udaipur|Bijnor|7|29.164|78.375|1
+Uchawal|Hardoi|7|27.566|80.116|0
+Uncha Gaon|Hardoi|7|27.269|79.839|0
+Umari Kalan|Moradabad|7|29.061|78.627|0
+Umri Sabzi Pur|Moradabad|7|28.842|78.770|1
+Umahikalan|Saharanpur|7|29.856|77.431|0
+Upper Pendam|Pakyong|34|27.210|88.510|0
+Usha Haranhat|Dinajpur Dakshin|3|25.360|88.520|0
+Uttarramnagar|Purba Bardhaman|3|23.580|87.630|0
+Urdhabpur|Medinipur East|3|21.883|87.611|0
+Udbadal|Medinipur East|3|22.009|87.701|0
+Uchudiha|Medinipur West|3|22.005|87.305|0
+Ururi|Medinipur East|3|22.055|87.714|0
+Udaypur|Hooghly|3|22.710|87.860|0
+Uchitpur|Medinipur West|3|22.223|87.562|0
+Uriasai|Medinipur West|3|22.639|87.498|0
+Umreth|Chhindwara|9|22.118|79.332|0
+Un S.O (West Nimar)|Khargone|9|21.826|75.614|0
+Ujjain Madhonagar|Ujjain|9|23.179|75.785|0
+UJJAIN NAYAPURA|Ujjain|9|23.181|75.783|0
+Umbarde|Sindhudurg|0|16.542|73.704|0
+Ulhasnagar 2|Thane|0|19.232|73.162|0
+Ulhasnagar 4|Thane|0|19.211|73.158|0
+Uttan|Thane|0|19.282|72.786|0
+Umrana|Nashik|0|20.554|74.512|0
+Udgirganj|Latur|0|18.371|77.135|0
+Umsning|Ri Bhoi|28|26.037|92.084|0
+Uttaravalli|Vizianagaram|14|18.459|83.477|0
+Urlam|Srikakulam|14|18.434|83.985|0
+Udakishunganj|Madhepura|10|25.560|86.470|0
+Utkal University|Khordha|13|20.300|85.839|0
+Udala Bazar|Mayurbhanj|13|21.588|86.552|0
+Upreda|Bhilwara|8|25.600|74.748|0
+Umar|Bundi|8|26.166|75.481|0
+Udaipur Naya Sarafa|Udaipur|8|24.581|73.691|0
+Udyog Vihar|Ganganagar|8|29.904|73.880|0
+Urapakkam|Chengalpattu|4|12.869|80.081|0
+Uttukottai|Thiruvallur|4|13.200|79.530|0
+Ugarkhurd|Belagavi|2|16.650|74.819|0
+Uppinabetageri|Dharwad|2|15.615|75.011|0
+Uddeboranahalli|Chikkamagaluru|2|13.397|75.889|0
+University Campus S.O (Mysuru)|Mysuru|2|12.313|76.613|0
+Ujire|Dakshina Kannada|2|12.997|75.328|0
+Ulavi|Shivamogga|2|13.959|75.587|0
+Udupi Courts|Udupi|2|13.335|74.749|0
+Udyogamandal|Ernakulam|19|10.074|76.300|0
+Udumbanchola|Idukki|19|9.903|77.176|0
+Upputhara|Idukki|19|9.701|77.022|0
+Udma|Kasaragod|19|12.445|75.025|0
+University S.O (Bhopal)|Bhopal|9|23.210|77.440|0
+Urdu Bazar|Gorakhpur|7|26.744|83.355|0
+Umarda|Kannauj|7|26.858|79.000|0
+UPSS Mill|Ambedkar Nagar|7|26.468|82.692|0
+Uttarkashi Collectorate|Uttar Kashi|21|30.375|78.430|0
+Usthi|24 Paraganas South|3|22.254|88.306|0
+U C Danga|Paschim Bardhaman|3|22.692|86.954|0
+Ukhra|Paschim Bardhaman|3|23.650|87.246|0
+Uttarpara Bazar|Hooghly|3|22.655|88.348|0
+Uluberia|Howrah|3|22.469|88.114|0
+Uppilipalayam|Coimbatore|4|11.007|77.023|0
+Uthappanayakanur|Madurai|4|10.036|77.796|0
+Uppliapuram|Tiruchirappalli|4|11.290|78.590|0
+Ulkottai|Ariyalur|4|11.190|79.430|0
+Ulundurpet|Kallakurichi|4|11.692|79.291|0
+Upperkot|Aligarh|7|27.880|78.066|0
+University|Prayagraj|7|25.467|81.859|0
+Usia|Ghazipur|7|25.430|83.706|0
+Urla|Raipur|20|19.600|81.510|1
+Udyog Bhawan|New Delhi|1|28.611|77.213|0
+Urja Nagar|Bharuch|5|21.834|73.111|0
+Uchana|Jind|12|29.470|76.181|0
+Uppal Camp|Jogulamba Gadwal|6|15.982|77.691|0
+Udegolam|Anantapur|14|14.684|76.882|0
+Uppu Lingapur|Medak|6|17.929|78.362|0
+Uthloor|Medak|6|18.061|77.943|0
+Uppalancha|Nalgonda|6|17.354|79.318|0
+Udithyala|Mahabubnagar|6|16.754|77.919|1
+Uttaraspalli|Ranga Reddy|6|17.295|78.486|1
+Urkonda|Nagarkurnool|6|16.443|78.360|1
+Ulpara|Nagarkurnool|6|16.443|78.360|1
+Uppalpahad|Nagarkurnool|6|16.443|78.360|1
+UDUTHA GUDEM|Hanumakonda|6|17.993|79.558|1
+Uddemarri|Medchal Malkajgiri|6|17.503|78.538|1
+Unthakallu|Anantapur|14|15.060|76.590|0
+Uravakonda (Bus Stand)|Anantapur|14|15.535|77.471|0
+Uppudi|Konaseema|14|16.780|81.966|1
+Uppangala|Kakinada|14|16.749|82.190|0
+Udaipur|Rohtas|10|24.629|83.920|0
+Ulnar|Raipur|20|19.920|82.610|0
+Usoor|Raipur|20|18.480|80.740|0
+Uskewaya|Na|36|19.268|80.991|1
+USKALED|Raipur|20|18.765|80.502|0
+Udkuda|Raipur|20|19.600|81.510|1
+Useli|Kondagaon|20|20.100|81.160|0
+Uperkamta|Na|36|20.060|81.256|0
+Umarkhohi|Gaurella Pendra Marwahi|20|22.642|82.045|0
+Utarda|Korba|20|22.262|82.492|0
+Umarpur Diar|Buxar|10|25.596|83.999|0
+Utrawan|Gaya|10|24.624|84.944|0
+Uppinivalasa|Srikakulam|14|18.288|83.900|0
+Umru|Nagaon|17|25.921|92.534|0
+Uttar Borbil|Karbi Anglong|17|25.841|93.425|0
+Ulukunchi|West Karbi Anglong|17|26.350|92.692|0
+Umswai|West Karbi Anglong|17|26.350|92.692|0
+Udmari|Nagaon|17|26.416|92.840|0
+Upartala|Goalpara|17|26.028|90.463|1
+Utukur|Spsr Nellore|14|14.131|79.672|0
+Uppalamarthy|Tirupati|14|13.930|80.044|0
+Undavalli|Guntur|14|16.496|80.580|0
+Ulvanoor|Bhadradri Kothagudem|6|17.609|80.705|0
+Uruturu|Krishna|14|16.403|80.915|1
+Unnava|Palnadu|14|16.177|80.276|0
+Umednagar|Hailakandi|17|24.560|92.640|0
+Umarpur|Karimganj|17|24.870|92.560|0
+Upper Panbari|Sonitpur|17|26.830|92.490|0
+Urahiloga|Sonitpur|17|26.909|92.653|0
+Usarahi Deodha|Madhubani|10|26.589|86.136|0
+Ushri Chandpura|Saran|10|26.073|84.884|0
+Uttarabrahmanapalle|Chittoor|14|14.156|77.925|0
+Ugranapalle|Chittoor|14|13.354|79.022|1
+Ukkayapalle|Y.S.R.|14|14.483|78.849|0
+Ubicherla|Sri Sathya Sai|14|14.117|77.671|1
+Udumulapadu|Nandyal|14|15.420|78.456|1
+Ungaralagundla|Nandyal|14|15.420|78.456|1
+Udumalpuram|Nandyal|14|15.420|78.456|1
+Urutur|Y.S.R.|14|14.577|78.501|0
+Udumpur|Mancherial|6|19.119|78.999|0
+Undiyal|Mahabubnagar|6|16.375|77.775|0
+Uppal|Jogulamba Gadwal|6|15.951|77.841|0
+Urta|Simdega|18|22.615|84.496|0
+Urugutu|Ranchi|18|22.921|84.983|0
+Upper Bahiyar|Deoghar|18|24.253|86.609|0
+Udukunte|Ramanagara|2|13.130|77.240|0
+Ugargol|Belagavi|2|15.750|75.170|0
+Ubbalagandi|Na|36|19.268|80.991|1
+Udegolam|Ballari|2|15.525|76.813|0
+Upparagere|Vijaynagar|2|14.793|75.982|0
+Uramma Temple|Vijaynagar|2|14.906|76.383|0
+Umarwada|Bharuch|5|21.581|72.975|0
+Uchhad|Bharuch|5|22.107|72.867|0
+Umra|Bharuch|5|22.088|72.790|0
+Uchedia|Bharuch|5|21.707|73.120|0
+Undra|Kheda|5|22.700|72.988|1
+Undach Luhar Falia|Navsari|5|20.750|72.990|0
+Umbhrat|Navsari|5|21.020|72.740|0
+Uppli Kothi|Kangra|26|32.100|76.269|0
+Udbal|Bidar|2|17.907|77.343|1
+Ukkali|Vijayapura|2|16.725|75.883|0
+Udamkal|Koppal|2|15.479|76.439|0
+Ullagaddi Khanapur|Belagavi|2|16.169|74.506|0
+Uppunashi|Haveri|2|14.722|75.265|0
+Ulware|Uttara Kannada|2|14.598|74.366|0
+Udbal|Raichur|2|15.940|76.830|0
+Uppaldoddi|Raichur|2|15.813|76.631|0
+Udamgal|Raichur|2|16.117|77.337|0
+Udugere|Chikkamagaluru|2|13.590|76.195|0
+Udbur|Mysuru|2|12.308|76.637|1
+Udigala|Chamarajanagara|2|12.047|77.110|1
+Uli|Dakshina Kannada|2|12.886|75.174|0
+Umblebylu|Shivamogga|2|13.760|75.570|0
+Udan|Gandhinagar|5|23.300|72.900|0
+Untva|Mahesana|5|23.324|72.364|0
+Upera|Mahesana|5|23.833|72.501|0
+Undra|Patan|5|15.593|73.482|0
+Unchha|Sabar Kantha|5|23.398|72.874|0
+Uchaiya|Amreli|5|20.957|71.463|0
+Umbari|Gir Somnath|5|20.894|70.530|0
+Umaiya|Kachchh|5|23.586|70.760|0
+Undoth|Kachchh|5|22.989|69.207|0
+Umbharia|Surat|5|21.200|72.820|0
+Uchad|Narmada|5|21.679|73.565|1
+Unada|Chhotaudepur|5|15.593|73.240|0
+Umarsadi|Valsad|5|20.526|72.894|0
+UDAIPUR|Ambala|12|30.388|76.811|0
+Ugala|Ambala|12|30.378|76.777|0
+Umarwas|Bhiwani|12|28.636|75.943|0
+Uchana Khrud|Jind|12|29.475|76.191|1
+Untla|Panipat|12|29.393|76.900|1
+Usribod|Rajnandgaon|20|21.017|81.078|0
+Ukai|Jashpur|20|23.201|83.871|0
+Ujanwada|Banas Kantha|5|24.010|71.610|0
+Ughroj|Ahmadabad|5|23.240|72.540|0
+Urran Hall|Anantnag|15|33.805|75.134|1
+Urma|Dhanbad|18|23.732|86.669|0
+Ulgada|Bokaro|18|24.430|85.520|0
+Urimari|Hazaribagh|18|23.854|85.217|0
+Udumbanthala|Kasaragod|19|12.107|75.176|0
+Uppilakai|Kasaragod|19|12.279|75.124|0
+Udinur|Kasaragod|19|12.161|75.163|0
+Ullody|Kasaragod|19|12.563|75.050|0
+Ullanam|Malappuram|19|11.050|75.861|0
+Ullanam North|Malappuram|19|11.050|75.862|0
+Umari|Chhatarpur|9|24.832|79.920|0
+Umaria|Betul|9|21.837|77.923|1
+Utari|Betul|9|21.784|77.369|0
+Umradi|Chhindwara|9|22.255|78.537|0
+Umardoh|Chhindwara|9|22.033|78.529|0
+Uchat|Palghar|0|19.523|73.099|0
+Umrale|Palghar|0|19.424|72.797|0
+Ujjaini|Palghar|0|19.787|73.250|0
+Udapur|Amravati|0|21.420|78.340|0
+Umali|Buldhana|0|20.802|76.242|0
+Uparwahi|Chandrapur|0|19.716|79.220|0
+Udera|Gadchiroli|0|19.818|79.809|0
+Uradi|Gadchiroli|0|20.491|80.201|0
+Umri|Nagpur|0|21.152|79.080|1
+Umar|Neemuch|9|24.864|75.132|0
+Ublet|Alirajpur|9|22.153|74.310|1
+Udaigarh R.S.|Jhabua|9|22.777|74.590|1
+Ugli|Shajapur|9|23.455|76.809|0
+Undai|Shajapur|9|23.485|76.757|0
+Undasa|Ujjain|9|23.225|75.833|0
+Umri Kala|Shivpuri|9|25.290|78.030|0
+Urwa|Gwalior|9|26.191|78.164|0
+Uprai|Datia|9|25.740|78.415|0
+Ukhali|Hingoli|0|19.449|76.887|0
+Uchiwa Wangban|Kakching|24|24.602|93.908|0
+Utlou|Bishnupur|24|24.734|93.857|0
+Ujan Ghaniamara|Sepahijala|25|23.492|91.279|1
+Urmai|Sepahijala|25|23.492|91.279|1
+Upper Gai|Papum Pare|31|27.145|93.261|0
+Umri|Wardha|0|21.155|78.474|0
+Umri Kap|Yavatmal|0|19.956|78.113|0
+Umarsara|Yavatmal|0|20.394|78.129|0
+Udhat|Pune|0|18.061|74.688|0
+Utroli|Pune|0|18.134|73.862|0
+Uravade|Pune|0|18.486|73.675|0
+Umarkanchan|Satara|0|17.217|73.911|0
+Udtare|Satara|0|17.834|73.953|0
+Ukkalgaon|Ahmednagar|0|19.561|74.623|0
+Umbargaon|Ahmednagar|0|19.578|74.681|0
+Usthal Dumala|Ahmednagar|0|19.482|74.926|0
+Umarge|Solapur|0|17.521|76.201|0
+Ule|Solapur|0|17.683|75.895|0
+Ullur|Udupi|2|13.629|74.899|0
+Uppinakudru|Udupi|2|13.661|74.686|0
+Uthimoodu|Pathanamthitta|19|9.330|76.790|0
+Urukari|Alappuzha|19|9.330|76.452|1
+Urdhan|Chhindwara|9|22.187|78.846|1
+Ubhegaon|Chhindwara|9|21.891|78.998|0
+Uman|Harda|9|22.330|77.090|1
+Urdon|Hoshangabad|9|22.706|77.767|1
+Udaypura|Sagar|9|23.731|79.149|0
+Urtan|Anuppur|9|23.320|81.980|0
+Ukarha|Sidhi|9|24.190|81.750|0
+Udaigiri|Raisen|9|23.252|78.233|1
+Uadaigiri|Vidisha|9|23.927|77.806|1
+Undangaon|Aurangabad|0|20.300|75.650|0
+Umri|Beed|0|19.059|76.293|0
+Upali|Beed|0|18.957|76.133|0
+Uchande|Jalgaon|0|21.086|76.026|0
+Udhali|Jalgaon|0|20.882|75.250|1
+Undirwadi|Nashik|0|19.986|74.549|0
+Unakdev|Nanded|0|19.856|78.249|0
+Umara|Nanded|0|19.200|77.400|0
+Umbarpada|Nashik|0|20.573|73.588|0
+Usturi|Latur|0|18.129|76.750|0
+Ujlamb|Latur|0|18.419|76.842|0
+Ukhali B.O GANGAKHED|Parbhani|0|18.893|76.624|0
+Umari Kalan|Sheopur|9|25.859|77.245|0
+Udhotpura (S.Baroda So)|Sheopur|9|25.441|76.585|0
+Umbarghar|Ratnagiri|0|17.593|73.162|0
+Umrath|Ratnagiri|0|17.338|73.248|0
+Udhale Budruk|Ratnagiri|0|17.837|73.404|0
+Ubhale|Ratnagiri|0|17.533|73.517|0
+Upale|Sindhudurg|0|16.610|73.770|0
+Underi|Raigad|0|17.969|73.388|0
+Udhonangal|Amritsar|11|31.670|75.230|0
+Usman|Tarn Taran|11|31.378|75.000|0
+Ucha|Jalandhar|11|31.388|75.246|0
+UMREWAL|Jalandhar|11|31.322|75.617|1
+Uppal Bhupa|Jalandhar|11|31.527|75.807|0
+Uppar Dakarapanka|Gajapati|13|18.983|84.168|1
+Uditnarayanpur|Kalahandi|13|19.953|83.144|0
+Udeypur|Kalahandi|13|19.973|83.223|0
+Uchhula|Kalahandi|13|19.900|82.952|1
+Urladani|Kalahandi|13|20.147|83.621|0
+Undrukonda|Malkangiri|13|18.650|83.158|0
+Udupa|Malkangiri|13|18.230|82.058|1
+Upperkutinga|Koraput|13|19.058|83.103|0
+Uapuchi|Rayagada|13|19.251|83.641|1
+Uden|Boudh|13|20.787|84.271|1
+Uma|Boudh|13|20.787|84.271|1
+Uttar Gakulnagar|Khowai|25|23.979|91.596|1
+Umshru|Ri Bhoi|28|25.952|91.554|0
+Umtngar|Ri Bhoi|28|25.813|91.707|0
+Umkrem|West Khasi Hills|28|25.600|91.028|1
+Umthlong|West Khasi Hills|28|25.600|91.028|1
+Umdihar|Ri Bhoi|28|25.897|91.902|1
+Umyap|West Khasi Hills|28|25.600|91.028|1
+Umsiej|West Jaintia Hills|28|25.679|91.360|0
+Umniuh Tmar|East Khasi Hills|28|25.574|91.879|1
+Umktieh|Ri Bhoi|28|25.897|91.902|1
+Umtngam|Ri Bhoi|28|25.767|92.130|0
+Upper Dosogre|South Garo Hills|28|25.265|90.634|0
+Udayganjapatna|Baleshwar|13|21.654|87.440|0
+Upla Hat|Baleshwar|13|21.754|87.441|0
+Uttaran|Cuttack|13|20.241|86.049|0
+Urali|Cuttack|13|20.421|85.897|0
+Udranga|Jajapur|13|20.790|86.417|0
+Udaypur|Jajapur|13|20.741|86.303|0
+Uchapada|Cuttack|13|20.949|86.517|0
+Umbilickampatti|Salem|4|11.903|78.110|0
+Uthandiyur|Erode|4|11.476|77.180|0
+Ulliyakottai|Dindigul|4|10.660|78.070|0
+Umaithalaivanpatti|Tenkasi|4|9.189|77.573|0
+Usilangulam|Sivaganga|4|9.750|78.670|0
+Uruvati|Sivaganga|4|9.820|78.730|0
+U.Ammapatti|Theni|4|9.792|77.750|0
+Uppukottai|Theni|4|9.961|77.422|0
+Uralvoimozhi|Tirunelveli|4|8.214|77.636|0
+Umareddiyur|Erode|4|11.633|77.732|0
+Ullukurukki|Krishnagiri|4|12.591|77.830|0
+Unjapalayam|Namakkal|4|11.158|78.029|0
+Upper Aliyar Dam|Coimbatore|4|11.018|76.983|1
+Urulikkal|Coimbatore|4|11.018|76.983|1
+Udayarpalayam|Salem|4|11.442|78.487|0
+Unkroond|Dausa|8|26.761|75.878|0
+Urden|Karauli|8|26.787|76.830|0
+Uttarlai Mines|Barmer|8|25.813|71.483|0
+Udasar Bidawtan|Churu|8|28.495|74.912|1
+Untawalia|Churu|8|28.495|74.912|1
+Ureeka|Jhunjhunu|8|28.360|75.906|0
+Ukundara|Jagatsinghapur|13|20.306|86.049|0
+Uttarkul|Cuttack|13|20.390|86.231|0
+Ukam|Mayurbhanj|13|21.812|86.714|1
+Uparbeda|Mayurbhanj|13|21.812|86.714|1
+Upper Barahakamuda|Mayurbhanj|13|21.812|86.714|1
+Uparjhar|Balangir|13|20.588|83.497|0
+Urduna|Bargarh|13|21.797|83.592|0
+Uchakapat|Sambalpur|13|22.083|84.358|0
+Unthwaliya|Nagaur|8|28.235|75.022|0
+Uplagarh|Sirohi|8|24.450|72.852|0
+Untakheda|Pratapgarh|8|24.190|74.634|0
+Undwa|Chittorgarh|8|24.824|74.567|1
+Upreda|Chittorgarh|8|25.067|74.388|0
+Udaipura|Banswara|8|23.415|74.235|0
+Underda|Dungarpur|8|23.909|73.826|0
+Uniara Khurd|Tonk|8|26.155|75.213|0
+Usar|Rajsamand|8|25.000|73.590|0
+Unwas|Rajsamand|8|24.880|73.720|0
+Umaramines|Udaipur|8|24.520|73.780|0
+Uthnol|Rajsamand|8|24.910|73.880|0
+Ugamna Kotra|Udaipur|8|24.090|73.740|0
+Umren|Alwar|8|27.500|76.569|0
+Udaipur|Kanpur Nagar|7|26.321|80.274|0
+Umri|Kanpur Nagar|7|26.215|80.272|0
+Unchgaon Sani|Unnao|7|26.435|80.677|0
+Udshah|Unnao|7|26.803|80.393|0
+Ukhari|Barabanki|7|27.044|81.172|0
+Umrawal Kirsia|Barabanki|7|26.617|81.380|0
+Umrawan|Ambedkar Nagar|7|26.434|82.327|0
+Udaipur|Ambedkar Nagar|7|26.434|82.683|1
+Urwa Vaish|Ayodhya|7|26.773|82.144|0
+Utrethu|Ambedkar Nagar|7|26.596|82.477|0
+Usarana|Lucknow|7|27.081|80.897|0
+Utrawan|Lucknow|7|26.562|81.030|0
+Utrethia|Lucknow|7|26.776|80.944|0
+Usroo|Rae Bareli|7|26.210|81.170|1
+Utragauri|Rae Bareli|7|26.210|81.170|1
+Umapur Gana Patti|Amethi|7|26.152|81.770|0
+Ujrar|Almora|21|29.643|79.432|0
+U Agaram|Cuddalore|4|11.540|79.400|0
+Udaipura|Lalitpur|7|24.580|78.420|1
+Udanpur|Jalaun|7|26.121|79.749|0
+Urmura|Firozabad|7|24.111|78.112|0
+Ujhaiya Fakirpur|Mainpuri|7|27.126|78.126|0
+Uncha Islamabad|Mainpuri|7|27.855|78.455|0
+Usfar|Mathura|7|27.470|77.690|0
+Udamanda|Chamoli|21|30.322|79.195|0
+Umedpur|Dehradun|21|30.136|78.032|0
+Uttarsia|Udam Singh Nagar|21|28.910|79.510|0
+Utinda|Pauri Garhwal|21|29.999|78.579|0
+Ufalda|Pauri Garhwal|21|30.197|78.804|0
+Udiyari|Pithoragarh|21|29.819|80.037|0
+Uttaron|Uttar Kashi|21|30.929|78.475|0
+Uttar Malikanghumti|24 Paraganas North|3|22.240|89.020|0
+Ushardihi|Birbhum|3|23.618|87.585|0
+Uttar Ramna|Murshidabad|3|24.274|87.851|0
+Ughaiti|Budaun|7|28.228|78.808|0
+Urena|Budaun|7|28.264|79.062|0
+Uncha Gaon|Moradabad|7|28.842|78.771|0
+Unchagaon|Rampur|7|28.610|79.160|0
+Udmawala|Rampur|7|28.971|78.940|0
+Uncha Gaon|Shamli|7|29.356|77.225|0
+Umrikalan|Saharanpur|7|29.799|77.526|0
+Udiawan|Azamgarh|7|25.950|82.650|1
+Urdiha|Azamgarh|7|25.950|82.650|1
+Usari Khurd|Mau|7|25.840|83.850|0
+Undura|Mau|7|26.120|83.140|0
+Umaria|Bahraich|7|27.854|81.522|0
+Ura|Purba Bardhaman|3|23.320|87.720|0
+Untia|Purba Bardhaman|3|23.340|88.080|0
+Ukhra Sarangpur|Purba Bardhaman|3|23.520|88.280|0
+Uttar Ranibarh|Medinipur West|3|21.922|87.299|0
+Uttar Amtalia|Medinipur East|3|21.867|87.834|0
+Uttar Asda|Medinipur West|3|21.926|87.476|0
+Udang|Howrah|3|22.575|88.140|1
+Uttar Batora|Howrah|3|22.591|87.867|0
+Uttar Jharpardah|Howrah|3|22.643|88.219|0
+Uttar Dumurkhola|Medinipur West|3|22.279|87.234|0
+Uttar Eral|Medinipur West|3|22.384|87.745|0
+Uparbatri|Purulia|3|23.403|86.112|0
+Uttarmechogram|Medinipur East|3|22.404|87.718|0
+Umariya Bazar|Sant Kabeer Nagar|7|26.055|83.017|0
+Umariya Pandey|Sant Kabeer Nagar|7|26.055|83.017|0
+Utrawal|Sant Kabeer Nagar|7|26.790|83.076|0
+Ushara Shahid|Basti|7|26.887|82.890|0
+Udhopur|Deoria|7|26.730|83.290|0
+Utraula Bazar|Balrampur|7|27.320|82.418|0
+Umrapur Chauhan|Gonda|7|27.003|81.955|0
+Uchagaon|Gorakhpur|7|26.397|83.304|0
+Uncha|Kannauj|7|27.117|79.729|0
+Unchdeeh|Prayagraj|7|25.259|82.043|0
+Ulda|Prayagraj|7|25.436|81.846|0
+Umari|Fatehpur|7|25.917|80.798|0
+Utraon|Prayagraj|7|25.496|81.933|0
+Umarganj Nariaon|Ghazipur|7|25.576|83.573|1
+Unchdih|Jaunpur|7|26.080|82.500|0
+Umarha|Bhadohi|7|25.261|82.614|0
+Ushawan|Budaun|7|27.811|79.352|0
+Ulashi|Nadia|3|23.301|88.687|0
+Uttar Raipur|24 Paraganas South|3|22.469|88.199|0
+Uttarpatkapara|Alipurduar|3|26.530|89.440|0
+Uttar Ambari|Coochbehar|3|26.315|89.340|1
+Udaigram|Darjeeling|3|27.036|88.133|0
+Uttar Mahadipur|Maldah|3|25.289|88.384|0
+Upper Khamdong|Pakyong|34|27.170|88.660|0
+Uttar Karanji|Dinajpur Dakshin|3|25.360|88.520|0
+Unara Jambedia|Bankura|3|23.456|87.274|0
+Uliara|Bankura|3|23.080|87.329|0
+Ukhradihi|Bankura|3|23.393|87.107|0
+Uthiramadankudiyiruppu|Tuticorin|4|8.392|77.997|0
+Uthamacholamangalam|Cuddalore|4|11.410|79.750|0
+Udayargudi|Cuddalore|4|11.290|79.560|0
+Umamaheswarapuram|Thanjavur|4|10.990|79.420|0
+Ubayavedanthapuram|Thiruvarur|4|10.930|79.710|0
+Unaiyur|Tiruchirappalli|4|10.200|78.780|0
+Uthamaseri|Tiruchirappalli|4|10.840|78.780|0
+Ullikadai|Thanjavur|4|10.930|79.200|0
+Udagamandalam|The Nilgiris|4|11.413|76.703|0
+Udamalpet|Tiruppur|4|10.585|77.246|0
+UPPAL|Medchal Malkajgiri|6|17.403|78.562|0
+Utkur|Narayanpet|6|16.652|77.516|0
+U.G.C.Works|Krishna|14|16.286|81.221|0
+Udayagiri S.O (Nellore)|Spsr Nellore|14|14.775|79.545|0
+Uppalapadu (K)|Prakasam|14|15.513|79.511|1
+Uppalapadu (P)|Prakasam|14|15.570|79.744|0
+Ukkunagaram|Visakhapatanam|14|17.657|83.149|0
+Udayan Vihar|Kamrup Metro|17|26.165|91.835|0
+Ullao|Begusarai|10|25.417|86.129|0
+Ujwal Nagar SO Bilaspur|Bilaspur|20|22.135|82.318|0
+Union Public Service Commission|New Delhi|1|28.623|77.213|0
+Unava Balva|Gandhinagar|5|23.348|72.658|0
+Unjha Umiya Mataji|Mahesana|5|23.802|72.397|0
+Umedgadh|Sabar Kantha|5|23.816|72.926|0
+UTCL Kovaya|Amreli|5|21.395|71.127|0
+Uchchhal|Tapi|5|21.168|73.370|0
+Undel|Anand|5|22.559|72.964|0
+Unai|Navsari|5|20.850|73.340|0
+Utran Power House|Surat|5|21.198|72.834|0
+Udvada|Valsad|5|20.487|72.868|0
+Umargam IE|Valsad|5|20.165|72.773|0
+Umargam|Valsad|5|20.196|72.750|0
+Udaipur SO HP Circle|Lahul And Spiti|26|32.726|76.662|0
+Udaypura|Bengaluru Urban|2|12.823|77.514|0
+Udyambag|Belagavi|2|15.815|74.492|0
+Urdigere|Tumakuru|2|13.343|77.231|0
+Uchila|Udupi|2|13.196|74.752|0
+Unnikulam|Kozhikode|19|11.433|75.903|0
+Ukwa|Balaghat|9|21.813|80.184|0
+Ujjain Kothi|Ujjain|9|23.166|75.811|0
+Ujjain Vikram University|Ujjain|9|23.168|75.802|0
+Umri S.O (Bhind|Bhind|9|26.556|78.780|0
+Uttur|Kolhapur|0|16.240|74.261|0
+Umadi|Sangli|0|17.255|75.596|0
+Usha Nagar|Mumbai Suburban|0|19.150|72.942|0
+Ulhasnagar 1|Thane|0|19.238|73.159|0
+Umbarpada|Palghar|0|19.579|72.823|0
+Umred Bazar|Nagpur|0|20.858|79.325|0
+Upper Shirpur|Dhule|0|21.348|74.878|0
+Umri|Nanded|0|19.038|77.647|0
+Ukhrul|Ukhrul|24|25.109|94.359|0
+Uttarbahini|Bhadrak|13|20.984|86.574|1
+Ukhunda|Kendujhar|13|21.834|85.684|0
+Umerkote|Nabarangpur|13|19.659|82.221|0
+Ukkamba|Rayagada|13|19.303|83.774|0
+Urban Estate|Patiala|11|30.340|76.430|0
+Urban Estate SO Jalandhar|Jalandhar|11|31.298|75.595|0
+University Campus Nanak Nagri|Kapurthala|11|31.251|75.811|0
+Udyog Puri Kota|Kota|8|25.133|75.894|0
+Udaipur City|Udaipur|8|24.584|73.686|0
+Udaipur Macchala Magra|Udaipur|8|24.562|73.695|0
+Udaipur Rani Road|Udaipur|8|24.589|73.678|0
+Udaipur Shastri Circle|Udaipur|8|24.587|73.698|0
+Udaipur Surajpole|Udaipur|8|24.581|73.696|0
+Udaipur University Campus|Udaipur|8|24.596|73.734|0
+Udaibhan Ganj Dholpur|Dholpur|8|26.941|77.819|0
+Uttukuli Rs|Tiruppur|4|11.158|77.435|0
+Uttangarai|Krishnagiri|4|12.266|78.533|0
+Unnamalakada|Kanniyakumari|4|8.308|77.240|0
+Ulagampatti|Sivaganga|4|10.322|78.508|0
+Uthirakosamangai|Ramanathapuram|4|9.317|78.737|0
+Uthamapalayam West|Theni|4|9.816|77.333|0
+Ukkirankottai|Tirunelveli|4|8.910|77.601|0
+Uppathur|Virudhunagar|4|9.255|77.987|0
+Udayamarthandapuram|Thiruvarur|4|10.461|79.548|0
+Ugrasen Pur|Prayagraj|7|25.567|82.173|0
+Udairajganj|Siddharth Nagar|7|27.346|83.124|0
+UPG Camp|Lucknow|7|26.845|80.946|0
+Ultadanga|Kolkata|3|22.580|88.350|0
+Ukilpara|Nadia|3|22.454|88.338|0
+Ushagram|Paschim Bardhaman|3|23.677|86.995|0
+Uttarpara|Hooghly|3|22.655|88.348|0
+Uluberia RS|Howrah|3|22.470|88.095|0
+Utlapalli|Nalgonda|6|16.912|79.596|0
+Urlugonda|Suryapet|6|17.090|79.737|1
+Uggampalli|Mahabubabad|6|17.565|79.978|1
+Upparapalli|Hanumakonda|6|17.866|79.789|0
+UPPARAGUDEM|Mahabubabad|6|17.565|79.978|1
+Udiripikonda|Anantapur|14|14.721|77.400|1
+Ullikallu|Anantapur|14|15.450|77.600|0
+Uppalapadu|Prakasam|14|15.142|79.240|0
+UTNOOR|Kamareddy|6|18.410|78.272|0
+Uddavolu|Parvathipuram Manyam|14|18.761|83.632|1
+Utla|Alluri Sitharama Raju|14|17.384|81.944|0
+Ujari Sikathi|Kaimur (Bhabua)|10|25.074|83.639|0
+Ugahni|Rohtas|10|24.629|83.920|0
+Upari|Kaimur (Bhabua)|10|25.272|83.748|0
+Ufraul|Vaishali|10|25.674|85.211|0
+Udiyapal|Raipur|20|19.260|82.147|0
+Usapari|Na|36|19.036|81.059|0
+Upampali|Na|36|18.313|81.450|0
+Umargaon-A|Na|36|19.268|80.991|1
+Urandabeda|Kondagaon|20|19.204|81.934|0
+Usad|Gaurella Pendra Marwahi|20|23.061|82.122|0
+Uppalam|Srikakulam|14|18.883|84.583|0
+Uddangi|Vizianagaram|14|18.401|83.236|0
+Uttar Kulabali|Lakhimpur|17|27.450|95.010|0
+Udali No 1|Karbi Anglong|17|25.841|93.425|0
+Umcherra|West Karbi Anglong|17|25.679|93.380|0
+Uttar Garanjan|Nagaon|17|26.349|92.701|0
+Uriamghat|Golaghat|17|26.198|93.861|0
+Ujanitarani|Jorhat|17|26.265|94.076|0
+Udaypur|Sivasagar|17|27.127|94.740|0
+Unthu|Aurangabad|10|19.876|75.343|0
+Udhampur|Aurangabad|10|19.876|75.343|0
+Utli Bara|Gaya|10|24.624|84.944|0
+Ugaban|Sheikhpura|10|25.124|85.459|0
+Ujanbahbari|Barpeta|17|26.657|91.051|0
+Uzankupa|Hailakandi|17|24.080|92.150|0
+Uttar Krishnapur|Cachar|17|24.800|92.800|0
+Uttar Sonpur|Cachar|17|24.830|93.020|0
+Uriamguri|Sonitpur|17|26.695|92.854|0
+Ulubari|Sonitpur|17|26.621|92.799|0
+Ughra|Darbhanga|10|25.910|86.035|1
+Utukuru|Eluru|14|17.020|80.430|0
+Ulavapalli|Spsr Nellore|14|14.522|79.568|0
+Uggumudi|Tirupati|14|13.697|80.079|0
+UPPALA CHALAKA|Khammam|6|17.334|80.361|0
+Ullipalem|Krishna|14|16.403|80.915|1
+Undrapudi|Krishna|14|16.403|80.915|1
+Udjerla|Palnadu|14|16.219|79.753|0
+Udaipur|Samastipur|10|25.863|85.781|0
+Ushti|Saran|10|26.000|84.689|0
+Usribazar|Gopalganj|10|26.262|84.745|0
+Ukhai|Siwan|10|26.220|84.358|0
+Uruvoi Mallireddypalli|Sri Sathya Sai|14|14.117|77.671|1
+Upparahal|Kurnool|14|15.770|77.671|1
+Uppalapadu|Nandyal|14|15.420|78.456|1
+Uppaluru|Y.S.R.|14|14.596|78.397|0
+Uppaguntapalle|Y.S.R.|14|14.729|78.834|0
+Udavagandla|Y.S.R.|14|14.533|78.320|0
+Udayamanikyam|Tirupati|14|13.958|79.865|1
+Urandur|Tirupati|14|13.958|79.865|1
+Uppuluru|West Godavari|14|16.645|81.492|0
+Ullipittadorli|Kumuram Bheem Asifabad|6|19.233|79.239|0
+Uttanur|Jogulamba Gadwal|6|16.003|77.637|0
+Unchibita|West Singhbhum|18|22.676|85.629|0
+Unduda|West Singhbhum|18|22.375|85.193|0
+Uyyamballi|Ramanagara|2|12.387|77.397|0
+Udagatti|Bagalkot|2|16.185|75.696|0
+Udikeri|Belagavi|2|15.720|74.950|0
+Uchangidurga|Vijaynagar|2|14.565|76.053|0
+Uttangi|Vijaynagar|2|14.986|76.041|0
+Ukarda|Rajkot|5|22.457|70.609|0
+Untadi|Surendranagar|5|22.555|71.836|0
+Umarda|Surendranagar|5|22.599|71.371|0
+Umarkui|Tapi|5|20.960|73.282|0
+Umrakh|Surat|5|21.144|73.081|0
+Uber|Bharuch|5|22.130|72.803|0
+Umadhara|Bharuch|5|21.806|73.243|0
+Untvada|Anand|5|22.489|72.658|0
+Undach Vania Falia|Navsari|5|20.740|73.000|0
+Umarkui|Navsari|5|20.720|73.320|0
+Upsal|Navsari|5|20.780|73.320|0
+Uchvania|Dohad|5|22.840|74.243|0
+Undra|Mahisagar|5|23.142|73.481|0
+Udamnalli|Bidar|2|17.907|77.343|1
+Umaraj|Vijayapura|2|17.433|75.650|0
+Udgi|Kalaburagi|2|17.150|77.220|0
+Urkeri|Uttara Kannada|2|14.396|74.430|0
+Upponi|Uttara Kannada|2|14.242|74.592|0
+Upparnandihal|Raichur|2|16.030|76.340|0
+Ummachgi|Uttara Kannada|2|14.492|74.463|1
+Urtota|Uttara Kannada|2|14.492|74.463|1
+Uttameshwara|Chikkamagaluru|2|13.445|75.336|0
+Urai|Chamba|26|32.414|76.391|0
+Ustehar|Kangra|26|32.039|76.643|0
+Uttrapur|Kangra|26|31.915|76.599|0
+Urni|Kinnaur|26|31.483|78.086|0
+Utter Behni|Samba|15|32.622|75.004|0
+Udevara|Hassan|2|13.020|75.820|0
+Uchangi|Hassan|2|12.740|75.810|0
+Ullodu|Chikkaballapura|2|13.644|77.698|0
+Uginahalli|Mandya|2|12.535|76.870|1
+Ulaibettu|Dakshina Kannada|2|12.918|74.941|0
+Ukkalagere|Mysuru|2|12.308|76.637|1
+Ummathur|Chamarajanagara|2|12.047|77.110|1
+Uruvalu|Dakshina Kannada|2|12.879|75.272|0
+Udri|Shivamogga|2|14.440|75.150|0
+Untoorkatte|Shivamogga|2|13.660|75.180|0
+Usarwahi|Durg|20|21.908|80.846|0
+Uparwah|Rajnandgaon|20|21.097|81.030|0
+Ulakia|Surguja|20|22.692|83.488|0
+Uchbhitti|Raigarh|20|21.922|83.334|0
+Uparwara|Raipur|20|19.600|81.510|1
+Undai|Banas Kantha|5|24.032|71.634|0
+Undrana|Banas Kantha|5|24.423|71.783|0
+Udyanpur|Doda|15|33.141|75.473|1
+Uchaghana|Hazaribagh|18|23.993|85.789|0
+UTTRI KARMA|Bokaro|18|23.568|85.174|0
+Utari Road|Palamu|18|24.037|84.262|1
+Udaipura|Palamu|18|24.101|84.282|0
+Udaipur|Garhwa|18|24.188|83.808|1
+Umber|Surat|5|21.478|73.371|0
+Umarda|Surat|5|21.475|73.643|0
+Umathi|Chhotaudepur|5|15.593|74.065|0
+Uchapan|Chhotaudepur|5|15.593|73.586|0
+Utavali|Narmada|5|21.679|73.565|1
+Urad|Vadodara|5|15.590|73.160|0
+Umarkui|Dadra And Nagar Haveli|32|20.257|73.091|0
+Uttawar|Palwal|12|27.983|77.189|0
+Umedpura|Sirsa|12|29.546|74.975|1
+Udana|Karnal|12|29.396|76.961|0
+Urnai|Kurukshetra|12|29.981|76.589|0
+Ukhlod|Ahmadabad|5|23.220|72.040|0
+Undhai|Mahesana|5|23.818|72.728|0
+Upaliyasara|Patan|5|15.593|72.329|1
+Untarda|Arvalli|5|23.238|73.021|0
+Unchi Dhanal|Sabar Kantha|5|24.090|72.967|0
+Umaraia|Amreli|5|21.154|71.198|0
+Ukharla|Bhavnagar|5|21.634|72.129|0
+Ujalvav|Bhavnagar|5|21.902|71.731|0
+Usrad|Bhavnagar|5|21.746|71.936|0
+Untbet Shampar|Morbi|5|22.880|70.510|0
+Umrala|Jamnagar|5|22.030|70.300|0
+Ukkalgaon|Parbhani|0|19.264|76.498|0
+Umra|Parbhani|0|18.930|76.948|0
+Uchiwa|Kakching|24|24.602|93.908|0
+Uyumpok|Imphal East|24|24.930|94.046|0
+Ukha|Mon|27|26.418|94.935|0
+Ungma|Mokokchung|27|26.295|94.501|0
+Uttar Bharat Ch Nagar|South Tripura|25|23.541|91.492|1
+Udik|Upper Subansiri|31|28.309|94.195|0
+Upper Geram|Papum Pare|31|27.135|93.422|0
+Upper Dikal Mukh|Pakke Kessang|31|26.570|93.146|0
+Uppala Gate|Kasaragod|19|12.683|74.905|0
+Urangattiri|Malappuram|19|11.245|76.080|0
+Uppada|Malappuram|19|11.384|76.266|0
+Uruvachal|Kannur|19|11.900|75.580|0
+Udaipur|Mandla|9|22.941|80.456|1
+Urdmau|Chhatarpur|9|25.054|79.625|0
+Umari|Tikamgarh|9|24.882|79.050|1
+Uparakhas|Tikamgarh|9|25.281|78.886|0
+Umroli|Palghar|0|19.756|72.760|0
+Udhave|Palghar|0|20.116|72.919|0
+Utawali|Palghar|0|19.712|73.104|0
+Umara Shamshuddin|Washim|0|20.090|77.280|0
+Umari|Akola|0|20.720|77.030|0
+Umbarda Bazar|Washim|0|20.470|77.600|0
+Ural|Akola|0|20.810|76.830|0
+Udkhed|Amravati|0|21.280|77.890|0
+Ukali|Buldhana|0|20.151|76.568|0
+Umarpayali|Gondia|0|20.810|79.921|0
+Udasa|Nagpur|0|21.106|79.145|0
+Umaria Patan|Jabalpur|9|23.471|80.045|0
+Ubra|Katni|9|23.941|80.813|0
+Umaria Dhirha|Jabalpur|9|23.180|79.954|1
+Uchawad|Barwani|9|22.041|75.207|0
+Umarkot|Jhabua|9|22.777|74.590|1
+Umri|Rajgarh|9|23.595|76.837|0
+Udankhedi|Rajgarh|9|23.668|76.630|0
+Ujjainiya|Ujjain|9|23.290|75.871|0
+Ukawad|Guna|9|24.760|77.530|0
+Utila|Gwalior|9|26.162|78.334|0
+USHANAGAR COLONY|Bhind|9|26.564|78.774|0
+Udotgarh (Attair)|Bhind|9|26.727|78.523|0
+Ujjini|Tumakuru|2|12.872|77.033|0
+Uppur|Udupi|2|13.398|74.750|0
+Umbidi|Kottayam|19|9.513|76.613|0
+Ullanad|Kottayam|19|9.656|76.569|1
+Ulloor|Thiruvananthapuram|19|8.540|76.930|0
+Uriakode|Thiruvananthapuram|19|8.540|77.070|0
+Undari|Yavatmal|0|20.420|78.516|0
+Ukkhalgaon|Ahmednagar|0|18.900|74.750|0
+Umbare (Karkam )|Solapur|0|17.931|74.871|0
+Umbraj|Pune|0|19.218|74.020|0
+Udagi|Solapur|0|17.510|76.191|0
+Upale Dhumala|Solapur|0|18.112|75.906|0
+Umedpur|Solapur|0|17.683|75.895|0
+Umria|Narsinghpur|9|22.946|79.188|1
+Umri|Damoh|9|23.830|79.439|0
+Umariya Semra|Sagar|9|23.754|78.441|0
+Umria|Indore|9|22.718|75.836|1
+Udaynagar|Dewas|9|22.833|76.350|1
+Utawad|Dhar|9|22.623|75.326|0
+Upali|Aurangabad|0|20.300|75.650|0
+Undri|Beed|0|18.765|76.168|0
+Udane|Dhule|0|20.887|74.638|0
+Undirkhede|Jalgaon|0|20.852|75.083|0
+Upla (M)|Osmanabad|0|18.191|76.033|0
+Uloop|Osmanabad|0|18.450|75.676|0
+Umari|Parbhani|0|19.189|76.638|0
+Ujhaawl|Bhind|9|26.242|78.569|0
+Ucassiam|North Goa|30|15.528|73.834|1
+Udgaon|Kolhapur|0|16.685|74.251|1
+Undarwadi|Kolhapur|0|16.685|74.251|1
+Ukoli|Kolhapur|0|16.685|74.251|1
+Uchat|Ratnagiri|0|17.880|74.590|0
+Umare|Ratnagiri|0|16.992|73.295|0
+Ulwa|Raigad|0|18.990|73.110|0
+Urdan|Patiala|11|30.790|76.890|0
+Uddat Saidewala|Mansa|11|29.821|75.483|0
+Udhowali Khurd|Gurdaspur|11|31.950|75.030|0
+Udhopur|Jalandhar|11|31.241|75.627|0
+Umarpur Kalan|Jalandhar|11|31.527|75.807|0
+Udliyas|Bhilwara|8|25.392|74.804|0
+Umand|Chittorgarh|8|24.773|74.320|0
+Utunia|Deogarh|13|21.276|84.849|0
+Usta|Ganjam|13|19.609|84.458|0
+Udhra|Ganjam|13|19.889|84.656|0
+Ulikupa|Kalahandi|13|20.031|83.241|0
+Upperkanti|Koraput|13|18.950|83.111|0
+Uttarchebri|Khowai|25|23.979|91.596|1
+Ujan Sailenbari|North Tripura|25|24.379|92.165|1
+Um Latdoh|East Jaintia Hills|28|25.204|92.274|0
+Umden|Ri Bhoi|28|25.897|91.902|1
+Umrit|Ri Bhoi|28|25.897|91.902|1
+Umpdem|Ri Bhoi|28|25.689|91.777|0
+Umroi|Ri Bhoi|28|25.897|91.902|1
+Upper Bolsaldam|North Garo Hills|28|25.901|90.886|0
+Uppardiha|Baleshwar|13|21.547|86.675|0
+Udaypur|Puri|13|19.948|86.218|0
+Uaradha|Cuttack|13|20.232|86.015|0
+Uppilipalayam|Tiruppur|4|11.195|77.180|0
+Uthamanoor|Sivaganga|4|9.650|78.560|0
+Uthapuram|Madurai|4|9.879|77.714|0
+Uchankulam|Tirunelveli|4|8.716|77.405|0
+Uvari|Tirunelveli|4|8.282|77.886|0
+Urumankulam|Tirunelveli|4|8.305|77.813|0
+Umreh|Dholpur|8|26.615|77.566|0
+Umrend|Bharatpur|8|26.959|77.223|0
+Udawala|Dausa|8|26.739|76.124|0
+Ugariwas|Jaipur|8|26.859|75.402|0
+Uttarni|Barmer|8|25.870|71.819|0
+Undari Juni|Barmer|8|25.248|71.763|0
+Umarlai|Barmer|8|25.822|72.433|0
+Undu|Barmer|8|26.190|71.244|0
+Udsar|Bikaner|8|27.703|73.718|0
+Unamalai|Chengalpattu|4|12.510|79.885|0
+Udayarkoil|Thiruvallur|4|13.041|80.029|0
+Ukkal|Tiruvannamalai|4|12.962|80.199|0
+UnjanaiKavundampalayam|Namakkal|4|11.340|77.979|0
+Uralpatti|Tiruppur|4|10.973|77.454|1
+Udawat Nagar|Jaisalmer|8|27.012|71.919|0
+Utradabas|Hanumangarh|8|29.012|75.245|0
+Uthani Nuagaon|Mayurbhanj|13|21.843|86.679|0
+Udayapur|Nayagarh|13|20.110|85.150|1
+Urukela|Anugul|13|20.922|84.605|0
+Uchaabali|Jajapur|13|21.162|86.068|0
+Uchumadihi|Kendujhar|13|21.564|85.747|1
+Uttam|Bargarh|13|21.640|83.521|0
+Uchnarkhurd|Chittorgarh|8|24.799|74.365|0
+Unkliya|Chittorgarh|8|24.736|74.695|0
+Unhel Nagdev|Jhalawar|8|23.839|75.595|0
+Unhel|Jhalawar|8|23.820|75.590|0
+Ukalda|Kota|8|25.200|76.120|0
+Umariya|Udaipur|8|24.247|73.211|0
+Untwal|Alwar|8|27.608|76.725|0
+Ujoli|Alwar|8|28.086|76.731|0
+Undra|Bharatpur|8|27.197|77.634|0
+Unch|Bharatpur|8|27.272|77.159|0
+Uttha|Kanpur Nagar|7|26.851|80.063|0
+Ursaan|Kanpur Dehat|7|26.381|79.741|0
+Ugoo|Unnao|7|26.808|80.303|0
+Udwat Nagar|Barabanki|7|26.936|81.513|0
+Uchhahpali|Ayodhya|7|26.653|81.994|0
+Umapur|Ayodhya|7|26.690|81.673|0
+Umramau|Rae Bareli|7|26.170|81.060|0
+Umran|Rae Bareli|7|26.235|81.020|0
+Umari|Sitapur|7|27.767|80.733|0
+Unchakhera Kalan|Sitapur|7|27.230|80.848|0
+Urdauli|Sitapur|7|27.654|80.476|0
+Umra Dih|Amethi|7|26.360|81.660|0
+Udera|Bageshwar|21|29.813|79.810|0
+Utraura|Bageshwar|21|30.105|79.853|0
+Uprari Chaukote|Almora|21|29.860|79.129|0
+Udepur|Almora|21|29.843|79.213|0
+Uchadhungi|Rudra Prayag|21|30.414|79.083|0
+Udri|Uttar Kashi|21|30.513|78.496|0
+Uttar Bahirgachhi|Nadia|3|23.660|88.410|0
+Urthan|Mainpuri|7|27.122|78.458|1
+Umari|Prayagraj|7|25.496|81.933|0
+Utraon|Ghazipur|7|25.576|83.573|1
+Udpur Ghelhawa|Jaunpur|7|26.880|82.770|0
+Ukani|Jaunpur|7|26.880|82.580|0
+Udaichandpur|Jaunpur|7|26.880|82.580|0
+Udaipur|Pratapgarh|7|21.155|81.465|0
+Umrar|Pratapgarh|7|21.455|81.445|0
+Utraut|Chandauli|7|25.281|83.119|0
+Ukathi|Varanasi|7|25.494|83.013|0
+Umrahan|Varanasi|7|25.494|83.013|0
+Urla|Bareilly|7|28.367|79.430|0
+Umarsia|Bareilly|7|28.290|79.420|0
+Usmanpur|Sambhal|7|28.072|78.756|0
+Umrari|Hardoi|7|27.272|80.390|0
+Udharanpur|Hardoi|7|27.395|80.135|0
+Udaipur Mahewa|Kheri|7|27.950|80.770|0
+Uldhan|Meerut|7|28.800|77.720|0
+Ummedpur|Sambhal|7|29.044|78.751|0
+Umraha|Shahjahanpur|7|27.884|79.912|0
+Umari|Bahraich|7|27.544|81.649|0
+Usasa|Ballia|7|25.890|84.000|0
+Uttar Madhabpur|24 Paraganas South|3|22.770|88.467|0
+Uttar Birampur|24 Paraganas South|3|22.021|88.296|0
+Uttar Ballavpur|24 Paraganas South|3|22.132|88.375|0
+Uttardanga|24 Paraganas South|3|22.189|88.857|0
+Uttar Gopalnagar|24 Paraganas South|3|23.061|88.761|0
+Uttar Nararthali|Alipurduar|3|26.540|89.780|0
+Uttar Parokata|Alipurduar|3|26.480|89.710|0
+Upper Dalapchand|Kalimpong|3|27.059|88.469|0
+Uttar Chandipur|Maldah|3|25.163|88.340|0
+Uchhagram|Purba Bardhaman|3|23.390|87.650|0
+Uniatatarpur|Purba Bardhaman|3|23.550|87.760|0
+Uparjagatpur|Medinipur West|3|22.062|87.392|0
+Uttar Kalamdan|Medinipur East|3|21.932|87.801|0
+Uttar Mansri|Howrah|3|22.669|87.936|0
+Uttar Durgapur|Howrah|3|22.575|88.140|1
+Uttardhankhal|Medinipur West|3|22.607|87.725|0
+Uttarbarh|Medinipur West|3|22.283|87.587|0
+Udaipur|Purulia|3|23.511|86.441|0
+Uttarsonamui|Medinipur East|3|22.059|87.804|1
+Unjini|Ariyalur|4|11.230|79.200|0
+Uyyakondanthirumalai|Tiruchirappalli|4|10.815|78.660|0
+Ushmanpur|Agra|7|27.324|78.114|0
+Udaipur|Aligarh|7|28.020|77.905|0
+Utra|Aligarh|7|27.858|78.312|0
+Utrawaly|Bulandshahr|7|28.420|77.902|0
+Umri|Auraiya|7|26.639|79.569|0
+Usargaon|Jalaun|7|26.055|78.600|0
+Uresar|Firozabad|7|24.155|78.126|0
+Usayani|Firozabad|7|24.458|78.334|1
+Unchahara Kala|Basti|7|26.864|82.414|0
+Utraula|Gonda|7|27.056|81.816|0
+Uska|Maharajganj|7|27.074|83.531|0
+Unchadih|Chitrakoot|7|25.737|81.803|0
+Ujnedi|Hamirpur|7|25.870|80.073|0
+Umari|Mahoba|7|25.350|79.579|0
+Umrain|Kannauj|7|26.962|79.791|0
+Ugrapur Sultan Patti|Farrukhabad|7|27.117|79.729|0
+Ukhra|Farrukhabad|7|27.551|79.344|0
+Umbalacheri|Nagapattinam|4|10.500|79.720|0
+Uppiliyakudi|Pudukkottai|4|10.520|78.820|0
+Umbalapadi|Thanjavur|4|10.960|79.260|0
+Uthamanallur|Thanjavur|4|10.890|79.150|0
+Uditnagar|Sundargarh|13|22.228|84.816|0
+Undavelly|Jogulamba Gadwal|6|15.946|78.039|0
+Uppal|Hanumakonda|6|18.184|79.485|0
+Uppununthala|Nagarkurnool|6|16.457|78.595|0
+Ulindakonda|Kurnool|14|15.635|77.972|0
+Uppugundur|Prakasam|14|15.674|80.167|0
+Ulubari|Kamrup Metro|17|26.175|91.758|0
+Umanagar|Muzaffarpur|10|26.101|85.233|0
+Ujiarpur|Samastipur|10|25.863|85.781|0
+Utai|Durg|20|20.871|81.282|0
+Urjanagar Telirampur|Raigarh|20|22.115|83.461|0
+Udyognagar|Jamnagar|5|22.460|70.052|0
+Udaynagar|Kachchh|5|23.220|69.779|0
+Umalla|Bharuch|5|21.793|73.299|0
+Untdi|Valsad|5|20.704|72.926|0
+Uklana Mandi|Hisar|12|29.507|76.338|0
+Urban Estate 2 Hisar|Hisar|12|29.140|75.740|0
+Udheywala|Jammu|15|32.744|74.812|0
+Uchgaon|Belagavi|2|15.852|74.511|0
+Udumbannur|Idukki|19|9.906|76.816|0
+Urakam|Thrissur|19|10.419|76.207|0
+Udayanapuram|Kottayam|19|9.778|76.395|0
+ULLIYERI|Kozhikode|19|11.452|75.771|0
+Ujjain Bherugarh|Ujjain|9|23.225|75.776|0
+Ujjain City|Ujjain|9|23.187|75.772|0
+Ujjain Gujrati Samaj|Ujjain|9|23.184|75.776|0
+Ujjain Rishi Nagar|Ujjain|9|23.167|75.797|0
+University Campus S.O (Nagpur)|Nagpur|0|21.152|79.069|0
+Urulikanchan|Pune|0|18.493|74.132|0
+Umapur|Beed|0|19.298|75.598|0
+Ucc|Ri Bhoi|28|26.037|92.084|0
+Umiam|Ri Bhoi|28|25.897|91.902|1
+Umsaw|Ri Bhoi|28|26.037|92.084|0
+Udyan Marg|Khordha|13|20.255|85.829|0
+Utkela|Kalahandi|13|20.099|83.174|0
+Umerkote Bazar|Nabarangpur|13|19.669|82.200|0
+University|Patiala|11|30.360|76.454|0
+Udaipur Industrial Area|Udaipur|8|24.573|74.750|0
+Udaipuria|Jaipur|8|27.220|75.715|0
+Ussoor|Vellore|4|12.948|79.876|0
+Uttukuli|Tiruppur|4|11.166|77.433|0
+Udayarpalayam SO Ariyalur|Ariyalur|4|11.188|79.258|0
+Umri SO Jalaun|Jalaun|7|25.984|79.452|0
+Un SO Muzaffarnagar|Shamli|7|29.473|77.708|0
+Uska Bazar|Siddharth Nagar|7|27.191|83.124|0
+Unwal|Gorakhpur|7|26.630|83.297|0
+Udyog Nagar SO Kanpur Nagar|Kanpur Nagar|7|26.474|80.351|0
+Ukhra Puratanhattala|Paschim Bardhaman|3|23.645|87.244|0
+Udaynarayanpur|Howrah|3|22.722|87.983|0
+Umm Al Quwain City||38|25.565|55.555|0
+Uige||43|-7.609|15.061|0
+Ushuaia||44|-54.811|-68.316|0
+Upper Coomera||46|-27.877|153.286|0
+Uttar Char Fasson||51|22.226|90.713|0
+Uniao dos Palmares||60|-9.163|-36.032|0
+Uruguaiana||60|-29.755|-57.088|0
+Urucuca||60|-14.593|-39.284|0
+Uruacu||60|-14.525|-49.141|0
+Uniao da Vitoria||60|-26.230|-51.086|0
+Unai||60|-16.358|-46.906|0
+Una||60|-15.293|-39.075|0
+Umuarama||60|-23.766|-53.325|0
+Uberlandia||60|-18.919|-48.277|0
+Uberaba||60|-19.748|-47.932|0
+Ubatuba||60|-23.434|-45.071|0
+Ubaitaba||60|-14.313|-39.323|0
+Uba||60|-21.120|-42.943|0
+Uvira||67|-3.395|29.138|0
+Uster||70|47.347|8.721|0
+Urumqi||74|43.801|87.600|0
+Ulanhot||74|46.083|122.083|0
+Union de Reyes||77|22.795|-81.536|0
+Usti nad Labem||81|50.661|14.032|0
+Uherske Hradiste||81|49.070|17.460|0
+Unterschleißheim||82|48.280|11.577|0
+Unterhaching||82|48.066|11.616|0
+Unna||82|51.538|7.690|0
+Ulm||82|48.398|9.992|0
+Uelzen||82|52.966|10.561|0
+Uberlingen||82|47.770|9.171|0
+Ubach-Palenberg||82|50.918|6.123|0
+Utrera||92|37.185|-5.781|0
+Ubeda||92|38.013|-3.370|0
+Usera||92|40.389|-3.700|0
+Urmston||98|53.449|-2.354|0
+Ungaran||117|-7.140|110.405|0
+Ubud||117|-8.510|115.265|0
+Umm el Fahm||119|32.517|35.153|0
+Umm Qasr||121|30.036|47.920|0
+Udine||124|46.069|13.237|0
+Utsunomiya||128|36.567|139.883|0
+Uto||128|32.683|130.667|0
+Usuki||128|33.123|131.804|0
+Urayasu||128|35.671|139.889|0
+Uozu||128|36.800|137.400|0
+Umi||128|33.568|130.510|0
+Ujiie||128|36.683|139.967|0
+Uji||128|34.890|135.803|0
+Uenohara||128|35.617|139.117|0
+Ueno-ebisumachi||128|34.759|136.131|0
+Uekimachi-mono||128|32.900|130.689|0
+Ueda||128|36.403|138.282|0
+Ube||128|33.943|131.251|0
+Uwajima||128|33.224|132.560|0
+Ushiku||128|35.967|140.133|0
+Uzgen||130|40.770|73.301|0
+Uiju||134|40.199|124.532|0
+Ulsan||135|35.537|129.317|0
+Uijeongbu-si||135|37.742|127.047|0
+Ungsang||135|35.406|129.169|0
+Ush-Tyube||138|45.252|77.980|0
+Ust-Kamenogorsk||138|49.971|82.606|0
+Utena||145|55.498|25.599|0
+Ukmerge||145|55.250|24.750|0
+Ubari||148|26.590|12.775|0
+Ungheni||151|47.211|27.800|0
+Ulaangom||158|49.981|92.067|0
+Ulan Bator||158|47.908|106.883|0
+Uman||167|20.882|-89.746|0
+Uruapan||167|19.411|-102.056|0
+Uriangato||167|20.141|-101.183|0
+Ulu Tiram||168|1.600|103.817|0
+Uyo||173|5.051|7.934|0
+Uromi||173|6.700|6.333|0
+Umuahia||173|5.525|7.495|0
+Ughelli||173|5.490|6.004|0
+Ugep||173|5.809|8.081|0
+Uga||173|5.936|7.079|0
+Ubiaja||173|6.656|6.385|0
+Utrecht||175|52.091|5.122|0
+Uithoorn||175|52.237|4.826|0
+Uden||175|51.661|5.619|0
+Upper Hutt||178|-41.138|175.050|0
+Urdaneta||184|15.976|120.571|0
+Ualog||184|10.574|123.393|0
+Utmanzai||185|34.188|71.763|0
+Usta Muhammad||185|28.177|68.044|0
+Umarkot||185|25.363|69.742|0
+Ubauro||185|28.164|69.731|0
+Upper Dir||185|35.207|71.877|0
+Ursus||186|52.195|20.884|0
+Ursynow||186|52.151|21.050|0
+Umm Salal Muhammad||191|25.415|51.406|0
+Uzice||194|43.859|19.849|0
+Udomlya||195|57.879|34.992|0
+Uzlovaya||195|53.982|38.171|0
+Uvarovo||195|51.985|42.261|0
+Ust’-Labinsk||195|45.211|39.689|0
+Ust’-Katav||195|54.937|58.176|0
+Ust’-Dzheguta||195|44.083|41.976|0
+Uryupinsk||195|50.805|42.014|0
+Urus-Martan||195|43.131|45.538|0
+Uritsk||195|59.839|30.175|0
+Unecha||195|52.846|32.674|0
+Ulyanovsk||195|54.328|48.387|0
+Ukhta||195|63.567|53.683|0
+Uglich||195|57.528|38.332|0
+Ufa||195|54.743|55.968|0
+Uchaly||195|54.358|59.436|0
+Usinsk||195|65.994|57.528|0
+Uray||195|60.130|64.789|0
+Ust’-Kut||195|56.794|105.767|0
+Ust’-Ilimsk||195|58.001|102.662|0
+Ussuriysk||195|43.803|131.946|0
+Usol’ye-Sibirskoye||195|52.752|103.645|0
+Ulan-Ude||195|51.827|107.606|0
+Untolovo||195|60.012|30.209|0
+Umluj||197|25.021|37.269|0
+Umm Ruwaba||200|12.906|31.216|0
+Umea||201|63.828|20.260|0
+Uppsala||201|59.859|17.639|0
+Upplands Vasby||201|59.518|17.911|0
+Uddevalla||201|58.348|11.942|0
+Usulutan||211|13.350|-88.450|0
+Uttaradit||216|17.626|100.094|0
+Uthai Thani||216|15.379|100.025|0
+Udon Thani||216|17.416|102.786|0
+Ubon Ratchathani||216|15.238|104.849|0
+Usak||222|38.674|29.406|0
+Urla||222|38.323|26.764|0
+Uzunkopru||222|41.266|26.689|0
+Uskudar||222|41.023|29.014|0
+Unye||222|41.131|37.282|0
+Umraniye||222|41.016|29.125|0
+Uyovu||225|-3.283|31.526|0
+Uvinza||225|-5.104|30.391|0
+Ushirombo||225|-3.492|31.964|0
+Urambo||225|-5.067|32.050|0
+Uzhgorod||226|48.617|22.300|0
+Uman||226|48.748|30.222|0
+University Park||228|25.746|-80.368|0
+Union City||228|33.587|-84.542|0
+Upper Alton||228|38.911|-90.151|0
+University City||228|38.656|-90.309|0
+Upper Arlington||228|39.995|-83.062|0
+Urbandale||228|41.627|-93.712|0
+Uptown||228|41.966|-87.653|0
+Urbana||228|40.111|-88.207|0
+Union||228|40.698|-74.263|0
+Uniondale||228|40.700|-73.593|0
+Unionport||228|40.827|-73.850|0
+University Heights||228|40.860|-73.909|0
+Utica||228|43.101|-75.233|0
+Universal City||228|34.139|-118.353|0
+Upland||228|34.098|-117.648|0
+University Place||228|47.236|-122.550|0
+University||228|28.074|-82.439|0
+Urgut Shahri||230|39.419|67.261|0
+Uychi||230|41.081|71.923|0
+Urganch||230|41.550|60.633|0
+Uchqurghon Shahri||230|41.114|72.079|0
+Upata||232|8.016|-62.406|0
+Upington||240|-28.448|21.256|0
+Ulundi||240|-28.335|31.416|0
+Uitenhage||240|-33.758|25.397|0
