@@ -3193,7 +3193,7 @@ function lifeChaptersHTML(ch,I,g,old){const P=Object.fromEntries(ch.planets.map(
    out.push(panel("build","Physical build, beauty, nature and habits","Source: BPHS on the Lagna, its lord and the grahas in it (body and nature), and on Chandra (mind). Body types by sign are the classical descriptions in plain words.",intro,scBlock(X.S,X.C)));}
   /* (c) Career */
   {const X=cat(assessHouse(ch,10,"career"),assessKaraka(ch,"Sa","work"),assessKaraka(ch,"Me","profession"));
-   out.push(panel("career","Career and work","Source: BPHS on the 10th house (karma bhava), its lord and its karaka Budh; Shani shows service and hard work. Periods are Vimshottari antardashas of the grahas linked to the 10th.",chCareer(ch,I),scBlock(X.S,X.C)+`<h3>Career periods</h3>`+pd(sigOf(ch,[10],["Sa"],"work"),18,70,"promotion, new roles, recognition or a new venture","workload, clashes with seniors, job changes or burnout")+more("Classical detail: career",strip(old.kar10))));}
+   out.push(panel("career","Career and work","Source: BPHS on the 10th house (karma bhava), its lord and its karaka Budh; Shani shows service and hard work. Periods are Vimshottari antardashas of the grahas linked to the 10th.",chCareer(ch,I),bizHTML(ch,I,((typeof result!=="undefined"&&result&&result.f&&result.f.owners)||[]).find(o=>o.ch===ch))+scBlock(X.S,X.C)+`<h3>Career periods</h3>`+pd(sigOf(ch,[10],["Sa"],"work"),18,70,"promotion, new roles, recognition or a new venture","workload, clashes with seniors, job changes or burnout")+more("Classical detail: career",strip(old.kar10))));}
   if(g!=="company"){
   /* (d) Marriage */
   {const k=g==="Female"?["Ve","Ju"]:["Ve"];const X=cat(assessHouse(ch,7,"marriage"),...k.map(x=>assessKaraka(ch,x,g==="Female"&&x==="Ju"?"the husband":"marriage")));const n7=d9.planets.find(p=>p.k===Lh(7));
@@ -3845,7 +3845,7 @@ const CH_STR=t=>({good:"well placed",ok:"reasonably placed",bad:"under strain"})
 function chCareer(ch,I){const P=nrP(ch),s=(ch.lagna+9)%12,L=SIGN_LORD[s],y=P[L].house,occ=ch.planets.filter(p=>p.house===10),d10=vargaChart(ch,D10),Ld=SIGN_LORD[(d10.lagna+9)%12];
   const F=[...new Set([L,...occ.map(p=>p.k),Ld])].slice(0,3);
   let bus=0,job=0;const sc=k=>planetScore(P[k],ch).tone;const L7=SIGN_LORD[(ch.lagna+6)%12],L6=SIGN_LORD[(ch.lagna+5)%12];if(sc(L7)==="good")bus++;if(sc("Me")==="good")bus++;if([7,11].includes(y)||P[L7].house===10)bus++;if(y===6||P[L6].house===10)job++;if(["Sa","Su"].includes(L))job++;if(sc(L6)==="good")job++;
-  const p1=`Looking at the ruler of your career house, the grahas linked with it and your Dashamsha (the career chart), the paths that suit you best are ${nrAnd(F.map(k=>FIELD[k].split(", ").slice(0,2).join(" or ")))}. ${bus-job>=1?"Your chart leans towards running something of your own: a business, a practice or freelance work.":job-bus>=1?"Your chart leans towards a salaried role in a good organisation, where you can rise into real authority.":"You can do well in either a job or your own venture; many charts like this start in a job and branch out later."}`;
+  const p1=`Looking at the ruler of your career house, the grahas linked with it and your Dashamsha (the career chart), the paths that suit you best are ${nrAnd(F.map(k=>FIELD[k].split(", ").slice(0,2).join(" or ")))}.`;
   const p2=`${PL[L]}, which runs your career, is ${CH_STR(sc(L))}${y===10?" and sits in its own house, a sign of a self-made career":""}. ${{good:"Promotions and recognition tend to come when you put yourself forward, so do not undersell yourself.",ok:"Growth is steady rather than sudden, so build skills and relationships that compound over the years.",bad:"Early career years can feel slow or unsettled; patience, specialist skills and a good mentor turn this around, and the later years are clearly stronger."}[sc(L)]}`;
   return nrParas([p1,p2]);}
 function chMarriage(ch,I,g){const P=nrP(ch),s=(ch.lagna+6)%12,L=SIGN_LORD[s],y=P[L].house,occ=ch.planets.filter(p=>p.house===7),sp=g==="Female"?"husband":g==="Male"?"wife":"partner";const ve=planetScore(P.Ve,ch).tone;
@@ -3880,6 +3880,72 @@ function v51plain(x){return x.replace(/The house has (\d+) Ashtakavarga points, 
 const MD_FLAV={Su:"with Surya's backing in the background",Mo:"in the emotional climate of Chandra's years",Ma:"with Mangal's push behind it",Me:"in Budh's practical, busy years",Ju:"under Guru's protective years",Ve:"in Shukra's comfortable years",Sa:"within Shani's steady, demanding years",Ra:"within Rahu's restless, ambitious years",Ke:"within Ketu's inward-looking years"};
 const HEALTH_FOCUS={Su:"heart, eyes and blood pressure: keep up regular check-ups",Mo:"sleep, fluids and emotional rest",Ma:"stamina, inflammation and injuries: warm up properly and drive carefully",Me:"nerves, skin and sleep: give the mind real rest",Ju:"liver, weight and sugar levels: go easy on rich food",Ve:"kidneys, hormones and sugar: moderate sweets and late nights",Sa:"joints, teeth and long-standing aches: keep moving every day",Ra:"allergies and unclear symptoms: get a proper diagnosis rather than guessing",Ke:"sudden or viral illness: rest early and do not ignore small signs"};
 function v51items(t){return gvClean(t).split(/, (?:or |and )?| or /).filter(Boolean);}
+
+/* ===== v54: job or business, best location and direction, business name syllables ===== */
+const BIZ_REL_GOOD=[2,5,9,10,11];
+const BIZ_SIGN_DIR=["E","S","W","N"];/* fire east, earth south, air west, water north */
+function bizKakini(ov,v){const o1=ov+1,g1=v+1;return {ko:((2*o1+g1)%8)||8,kg:((2*g1+o1)%8)||8};}
+function bizLean(ch,I){const P=nrP(ch),Lh=h=>SIGN_LORD[(ch.lagna+h-1)%12],sc=k=>planetScore(P[k],ch).tone;const B=[],J=[];
+  /* job: 6th house, Surya, Shani, 10th authority */
+  if(sc(Lh(6))==="good")J.push(`the ruler of your 6th house of service, ${PL[Lh(6)]}, is strong`);
+  if(P[Lh(10)].house===6||P[Lh(6)].house===10)J.push("your career and service houses are directly linked");
+  if(ch.planets.some(p=>["Sa","Su"].includes(p.k)&&[6,10].includes(p.house)))J.push(`${nrAnd(ch.planets.filter(p=>["Sa","Su"].includes(p.k)&&[6,10].includes(p.house)).map(p=>PL[p.k]))} in your 6th or 10th house favours a structured role with authority`);
+  if(sc("Su")==="good")J.push("a strong Surya gives you natural standing in an organisation");
+  if(sc("Sa")==="good")J.push("a strong Shani rewards long service and steady promotion");
+  if(["Sa","Su"].includes(Lh(10)))J.push(`${PL[Lh(10)]}, which rules your career, likes position and hierarchy`);
+  /* business: 7th house, Budh, 11th and 2nd */
+  if(sc(Lh(7))==="good")B.push(`the ruler of your 7th house of trade and partners, ${PL[Lh(7)]}, is strong`);
+  if(sc("Me")==="good")B.push("Budh, the graha of trade and deals, is strong");
+  if(sc(Lh(11))==="good")B.push(`the ruler of your 11th house of gains, ${PL[Lh(11)]}, is strong`);
+  if(sc(Lh(2))==="good")B.push(`the ruler of your 2nd house of capital, ${PL[Lh(2)]}, is strong`);
+  if([7,11,2].includes(P[Lh(10)].house))B.push(`the ruler of your career house sits in the ${ORD(P[Lh(10)].house)}, a house of trade or money`);
+  if(ch.planets.some(p=>["Me","Ra","Ve"].includes(p.k)&&[7,10,11].includes(p.house)))B.push("a graha of commerce sits in your 7th, 10th or 11th house");
+  const d=B.length-J.length;const v=d>=2?"business":d<=-2?"job":"transition";
+  /* the next good window to launch a venture */
+  const now=Date.now(),yr=365.2425*864e5,sig=new Set([Lh(7),"Me",Lh(11),Lh(10)]);
+  const win=lifeDashas(ch,I.utc).find(a=>a.start>now-0.5*yr&&a.start<I.utc+60*yr&&sig.has(a.ad)&&a.tone!=="bad");
+  return {B,J,v,win};}
+function bizPlace(ch){const P=nrP(ch),Lh=h=>SIGN_LORD[(ch.lagna+h-1)%12],sc=k=>planetScore(P[k],ch).tone;let home=0,away=0,abroad=0;const why=[];
+  if([1,4,10].includes(P[Lh(4)].house)&&sc(Lh(4))!=="bad"){home+=2;why.push(`the ruler of your 4th house (homeland) sits in the ${ORD(P[Lh(4)].house)}, keeping you rooted`);}
+  if(sc(Lh(4))==="good")home++;
+  if([3,9].includes(P[Lh(10)].house)||[3,9].includes(P[Lh(4)].house)){away+=2;why.push("your career or home ruler sits in a house of movement (3rd or 9th), favouring another city");}
+  if([12].includes(P[Lh(10)].house)||[12].includes(P[Lh(4)].house)||P[Lh(12)].house===10){abroad+=2;why.push("the 12th house of foreign lands is tied to your career or home");}
+  if(["Ra"].some(k=>[9,10,12].includes(P[k].house))){abroad++;why.push(`Rahu in your ${ORD(P.Ra.house)} house draws in foreign or remote clients`);}
+  if(sc(Lh(9))==="good"&&[9,10,11,1].includes(P[Lh(9)].house)){away++;}
+  if(sc(Lh(3))==="good")away++;
+  const m=Math.max(home,away,abroad);const v=m===0||home===m?"home":abroad===m?"abroad":"away";return {v,why};}
+function bizHTML(ch,I,owner){const P=nrP(ch),Lh=h=>SIGN_LORD[(ch.lagna+h-1)%12],L10=Lh(10);const Z=bizLean(ch,I),PLc=bizPlace(ch);
+  const fy=t=>new Date(t).getFullYear();
+  const verdict={job:"<strong>Best suited for: a job in a structured organisation.</strong> You do your best work where there is a clear role, a team behind you and a ladder to climb, and leadership positions come with time.",
+   business:"<strong>Best suited for: independent business or entrepreneurship.</strong> You are happiest building something of your own, setting your own pace and dealing directly with clients.",
+   transition:"<strong>Best suited for: starting in a job, then moving to your own venture or consulting.</strong> A job gives you skills, contacts and security first; your own venture works best once that foundation is in place."}[Z.v];
+  const p1=`${verdict} ${Z.J.length?`On the job side, ${nrAnd(Z.J)}.`:""} ${Z.B.length?`On the business side, ${nrAnd(Z.B)}.`:""} ${Z.v!=="job"&&Z.win?`The best coming window to launch a venture is the ${PL[Z.win.md]}–${PL[Z.win.ad]} period, ${fy(Math.max(Z.win.start,Date.now()))}–${fy(Z.win.end)}.`:Z.v==="job"&&Z.win?`If you do want a side venture, the ${PL[Z.win.md]}–${PL[Z.win.ad]} period, ${fy(Math.max(Z.win.start,Date.now()))}–${fy(Z.win.end)}, is the kindest time to try.`:""}`;
+  const pl={home:"You do best building your work in your home city or region, where your roots and family network support you.",away:"You do best moving to a larger commercial hub or another city, where more opportunities open up than at home.",abroad:"You do well with foreign or remote markets: overseas clients, export, online work or a stint abroad."}[PLc.v];
+  /* direction */
+  const ck=charaKarakas(ch),amk=(ck.find(x=>x.n==="Amatyakaraka")||{}).k;const s10=(ch.lagna+9)%12;
+  const D=[[BIZ_SIGN_DIR[s10%4],`the sign of your 10th house (${RASHI[s10]})`],[PLANET_DIR[L10],`your 10th lord (${PL[L10]})`],...(amk?[[PLANET_DIR[amk],`your Amatyakaraka, the career guide (${PL[amk]})`]]:[])];
+  const cnt={};D.forEach(([d])=>cnt[d]=(cnt[d]||0)+1);const top=Object.keys(cnt).sort((a,b)=>cnt[b]-cnt[a]||(D.findIndex(x=>x[0]===a)-D.findIndex(x=>x[0]===b)))[0];
+  const dirTxt=`The direction that supports your work most is the <strong>${DIRNAME[top][1]}</strong>: ${nrAnd(D.filter(x=>x[0]===top).map(x=>x[1]))} ${D.filter(x=>x[0]===top).length>1?"point":"points"} there.${D.some(x=>x[0]!==top)?` ${nrCap(nrAnd(D.filter(x=>x[0]!==top).map(x=>`${x[1]} adds the ${DIRNAME[x[0]][1]}`)))}.`:""} Sit facing this direction at your desk or counter, or place your office or shop in this part of the building or town.`;
+  /* syllables */
+  const first=String((owner&&owner.name)||"").trim().split(/\s+/)[0]||"";const hi=tlName(first);const ov=hi?dvVarga(hi):null;
+  const enemy=s=>{const g=dvVarga(s);return ov&&g&&(g.v-ov.v+8)%8===4;};const gain=s=>{const g=dvVarga(s);if(!ov||!g)return true;const k=bizKakini(ov.v,g.v);return k.ko>=k.kg;};
+  const mark=xs=>xs.map(s=>`<span lang="hi">${s}</span>${enemy(s)?' <span class="pill bad">enemy varga</span>':""}`).join(", ");
+  const nak=Math.floor(P.Mo.lon/(360/27))%27,pada=Math.floor((P.Mo.lon%(360/27))/(360/108));
+  const set1=DV_AVK[nak];const yk=ch.planets.map(p=>p.k).filter(k=>!["Ra","Ke"].includes(k)&&(o=>o.some(h=>[4,7,10].includes(h))&&o.some(h=>[5,9].includes(h)))(lordsOf(k,ch.lagna)));
+  const pls=[...new Set([L10,...yk,amk].filter(Boolean))];const nk=k=>[0,9,18].map(i=>DASHA_SEQ.indexOf(k)+i);
+  const set2=[...new Set(pls.flatMap(k=>nk(k).flatMap(n=>DV_AVK[n])))].filter(s=>!enemy(s)&&gain(s)).slice(0,12);
+  const baseR=Math.floor((nak*4+pada)/9);/* Moon rashi */const S3=[];DV_AVK.forEach((row,n)=>row.forEach((s,p)=>{const r=Math.floor((n*4+p)/9);if(BIZ_REL_GOOD.includes(((r-ch.moonSign+12)%12)+1)&&!enemy(s)&&gain(s))S3.push(s);}));
+  const set3=[...new Set(S3)].slice(0,12);
+  return `<h3>Job or business?</h3><div class="narr"><p>${p1.replace(/\s+/g," ").trim()}</p></div>
+   <h3>Best place and direction for your work</h3><div class="narr"><p>${pl} ${PLc.why.length?`This is because ${nrAnd(PLc.why)}.`:"Your 4th house is steady and nothing pulls strongly away from it."}</p><p>${dirTxt}</p></div>
+   <h3>Auspicious starting syllables for a business name</h3>
+   <div class="narr"><p>Three sets are given below. Any of them works; a syllable that appears in more than one set is the strongest choice. ${ov?`The checks use your first name in Hindi, <strong lang="hi">${esc(hi)}</strong>, which falls in the ${vgL(ov.v)}. Syllables from the 5th varga counted from yours, the ${vgL((ov.v+4)%8)}, form an enemy pair with your name, so they are flagged or left out. If your family spells your name differently in Hindi, tell us and the sets will change.`:""}</p></div>
+   <ol>
+    <li><strong>From your birth nakshatra, ${NAK[nak]}:</strong> ${mark(set1)}. These are your own name syllables (avakahada); the one for your pada is <span lang="hi">${set1[pada]}</span>.</li>
+    <li><strong>From your career grahas (${nrAnd(pls.map(k=>PL[k]+(k===L10?" (10th lord)":k===amk?" (Amatyakaraka)":" (yogakaraka)")))}):</strong> ${set2.length?mark(set2):"none that pass the varga check"}.</li>
+    <li><strong>In harmony with your Moon sign and varga (kakini):</strong> ${set3.length?mark(set3):"none"}. These names fall in a rashi 2nd, 5th, 9th, 10th or 11th from your Moon sign, and by kakini they give to you rather than take from you.</li>
+   </ol>
+   <p class="hint">Kakini uses the varga number (अ 1, क 2, च 3, ट 4, त 5, प 6, य 7, श 8): double your number and add the name's, then divide by 8, and compare with the reverse. A larger or equal remainder for you is taken as gain (Bhavan Bhaskar's reading). Have a jyotishi confirm the final name before you register it.</p>`;}
 
 function renderReport(){
   const {f,ch,vr,co,roads}=result;
