@@ -1,4 +1,4 @@
-# VedaSutra prototype (v87, 5 Dec 2026)
+# VedaSutra prototype (v88, 5 Dec 2026)
 
 - `index.html`: the whole site. HTML, CSS and JavaScript are all in this one file: the chart maths, Vastu rules, book checks, report and PDF export.
 - `places/`: the place-name search data (India Post offices, GeoNames towns, world cities). `index.html` loads one file per first letter.
