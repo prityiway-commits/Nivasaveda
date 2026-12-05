@@ -200,7 +200,7 @@ details.person>.inner>.panel{border:0;border-top:1px solid var(--line);border-ra
 .range input{flex:1}
 /* report */
 .rhead{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:flex-start}
-.keyfacts{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.keyfacts{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.moolrow{margin-top:10px;padding:8px 12px;border:1px solid var(--line);border-radius:10px}.moolrow p{margin:0}.moolrow .pill{white-space:normal}
 .kf{background:var(--sunk);border-radius:8px;padding:12px}
 .kf .v{font-family:var(--display);font-size:19px;line-height:1.3}
 .kf .s{font-size:13px;color:var(--muted)}
@@ -1790,13 +1790,24 @@ function generate(){
   data={purpose:f.purpose,mode:f.mode,plotShape:f.plotShape,slope:f.slope,addr:f.addr,pLat:f.pLat,pLon:f.pLon,facing:f.facing,floor:f.floor,shoola:f.shoola,streets:f.streets,flatNote:f.flatNote,bvm:f.bvm,name:f.name,plans:{northFloor:f.northFloor,northSite:f.northSite}};store.set("data",data);
   go("chart");
 }
+/* ===== v59: Mool / Gandanta nakshatra and Sataisa (Mool) Shanti check, from the Moon's nakshatra and pada ===== */
+const MOOL_NAK=[0,8,9,17,18,26],MOOL_JUNC={0:1,9:1,18:1,8:4,17:4,26:4};
+function moolCheck(ch){const n=ch.nak,p=ch.pada;if(!MOOL_NAK.includes(n))return {c:"C",tone:"good",badge:"Non-Mool Nakshatra — No Sataisa Pooja Required"};
+  return MOOL_JUNC[n]===p?{c:"A",tone:"bad",badge:"Gandanta / Mool Nakshatra — Sataisa Shanti Recommended"}:{c:"B",tone:"ok",badge:"Mool Group Nakshatra (Non-Junction Pada) — Mild / Optional Shanti"};}
+function moolRow(ch){const m=moolCheck(ch);return `<div class="moolrow"><p class="label">Mool / Gandanta status</p><p><span class="pill ${m.tone}">${m.badge}</span> <span class="hint">Moon in ${NAK[ch.nak]}, pada ${ch.pada}</span></p></div>`;}
+function moolYoga(ch,utc){const m=moolCheck(ch),n=ch.nak,p=ch.pada,kid=(Date.now()-utc)/(365.2425*864e5)<13;const who=kid?"the child":"you",whose=kid?"the child's":"your";
+  const W={0:"Meena",9:"Karka",18:"Vrishchika",8:"Karka",17:"Vrishchika",26:"Meena"},F={0:"Mesha",9:"Simha",18:"Dhanu",8:"Simha",17:"Dhanu",26:"Mesha"};
+  const deity={0:"the Ashwini Kumaras",8:"the Nagas",9:"the Pitris (ancestors)",17:"Lord Indra",18:"Lord Shiva",26:"Lord Vishnu"}[n];
+  if(m.c==="C")return ["good","No Mool / Gandanta Nakshatra (Sataisa Pooja not required)",`The Moon is in ${NAK[n]}, pada ${p}, which is not one of the six Mool group stars (Ashwini, Ashlesha, Magha, Jyeshtha, Mula and Revati). No Sataisa or Mool Shanti pooja is needed.`];
+  if(m.c==="A")return ["ok",m.badge,`The Moon is in ${NAK[n]}, pada ${p}, at the Gandanta point: the junction where the water sign ${W[n]} hands over to the fire sign ${F[n]}. Please do not worry. Classical Jyotish sees this junction as a place of transformation, and it gives ${who} a deep, perceptive and strong-willed mind with real inner resilience. Any sensitivity linked to this birth time is fully pacified by the Sataisa (Mool Shanti) pooja, done on the 27th day after birth, when the Moon returns to ${NAK[n]}. If the Sataisa pooja was already performed after birth, no further ritual is needed. If it was not done then, families usually arrange it with their priest on a later day when the Moon is again in ${NAK[n]}. A simple prayer to Lord Ganesha and ${deity} on ${whose} birth-star day keeps the blessing steady.`];
+  return ["ok",m.badge,`The Moon is in ${NAK[n]}, pada ${p}. ${NAK[n]} belongs to the Mool group of six stars, but this pada is not at the sensitive Gandanta degree, which is only pada ${MOOL_JUNC[n]} of ${NAK[n]}. There is no cause for worry. A simple prayer to Lord Ganesha and ${deity} on ${whose} birth-star day is more than enough; a Sataisa peace offering is optional, for families who would like it.`];}
 function keyFacts(ch){
   const moon=ch.planets.find(p=>p.k==="Mo");const curr=ch.dashas.find(d=>Date.now()>=d.start&&Date.now()<d.end);
   return `<div class="keyfacts">
     <div class="kf"><p class="label">Lagna</p><p class="v">${RASHI[ch.lagna]}</p><p class="s">${SIGNS[ch.lagna]} <span class="mono">${dms(ch.asc%30)}</span></p></div>
     <div class="kf"><p class="label">Chandra rashi</p><p class="v">${RASHI[ch.moonSign]}</p><p class="s">${SIGNS[ch.moonSign]} <span class="mono">${dms(moon.deg)}</span></p></div>
     <div class="kf"><p class="label">Janma nakshatra</p><p class="v">${NAK[ch.nak]}</p><p class="s">Pada ${ch.pada} · lord ${PL[DASHA_SEQ[ch.nak%9]]}</p></div>
-    <div class="kf"><p class="label">Current mahadasha</p><p class="v">${curr?PL[curr.lord]:"–"}</p><p class="s">${curr?`until ${new Date(curr.end).getFullYear()}`:""}</p></div></div>
+    <div class="kf"><p class="label">Current mahadasha</p><p class="v">${curr?PL[curr.lord]:"–"}</p><p class="s">${curr?`until ${new Date(curr.end).getFullYear()}`:""}</p></div></div>${moolRow(ch)}
     <div class="two"><div>${chartSVG(ch)}</div><div><h3>Rashi chart (D1)</h3><p class="hint" style="margin-top:6px">${CHART_STYLE==="south"?"South Indian style. The rashis stay fixed (Mesha is second from the left on top, and they run clockwise); the Lagna is the box marked with a slanted line.":"North Indian style. House 1, the Lagna, is the top diamond and the houses run anticlockwise. Numbers are rashi numbers, 1 is Mesha."} Ayanamsa <span class="mono">${dms(ch.ayan)}</span> Lahiri.</p>
     <p class="hint" style="margin-top:10px">Su Surya · Mo Chandra · Ma Mangal · Me Budh · Ju Guru · Ve Shukra · Sa Shani · Ra Rahu · Ke Ketu</p></div></div>`;
 }
@@ -1856,7 +1867,7 @@ function personSections(ch,utc,g){
     <div><h3>Vimshottari dasha</h3><div class="dasha" style="margin-top:10px">${ch.dashas.map(d=>{const now=Date.now()>=d.start&&Date.now()<d.end;return `<div class="dbar ${now?"now":""}"><span>${PL[d.lord]}</span><span class="track"><span class="fill" style="left:${(d.start-t0)/(t1-t0)*100}%;width:${(d.end-d.start)/(t1-t0)*100}%"></span></span><span class="mono">${new Date(Math.max(d.start,utc)).getFullYear()}–${new Date(d.end).getFullYear()}</span></div>`;}).join("")}</div></div>
     </div>
 
-  ${(()=>{const I=Object.assign(interpret(ch,utc),{utc,g});I.Y.push(...extraYogas(ch),...moreYogas(ch));{const seen=new Set();I.Y=I.Y.filter(y=>{const m=y[1].match(/Chandra–Shani|Kaal Sarp|Guru Chandal|Pitru|Grahan|Mangal|Kemadruma/);const key=m?m[0]:y[1];if(seen.has(key))return false;seen.add(key);return true;});}
+  ${(()=>{const I=Object.assign(interpret(ch,utc),{utc,g});I.Y.push(...extraYogas(ch),...moreYogas(ch),moolYoga(ch,utc));{const seen=new Set();I.Y=I.Y.filter(y=>{const m=y[1].match(/Chandra–Shani|Kaal Sarp|Guru Chandal|Pitru|Grahan|Mangal|Kemadruma/);const key=m?m[0]:y[1];if(seen.has(key))return false;seen.add(key);return true;});}
     return genderFix((g==="company"?essentialsHTML(ch,I)+panchangHTML(ch,utc):"")+renderPredictions(I,ch),g);})()}`;}
 /* ---------- Buying check: Vastu of the place + chart of the buyer ---------- */
 const PROP_KARAKA={home:["Ma","Ve"],work:["Ma","Me"],land:["Ma","Sa"]};
