@@ -200,6 +200,7 @@ details.person>.inner>.panel{border:0;border-top:1px solid var(--line);border-ra
 .range input{flex:1}
 /* report */
 .rhead{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:flex-start}
+#authArea .btn,#authArea a{white-space:nowrap}.navtool{color:var(--peacock);text-decoration:none;font-weight:500;margin-right:12px;white-space:nowrap}.kkmodes{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:8px;margin:14px 0}.kkmode{display:flex;flex-direction:column;gap:2px;text-align:left;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:var(--surface);cursor:pointer;font:inherit;color:var(--ink)}.kkmode span{font-size:13px;color:var(--muted)}.kkmode[aria-pressed="true"]{border-color:var(--peacock);box-shadow:inset 0 0 0 1px var(--peacock)}.kkfields{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin-bottom:14px}.kkf input{padding:10px;border:1px solid var(--line);border-radius:8px;font:inherit}.kkdet{font-size:13px;color:var(--muted);display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-top:4px}.kkdet select{font:inherit;font-size:13px;max-width:100%}ul.kkfix{padding-left:0;margin:6px 0}ul.kkfix li{list-style:none;margin:4px 0;display:block;font-size:15px;color:var(--ink)}
 .keyfacts{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.moolrow{margin-top:10px;padding:8px 12px;border:1px solid var(--line);border-radius:10px}.moolrow p{margin:0}.moolrow .pill{white-space:normal}
 .kf{background:var(--sunk);border-radius:8px;padding:12px}
 .kf .v{font-family:var(--display);font-size:19px;line-height:1.3}
@@ -309,7 +310,7 @@ footer{padding-block:20px 32px;font-size:13px;color:var(--muted);border-top:1px 
     <svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true"><rect x="1.5" y="1.5" width="31" height="31" fill="none" stroke="var(--peacock)" stroke-width="2"/><path d="M1.5 1.5 32.5 32.5 M32.5 1.5 1.5 32.5 M17 1.5 32.5 17 17 32.5 1.5 17Z" fill="none" stroke="var(--peacock)" stroke-width="1.4"/><circle cx="17" cy="17" r="3.2" fill="var(--haldi)"/></svg>
     <span><b>Nivasaveda</b><small>Jyotish · Vastu Shastra</small></span>
   </a>
-  <nav class="links" aria-label="Account"><span id="authArea"></span></nav>
+  <nav class="links" aria-label="Account"><a class="navtool" href="#kakini">Kakini<span class="hide-sm"> Vichar</span></a><span id="authArea"></span></nav>
 </header>
 <p class="demo">Prototype. Sign-in, Google login and payment are simulated, and no money changes hands. Chart calculations are real: sidereal positions with Lahiri ayanamsa.</p>
 
@@ -344,6 +345,8 @@ footer{padding-block:20px 32px;font-size:13px;color:var(--muted);border-top:1px 
         <a class="btn" href="#signin" data-start data-rtype="av">Choose Astro-Vastu</a></div>
     </div>
   </div>
+
+  <div class="band"><h2>Free tool: Kakini Vichar</h2><p style="margin:6px 0 12px">Check whether your name suits your work city, your brand, your business partner or the village or locality of a house, plot or farm, and find the starting syllables that turn it in your favour.</p><a class="btn ghost" href="#kakini">Open Kakini Vichar</a></div>
 
   <div class="band" id="how">
     <h2>How it works</h2>
@@ -570,11 +573,19 @@ footer{padding-block:20px 32px;font-size:13px;color:var(--muted);border-top:1px 
 <section class="view" id="v-checkout" data-view="checkout" hidden></section>
 <!-- FULL REPORT -->
 <section class="view" id="v-report" data-view="report" hidden></section>
+<section class="view" id="v-kakini" data-view="kakini" hidden>
+  <div class="panel"><p class="label">Free tool · Kakini Vichar</p><h1>Career, business and property name check</h1>
+   <p class="lede">Kakini Vichar compares the first syllable of a person's name with the name of a city, a brand, a partner or a piece of land. Each syllable belongs to one of eight vargas. The varga numbers give each side a Kakini score, and the higher score is the side that receives.</p>
+   <div class="kkmodes" id="kkModes"></div>
+   <div class="kkfields" id="kkFields"></div>
+   <div id="kkResult"></div>
+   <p class="hint" style="margin-top:12px">How it works: varga numbers are 1 A (vowels), 2 Ka, 3 Cha, 4 Ṭa (hard), 5 Ta (soft), 6 Pa, 7 Ya and 8 Sha. Owner's score = (2 × owner + asset) mod 8, asset's score = (2 × asset + owner) mod 8, with 0 counted as 8. Asset higher than owner is Dhanada (the asset gives to the owner); equal is Sama; owner higher is Karmic effort, with money flowing out. Names typed in English are converted to Hindi spelling to find the first syllable, so check the detected varga and correct it if your family writes the name differently (for example ट or त for "T"). Traditions read Kakini in different ways, so confirm a final name with a jyotishi.</p></div>
+</section>
 </main>
 <footer>Nivasaveda prototype · Reports are for guidance and are not a substitute for a consultation with a qualified jyotishi or Vastu expert.</footer>
 </div>
 <div class="toast" id="toast" hidden></div>
-<button type="button" class="chatfab" id="chatFab" aria-expanded="false" aria-controls="chatPanel"><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M2 3h14v9H7l-4 3v-3H2z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>Ask Nivasaveda AI</button>
+<button type="button" class="chatfab" id="chatFab" aria-expanded="false" aria-controls="chatPanel"><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M2 3h14v9H7l-4 3v-3H2z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>Ask the Guru</button>
 <section class="chatpanel" id="chatPanel" hidden aria-label="Ask the Astro-Vastu Guru">
   <header><div><strong>Ask the Astro-Vastu Guru</strong><small>Answers from your own chart and home</small></div><button type="button" class="chatx" id="chatClose" aria-label="Close chat">×</button></header>
   <p class="chatnote">AI guidance grounded in your calculated chart, not a replacement for a consultation. Uses your Gemini key, stored only in this browser. <button type="button" class="linkbtn" id="chatKeyBtn">Change key</button></p>
@@ -918,7 +929,7 @@ function bindPlanDrag(box){
 }
 
 /* ---------- Router ---------- */
-const VIEWS=["home","signin","details","chart","checkout","report"];
+const VIEWS=["home","signin","details","chart","checkout","report","kakini"];
 function setHash(v){try{history.replaceState(null,"","#"+v);}catch(e){}}
 function go(v){setHash(route(v));}
 function route(arg){
@@ -931,6 +942,7 @@ function route(arg){
   if(v==="chart")renderChart();
   if(v==="checkout")renderCheckout();
   if(v==="report")renderReport();
+  if(v==="kakini")kkInit();
   show(v);return v;
 }
 function show(v){$$("[data-view]").forEach(s=>s.hidden=s.dataset.view!==v);window.scrollTo(0,0);}
@@ -3949,7 +3961,7 @@ function bizHTML(ch,I,owner){const P=nrP(ch),Lh=h=>SIGN_LORD[(ch.lagna+h-1)%12],
   const dirTxt=`The direction that supports your work most is the <strong>${DIRNAME[top][1]}</strong>: ${nrAnd(D.filter(x=>x[0]===top).map(x=>x[1]))} ${D.filter(x=>x[0]===top).length>1?"point":"points"} there.${D.some(x=>x[0]!==top)?` ${nrCap(nrAnd(D.filter(x=>x[0]!==top).map(x=>`${x[1]} adds the ${DIRNAME[x[0]][1]}`)))}.`:""} Sit facing this direction at your desk or counter, or place your office or shop in this part of the building or town.`;
   /* syllables */
   const first=String((owner&&owner.name)||"").trim().split(/\s+/)[0]||"";const hi=tlName(first);const ov=hi?dvVarga(hi):null;
-  const enemy=s=>{const g=dvVarga(s);return ov&&g&&(g.v-ov.v+8)%8===4;};const gain=s=>{const g=dvVarga(s);if(!ov||!g)return true;const k=bizKakini(ov.v,g.v);return k.ko>=k.kg;};
+  const enemy=s=>{const g=dvVarga(s);return ov&&g&&(g.v-ov.v+8)%8===4;};const gain=s=>{const g=dvVarga(s);if(!ov||!g)return true;const k=bizKakini(ov.v,g.v);return k.kg>=k.ko;};
   const mark=xs=>xs.map(s=>`<span lang="hi">${s}</span>${enemy(s)?' <span class="pill bad">enemy varga</span>':""}`).join(", ");
   const nak=Math.floor(P.Mo.lon/(360/27))%27,pada=Math.floor((P.Mo.lon%(360/27))/(360/108));
   const set1=DV_AVK[nak];const yk=ch.planets.map(p=>p.k).filter(k=>!["Ra","Ke"].includes(k)&&(o=>o.some(h=>[4,7,10].includes(h))&&o.some(h=>[5,9].includes(h)))(lordsOf(k,ch.lagna)));
@@ -3966,7 +3978,7 @@ function bizHTML(ch,I,owner){const P=nrP(ch),Lh=h=>SIGN_LORD[(ch.lagna+h-1)%12],
     <li><strong>From your career grahas (${nrAnd(pls.map(k=>PL[k]+(k===L10?" (10th lord)":k===amk?" (Amatyakaraka)":" (yogakaraka)")))}):</strong> ${set2.length?mark(set2):"none that pass the varga check"}.</li>
     <li><strong>In harmony with your Moon sign and varga (kakini):</strong> ${set3.length?mark(set3):"none"}. These names fall in a rashi 2nd, 5th, 9th, 10th or 11th from your Moon sign, and by kakini they give to you rather than take from you.</li>
    </ol>
-   <p class="hint">Kakini uses the varga number (अ 1, क 2, च 3, ट 4, त 5, प 6, य 7, श 8): double your number and add the name's, then divide by 8, and compare with the reverse. A larger or equal remainder for you is taken as gain (Bhavan Bhaskar's reading). Have a jyotishi confirm the final name before you register it.</p>`;}
+   <p class="hint">Kakini uses the varga number (अ 1, क 2, च 3, ट 4, त 5, प 6, य 7, श 8): double your number and add the name's, then divide by 8, and compare with the reverse. When the name's remainder is larger than or equal to yours, the name gives to you (Dhanada or Sama), so only those syllables are listed. Have a jyotishi confirm the final name before you register it.</p>`;}
 
 /* ===== v55: chapter strengths and challenges as topic-specific prose ===== */
 const CHT={build:{area:"your health and personality",win:"confidence and a healthy constitution",slow:"your confidence and stamina build up over time rather than all at once",care:"a steady routine pays off for you",calm:"channel it into exercise rather than temper"},
@@ -4078,6 +4090,45 @@ function v57Remedies(ch,I,g){const band=v57Band(I),kid=band==="K"||band==="T",LL
 function v57Appendix(ch,I){const h=techHTML(ch,I.utc,true).replace(/^<div class="panel"><h2>[^<]*<\/h2>/,"<div>").replace(/<p class="(hint|srcnote)">[^<]*<\/p>/g,"");
   const pc=panchangHTML(ch,I.utc);const pt="<h3>Panchang at birth</h3>"+pc.slice(pc.indexOf('<div class="scroll">'),pc.indexOf("</tbody></table></div>")+22);
   return `<div class="panel appendix"><h2>Technical appendix</h2><p class="hint">For jyotishis: panchang, KP, Jaimini, Shodashvarga, Ashtakavarga and Bhava chalit.</p>${pt}${h}</div>`;}
+
+/* ===== v60: Kakini Vichar calculator (name vs city, brand, partner or land), 8 vargas ===== */
+const KK_SYL=[["अ आ इ ई उ ऊ ए ऐ ओ औ","A, Aa, I, U, E, Ai, O"],["क ख ग घ","Ka, Kha, Ga, Gha"],["च छ ज झ","Cha, Chha, Ja, Jha"],["ट ठ ड ढ ण","Ṭa, Ṭha, Ḍa, Ḍha (hard T and D)"],["त थ द ध न","Ta, Tha, Da, Dha, Na (soft T and D)"],["प फ ब भ म","Pa, Pha, Ba, Bha, Ma"],["य र ल व","Ya, Ra, La, Va"],["श ष स ह","Sha, Ssha, Sa, Ha"]];
+const KK_NAME=["A-varga (vowels)","Ka-varga","Cha-varga","Ṭa-varga (hard)","Ta-varga (soft)","Pa-varga","Ya-varga","Sha-varga"];
+const KK_MODES={city:{t:"Career and city fit",d:"Does your work city or locality support you?",f:[["o","Your name","e.g. Ananya Sharma"],["a","Work city or locality","e.g. Pune"]]},
+ brand:{t:"Business and brand name",d:"Does the brand name bring wealth to its founder?",f:[["o","Founder's name","e.g. Rohan"],["a","Brand or company name","e.g. Vriddhi Foods"]]},
+ partner:{t:"Co-founder and partnership",d:"How do two partners and their firm sit with each other?",f:[["o","Partner 1","e.g. Ananya"],["o2","Partner 2","e.g. Rohan"],["a","Firm or entity name","e.g. Shubh Traders"]]},
+ land:{t:"House, plot and farm land",d:"Does the village, locality or city suit the buyer?",f:[["o","Buyer or company name","e.g. Rohan Sharma"],["a","Exact village, locality or city","e.g. Hinjewadi"]]}};
+const KK={mode:"city",val:{},ovr:{}};
+function kkMod(x){x%=8;return x===0?8:x;}
+function kkScore(vo,va){return {ko:kkMod(2*vo+va),ka:kkMod(2*va+vo)};}/* vo, va are varga numbers 1-8 */
+function kkRead(name,id){const raw=String(name||"").trim();if(!raw)return null;const hi=dvIsHindi(raw)?raw:tlName(raw);const g=dvVarga(hi);const det=g?g.v+1:null;const v=KK.ovr[id]||det;if(!v)return null;
+  return {raw,hi,det,v,first:((hi.split(/\s+/)[0]||"").match(/^(?:[क-ह](?:्[क-ह])*[ािीुूृेैोौ]?|[अ-औ])/)||[""])[0]};}
+function kkVerdict(s){return s.ka>s.ko?["good","Dhanada (wealth-receiving, supportive)"]:s.ka===s.ko?["ok","Sama (balanced)"]:["bad","Karmic effort / high outflow"];}
+function kkBetter(vo){const out={dh:[],sm:[]};for(let v=1;v<=8;v++){const s=kkScore(vo,v);const enemy=((v-vo+8)%8)===4;if(s.ka>s.ko)out.dh.push({v,enemy});else if(s.ka===s.ko)out.sm.push({v,enemy});}return out;}
+function kkPair(O,A,oRaw,aRaw,kind){const oLbl=esc(oRaw),aLbl=esc(aRaw);const s=kkScore(O.v,A.v),vd=kkVerdict(s);const B=kkBetter(O.v);
+  const what={city:"work city or locality",brand:"brand or company",partner:"firm",land:"house, plot or farm"}[kind];
+  const advice=s.ka>s.ko?`${aLbl} gives to ${oLbl}: this pairing supports wealth and growth, so it is a good choice.`:s.ka===s.ko?`${oLbl} and ${aLbl} are evenly matched: neither drains the other, and results follow effort.`:`${oLbl} gives more to ${aLbl} than they receive, so results come through extra effort and money tends to flow out.`;
+  const fix=s.ko>s.ka?(kind==="city"?`<p>A city cannot be renamed, but you can work from a locality, building or office whose name starts with a better syllable, or put a business name with a better syllable on your door and letterhead. Syllables that turn the alignment positive for ${oLbl}:</p>`:`<p>To turn this positive, give the ${what}${kind==="land"?" (or the name written on the gate or nameplate)":""} a name that starts with one of these syllables:</p>`)
+    +`<ul class="kkfix">${B.dh.filter(x=>!x.enemy).map(x=>`<li><span class="pill good">Dhanada</span> <strong>${KK_NAME[x.v-1]}</strong>: <span lang="hi">${KK_SYL[x.v-1][0]}</span> <span class="hint">(${KK_SYL[x.v-1][1]})</span></li>`).join("")}${B.sm.filter(x=>!x.enemy).map(x=>`<li><span class="pill ok">Sama</span> <strong>${KK_NAME[x.v-1]}</strong>: <span lang="hi">${KK_SYL[x.v-1][0]}</span> <span class="hint">(${KK_SYL[x.v-1][1]})</span></li>`).join("")}</ul>${B.dh.concat(B.sm).some(x=>x.enemy)?`<p class="hint">Left out: the ${KK_NAME[((O.v+3)%8)]}, which is the 5th (enemy) varga from ${oLbl}'s varga.</p>`:""}`:"";
+  return `<div class="item ${vd[0]}"><h4>${oLbl} and ${aLbl} <span class="pill ${vd[0]}">${vd[1]}</span></h4>
+   <p class="mono kkcalc">${oLbl}: (2 × ${O.v} + ${A.v}) mod 8 = ${s.ko}<br>${aLbl}: (2 × ${A.v} + ${O.v}) mod 8 = ${s.ka}</p><p>${advice}</p>${fix}</div>`;}
+function kkRender(){const M=KK_MODES[KK.mode];const R={};M.f.forEach(([id])=>R[id]=kkRead(KK.val[id],id));
+  $("#kkFields").innerHTML=M.f.map(([id,l,ph])=>{const r=R[id];return `<div class="field kkf"><label for="kk_${id}">${l}</label><input id="kk_${id}" data-kk="${id}" value="${esc(KK.val[id]||"")}" placeholder="${ph}" autocomplete="off">
+    <div class="kkdet"><span class="kksyl">${r?`First syllable <strong lang="hi">${esc(r.first)}</strong> (<span lang="hi">${esc(r.hi)}</span>) ·`:""}</span> <select data-kkv="${id}" aria-label="${l} varga"><option value="">${r&&r.det?`Detected: ${r.det}. ${KK_NAME[r.det-1]}`:"Varga: type a name"}</option>${KK_NAME.map((n,i)=>`<option value="${i+1}" ${KK.ovr[id]===i+1?"selected":""}>${i+1}. ${n}</option>`).join("")}</select></div></div>`;}).join("");
+  kkResult(R);}
+function kkResult(R){const M=KK_MODES[KK.mode];const lbl=id=>{const r=R[id];return r?r.raw:"";};let h="";
+  if(KK.mode==="partner"){if(R.o&&R.a)h+=kkPair(R.o,R.a,lbl("o"),lbl("a"),"partner");if(R.o2&&R.a)h+=kkPair(R.o2,R.a,lbl("o2"),lbl("a"),"partner");
+    if(R.o&&R.o2){const s=kkScore(R.o.v,R.o2.v);h+=`<div class="item ${s.ko===s.ka?"good":"ok"}"><h4>${esc(lbl("o"))} and ${esc(lbl("o2"))} as partners <span class="pill ${s.ko===s.ka?"good":"ok"}">${s.ko===s.ka?"Sama (balanced)":"Unequal"}</span></h4><p><span class="mono">${esc(lbl("o"))}: ${s.ko}</span> · <span class="mono">${esc(lbl("o2"))}: ${s.ka}</span></p><p>${s.ko===s.ka?"The two partners are evenly matched, the ideal for a partnership.":`${esc(s.ko>s.ka?lbl("o2"):lbl("o"))} tends to give more to the partnership and ${esc(s.ko>s.ka?lbl("o"):lbl("o2"))} to receive more. Agree roles and profit shares in writing so that the balance feels fair.`}${((R.o2.v-R.o.v+8)%8)===4||((R.o.v-R.o2.v+8)%8)===4?" Their vargas are 5th from each other (enemy vargas), so clear communication matters even more.":""}</p></div>`;}}
+  else if(R.o&&R.a)h=kkPair(R.o,R.a,lbl("o"),lbl("a"),KK.mode);
+  $("#kkResult").innerHTML=h?`<h3>Result</h3><div class="items">${h}</div>`:`<p class="hint">Type ${M.f.map(f=>f[1].toLowerCase()).join(" and ")} to see the result.</p>`;}
+function kkInit(){if(KK.ready)return;KK.ready=true;
+  $("#kkModes").innerHTML=Object.entries(KK_MODES).map(([k,m])=>`<button type="button" class="kkmode" data-mode="${k}" aria-pressed="${k===KK.mode}"><strong>${m.t}</strong><span>${m.d}</span></button>`).join("");
+  $("#kkModes").onclick=e=>{const b=e.target.closest("[data-mode]");if(!b)return;KK.mode=b.dataset.mode;$$("#kkModes [data-mode]").forEach(x=>x.setAttribute("aria-pressed",x===b));kkRender();};
+  $("#kkFields").addEventListener("input",e=>{const id=e.target.dataset.kk;if(!id)return;KK.val[id]=e.target.value;delete KK.ovr[id];const r=kkRead(e.target.value,id);const d=e.target.parentNode.querySelector(".kkdet");
+    const R={};KK_MODES[KK.mode].f.forEach(([i])=>R[i]=kkRead(KK.val[i],i));d.querySelector("select").options[0].text=r&&r.det?`Detected: ${r.det}. ${KK_NAME[r.det-1]}`:"Varga: type a name";d.querySelector("select").value="";
+    d.querySelector(".kksyl").innerHTML=r?`First syllable <strong lang="hi">${esc(r.first)}</strong> (<span lang="hi">${esc(r.hi)}</span>) ·`:"";kkResult(R);});
+  $("#kkFields").addEventListener("change",e=>{const id=e.target.dataset.kkv;if(!id)return;const v=+e.target.value;if(v)KK.ovr[id]=v;else delete KK.ovr[id];const R={};KK_MODES[KK.mode].f.forEach(([i])=>R[i]=kkRead(KK.val[i],i));kkResult(R);});
+  kkRender();}
 
 function renderReport(){
   const {f,ch,vr,co,roads}=result;
