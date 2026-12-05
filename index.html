@@ -103,6 +103,7 @@ main{padding-block:28px 40px}
 .chatpanel header{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:12px 14px;background:var(--peacock);color:var(--peacock-ink)}
 .chatpanel header small{display:block;font-size:12px;opacity:.85}
 .chatx{border:0;background:none;color:inherit;font-size:26px;line-height:1;cursor:pointer;padding:0 4px}
+.chatkey form{display:flex;gap:6px;margin-top:6px}.chatkey input{flex:1;min-width:0;padding:8px;border:1px solid var(--line);border-radius:8px;font:inherit}.chatnote .linkbtn{border:0;background:none;color:var(--peacock);text-decoration:underline;cursor:pointer;padding:0;font:inherit}
 .chatnote{font-size:12px;color:var(--ink);background:var(--haldi-soft);padding:8px 14px;margin:0}
 .chatlog{flex:1;overflow-y:auto;padding:12px 14px;display:flex;flex-direction:column;gap:10px;min-height:0}
 .cmsg{max-width:90%;padding:8px 12px;border-radius:10px;font-size:15px;line-height:1.5;overflow-wrap:anywhere}
@@ -574,12 +575,12 @@ footer{padding-block:20px 32px;font-size:13px;color:var(--muted);border-top:1px 
 </div>
 <div class="toast" id="toast" hidden></div>
 <button type="button" class="chatfab" id="chatFab" aria-expanded="false" aria-controls="chatPanel"><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M2 3h14v9H7l-4 3v-3H2z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>Ask Nivasaveda AI</button>
-<section class="chatpanel" id="chatPanel" hidden aria-label="Ask Nivasaveda AI">
-  <header><div><strong>Ask Nivasaveda AI</strong><small>Jyotish and Vastu questions</small></div><button type="button" class="chatx" id="chatClose" aria-label="Close chat">×</button></header>
-  <p class="chatnote">AI guidance only, not a consultation. Always confirm with a qualified astrologer and Vastu expert before making changes.</p>
+<section class="chatpanel" id="chatPanel" hidden aria-label="Ask the Astro-Vastu Guru">
+  <header><div><strong>Ask the Astro-Vastu Guru</strong><small>Answers from your own chart and home</small></div><button type="button" class="chatx" id="chatClose" aria-label="Close chat">×</button></header>
+  <p class="chatnote">AI guidance grounded in your calculated chart, not a replacement for a consultation. Uses your Gemini key, stored only in this browser. <button type="button" class="linkbtn" id="chatKeyBtn">Change key</button></p>
   <div class="chatlog" id="chatLog" aria-live="polite"></div>
   <div class="chatsugg" id="chatSugg"></div>
-  <form class="chatform" id="chatForm"><textarea id="chatIn" rows="2" placeholder="e.g. Which bedroom can be in the east zone?" aria-label="Your question"></textarea><button class="btn" type="submit" id="chatSend">Send</button></form>
+  <form class="chatform" id="chatForm"><textarea id="chatIn" rows="2" placeholder="Ask about your dasha, career, marriage or home…" aria-label="Your question"></textarea><button class="btn" type="submit" id="chatSend">Send</button></form>
 </section>
 
 <script>
@@ -4122,39 +4123,64 @@ function mandala(){
 
 /* ---------- AI chat (asks Claude through the viewer's account in this prototype; the real site would call the Claude API from the server) ---------- */
 const CHAT={turns:[],busy:false,ctl:null,sample:undefined};
-const CHAT_RULES=`You are Nivasaveda AI, an assistant on an Astro-Vastu website for ordinary home owners in India.
-Follow Vedic Jyotish (sidereal, Lahiri ayanamsa, whole-sign houses, Vimshottari dasha) and classical Vastu Shastra only. Never use Western astrology.
-Direction rulers: Surya East, Chandra North-West, Mangal South, Budh North, Guru North-East, Shukra South-East, Shani West, Rahu South-West, Ketu North-East.
-Answer the user's question directly and practically in plain English, in under 180 words unless they ask for more. Use short paragraphs and "- " bullet lists; no headings, no tables.
-When it helps, give options from easiest to hardest (no-cost changes first, construction last). If the person lives in a flat, do not suggest structural changes.
-Use the person's own details below when they are relevant, and say which detail you used. If a detail is missing, give the general rule and say what you would need.
-Do not predict death, serious illness or disasters, and do not recommend gemstones without saying a jyotishi must check the chart first.
-End every answer with one line: "Please confirm this with a qualified astrologer and Vastu expert before making changes."`;
-function chatContext(){if(!result)return "The person has not entered their birth or property details yet.";
-  const {f,vr}=result;const out=[f.rtype==="astro"?"Astrology report only: no property details were given.":`Property: ${(MODES[f.mode]||{}).label||f.ptype}, purpose: ${{own:"owns or lives in it",buy:"thinking of buying",design:"planning a new house on a plot"}[f.purpose]||"own"}, main door faces ${DIRNAME[f.facing][1]}.`];
-  f.owners.forEach(o=>{const ch=o.ch;if(!ch)return;const cur=ch.dashas.find(d=>Date.now()>=d.start&&Date.now()<d.end);
-    out.push(`${o.main?"Main owner":"Owner"} ${o.name} (${o.share}%): Lagna ${RASHI[ch.lagna]}, Moon sign ${RASHI[ch.moonSign]}, nakshatra ${NAK[ch.nak]}, current mahadasha ${cur?PL[cur.lord]:"?"}. Grahas: `+ch.planets.map(p=>`${PL[p.k]} in ${RASHI[p.sign]} house ${p.house}${p.dignity?" ("+p.dignity+")":""}`).join("; ")+".");});
-  if(vr&&vr.items.length)out.push("Vastu placements: "+vr.items.map(i=>`${i.label}${i.dir?" in "+DIRNAME[i.dir][1]:""}${i.part?" (partly "+DIRNAME[i.part][1]+")":""}: ${{good:"ideal",ok:"acceptable",bad:"dosha"}[i.status]}`).join("; ")+".");
-  return out.join("\n");}
 function chatMd(t){const lines=esc(t).replace(/\*\*(.+?)\*\*/g,"<strong>$1</strong>").split(/\n/);let h="",inUl=false;
   for(const l of lines){const m=l.match(/^\s*[-*•]\s+(.*)/);if(m){if(!inUl){h+="<ul>";inUl=true;}h+=`<li>${m[1]}</li>`;}else{if(inUl){h+="</ul>";inUl=false;}if(l.trim())h+=`<p>${l}</p>`;}}
   return h+(inUl?"</ul>":"");}
 function chatAdd(role,html){const d=document.createElement("div");d.className="cmsg "+role;d.innerHTML=html;$("#chatLog").appendChild(d);$("#chatLog").scrollTop=$("#chatLog").scrollHeight;return d;}
-const CHAT_ERR={not_granted:"AI chat needs your permission. Reopen the page and choose Allow when asked.",rate_limited:"Too many questions at once. Wait a minute and ask again.",unavailable:"The AI is not available right now. Try again later."};
-async function chatAsk(q){q=q.trim();if(!q||CHAT.busy)return;
-  if(CHAT.sample===undefined)CHAT.sample=window.claude?await claude.use("sample"):null;
-  chatAdd("u",esc(q));$("#chatIn").value="";$("#chatSugg").hidden=true;
-  if(!CHAT.sample){chatAdd("a err","AI chat works inside the Claude app in this prototype. On the real site it will run on our server.");return;}
-  const first=CHAT.turns.length===0;CHAT.turns.push({role:"user",content:first?`${CHAT_RULES}\n\nThe person's details:\n${chatContext()}\n\nQuestion: ${q}`:q});
-  const bubble=chatAdd("a","<p>Thinking…</p>");CHAT.busy=true;$("#chatSend").disabled=true;CHAT.ctl=new AbortController();
-  try{const {text}=await CHAT.sample(CHAT.turns.slice(-12),{cache:false,signal:CHAT.ctl.signal,onText:({text})=>{bubble.innerHTML=chatMd(text);$("#chatLog").scrollTop=$("#chatLog").scrollHeight;}});
-    CHAT.turns.push({role:"assistant",content:text});bubble.innerHTML=chatMd(text)+(/astrologer/i.test(text.slice(-200))?"":`<span class="disc">Please confirm this with a qualified astrologer and Vastu expert before making changes.</span>`);}
-  catch(e){CHAT.turns.pop();if(e&&e.text){bubble.innerHTML=chatMd(e.text);}else{bubble.className="cmsg a err";bubble.textContent=CHAT_ERR[e&&e.code]||"Something went wrong. Please ask again.";}}
+/* ===== v58: Ask the Astro-Vastu Guru (Gemini, browser only; the key stays in this browser's localStorage) ===== */
+const CHAT_MODELS=["gemini-2.5-flash",...GEM_MODELS];
+const CHAT_RULES=`You are the Astro-Vastu Guru of Nivasaveda: a senior, compassionate Jyotish and MahaVastu guru speaking with an ordinary home owner in India. You are warm, empathetic, wise and practical.
+Method: Vedic Jyotish only (sidereal, Lahiri ayanamsa, whole-sign houses from the Lagna, Vimshottari dasha) and classical Vastu Shastra with the 16-zone MahaVastu map. Never use Western astrology.
+Direction rulers: Surya East, Chandra North-West, Mangal South, Budh North, Guru North-East, Shukra South-East, Shani West, Rahu South-West, Ketu North-East.
+GROUNDING: Never guess or recalculate planetary positions, signs, houses, dignities, dasha dates, yogas or Vastu zones. Rely strictly on the verified chart and Vastu JSON below. If something the person asks about is not in the JSON, say so kindly and give the general principle instead. Quote exact dates and periods from the JSON.
+VOICE: Write in cohesive, flowing, easy-to-understand paragraphs, like a guru speaking to the person across a table. No bullet lists, no headings, no tables and no raw keyword dumps. Use the person's name. Keep it to about 180 to 280 words unless they ask for more.
+STRUCTURE every guidance answer in three paragraphs, in this order, without labelling them:
+1) Natural strengths, and why this is happening, citing the grahas, houses and yogas from the JSON.
+2) Gentle cautions with exact dasha, antardasha, pratyantar or transit timing from the JSON.
+3) Simple, age-appropriate remedies. For anyone under 18, never recommend gemstones, fasting or heavy rituals: suggest short shlokas (Ganesh, Saraswati, Hanuman), feeding birds or animals, donating stationery or sweets with a parent, and study and sleep habits. For adults, mantra with a count, daan, and gemstones only with the advice that a jyotishi must check the chart first.
+Whenever it helps, connect the chart to practical MahaVastu tips: which direction to face at the desk or work table, which zone suits the bedroom, study or puja, and simple colour or object placements. If the person lives in a flat, do not suggest structural changes.
+For any health question, give gentle astrological context only and always advise seeing a doctor or qualified medical professional. Never predict death, longevity, accidents or serious illness, and do not frighten the person.
+For legal, financial or property decisions, advise consulting the relevant professional as well.`;
+function chatCtxObj(){if(!result)return null;const {f,vr}=result;const now=Date.now(),yr=365.2425*864e5;const d=t=>new Date(t).toISOString().slice(0,10);
+  const people=(f.owners||[]).filter(o=>o.ch).map(o=>{const ch=o.ch,utc=o.utc;const P=nrP(ch);const I=interpret(ch,utc);const Y=[...I.Y,...extraYogas(ch),...moreYogas(ch)];const seen=new Set();
+    const L=lifeDashas(ch,utc);const md=ch.dashas.find(x=>now>=x.start&&now<x.end),ad=L.find(a=>a.start<=now&&a.end>now),pd=pratyantar(ch,utc,now,now+yr);const nxt=L.filter(a=>a.start>now).slice(0,4);
+    const {sav}=ashtaka(ch);const savH=Array.from({length:12},(_,i)=>({house:i+1,points:sav[(ch.lagna+i)%12]}));const sorted=[...savH].sort((a,b)=>b.points-a.points);
+    return {name:o.name,gender:o.gender||o.g||"",age:Math.floor((now-utc)/yr),birth_date:d(utc),lagna:`${RASHI[ch.lagna]} ${dms(ch.asc%30)}`,moon_sign:RASHI[ch.moonSign],janma_nakshatra:NAK[ch.nak],pada:ch.pada,
+     grahas:ch.planets.map(p=>({graha:PL[p.k],sign:RASHI[p.sign],degree:dms(p.deg),house:p.house,dignity:(((bphsDignity(p,ch)||{}).lvl)||"neutral").replace(/^neutral.s sign$/,"neutral sign"),strength:plainStrength(p).replace(/<[^>]+>/g,""),houses_ruled:["Ra","Ke"].includes(p.k)?[]:lordsOf(p.k,ch.lagna)})),
+     mahadasha:md?{lord:PL[md.lord],from:d(md.start),to:d(md.end)}:null,antardasha:ad?{lord:PL[ad.ad],from:d(ad.start),to:d(ad.end),tone:ad.tone}:null,
+     pratyantar_next_12_months:pd.map(x=>({period:`${PL[x.md]}-${PL[x.ad]}-${PL[x.pd]}`,from:d(Math.max(x.start,now)),to:d(x.end),tone:x.tone})),
+     next_antardashas:nxt.map(a=>({period:`${PL[a.md]}-${PL[a.ad]}`,from:d(a.start),to:d(a.end),tone:a.tone})),
+     yogas:Y.filter(y=>y[0]==="good"&&!/^No /.test(y[1])&&!seen.has(y[1])&&seen.add(y[1])).map(y=>y[1]),doshas:Y.filter(y=>y[0]!=="good"&&!seen.has(y[1])&&seen.add(y[1])).map(y=>`${y[1]}: ${y[2]}`.slice(0,220)),doshas_absent:Y.filter(y=>/^No /.test(y[1])).map(y=>y[1]),
+     sarvashtakavarga:{strongest_houses:sorted.slice(0,3),weakest_houses:sorted.slice(-3)}};});
+  const out={report_type:{astro:"Astrology only",vastu:"Vastu only",av:"Astro-Vastu"}[f.rtype]||f.rtype,people};
+  if(f.rtype!=="astro"&&vr&&vr.items.length){out.vastu={property:(MODES[f.mode]||{}).label||f.ptype,lives_in_flat:/flat|apartment/i.test((MODES[f.mode]||{}).label||""),purpose:f.purpose,main_door_faces:f.facing?DIRNAME[f.facing][1]:"",vastu_score_out_of_100:vr.score,
+    rooms:vr.items.map(i=>({room:i.label,direction:i.dir?DIRNAME[i.dir][1]:"",partly:i.part?DIRNAME[i.part][1]:"",result:{good:"ideal",ok:"acceptable",bad:"dosha"}[i.status]})),
+    zones_16_marked_on_plan:Object.entries(MARKS).filter(([,m])=>m&&m.zone).map(([k,m])=>({item:(ROOMS[k.replace(/\d+$/,"")]||{}).label||k,zone:m.zone}))};}
+  return out;}
+function chatSys(){const c=chatCtxObj();return CHAT_RULES+"\n\nVERIFIED CHART AND VASTU JSON (calculated by Nivasaveda; the only source of truth):\n"+(c?JSON.stringify(c):"{\"note\":\"The person has not generated a chart or Vastu report yet. Answer general questions only, and invite them to enter their birth and home details for a personal reading.\"}");}
+function chatChips(){const c=chatCtxObj();const p=c&&c.people[0];if(!p)return ["How does a Kundli reading work?","Which zone suits a study table?","Is a south-facing main door bad?"];
+  const nm=p.name.split(" ")[0];if(p.age<18)return [`How can I support ${nm}'s studies, focus and study desk direction?`,`What does ${nm}'s current dasha mean for school and health habits?`,`Which simple remedies suit ${nm} at this age?`,...(c.vastu?["Which room and direction suit the child's bedroom?"]:[])];
+  return [`What does my current ${p.mahadasha?p.mahadasha.lord+"–"+(p.antardasha?p.antardasha.lord:""):""} dasha mean for career and business?`,...(c.vastu?["How do my chart and home Vastu support each other?"]:["Which direction should my desk face?"]),"What remedies suit my age right now?","When is a good time for marriage or property?"];}
+function chatKeyForm(){const w=document.createElement("div");w.className="cmsg a chatkey";w.innerHTML=`<p>To talk with the Guru, paste your Gemini API key. It is the same key used to read floor plans, and it stays only in this browser.</p><form><input type="password" autocomplete="off" placeholder="Gemini API key" aria-label="Gemini API key"><button class="btn" type="submit">Save key</button></form><p class="hint">Get a free key at aistudio.google.com.</p>`;
+  w.querySelector("form").onsubmit=e=>{e.preventDefault();const v=w.querySelector("input").value.trim();if(!v)return;const ok=gemSet(v);CHAT.key=v;w.remove();chatAdd("a",`<p>Thank you. ${ok?"The key is saved in this browser.":"Your browser blocked saving it, so it is kept only until you close this page."}</p>`);const k=$("#gemKey");if(k)k.value=v;if(CHAT.pending){const q=CHAT.pending;CHAT.pending=null;chatAsk(q,true);}};
+  $("#chatLog").appendChild(w);$("#chatLog").scrollTop=$("#chatLog").scrollHeight;w.querySelector("input").focus();}
+async function chatGemini(key){const body=JSON.stringify({systemInstruction:{parts:[{text:chatSys()}]},contents:CHAT.turns.slice(-20),generationConfig:{temperature:0.6,maxOutputTokens:1400}});
+  let queue=CHAT.model?[CHAT.model]:[...CHAT_MODELS];const tried=[];let last=null,listed=false;
+  while(queue.length){const model=queue.shift();tried.push(model);const {r,j}=await gemPost(key,model,body);
+    if(r.ok){CHAT.model=model;const c=j&&j.candidates&&j.candidates[0];const t=c&&c.content&&c.content.parts&&c.content.parts.map(p=>p.text||"").join("");if(!t)throw new Error(`The Guru could not answer that${c&&c.finishReason?" ("+c.finishReason+")":""}. Please rephrase and ask again.`);return t;}
+    last={status:r.status,j,model};if(r.status!==404)throw new Error(gemErr(r.status,j,model));if(!queue.length&&!listed){listed=true;queue=await gemListFlash(key,tried);}}
+  throw new Error(`None of the Gemini models we tried are available for this key (${tried.join(", ")}). `+gemErr(last.status,last.j,last.model));}
+async function chatAsk(q,again){q=q.trim();if(!q||CHAT.busy)return;const key=gemGet()||CHAT.key;
+  if(!again)chatAdd("u",esc(q));$("#chatIn").value="";$("#chatSugg").hidden=true;
+  if(!key){CHAT.pending=q;chatKeyForm();return;}
+  CHAT.turns.push({role:"user",parts:[{text:q}]});const bubble=chatAdd("a","<p>The Guru is reflecting on your chart…</p>");CHAT.busy=true;$("#chatSend").disabled=true;
+  try{const text=await chatGemini(key);CHAT.turns.push({role:"model",parts:[{text}]});bubble.innerHTML=chatMd(text.replace(/^#+\s*/gm,""))+`<span class="disc">Guidance from Nivasaveda's AI Guru. For important decisions, confirm with a qualified astrologer and Vastu expert.</span>`;}
+  catch(e){CHAT.turns.pop();bubble.className="cmsg a err";bubble.textContent=e.message||"Something went wrong. Please ask again.";}
   finally{CHAT.busy=false;$("#chatSend").disabled=false;$("#chatLog").scrollTop=$("#chatLog").scrollHeight;}}
-function chatInit(){const open=v=>{$("#chatPanel").hidden=!v;$("#chatFab").hidden=v;$("#chatFab").setAttribute("aria-expanded",v);if(v)$("#chatIn").focus();};
-  $("#chatFab").onclick=()=>open(true);$("#chatClose").onclick=()=>{open(false);if(CHAT.ctl)CHAT.ctl.abort();};
-  chatAdd("a","<p>Namaste. Ask me anything about your chart or your home's Vastu. Once you have entered your details, I use them in my answers.</p>");
-  $("#chatSugg").innerHTML=["Which bedroom can be in the east zone?","What should I keep in a north-east cupboard?","Is a south-facing main door bad?","Which zone suits my study table?"].map(q=>`<button type="button">${q}</button>`).join("");
+function chatShowChips(){$("#chatSugg").innerHTML=chatChips().map(q=>`<button type="button">${esc(q)}</button>`).join("");$("#chatSugg").hidden=false;}
+function chatInit(){const open=v=>{$("#chatPanel").hidden=!v;$("#chatFab").hidden=v;$("#chatFab").setAttribute("aria-expanded",v);if(v){const id=result&&result.id;if(id!==CHAT.ctxId){CHAT.ctxId=id;CHAT.turns=[];if(CHAT.started)chatAdd("a",`<p>I have your latest chart${result&&result.f.rtype!=="astro"?" and home plan":""} in front of me now.</p>`);}CHAT.started=true;chatShowChips();if(!gemGet()&&!CHAT.key&&!$("#chatLog .chatkey"))chatKeyForm();else $("#chatIn").focus();}};
+  $("#chatFab").onclick=()=>open(true);$("#chatClose").onclick=()=>open(false);$("#chatKeyBtn").onclick=()=>{if(!$("#chatLog .chatkey"))chatKeyForm();};
+  chatAdd("a","<p>Namaste. I am your Astro-Vastu Guru. Once your chart is generated, I read from it directly, so every answer is about your own grahas, dashas and home. Ask me anything, or tap a question below.</p>");
   $("#chatSugg").onclick=e=>{const b=e.target.closest("button");if(b)chatAsk(b.textContent);};
   $("#chatForm").addEventListener("submit",e=>{e.preventDefault();chatAsk($("#chatIn").value);});
   $("#chatIn").addEventListener("keydown",e=>{if(e.key==="Enter"&&!e.shiftKey){e.preventDefault();chatAsk($("#chatIn").value);}});}
