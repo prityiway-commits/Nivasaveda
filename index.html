@@ -65,7 +65,7 @@ main{padding-block:28px 40px}
 .cols ul{margin:10px 0 0;padding-left:18px;color:var(--muted);display:flex;flex-direction:column;gap:4px}
 .price{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
 .price .amt{font:500 32px var(--mono)}
-.rcards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:16px;align-items:stretch}
+.rcards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin-top:16px;align-items:stretch}
 .rcard{position:relative;display:flex;flex-direction:column;gap:10px;background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:20px}
 .rcard.pop{border:2px solid var(--peacock)}
 .rcard .badge{position:absolute;top:-12px;left:16px;background:var(--peacock);color:var(--peacock-ink);font-size:12px;font-weight:500;padding:2px 10px;border-radius:99px}
@@ -310,7 +310,7 @@ footer{padding-block:20px 32px;font-size:13px;color:var(--muted);border-top:1px 
     <svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true"><rect x="1.5" y="1.5" width="31" height="31" fill="none" stroke="var(--peacock)" stroke-width="2"/><path d="M1.5 1.5 32.5 32.5 M32.5 1.5 1.5 32.5 M17 1.5 32.5 17 17 32.5 1.5 17Z" fill="none" stroke="var(--peacock)" stroke-width="1.4"/><circle cx="17" cy="17" r="3.2" fill="var(--haldi)"/></svg>
     <span><b>Nivasaveda</b><small>Jyotish · Vastu Shastra</small></span>
   </a>
-  <nav class="links" aria-label="Account"><a class="navtool" href="#kakini">Kakini<span class="hide-sm"> Vichar</span></a><span id="authArea"></span></nav>
+  <nav class="links" aria-label="Account"><span id="authArea"></span></nav>
 </header>
 <p class="demo">Prototype. Sign-in, Google login and payment are simulated, and no money changes hands. Chart calculations are real: sidereal positions with Lahiri ayanamsa.</p>
 
@@ -343,10 +343,12 @@ footer{padding-block:20px 32px;font-size:13px;color:var(--muted);border-top:1px 
         <ul><li>Everything in the Astro and Vastu reports</li><li>Each graha matched to its zone in your home</li><li>Remedies put in order for your own chart</li><li>Bedroom and study choices based on your strong grahas</li><li>A buying verdict that also checks your chart, or a new house layout for your plot</li></ul>
         <p class="need">You need: birth details and property details.</p>
         <a class="btn" href="#signin" data-start data-rtype="av">Choose Astro-Vastu</a></div>
+      <div class="rcard"><h3>Kakini Vichar report</h3><p><span class="amt">₹299</span> <span class="hint">career or business</span></p>
+        <ul><li>Your name against your work city or locality</li><li>Founder name against a brand or company name</li><li>Partners against each other and the firm</li><li>Buyer against the village, locality or city of a house, plot or farm</li><li>Starting syllables that turn the result in your favour</li></ul>
+        <p class="need">You need: the names to compare.</p>
+        <a class="btn ghost" href="#signin" data-start data-rtype="kakini">Choose Kakini Vichar</a></div>
     </div>
   </div>
-
-  <div class="band"><h2>Free tool: Kakini Vichar</h2><p style="margin:6px 0 12px">Check whether your name suits your work city, your brand, your business partner or the village or locality of a house, plot or farm, and find the starting syllables that turn it in your favour.</p><a class="btn ghost" href="#kakini">Open Kakini Vichar</a></div>
 
   <div class="band" id="how">
     <h2>How it works</h2>
@@ -404,8 +406,16 @@ footer{padding-block:20px 32px;font-size:13px;color:var(--muted);border-top:1px 
 <!-- DETAILS WIZARD -->
 <section class="view" id="v-details" data-view="details" hidden>
   <div class="rhead"><div><p class="label">Your details</p><h2 id="wizTitle">Owners and birth details</h2></div><button class="btn plain" type="button" id="sampleBtn">Fill with sample details</button></div>
-  <div class="field rtypef"><label for="rType">Report</label><select id="rType"><option value="astro">Astro report · ₹499</option><option value="vastu">Vastu report · ₹799</option><option value="av">Astro-Vastu report · ₹999</option></select></div>
+  <div class="field rtypef"><label for="rType">Report</label><select id="rType"><option value="astro">Astro report · ₹499</option><option value="vastu">Vastu report · ₹799</option><option value="av">Astro-Vastu report · ₹999</option><option value="kakini">Kakini Vichar: career or business · ₹299</option></select></div>
   <div class="stepper" id="stepper"><span>1 · Owners</span><span>2 · Property</span><span>3 · Plans</span><span>4 · Rooms</span></div>
+
+  <form class="panel" id="stepK" novalidate hidden>
+    <p class="hint">Kakini Vichar compares the first syllable of a name with the name of a city, a brand, a partner or a piece of land. Choose what you want to check and type the names. Names in English are read in Hindi spelling; check the detected varga and correct it if your family writes the name differently.</p>
+    <div class="kkmodes" id="kkModes"></div>
+    <div class="kkfields" id="kkFields"></div>
+    <p class="err" id="errK" role="alert"></p>
+    <div class="navrow"><span></span><button class="btn" type="submit">See my free preview</button></div>
+  </form>
 
   <form class="panel" id="step1" novalidate>
     <div class="field"><span class="flabel" id="ownQ">Who owns this property?</span>
@@ -573,14 +583,7 @@ footer{padding-block:20px 32px;font-size:13px;color:var(--muted);border-top:1px 
 <section class="view" id="v-checkout" data-view="checkout" hidden></section>
 <!-- FULL REPORT -->
 <section class="view" id="v-report" data-view="report" hidden></section>
-<section class="view" id="v-kakini" data-view="kakini" hidden>
-  <div class="panel"><p class="label">Free tool · Kakini Vichar</p><h1>Career, business and property name check</h1>
-   <p class="lede">Kakini Vichar compares the first syllable of a person's name with the name of a city, a brand, a partner or a piece of land. Each syllable belongs to one of eight vargas. The varga numbers give each side a Kakini score, and the higher score is the side that receives.</p>
-   <div class="kkmodes" id="kkModes"></div>
-   <div class="kkfields" id="kkFields"></div>
-   <div id="kkResult"></div>
-   <p class="hint" style="margin-top:12px">How it works: varga numbers are 1 A (vowels), 2 Ka, 3 Cha, 4 Ṭa (hard), 5 Ta (soft), 6 Pa, 7 Ya and 8 Sha. Owner's score = (2 × owner + asset) mod 8, asset's score = (2 × asset + owner) mod 8, with 0 counted as 8. Asset higher than owner is Dhanada (the asset gives to the owner); equal is Sama; owner higher is Karmic effort, with money flowing out. Names typed in English are converted to Hindi spelling to find the first syllable, so check the detected varga and correct it if your family writes the name differently (for example ट or त for "T"). Traditions read Kakini in different ways, so confirm a final name with a jyotishi.</p></div>
-</section>
+
 </main>
 <footer>Nivasaveda prototype · Reports are for guidance and are not a substitute for a consultation with a qualified jyotishi or Vastu expert.</footer>
 </div>
@@ -828,7 +831,7 @@ function gridSVG(vr,highlight){
 
 
 /* ---------- Site data ---------- */
-const RTYPES={astro:{name:"Astro report",inr:499,usd:9,xInr:299,xUsd:5},vastu:{name:"Vastu report",inr:799,usd:13,xInr:0,xUsd:0},av:{name:"Astro-Vastu report",inr:999,usd:17,xInr:499,xUsd:8}};
+const RTYPES={astro:{name:"Astro report",inr:499,usd:9,xInr:299,xUsd:5},vastu:{name:"Vastu report",inr:799,usd:13,xInr:0,xUsd:0},av:{name:"Astro-Vastu report",inr:999,usd:17,xInr:499,xUsd:8},kakini:{name:"Kakini Vichar report",inr:299,usd:5,xInr:0,xUsd:0}};
 const CITIES=[["New Delhi",28.6139,77.2090],["Mumbai",19.0760,72.8777],["Kolkata",22.5726,88.3639],["Chennai",13.0827,80.2707],["Bengaluru",12.9716,77.5946],["Hyderabad",17.3850,78.4867],["Pune",18.5204,73.8567],["Ahmedabad",23.0225,72.5714],["Jaipur",26.9124,75.7873],["Lucknow",26.8467,80.9462],["Varanasi",25.3176,82.9739],["Ujjain",23.1765,75.7885],["Patna",25.5941,85.1376],["Bhopal",23.2599,77.4126],["Chandigarh",30.7333,76.7794],["Kochi",9.9312,76.2673],["Guwahati",26.1445,91.7362],["Bhubaneswar",20.2961,85.8245],["Indore",22.7196,75.8577],["Nagpur",21.1458,79.0882]];
 const TZ=[["+5:30","India (IST, UTC+5:30)",5.5],["+5:45","Nepal (UTC+5:45)",5.75],["+6:00","Bangladesh (UTC+6)",6],["+4:00","UAE (UTC+4)",4],["+0:00","UK winter (UTC+0)",0],["+1:00","UK summer (UTC+1)",1],["-5:00","US Eastern (UTC−5)",-5],["-4:00","US Eastern summer (UTC−4)",-4],["-8:00","US Pacific (UTC−8)",-8],["+8:00","Singapore (UTC+8)",8],["+10:00","Sydney (UTC+10)",10]];
 const SHOOLA=[["none","None","neutral",""],["N-NE","From North, towards North-East","good","A road hitting the north-east part of the north side is auspicious."],["E-NE","From East, towards North-East","good","A road hitting the north-east part of the east side is auspicious."],["S-SE","From South, towards South-East","ok","Generally acceptable. Keep the south-east corner active."],["W-NW","From West, towards North-West","ok","Generally acceptable. Keep the north-west corner light."],["E-SE","From East, towards South-East","bad","Can bring disputes and fire-related trouble."],["N-NW","From North, towards North-West","bad","Can bring instability and restlessness."],["S-SW","From South, towards South-West","bad","A strong dosha that can affect health and finances of the head of the family."],["W-SW","From West, towards South-West","bad","A strong dosha that can affect the men of the house and finances."]];
@@ -929,7 +932,7 @@ function bindPlanDrag(box){
 }
 
 /* ---------- Router ---------- */
-const VIEWS=["home","signin","details","chart","checkout","report","kakini"];
+const VIEWS=["home","signin","details","chart","checkout","report"];
 function setHash(v){try{history.replaceState(null,"","#"+v);}catch(e){}}
 function go(v){setHash(route(v));}
 function route(arg){
@@ -942,7 +945,6 @@ function route(arg){
   if(v==="chart")renderChart();
   if(v==="checkout")renderCheckout();
   if(v==="report")renderReport();
-  if(v==="kakini")kkInit();
   show(v);return v;
 }
 function show(v){$$("[data-view]").forEach(s=>s.hidden=s.dataset.view!==v);window.scrollTo(0,0);}
@@ -962,7 +964,7 @@ function renderAuth(){
 
 /* ---------- Wizard ---------- */
 function setRtype(v){rtype=RTYPES[v]?v:"av";store.set("rtype",rtype);applyRtype();}
-function applyRtype(){const a=rtype==="astro",v=rtype==="vastu";$("#rType").value=rtype;
+function applyRtype(){const a=rtype==="astro",v=rtype==="vastu";$("#rType").value=rtype;const kk=rtype==="kakini";$("#stepper").hidden=kk;$("#stepK").hidden=!kk;if(kk){kkInit();[1,2,3,4].forEach(i=>$("#step"+i).hidden=true);$("#wizTitle").textContent="Names to compare";return;}
   $("#step1").classList.toggle("astro",a);$("#step1").classList.toggle("nobirth",v);
   $$("#stepper span").forEach((s,i)=>{s.hidden=a&&i>0;if(i===0)s.textContent=a?"1 · Birth details":"1 · Owners";});
   $("#ownQ").textContent=a?"Whose chart?":"Who owns this property?";$("#ownJointL").textContent=a?"Two or more people, for example a couple":"Joint owners (family or partners)";
@@ -975,7 +977,7 @@ function applyRtype(){const a=rtype==="astro",v=rtype==="vastu";$("#rType").valu
   buildOwners();if(a&&step>1)step=1;
   if(!$("#v-details").hidden)showStep(step);else $("#wizTitle").textContent=stepTitle(step);}
 const STEP_TITLES=["Owners and birth details","Property and surroundings","Floor plan and building plan","Rooms in each zone"];
-function showStep(n){step=n;[1,2,3,4].forEach(i=>$("#step"+i).hidden=i!==n);$("#wizTitle").textContent=stepTitle(n);
+function showStep(n){step=n;if(rtype==="kakini"){[1,2,3,4].forEach(i=>$("#step"+i).hidden=true);$("#stepK").hidden=false;$("#wizTitle").textContent="Names to compare";kkInit();return;}$("#stepK").hidden=true;[1,2,3,4].forEach(i=>$("#step"+i).hidden=i!==n);$("#wizTitle").textContent=stepTitle(n);
   $$("#stepper span").forEach((s,i)=>{s.className=i+1===n?"on":i+1<n?"done":"";});
   if(n===3){drawPlan("#boxFloor","floor",true,"No floor plan yet");drawPlan("#boxSite","site",true,"No building plan yet");}
   if(n===4){armed=null;drawRoomsPlan();showParts();}}
@@ -1824,7 +1826,7 @@ function keyFacts(ch){
     <p class="hint" style="margin-top:10px">Su Surya · Mo Chandra · Ma Mangal · Me Budh · Ju Guru · Ve Shukra · Sa Shani · Ra Rahu · Ke Ketu</p></div></div>`;
 }
 function bornLine(o){return `Born ${esc(dmy(o.date))} at ${esc(o.time)} (UTC${esc(o.tzLabel)}), ${esc(o.place)}`;}
-function ownersLine(f){if(f.rtype==="vastu")return esc(f.ptype)+" · "+esc(f.addr);if(f.rtype==="astro"&&f.owners.length>1)return "Charts for "+f.owners.map(o=>esc(o.name)).join(", ");if(f.owners.length===1&&f.ownType!=="company")return bornLine(f.owners[0]);
+function ownersLine(f){if(f.rtype==="kakini")return esc(KK_MODES[f.kk.mode].t);if(f.rtype==="vastu")return esc(f.ptype)+" · "+esc(f.addr);if(f.rtype==="astro"&&f.owners.length>1)return "Charts for "+f.owners.map(o=>esc(o.name)).join(", ");if(f.owners.length===1&&f.ownType!=="company")return bornLine(f.owners[0]);
   return (f.ownType==="company"?"Directors: ":"Owners: ")+f.owners.map(o=>`${esc(o.name)} (${o.share}%${o.main?", main":""})`).join(", ")+` · ${esc(f.addr.split(",").slice(0,2).join(","))}`;}
 function reportHead(f,label,pill){return `<div class="rhead"><div><p class="label">${label}</p><h2>${esc(f.name)}</h2><p class="hint">${ownersLine(f)}</p></div>${pill}</div>`;}
 function personTag(o){if(result&&result.f.rtype==="astro")return "";return o.main&&o.share<100?`<span class="pill good">Main owner</span>`:o.share<100?`<span class="pill neutral">${o.share}% share</span>`:"";}
@@ -1839,7 +1841,7 @@ function renderVastuPreview(){const {f,vr}=result;const pr=ownerPrice(f);const b
      <div style="display:flex;flex-direction:column;gap:8px;align-items:stretch"><span class="mono" style="font-size:28px;text-align:center">₹${pr.inr}</span><a class="btn haldi" href="#checkout">Continue to payment</a><a class="btn ghost" href="#details">Edit details</a></div></div>`;}
 function renderChart(){const r=renderChart0();try{cleanRefs($("#v-chart"));}catch(e){}return r;}
 function renderChart0(){
-  const {f,ch}=result;if(f.rtype==="vastu")return renderVastuPreview();
+  const {f,ch}=result;if(f.rtype==="vastu")return renderVastuPreview();if(f.rtype==="kakini")return kkPreview();
   const many=f.owners.length>1||f.companyCh;const pr=ownerPrice(f);
   $("#v-chart").innerHTML=reportHead(f,many?"Birth charts":"Your birth chart","<span class=\"pill neutral\">Free</span>")+(many?f.owners.map(o=>`<div class="panel"><div class="rhead"><div><h3>${esc(o.name)}</h3><p class="hint">${bornLine(o)}</p></div>${personTag(o)}</div>${keyFacts(o.ch)}</div>`).join("")+(f.companyCh?`<div class="panel"><div class="rhead"><div><h3>${esc(f.company.name)}: company chart</h3><p class="hint">Incorporated ${esc(dmy(f.company.date))}${f.company.time?" at "+esc(f.company.time):""}, ${esc(f.company.place)}</p></div></div>${keyFacts(f.companyCh)}</div>`:""):`<div class="panel">${keyFacts(ch)}</div>`)+`
    <div class="paywall"><div><h3>Your full ${RTYPES[f.rtype].name} is ready to generate</h3><ul>${f.rtype==="astro"?`<li>${many?"For every person: ":""}every graha explained in plain words, with its strength</li><li>Mahadasha and antardasha timeline with likely life events</li><li>Yogas, doshas, Mangal dosha and Sade Sati</li><li>Remedies: mantra, daan and fasting days</li>`:`
@@ -1859,7 +1861,7 @@ function renderCheckout(){
   <div class="panel"><h3>Order summary</h3>
     <div class="sum"><span>${pr.T.name}</span><span id="sumAmt">₹${pr.T.inr}</span></div>
     ${pr.extra?`<div class="sum"><span>${pr.extra} more chart${pr.extra>1?"s":""} × <span id="sumX">₹${pr.T.xInr}</span></span><span id="sumExtra">₹${pr.extra*pr.T.xInr}</span></div>`:""}
-    <p class="hint">For ${esc(f.name)}${f.rtype==="astro"?"":" · "+esc(f.addr)}</p>
+    <p class="hint">For ${esc(f.name)}${f.rtype==="astro"||f.rtype==="kakini"?"":" · "+esc(f.addr)}</p>
     <div class="sum total"><span>Total</span><span id="sumTot">₹${pr.inr}</span></div>
     <p class="hint">Prices include GST. The report is generated as soon as payment is confirmed and stays in your account.</p></div></div>`;
   const methods=()=>{const inr=$("#payCur").value==="INR";$("#payMethods").innerHTML=(inr?[["UPI","Google Pay, PhonePe, Paytm or any UPI app"],["Card","Debit or credit card"],["Netbanking","All major Indian banks"]]:[["Card","Visa, Mastercard, Amex"]]).map((m,i)=>`<label><input type="radio" name="pm" value="${m[0]}" ${i?"":"checked"}><span><strong>${m[0]}</strong><br><span class="hint">${m[1]}</span></span></label>`).join("");
@@ -4101,7 +4103,7 @@ const KK_MODES={city:{t:"Career and city fit",d:"Does your work city or locality
 const KK={mode:"city",val:{},ovr:{}};
 function kkMod(x){x%=8;return x===0?8:x;}
 function kkScore(vo,va){return {ko:kkMod(2*vo+va),ka:kkMod(2*va+vo)};}/* vo, va are varga numbers 1-8 */
-function kkRead(name,id){const raw=String(name||"").trim();if(!raw)return null;const hi=dvIsHindi(raw)?raw:tlName(raw);const g=dvVarga(hi);const det=g?g.v+1:null;const v=KK.ovr[id]||det;if(!v)return null;
+function kkRead(name,id,ovr){ovr=ovr||KK.ovr;const raw=String(name||"").trim();if(!raw)return null;const hi=dvIsHindi(raw)?raw:tlName(raw);const g=dvVarga(hi);const det=g?g.v+1:null;const v=ovr[id]||det;if(!v)return null;
   return {raw,hi,det,v,first:((hi.split(/\s+/)[0]||"").match(/^(?:[क-ह](?:्[क-ह])*[ािीुूृेैोौ]?|[अ-औ])/)||[""])[0]};}
 function kkVerdict(s){return s.ka>s.ko?["good","Dhanada (wealth-receiving, supportive)"]:s.ka===s.ko?["ok","Sama (balanced)"]:["bad","Karmic effort / high outflow"];}
 function kkBetter(vo){const out={dh:[],sm:[]};for(let v=1;v<=8;v++){const s=kkScore(vo,v);const enemy=((v-vo+8)%8)===4;if(s.ka>s.ko)out.dh.push({v,enemy});else if(s.ka===s.ko)out.sm.push({v,enemy});}return out;}
@@ -4116,11 +4118,12 @@ function kkRender(){const M=KK_MODES[KK.mode];const R={};M.f.forEach(([id])=>R[i
   $("#kkFields").innerHTML=M.f.map(([id,l,ph])=>{const r=R[id];return `<div class="field kkf"><label for="kk_${id}">${l}</label><input id="kk_${id}" data-kk="${id}" value="${esc(KK.val[id]||"")}" placeholder="${ph}" autocomplete="off">
     <div class="kkdet"><span class="kksyl">${r?`First syllable <strong lang="hi">${esc(r.first)}</strong> (<span lang="hi">${esc(r.hi)}</span>) ·`:""}</span> <select data-kkv="${id}" aria-label="${l} varga"><option value="">${r&&r.det?`Detected: ${r.det}. ${KK_NAME[r.det-1]}`:"Varga: type a name"}</option>${KK_NAME.map((n,i)=>`<option value="${i+1}" ${KK.ovr[id]===i+1?"selected":""}>${i+1}. ${n}</option>`).join("")}</select></div></div>`;}).join("");
   kkResult(R);}
-function kkResult(R){const M=KK_MODES[KK.mode];const lbl=id=>{const r=R[id];return r?r.raw:"";};let h="";
-  if(KK.mode==="partner"){if(R.o&&R.a)h+=kkPair(R.o,R.a,lbl("o"),lbl("a"),"partner");if(R.o2&&R.a)h+=kkPair(R.o2,R.a,lbl("o2"),lbl("a"),"partner");
+function kkResult(R){const el=$("#kkResult");if(el)el.innerHTML=kkResultHTML(R,KK.mode);}
+function kkResultHTML(R,mode){const M=KK_MODES[mode];const lbl=id=>{const r=R[id];return r?r.raw:"";};let h="";
+  if(mode==="partner"){if(R.o&&R.a)h+=kkPair(R.o,R.a,lbl("o"),lbl("a"),"partner");if(R.o2&&R.a)h+=kkPair(R.o2,R.a,lbl("o2"),lbl("a"),"partner");
     if(R.o&&R.o2){const s=kkScore(R.o.v,R.o2.v);h+=`<div class="item ${s.ko===s.ka?"good":"ok"}"><h4>${esc(lbl("o"))} and ${esc(lbl("o2"))} as partners <span class="pill ${s.ko===s.ka?"good":"ok"}">${s.ko===s.ka?"Sama (balanced)":"Unequal"}</span></h4><p><span class="mono">${esc(lbl("o"))}: ${s.ko}</span> · <span class="mono">${esc(lbl("o2"))}: ${s.ka}</span></p><p>${s.ko===s.ka?"The two partners are evenly matched, the ideal for a partnership.":`${esc(s.ko>s.ka?lbl("o2"):lbl("o"))} tends to give more to the partnership and ${esc(s.ko>s.ka?lbl("o"):lbl("o2"))} to receive more. Agree roles and profit shares in writing so that the balance feels fair.`}${((R.o2.v-R.o.v+8)%8)===4||((R.o.v-R.o2.v+8)%8)===4?" Their vargas are 5th from each other (enemy vargas), so clear communication matters even more.":""}</p></div>`;}}
-  else if(R.o&&R.a)h=kkPair(R.o,R.a,lbl("o"),lbl("a"),KK.mode);
-  $("#kkResult").innerHTML=h?`<h3>Result</h3><div class="items">${h}</div>`:`<p class="hint">Type ${M.f.map(f=>f[1].toLowerCase()).join(" and ")} to see the result.</p>`;}
+  else if(R.o&&R.a)h=kkPair(R.o,R.a,lbl("o"),lbl("a"),mode);
+  return h?`<div class="items">${h}</div>`:"";}
 function kkInit(){if(KK.ready)return;KK.ready=true;
   $("#kkModes").innerHTML=Object.entries(KK_MODES).map(([k,m])=>`<button type="button" class="kkmode" data-mode="${k}" aria-pressed="${k===KK.mode}"><strong>${m.t}</strong><span>${m.d}</span></button>`).join("");
   $("#kkModes").onclick=e=>{const b=e.target.closest("[data-mode]");if(!b)return;KK.mode=b.dataset.mode;$$("#kkModes [data-mode]").forEach(x=>x.setAttribute("aria-pressed",x===b));kkRender();};
@@ -4130,8 +4133,24 @@ function kkInit(){if(KK.ready)return;KK.ready=true;
   $("#kkFields").addEventListener("change",e=>{const id=e.target.dataset.kkv;if(!id)return;const v=+e.target.value;if(v)KK.ovr[id]=v;else delete KK.ovr[id];const R={};KK_MODES[KK.mode].f.forEach(([i])=>R[i]=kkRead(KK.val[i],i));kkResult(R);});
   kkRender();}
 
+
+function kkValidate(){const M=KK_MODES[KK.mode];for(const [id,l] of M.f){if(!String(KK.val[id]||"").trim())return `Enter ${l.toLowerCase()}.`;if(!kkRead(KK.val[id],id))return `We could not read the first syllable of "${KK.val[id]}". Choose its varga from the list.`;}return "";}
+function kkSample(){const S={city:{o:"Ananya Sharma",a:"Pune"},brand:{o:"Rohan Sharma",a:"Vriddhi Foods"},partner:{o:"Ananya",o2:"Rohan",a:"Shubh Traders"},land:{o:"Rohan Sharma",a:"Hinjewadi"}}[KK.mode];KK.val={...S};KK.ovr={};kkRender();}
+function kkGenerate(){const M=KK_MODES[KK.mode];const kk={mode:KK.mode,val:{...KK.val},ovr:{...KK.ovr}};const f={rtype:"kakini",name:String(kk.val.o).trim(),owners:[],addr:"",kk};
+  result={f,ch:null,vr:{items:[],score:0},multi:[],ents:[],roads:[],id:["kakini",user.email,kk.mode,JSON.stringify(kk.val),JSON.stringify(kk.ovr)].join("|")};go("chart");}
+function kkReads(f){const R={};KK_MODES[f.kk.mode].f.forEach(([id])=>R[id]=kkRead(f.kk.val[id],id,f.kk.ovr));return R;}
+function kkPreview(){const {f}=result;const M=KK_MODES[f.kk.mode],R=kkReads(f),pr=ownerPrice(f);
+  $("#v-chart").innerHTML=reportHead(f,"Your Kakini Vichar preview",'<span class="pill neutral">Free</span>')+`<div class="panel"><h3>The names and their vargas</h3><div class="scroll"><table><thead><tr><th>Name</th><th>Hindi spelling</th><th>First syllable</th><th>Varga</th></tr></thead><tbody>${M.f.map(([id,l])=>{const r=R[id];return `<tr><td><span class="hint">${l}</span><br>${esc(r.raw)}</td><td lang="hi">${esc(r.hi)}</td><td lang="hi">${esc(r.first)}</td><td>${r.v}. ${KK_NAME[r.v-1]}${f.kk.ovr[id]?' <span class="hint">(your choice)</span>':""}</td></tr>`;}).join("")}</tbody></table></div><p class="hint">If a varga looks wrong, go back with Edit details and pick the right one before you pay.</p></div>
+   <div class="paywall"><div><h3>Your full Kakini Vichar report is ready to generate</h3><ul><li>Kakini scores for ${f.kk.mode==="partner"?"each partner against the firm, and the two partners against each other":"the name against the "+M.f[M.f.length-1][1].toLowerCase()}</li><li>A clear verdict: Dhanada (wealth-receiving), Sama (balanced) or Karmic effort (high outflow)</li><li>Starting syllables that turn the result in your favour, with the enemy varga left out</li><li>Practical advice for ${{city:"your work location",brand:"your brand",partner:"your partnership",land:"the house, plot or farm name and gate"}[f.kk.mode]}</li></ul></div>
+     <div style="display:flex;flex-direction:column;gap:8px;align-items:stretch"><span class="mono" style="font-size:28px;text-align:center">₹${pr.inr}</span><a class="btn haldi" href="#checkout">Continue to payment</a><a class="btn ghost" href="#details">Edit details</a></div></div>`;}
+function kkReport(){const {f}=result;const M=KK_MODES[f.kk.mode],R=kkReads(f);
+  $("#v-report").innerHTML=reportHead(f,RTYPES.kakini.name,'<span class="pill good">Paid · full report</span>')+`<div class="panel"><h2>${M.t}</h2><p>${M.d} Kakini Vichar compares the first syllable of each name. Each syllable belongs to one of eight vargas, and the varga numbers give each side a Kakini score. The side with the higher score is the one that receives.</p>
+   <div class="scroll"><table><thead><tr><th>Name</th><th>Hindi spelling</th><th>First syllable</th><th>Varga</th></tr></thead><tbody>${M.f.map(([id,l])=>{const r=R[id];return `<tr><td><span class="hint">${l}</span><br>${esc(r.raw)}</td><td lang="hi">${esc(r.hi)}</td><td lang="hi">${esc(r.first)}</td><td>${r.v}. ${KK_NAME[r.v-1]}</td></tr>`;}).join("")}</tbody></table></div></div>
+   <div class="panel"><h2>Result and remedy</h2>${kkResultHTML(R,f.kk.mode)}</div>
+   <div class="panel"><h2>How Kakini is worked out</h2><p class="hint">Varga numbers: 1 A (vowels), 2 Ka, 3 Cha, 4 Ṭa (hard), 5 Ta (soft), 6 Pa, 7 Ya and 8 Sha. Owner's score = (2 × owner + asset) mod 8, and asset's score = (2 × asset + owner) mod 8, with 0 counted as 8. Asset higher than owner is Dhanada (the asset gives to the owner); equal is Sama; owner higher is Karmic effort, with money flowing out. The 5th varga from a person's own varga is their enemy varga and is left out of the suggestions. Traditions read Kakini in different ways, so confirm a final name with a jyotishi before you register it.</p></div>`;
+  try{cleanRefs($("#v-report"));}catch(e){}}
 function renderReport(){
-  const {f,ch,vr,co,roads}=result;
+  const {f,ch,vr,co,roads}=result;if(f.rtype==="kakini"){kkReport();return;}
   const {multi,ents}=result;const many=f.owners.length>1||f.companyCh;
   const b=vr.score>=75?"good":vr.score>=50?"ok":"bad";
   const zoneG=Object.entries(PLANET_DIR).reduce((m,[k,d])=>{(m[d]=m[d]||[]).push(k);return m;},{});
@@ -4262,7 +4281,8 @@ function boot(){
     else{const a=accounts[email];if(!a||a.pass!==pass)return err("Email or password is wrong. Check them, or sign up if you are new.");signedIn({name:a.name,email},"Logged in");}});
   [1,2,3,4].forEach(n=>$("#step"+n).addEventListener("submit",e=>{e.preventDefault();const m=validate(n);$("#err"+n).textContent=m;if(m){toast(m);$("#err"+n).scrollIntoView({block:"center",behavior:"smooth"});return;}if(n===1)saveOwners();if(n<(rtype==="astro"?1:4)){showStep(n+1);window.scrollTo(0,0);}else generate();}));
   $$("[data-back]").forEach(b=>b.onclick=()=>{showStep(step-1);window.scrollTo(0,0);});
-  $("#sampleBtn").onclick=fillSample;
+  $("#sampleBtn").onclick=()=>rtype==="kakini"?kkSample():fillSample();
+  $("#stepK").addEventListener("submit",e=>{e.preventDefault();const m=kkValidate();$("#errK").textContent=m;if(m){toast(m);return;}kkGenerate();});
   $("#upFloor").onchange=e=>readFile(e.target,"floor");$("#upSite").onchange=e=>readFile(e.target,"site");
   let rot=null;["Floor","Site"].forEach(k=>$("#north"+k).oninput=e=>{$("#north"+k+"V").textContent=e.target.value+"°";clearTimeout(rot);rot=setTimeout(async()=>{await processPlan(k.toLowerCase());drawPlan("#box"+k,k.toLowerCase(),true,"");},60);});
   bindPlanDrag($("#boxFloor"));bindPlanDrag($("#boxSite"));
