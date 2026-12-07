@@ -3537,6 +3537,25 @@ async function gemPost(key,model,body){let r;try{r=await fetch(`${GEM_API}/model
 async function gemListFlash(key,tried){try{const r=await fetch(`${GEM_API}/models?pageSize=200`,{headers:{"x-goog-api-key":key}});if(!r.ok)return [];const j=await r.json();
   const v=n=>(n.match(/(\d+(?:\.\d+)?)/)||[0,0])[1]*1;
   return (j.models||[]).filter(m=>(m.supportedGenerationMethods||[]).includes("generateContent")&&/flash/.test(m.name)&&!/(tts|audio|image|live|embedding|thinking-exp)/.test(m.name)).map(m=>m.name.replace(/^models\//,"")).filter(n=>!tried.includes(n)).sort((a,b)=>v(b)-v(a)||(/lite/.test(a)?1:0)-(/lite/.test(b)?1:0)).slice(0,3);}catch(e){return [];}}
+/* v105 (Prity): one resilient path for every Gemini call.
+   Chain: gemini-3.5-flash-lite -> gemini-2.5-flash-lite -> gemini-2.5-flash. Transient errors (HTTP 429/5xx, UNAVAILABLE, RESOURCE_EXHAUSTED) retry the same model after 1.2 s and 2.5 s, then move on.
+   400/401/403 throw at once. 404 (model not offered to this key) moves straight to the next model; if the whole chain is 404 we ask Google which flash models the key can use. */
+const GEM_CHAIN=["gemini-3.5-flash-lite","gemini-2.5-flash-lite","gemini-2.5-flash"],GEM_RETRY=[1200,2500];let GEM_OK=null;
+const GEM_BUSY_MSG={en:"Our AI advisor is experiencing high demand right now — please wait a moment and try again.",hi:"हमारे AI सलाहकार पर अभी बहुत अधिक माँग है — कृपया थोड़ी देर रुककर फिर से प्रयास करें।"};
+const gemTransient=(st,j)=>{const g=(j&&j.error)||{};return st===429||st>=500||/UNAVAILABLE|RESOURCE_EXHAUSTED/i.test((g.status||"")+" "+(g.message||""));};
+async function callGeminiWithFallback(payload,key){key=key||gemGet()||(typeof CHAT!=="undefined"&&CHAT.key)||"";const body=typeof payload==="string"?payload:JSON.stringify(payload);
+  let queue=GEM_OK?[GEM_OK,...GEM_CHAIN.filter(m=>m!==GEM_OK)]:[...GEM_CHAIN];const tried=[];let listed=false,transient=false,last=null;
+  while(queue.length){const model=queue.shift();if(tried.includes(model))continue;tried.push(model);
+    for(let a=0;a<=GEM_RETRY.length;a++){const {r,j}=await gemPost(key,model,body);
+      if(r.ok){GEM_OK=model;const c=j&&j.candidates&&j.candidates[0];return {text:c&&c.content&&c.content.parts?c.content.parts.map(p=>p.text||"").join(""):"",model,j,finish:c&&c.finishReason};}
+      last={status:r.status,j,model};
+      if([400,401,403].includes(r.status))throw new Error(gemErr(r.status,j,model));
+      if(r.status===404)break;
+      if(gemTransient(r.status,j)){transient=true;if(a<GEM_RETRY.length){await new Promise(z=>setTimeout(z,GEM_RETRY[a]));continue;}break;}
+      throw new Error(gemErr(r.status,j,model));}
+    if(!queue.length&&!listed&&!transient){listed=true;queue=await gemListFlash(key,tried);}}
+  if(transient)throw Object.assign(new Error(GEM_BUSY_MSG[typeof currentLang!=="undefined"&&currentLang==="hi"?"hi":"en"]),{busy:true});
+  throw new Error(`None of the Gemini models we tried are available for this key (${tried.join(", ")}). `+(last?gemErr(last.status,last.j,last.model):""));}
 function gemErr(status,j,model){const g=j&&j.error||{};const msg=g.message||"(no message)";const exact=`Google said (HTTP ${status}${g.status?" "+g.status:""}, model ${model}): ${msg}`;const m=msg.toLowerCase();
   if(status===429||/quota|rate limit/.test(m))return "Gemini says this key has hit its rate limit or free quota. Wait a minute and try again. "+exact;
   if((status===400&&/api key|api_key/.test(m))||status===401||status===403)return "Google did not accept this API key. Check that the whole key was copied and the Gemini API is enabled for it in Google AI Studio. "+exact;
@@ -3544,15 +3563,9 @@ function gemErr(status,j,model){const g=j&&j.error||{};const msg=g.message||"(no
   return exact;}
 async function gemCall(key,angle){const b64=await gemImage();
   const body=JSON.stringify({contents:[{role:"user",parts:[{text:gemPrompt()},{inline_data:{mime_type:"image/jpeg",data:b64}}]}],generationConfig:{temperature:0.1,responseMimeType:"application/json",responseSchema:gemSchema()}});
-  const tried=[];let last=null;let queue=[...GEM_MODELS];let listed=false;
-  while(queue.length){const model=queue.shift();tried.push(model);const {r,j}=await gemPost(key,model,body);
-    if(r.ok){GEM_USED=model;const t=j&&j.candidates&&j.candidates[0]&&j.candidates[0].content&&j.candidates[0].content.parts&&j.candidates[0].content.parts.map(p=>p.text||"").join("");
-      if(!t)throw new Error(`Gemini (${model}) returned no reading for this image${j&&j.candidates&&j.candidates[0]&&j.candidates[0].finishReason?" (finish reason "+j.candidates[0].finishReason+")":""}. Try again, or try a clearer image.`);
-      try{return JSON.parse(t);}catch(e){throw new Error(`Gemini (${model}) answered, but not in valid JSON. Please try again.`);}}
-    last={status:r.status,j,model};
-    if(r.status!==404)throw new Error(gemErr(r.status,j,model));
-    if(!queue.length&&!listed){listed=true;queue=await gemListFlash(key,tried);}}
-  throw new Error(`None of the Gemini models we tried are available for this key (${tried.join(", ")}). `+gemErr(last.status,last.j,last.model));}
+  const {text:t,model,finish}=await callGeminiWithFallback(body,key);GEM_USED=model;
+  if(!t)throw new Error(`Gemini (${model}) returned no reading for this image${finish?" (finish reason "+finish+")":""}. Try again, or try a clearer image.`);
+  try{return JSON.parse(t);}catch(e){throw new Error(`Gemini (${model}) answered, but not in valid JSON. Please try again.`);}}
 /* image % (as uploaded) -> position on the turned plan (0-1) */
 function gemToPlan(xp,yp){const P=PLANS.floor;if(!P)return null;const th=-(P.angle||0)*Math.PI/180;
   const w=P._wh?P._wh[0]:1,h=P._wh?P._wh[1]:1;const x=(xp/100-0.5)*w,y=(yp/100-0.5)*h;
@@ -5294,11 +5307,7 @@ Each input item is an HTML fragment. Keep every HTML tag and attribute exactly a
 Keep the names of people, companies, brands, buildings and cities in their original Latin spelling.
 Use these classical terms: ${["Lagna:लग्न","Rashi:राशि","Nakshatra:नक्षत्र","Pada:चरण","Mahadasha:महादशा","Antardasha:अंतर्दशा","Pratyantar:प्रत्यंतर","Yoga:योग","Dosha:दोष","house:भाव","Mangal Dosha:मंगल दोष","Kaal Sarp:कालसर्प","Sade Sati:साढ़े साती","remedy:उपाय","gemstone:रत्न","daan:दान","mantra:मंत्र","North-East:ईशान कोण","South-East:आग्नेय कोण","South-West:नैऋत्य कोण","North-West:वायव्य कोण","Brahmasthan:ब्रह्मस्थान","main door:मुख्य द्वार","kitchen:रसोईघर","bedroom:शयनकक्ष","puja room:पूजा कक्ष","toilet:शौचालय","Dhanada:धनदा","Rinada:ऋणदा","Sama:सम","Ghatak:घातक","varga:वर्ग","muhurta:मुहूर्त"].join(", ")}; planets सूर्य, चंद्र, मंगल, बुध, गुरु, शुक्र, शनि, राहु, केतु.
 Reply with only a JSON array of strings: the translations in the same order, one per input item.`;
-async function gemGen(key,body){let queue=GEM_TXT_MODEL?[GEM_TXT_MODEL]:[...CHAT_MODELS];const tried=[];let last=null,listed=false;
-  while(queue.length){const model=queue.shift();tried.push(model);const {r,j}=await gemPost(key,model,body);
-    if(r.ok){GEM_TXT_MODEL=model;const c=j&&j.candidates&&j.candidates[0];return c&&c.content&&c.content.parts?c.content.parts.map(p=>p.text||"").join(""):"";}
-    last={status:r.status,j,model};if(r.status!==404)throw new Error(gemErr(r.status,j,model));if(!queue.length&&!listed){listed=true;queue=await gemListFlash(key,tried);}}
-  throw new Error("None of the Gemini models we tried are available for this key. "+(last?gemErr(last.status,last.j,last.model):""));}
+async function gemGen(key,body){const {text,model}=await callGeminiWithFallback(body,key);GEM_TXT_MODEL=model;return text;}
 async function i18nGemini(need){const key=gemGet()||CHAT.key;if(!key){i18nBar("key");return;}if(I18N_BUSY){I18N_BUSY.more=true;return;}
   need.forEach(x=>I18N_PEND.add(x.el));const groups=new Map();need.forEach(x=>{if(!groups.has(x.h))groups.set(x.h,{html:x.html,els:[]});groups.get(x.h).els.push(x.el);});
   const items=[...groups.entries()];const batches=[];let cur=[],len=0;items.forEach(it=>{if(cur.length&&(cur.length>=24||len+it[1].html.length>7000)){batches.push(cur);cur=[];len=0;}cur.push(it);len+=it[1].html.length;});if(cur.length)batches.push(cur);
@@ -5452,11 +5461,7 @@ function chatKeyForm(){const w=document.createElement("div");w.className="cmsg a
   w.querySelector("form").onsubmit=e=>{e.preventDefault();const v=w.querySelector("input").value.trim();if(!v)return;const ok=gemSet(v);CHAT.key=v;w.remove();chatAdd("a",`<p>Thank you. ${ok?"The key is saved in this browser.":"Your browser blocked saving it, so it is kept only until you close this page."}</p>`);const k=$("#gemKey");if(k)k.value=v;if(CHAT.pending){const q=CHAT.pending;CHAT.pending=null;chatAsk(q,true);}};
   $("#chatLog").appendChild(w);$("#chatLog").scrollTop=$("#chatLog").scrollHeight;w.querySelector("input").focus();}
 async function chatGemini(key){const body=JSON.stringify({systemInstruction:{parts:[{text:chatSys()}]},contents:CHAT.turns.slice(-20),generationConfig:{temperature:0.6,maxOutputTokens:1400}});
-  let queue=CHAT.model?[CHAT.model]:[...CHAT_MODELS];const tried=[];let last=null,listed=false;
-  while(queue.length){const model=queue.shift();tried.push(model);const {r,j}=await gemPost(key,model,body);
-    if(r.ok){CHAT.model=model;const c=j&&j.candidates&&j.candidates[0];const t=c&&c.content&&c.content.parts&&c.content.parts.map(p=>p.text||"").join("");if(!t)throw new Error(`The Guru could not answer that${c&&c.finishReason?" ("+c.finishReason+")":""}. Please rephrase and ask again.`);return t;}
-    last={status:r.status,j,model};if(r.status!==404)throw new Error(gemErr(r.status,j,model));if(!queue.length&&!listed){listed=true;queue=await gemListFlash(key,tried);}}
-  throw new Error(`None of the Gemini models we tried are available for this key (${tried.join(", ")}). `+gemErr(last.status,last.j,last.model));}
+  const {text:t,model,finish}=await callGeminiWithFallback(body,key);CHAT.model=model;if(!t)throw new Error(`The Guru could not answer that${finish?" ("+finish+")":""}. Please rephrase and ask again.`);return t;}
 async function chatAsk(q,again){q=q.trim();if(!q||CHAT.busy)return;const key=gemGet()||CHAT.key;try{guruSync();}catch(e){}
   if(!again)chatAdd("u",esc(q));$("#chatIn").value="";$("#chatSugg").hidden=true;
   if(!key){CHAT.pending=q;chatKeyForm();return;}
