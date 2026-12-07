@@ -464,8 +464,7 @@ footer{display:flex;flex-direction:column;gap:4px}
     </div>
     <p class="hint">In Google Maps, long-press on your building and copy the two numbers shown.</p>
     <div class="grid2">
-      <div class="field"><label for="pFacing" id="facingLbl">Main door faces</label><select id="pFacing"></select></div>
-      <div class="field" id="floorF"><label for="pFloor">Floor</label><input id="pFloor" placeholder="e.g. 4th of 12"></div>
+      <div hidden><select id="pFacing" aria-hidden="true" tabindex="-1"></select><input id="pFloor" aria-hidden="true" tabindex="-1"></div><!-- v107.2 (Prity): door direction now comes from the room step (Gemini or the Door pin); Floor removed -->
     </div>
     <div class="grid2" id="plotBox" hidden>
       <div class="field"><label for="pShape">Shape of the plot</label><select id="pShape"><option value="">Choose shape</option><option value="square">Square</option><option value="rect">Rectangle</option><option value="gaumukhi">Gaumukhi: narrow at the front, wide at the back</option><option value="shermukhi">Shermukhi: wide at the front, narrow at the back</option><option value="triangle">Triangular</option><option value="irregular">Irregular, many angles or round</option></select></div>
@@ -1002,7 +1001,7 @@ function buildFeatures(){const M=MODES[curMode()];const keep={};$$("select[data-
   $("#featureFields").innerHTML=M.features.map(k=>`<div class="field"><label for="r_${k}">${k==="stairs"&&M.inBuilding?"Internal staircase":ROOMS[k].label}</label><select id="r_${k}" data-feature="${k}"><option value="">${k===M.req?"Choose zone":"None"}</option>${DIR_OPTS}</select></div>`).join("");
   M.features.forEach(k=>{if(keep[k])$("#r_"+k).value=keep[k];});}
 function applyMode(changed){const m=curMode(),M=MODES[m],land=M.kind==="land";
-  $("#plotBox").hidden=!!M.inBuilding;$("#bvmBox").hidden=false;{const lnd=BVM_MODES.includes(m);document.querySelectorAll("#bvmBox .bvmLandOnly").forEach(x=>x.style.display=lnd?"":"none");$("#bvmTitle").textContent=lnd?"Shastra checks for the place and the land (optional)":"Shastra checks for the place (optional)";$("#bvmIntro").textContent=lnd?"The books check the town you live in for each person, and the land itself, its size and the best dates to start. Fill in what you know; leave the rest blank.":"The books check whether the town or colony suits each person who will live or work here. Fill in what you know; leave the rest blank.";}$("#floorF").hidden=land;$("#facingLbl").textContent=land?"Main gate faces":"Main door faces";
+  $("#plotBox").hidden=!!M.inBuilding;$("#bvmBox").hidden=false;{const lnd=BVM_MODES.includes(m);document.querySelectorAll("#bvmBox .bvmLandOnly").forEach(x=>x.style.display=lnd?"":"none");$("#bvmTitle").textContent=lnd?"Shastra checks for the place and the land (optional)":"Shastra checks for the place (optional)";$("#bvmIntro").textContent=lnd?"The books check the town you live in for each person, and the land itself, its size and the best dates to start. Fill in what you know; leave the rest blank.":"The books check whether the town or colony suits each person who will live or work here. Fill in what you know; leave the rest blank.";}
   $("#floorH").textContent=M.floorL;$("#siteH").textContent=M.siteL;$("#siteHint").textContent=M.siteHint;$("#shapeLbl").textContent=M.shapeL;
   $("#flatNoteF").hidden=!M.inBuilding;$("#flatNoteLbl").textContent=`Where is your ${M.unit||"unit"} in the building?`;
   $("#nRoomsLbl").textContent=M.roomQ;$("#roomsLbl").textContent=M.word==="Room"?"Rooms: what each is used for, and its zone":"Areas: what each is used for, and its zone";
@@ -1115,7 +1114,7 @@ function fillSample(){
   $("#pType").value="apartment";applyMode(true);
   $('input[name="ownType"][value="joint"]').checked=true;ownerTypeChanged();$("#nOwners").value=2;
   buildOwners([{Name:"Ananya Sharma",Gender:"Female",Share:"60",Date:"14/08/1992",Time:"06:35",Place:"New Delhi, New Delhi, Delhi",PLat:"28.614",PLon:"77.209",Tz:"0",main:true},{Name:"Rohan Sharma",Gender:"Male",Share:"40",Date:"02/03/1989",Time:"22:10",Place:"Mumbai, Mumbai, Maharashtra",PLat:"19.076",PLon:"72.878",Tz:"0"}]);
-  const v={pAddr:"Flat 4B, Shanti Residency, MG Road, New Delhi",pLat:"28.567812",pLon:"77.243561",pFacing:"E",pFloor:"4th of 8",pShoola:"S-SW",pStreets:"MG Road (north), 3rd Cross (east)",flatNote:"North-east flat, 4th floor",r_entrance:"E",r_stairs:"S",nRooms:"6",nToilets:"2",nShafts:"1"};
+  const v={pAddr:"Flat 4B, Shanti Residency, MG Road, New Delhi",pLat:"28.567812",pLon:"77.243561",pFacing:"E",pShoola:"S-SW",pStreets:"MG Road (north), 3rd Cross (east)",flatNote:"North-east flat, 4th floor",r_entrance:"E",r_stairs:"S",nRooms:"6",nToilets:"2",nShafts:"1"};
   for(const k in v)$("#"+k).value=v[k];
   buildShaftRows({types:["plumbing"],dirs:["NW"]});buildFurnRows([["SW","N"],["SW","N"],["","" ],["E","W"],["NE","S"],null]);shapeTouched=false;
   buildRoomRows({rooms:["bedroom","bedroom2","kitchen","living","puja","dining"],roomDirs:["SW","NW","NE","E","N","W"],toilets:["NE","W"]});
@@ -1127,6 +1126,9 @@ function fillSample(){
 function readFile(input,key){const f=input.files[0];if(!f)return;if(!f.type.startsWith("image/")){toast("Upload an image file (JPG or PNG). PDF support comes in the full site.");input.value="";return;}
   const r=new FileReader();r.onload=async()=>{images[key]=r.result;if(key==="floor"){GEM_LAST=null;NV_BOUNDS=null;NV_BOUNDS_PLAN=null;NV_DOORSEL=false;if($("#gemMsg"))gemMsg("Plan uploaded. Set where North points, then press Read my floor plan with Gemini, or mark the rooms yourself on the next step.","");}try{await processPlan(key);}catch(err){images[key]=null;PLANS[key]=null;toast("That image could not be read. Try a JPG or PNG.");}showStep(3);};r.readAsDataURL(f);}
 
+/* v107.2: the door direction is read from the room step: the wall of the marked Door pin, else the entrance or gate zone chosen there, else the first road */
+function nvFacing(){const P=PLANS.floor,m=MARKS.door;if(P&&m){const dw=doorWall(P.rect,m.x,m.y,P.W,P.H);if(dw)return dw.wall;}
+  const z=(($("#r_entrance")||$("#r_gate")||{}).value)||"";if(z&&z!=="C"&&DIRNAME[z])return z;const r=["N","E","S","W"].find(d=>($("#road"+d)||{}).checked);return r||$("#pFacing").value||"E";}
 function collect(){
   const O=collectOwners();const M=O.owners.find(o=>o.main)||O.owners[0];
   const pt=id=>(MARKS[id]&&MARKS[id].part)||null;
@@ -1137,7 +1139,7 @@ function collect(){
   if(!dw&&!dd){dw=30;dd=Math.round(30*ratio);}else if(!dd)dd=Math.round(dw*ratio);else if(!dw)dw=Math.round(dd/ratio);
   const design={w:dw,d:dd,beds:+$("#dBeds").value,puja:$("#dPuja").checked,study:$("#dStudy").checked,park:$("#dPark").checked};
   return {...O,rtype,purpose:rtype==="vastu"&&purpose==="design"?"own":purpose,design,name:displayName(O),date:M.date,time:M.time,place:M.place,lat:M.lat,lon:M.lon,tzLabel:M.tzLabel,utc:M.utc,
-    addr:$("#pAddr").value.trim(),pLat:$("#pLat").value,pLon:$("#pLon").value,mode:curMode(),ptype:MODES[curMode()].label,plotShape:MODES[curMode()].inBuilding?"":$("#pShape").value,slope:MODES[curMode()].inBuilding?"":$("#pSlope").value,facing:$("#pFacing").value,floor:MODES[curMode()].kind==="land"?"":$("#pFloor").value.trim(),
+    addr:$("#pAddr").value.trim(),pLat:$("#pLat").value,pLon:$("#pLon").value,mode:curMode(),ptype:MODES[curMode()].label,plotShape:MODES[curMode()].inBuilding?"":$("#pShape").value,slope:MODES[curMode()].inBuilding?"":$("#pSlope").value,facing:nvFacing(),floor:"",
     roads:["N","E","S","W"].filter(r=>$("#road"+r).checked),bvm:true?{L:$("#bvmL").value,B:$("#bvmB").value,villageEn:$("#bvmVillageEn").value.trim(),vLat:$("#bvmVillageEn").dataset.lat||"",vLon:$("#bvmVillageEn").dataset.lon||"",village:$("#bvmVillage").value.trim()||tlName($("#bvmVillageEn").value),ownerHi:$("#bvmOwnerHi").value.trim()||tlName(bvmOwnerEn()),ownerHiFor:$("#bvmOwnerHi").dataset.user||"",villageFor:$("#bvmVillage").dataset.user||"",varna:$("#bvmVarna").value,soil_colour:$("#bvmSoilColour").value,soil_smell:$("#bvmSoilSmell").value,soil_taste:$("#bvmSoilTaste").value,soil_grass:$("#bvmSoilGrass").value,vdir:$("#bvmVdir").value,prishtha:$("#bvmPrishtha").value,live:$("#bvmLive").value,water:$("#bvmWater").value,soil:$("#bvmSoil").value,faults:Array.from(document.querySelectorAll("#bvmFaults input:checked")).map(x=>x.value),finds:Array.from(document.querySelectorAll("#bvmFinds input:checked")).map(x=>x.value)}:null,shoola:$("#pShoola").value,streets:$("#pStreets").value.trim(),
     flats:purpose==="pick"?PICK.flats.map(x=>({...x,door:x.door?{...x.door}:null,cuts:[...(x.cuts||[])],name:(x.name||"").trim()||"Flat"})):[],furniture:(purpose==="design"||purpose==="pick")?[]:FURN.map((F,i)=>({i,dir:($("#fd"+i)||{}).value||"",face:($("#ff"+i)||{}).value||""})),shape:shapeState(),northFloor:+$("#northFloor").value,northSite:+$("#northSite").value,flatNote:$("#flatNote").value.trim(),rooms,gem:GEM_LAST?JSON.parse(JSON.stringify(GEM_LAST)):null,marks:JSON.parse(JSON.stringify(MARKS)),geo:PLANS.floor&&PLANS.floor.rect?{rect:{...PLANS.floor.rect},W:PLANS.floor.W,H:PLANS.floor.H}:null};
 }
@@ -5493,7 +5495,7 @@ function renderReport(){
   (f.rtype==="vastu"?"":many?`<p class="hint">${f.rtype==="astro"?"Open a name to read that person's full chart.":`Each ${f.ownType==="company"?"director":"owner"} has a full chart reading: open a name to read it. The sections after the names cover the property and combine all charts.`}</p>`+people.map(P=>`<details class="person" ${P.open?"open":""}><summary><div><h2>${esc(P.title)}</h2><p class="hint">${P.sub}</p></div>${P.tag}</summary><div class="inner">${personSections(P.ch,P.utc,P.g)}</div></details>`).join(""):personSections(ch,f.utc,(f.owners[0]||{}).gender))+`
 ${f.rtype==="astro"?"":`  ${f.purpose==="buy"?buyPanel(f,vr,roads,ents):""}${f.purpose==="design"?designPanel(f,ents):""}
   <div class="panel"><h2>8. Property and surroundings</h2>
-    <div class="grid3"><div><p class="label">Address</p><p>${esc(f.addr)}</p></div><div><p class="label">Coordinates</p><p class="mono">${esc((+f.pLat).toFixed(6))}, ${esc((+f.pLon).toFixed(6))}</p></div><div><p class="label">Type · floor · faces</p><p>${esc(f.ptype)}${f.floor?" · "+esc(f.floor):""} · ${DIRNAME[f.facing][1]}</p></div></div>
+    <div class="grid3"><div><p class="label">Address</p><p>${esc(f.addr)}</p></div><div><p class="label">Coordinates</p><p class="mono">${esc((+f.pLat).toFixed(6))}, ${esc((+f.pLon).toFixed(6))}</p></div><div><p class="label">Type · door faces</p><p>${esc(f.ptype)} · ${DIRNAME[f.facing]?DIRNAME[f.facing][1]:"–"}</p></div></div>
     ${f.streets?`<p class="hint">Streets: ${esc(f.streets)}</p>`:""}
     <div class="items">${roads.map(r=>`<div class="item ${r[0]}"><h4>${esc(r[1])}</h4><p>${esc(r[2])}</p></div>`).join("")}</div></div>
   ${bvmLandHTML(f)}
