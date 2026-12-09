@@ -4770,13 +4770,13 @@ const KK_BR=[["n","Building or office name","e.g. City Centre"],["a","Area or lo
 const KK_PR=[["st","State","e.g. Uttar Pradesh"],["di","District","e.g. Varanasi"],["te","Block or tehsil","e.g. Pindra"],["ci","City or village","e.g. Babatpur"],["lo","Locality or layout","e.g. Shivpur Colony"],["bu","Society or building name","e.g. Ganga Residency"]];
 const KK_PTYPE=[["flat","Apartment / Flat"],["house","House / Villa"],["farm","Agricultural / Farm land"],["plot","Plot"]];
 function kkBranchHTML(i){return `<div class="owner kkbranch" data-bi="${i}"><div class="ohead"><h4>Branch or sales office ${i+1}</h4><button type="button" class="linkbtn" data-kkdelb="${i}">Remove</button></div><div class="kkfields">${KK_BR.map(([k,l,p])=>kkField("b"+i+k,l,p)).join("")}</div></div>`;}
-function kkPropHTML(i){return `<div class="owner kkprop" data-pi="${i}"><div class="ohead"><h3>Property ${i+1}</h3>${i?`<button type="button" class="linkbtn" data-kkdelp="${i}">Remove</button>`:""}</div>
-  <div class="kkfields"><div class="field"><label for="kkPt${i}">Property type</label><select id="kkPt${i}">${KK_PTYPE.map(([v,l])=>`<option value="${v}">${l}</option>`).join("")}</select></div>
-   ${KK_PR.map(([k,l,p])=>kkField("p"+i+k,l,p,["st","di","te"].includes(k)?" hidden":"")).join("")}
-   <div class="field"><label for="kkPu${i}">Unit, house or plot number</label><input id="kkPu${i}" placeholder="e.g. A-1204 or Khasra 214" aria-describedby="kkPu${i}_h">${kkHelp("punit","kkPu"+i)}</div>
-   ${kkDirSel("kkPd"+i,"Main entrance or gate faces","pdoor")}
+function kkPropHTML(i){return `<div class="owner kkprop" data-pi="${i}"><div class="ohead"><h3>Place ${i+1}</h3>${i?`<button type="button" class="linkbtn" data-kkdelp="${i}">Remove</button>`:""}</div>
+  <div class="kkfields"><div class="field" hidden><label for="kkPt${i}">Property type</label><select id="kkPt${i}">${KK_PTYPE.map(([v,l])=>`<option value="${v}">${l}</option>`).join("")}</select></div>
+   ${KK_PR.map(([k,l,p])=>kkField("p"+i+k,l,p,["st","di","te","bu"].includes(k)?" hidden":"")).join("")}
+   <div class="field" hidden><label for="kkPu${i}">Unit, house or plot number</label><input id="kkPu${i}" placeholder="e.g. A-1204 or Khasra 214" aria-describedby="kkPu${i}_h">${kkHelp("punit","kkPu"+i)}</div>
+   <div hidden>${kkDirSel("kkPd"+i,"Main entrance or gate faces","pdoor")}</div>
    <div class="field kkgps"><label for="kkPg${i}">House location (latitude, longitude)</label><input id="kkPg${i}" placeholder="e.g. 25.2900, 83.0010" autocomplete="off" aria-describedby="kkPg${i}_h"><p class="kkhelp" id="kkPg${i}_h">In Google Maps, press and hold on the house and copy the two numbers. With the city or village picked from the list under its name, we work out which direction of the town the house is in, for the dig-dasha.</p>
-    <input type="hidden" id="kkPc${i}"><div class="res kkcres" id="kkPcr${i}" hidden></div><span class="hint" id="kkPcs${i}"></span></div>
+    </div><div class="field"><label for="kkPc${i}">Town centre (latitude, longitude)</label><input id="kkPc${i}" placeholder="e.g. 25.3176, 82.9739" autocomplete="off"><p class="kkhelp">Fills in when you pick the city from the list. You can also copy the town centre's numbers from Google Maps.</p><div class="res kkcres" id="kkPcr${i}" hidden></div><span class="hint" id="kkPcs${i}"></span></div>
    <div class="field"><label for="kkPs${i}">Direction of the house from the town centre</label><select id="kkPs${i}"><option value="">Not known</option>${["N","NE","E","SE","S","SW","W","NW"].map(d=>`<option value="${d}">${DIRNAME[d][1]}</option>`).join("")}</select><p class="hint" id="kkPsn${i}"></p></div></div></div>`;}
 function kkTrackCards(){const c=(t,title,sub,txt,badge)=>`<button type="button" class="kktrack" data-kktrack="${t}" aria-pressed="${KK2.track===t}"><span class="pill neutral">${badge}</span><strong>${title}</strong><span class="kksub">${sub}</span><span class="hint">${txt}</span><span class="mono kkamt">₹${KK_TRACKS[t].inr}</span></button>`;
   return `<div class="kkintro"><h3>What is Kakini Vichar? (Classical Vastu Phonetic Compatibility)</h3><p>In Vedic Vastu Shastra (Samarangana Sutradhara & Muhurta Chintamani), every spoken name—whether a person, a company brand, an office tower, a village, or a home—carries a distinct elemental sound vibration across 8 classical phonetic groups (Vargas). Kakini Vichar compares the starting sound of your name against your business or property to reveal whether that venture or place acts as a Dhanada (natural wealth & support giver), Sama (calm, steady balance), or Rinada (requires extra personal effort—easily harmonized through non-destructive naming and Vastu nameplate remedies).</p><p>Choose your report below—each report is tailored specifically to either your Business & Co-Founders or your Personal Home & Land, and includes your Ghatak Chakra (auspicious dates & directions for signing deeds or launching).</p></div>
@@ -4796,10 +4796,10 @@ function kkBizHTML(){return `<div class="rhead" style="margin-bottom:6px"><h3>1.
   <h3 style="margin-top:18px">4. Expansion cities (optional)</h3><div class="field"><label for="kkCities">Cities to compare, separated by commas</label><input id="kkCities" placeholder="e.g. Bengaluru, Mumbai, Dubai" aria-describedby="kkCities_h">${kkHelp("cities","kkCities")}<div id="kkCityDet" class="kkcities"></div></div>${kkNote}`;}
 function kkHomeHTML(){return `<div class="rhead" style="margin-bottom:6px"><h3>1. Owners and family</h3><button type="button" class="btn plain" id="kkPull" hidden>Use people from my Kundli</button></div>
   <div id="kkFounders"></div><button type="button" class="btn ghost" id="kkAdd">+ Add Co-Owner / Spouse</button>
-  <label class="kkchk" style="margin-top:14px"><input type="checkbox" id="kkCo"> Property is bought through a Legal Company / Trust</label>
+  <label class="kkchk" style="margin-top:14px" hidden><input type="checkbox" id="kkCo"> Property is bought through a Legal Company / Trust</label>
   <div id="kkCoBox" hidden><div class="kkfields">${kkField("hold","Company or trust name","e.g. ABC Holdings","","holdp")}</div></div>
-  <h3 style="margin-top:18px">2. Residence, plot or farm land</h3><div id="kkProps"></div><button type="button" class="btn ghost" id="kkAddP">+ Add Another Property / Land</button>
-  <h3 style="margin-top:18px">3. Relocation cities (optional)</h3><div class="field"><label for="kkCities">Cities to compare, separated by commas</label><input id="kkCities" placeholder="e.g. Bengaluru, Varanasi" aria-describedby="kkCities_h">${kkHelp("citiesp","kkCities")}<div id="kkCityDet" class="kkcities"></div></div>${kkNote}`;}
+  <h3 style="margin-top:18px">2. Locality and house location</h3><div id="kkProps"></div><button type="button" class="btn ghost" id="kkAddP">+ Add another place</button>
+  <div class="field" hidden><label for="kkCities">Cities to compare, separated by commas</label><input id="kkCities" placeholder="e.g. Bengaluru, Varanasi" aria-describedby="kkCities_h">${kkHelp("citiesp","kkCities")}<div id="kkCityDet" class="kkcities"></div></div>${kkNote}`;}
 function kkFormHTML(){return kkTrackCards();}
 const KK_H2S={"ट":"त","ठ":"थ","ड":"द","ढ":"ध"},KK_S2H={"त":"ट","थ":"ठ","द":"ड","ध":"ढ"};
 /* First Hindi syllable of a name, shown so the user can check the varga */
@@ -4854,9 +4854,9 @@ function kkSample(){if(!KK2.track)kkTrackSet("biz");KK2.ovr={};const biz=KK2.tra
   if(biz){put({brand:"Sample Brand",hold:"ABC Innovations Pvt Ltd",office:"Sample Tech Park",locality:"Whitefield",po:"Kadugodi",city:"Bengaluru",state:"Karnataka"});
     $("#kkTen").value="rented";$("#kkFloors").value="3rd, 4th";$("#kkExec").value="4th";$("#kkDoor").value="E";$("#kkCin").checked=true;$("#kkCinBox").hidden=false;put({cinb:"Central Towers",cina:"Koramangala",cinc:"Bengaluru"});
     kkBranches([{v:{n:"City Centre",a:"Nariman Point",c:"Mumbai"},o:{},x:{}}]);$("#kkCities").value="Bengaluru, Mumbai, Dubai, Pune";}
-  else{$("#kkCo").checked=true;$("#kkCoBox").hidden=false;put({hold:"ABC Holdings"});
-    kkProps([{v:{ci:"Bengaluru",lo:"Whitefield",bu:"Green Valley Residency"},o:{},x:{kkPt:"flat",kkPu:"A-1204",kkPd:"E",kkPg:"12.9958, 77.7565",kkPc:"12.972,77.594",kkPs:"E"}},{v:{st:"Uttar Pradesh",di:"Varanasi",te:"Pindra",ci:"Babatpur",lo:"",bu:""},o:{},x:{kkPt:"farm",kkPu:"Khasra 214",kkPd:"N"}}]);
-    $("#kkCities").value="Bengaluru, Varanasi, Pune";}
+  else{$("#kkCo").checked=false;$("#kkCoBox").hidden=true;
+    kkProps([{v:{ci:"Bengaluru",lo:"Whitefield"},o:{},x:{kkPg:"12.9958, 77.7565",kkPc:"12.972, 77.594",kkPs:"E"}}]);
+    $("#kkCities").value="";}
   kkCitiesShow();}
 function kkNameV(id,raw){raw=String(raw||"").trim();if(!raw)return null;const g=kkVargaOf(raw),o=+(KK2.ovr[id]||0);const v=o||(g&&g.v);return v?{name:raw,v,hi:kkHi(raw,v),how:o?"your choice":g.how,ask:!o&&g&&g.doubt}:{name:raw,v:null};}
 function kkCollect(){const F=kkFounderSnap().map((s,i)=>{const nm=kkNameV("f"+i,s.name);let r=s.r===""?null:+s.r,n=s.n===""?null:+s.n,p=s.p===""?null:+s.p,err="";
@@ -4867,13 +4867,13 @@ function kkCollect(){const F=kkFounderSnap().map((s,i)=>{const nm=kkNameV("f"+i,
   const cities=kkCityList().map(c=>{const g=kkVargaOf(c),o=+(KK2.ovr["c:"+c.toLowerCase()]||0),v=o||(g&&g.v);return {name:c,v,hi:kkHi(c,v),how:o?"your choice":"",ask:!o&&g&&g.doubt};});
   if(KK2.track!=="home")return {track:"biz",founders:F,brand:one("brand"),hold:one("hold"),office:one("office"),loc:{state:one("state"),city:one("city"),po:one("po"),locality:one("locality"),building:one("office")},tenure:$("#kkTen").value,floors:$("#kkFloors").value.trim(),exec:$("#kkExec").value.trim(),door:$("#kkDoor").value,
     cin:$("#kkCin").checked?{building:one("cinb"),locality:one("cina"),city:one("cinc")}:null,branches:Array.from({length:KK2.nb},(_,i)=>({building:one("b"+i+"n"),locality:one("b"+i+"a"),city:one("b"+i+"c")})).filter(b=>b.building||b.locality||b.city),cities};
-  const co=$("#kkCo").checked;
-  return {track:"home",founders:F,co,hold:co?one("hold"):null,props:Array.from({length:KK2.np},(_,i)=>({type:$("#kkPt"+i).value,unit:$("#kkPu"+i).value.trim(),door:$("#kkPd"+i).value,...kkGps(i),loc:{city:one("p"+i+"ci"),locality:one("p"+i+"lo"),building:one("p"+i+"bu")}})).filter(p=>Object.values(p.loc).some(Boolean)),cities};}
+  const co=false;
+  return {track:"home",founders:F,co,hold:co?one("hold"):null,props:Array.from({length:KK2.np},(_,i)=>({type:"",unit:"",door:"",...kkGps(i),loc:{city:one("p"+i+"ci"),locality:one("p"+i+"lo")}})).filter(p=>Object.values(p.loc).some(Boolean)),cities:[]};}
 function kkValidate(){if(!KK2.track)return "Choose the Business report or the Personal property report first.";const K=kkCollect();if(!K.founders.length||!K.founders[0].name)return K.track==="biz"?"Enter the founder's name.":"Enter the owner's name.";
   for(const f of K.founders){if(!f.name)return "Enter a name for each person, or remove the empty row.";if(f.err)return f.err;if(!f.v)return `We could not read the first sound of "${f.name}". Choose its varga in the list under the name.`;if(f.ask)return kkAskMsg(f.name);if(f.rashi==null)return `Choose ${f.name}'s Janma rashi, or work it out from birth details.`;}
   let names;if(K.track==="biz"){if(!K.brand)return "Enter the brand name your customers see.";if(!K.door)return "Choose which way the office entry door faces.";if(K.cin&&!Object.values(K.cin).some(Boolean))return "Enter the registered office's building, area or city, or untick the box.";
     names=[K.brand,K.hold,...Object.values(K.loc),...(K.cin?Object.values(K.cin):[]),...K.branches.flatMap(b=>Object.values(b)),...K.cities];}
-  else{if(K.co&&!K.hold)return "Enter the company or trust name, or untick the box.";if(!K.props.length)return "Add at least one property: its city or village, locality or building.";if(K.props.some(p=>!p.door))return "Choose which way the main entrance or gate of each property faces.";names=[K.hold,...K.props.flatMap(p=>Object.values(p.loc)),...K.cities];}
+  else{if(K.co&&!K.hold)return "Enter the company or trust name, or untick the box.";if(!K.props.length)return "Add the city or village and the locality.";names=[K.hold,...K.props.flatMap(p=>Object.values(p.loc)),...K.cities];}
   for(const x of names)if(x){if(!x.v)return `We could not read the first sound of "${x.name}". Choose its varga in the list under it.`;if(x.ask)return kkAskMsg(x.name);}return "";}
 function kkAskMsg(n){const d=/^\s*d/i.test(n);return `Does "${n}" start with ${d?"ड or द":"ट or त"}? Choose under the name.`;}
 function kkGenerate(){const kk=kkCollect();const f={rtype:"kakini",name:kk.track==="biz"&&kk.brand?kk.brand.name:kk.founders.map(x=>x.name).join(", "),owners:[],addr:"",kk};
@@ -5002,7 +5002,7 @@ document.addEventListener("input",e=>{const t=e.target;if(!t||!t.id)return;let m
     let out=[];try{out=await searchPlaces(q);}catch(_){}if(t.value!==q)return;out=out.slice(0,8);res.hidden=!out.length;
     res.innerHTML=out.map((r,k)=>`<button type="button" data-k="${k}">${esc(r.n)} <small>${esc([r.d,r.st].filter(Boolean).join(", "))}</small></button>`).join("");
     res.querySelectorAll("button").forEach(b=>b.onmousedown=b.onclick=ev=>{ev.preventDefault();const r=out[+b.dataset.k];$("#kkPc"+i).value=`${r.lat},${r.lon}`;$("#kkPcs"+i).textContent=`✓ Town centre: ${placeLabel(r)} · ${r.lat.toFixed(3)}°N, ${r.lon.toFixed(3)}°E`;res.hidden=true;kkDirAuto(i);});},200);return;}
-  m=t.id.match(/^kkPg(\d+)$/);if(m)kkDirAuto(m[1]);});
+  m=t.id.match(/^kkP[gc](\d+)$/);if(m)kkDirAuto(m[1]);});
 document.addEventListener("change",e=>{const t=e.target;if(t&&/^kkPs\d+$/.test(t.id))delete t.dataset.auto;});
 /* verse 20: the place's name rashi should be the 2nd, 5th, 9th, 10th or 11th from the person's name rashi */
 function kkRashiCount(pr,cr){const n=((cr-pr+12)%12)+1,g=[2,5,9,10,11].includes(n);return {n,st:g?"good":"bad",lbl:g?"Favourable":"Not favourable"};}
@@ -5031,7 +5031,7 @@ function kkDigDasha(H,places){const dn=v=>BVM_DIGNUM[KK_VDIR[v-1]],good=["Ju","M
 function kkVerdict(sc,mx){const r=mx?sc/mx:0;return r>=0.6?"dh":r<=0.4?"rn":"sm";}
 function kkVargaKey(mark){return `<div class="scroll"><table class="kkvk"><thead><tr><th>#</th><th>Varga</th><th>Letters</th><th>Direction</th><th>Lord</th><th></th></tr></thead><tbody>${KK_VSHORT.map((n,k)=>`<tr${mark[k+1]?' style="background:#fdf3e7"':""}><td class="mono">${k+1}</td><td>${n}</td><td lang="hi">${KK_SYL[k][0].split(" ").slice(0,5).join(" ")}</td><td>${DIRNAME[KK_VDIR[k]][1]}</td><td>${KK_YONI[k]}</td><td class="hint">${mark[k+1]||""}</td></tr>`).join("")}</tbody></table></div>`;}
 function kkReportHome(f,out){const K=f.kk,FO=K.founders,many=FO.length>1,CO=K.co?kkV(K.hold):null;const P=kkPool(FO);
-  const pname=(p,i)=>`Property ${i+1}: ${KK_PT_NAME[p.type]}${p.loc.building?", "+esc(p.loc.building.name):p.loc.locality?", "+esc(p.loc.locality.name):p.loc.city?", "+esc(p.loc.city.name):""}`;
+  const pname=(p,i)=>`Place ${i+1}: ${[p.loc.locality,p.loc.city].filter(Boolean).map(x=>esc(x.name)).join(", ")}`;
   const H=[...FO,...(CO?[CO]:[])],dn=v=>BVM_DIGNUM[KK_VDIR[v-1]],multi=K.props.length>1,ph=(p,i)=>multi?`<h3 class="hint">${pname(p,i)}</h3>`:"";
   /* the locality is the main place; the city or village is shown for reference (or is the main place when no locality is given) */
   const places=p=>{const lo=kkV(p.loc.locality),ci=kkV(p.loc.city);return lo&&ci?[["Locality",lo,false],["City or town",ci,true]]:ci?[["City, town or village",ci,false]]:lo?[["Locality",lo,false]]:[];};
@@ -5067,8 +5067,8 @@ function kkReportHome(f,out){const K=f.kk,FO=K.founders,many=FO.length>1,CO=K.co
    const place={flat:"beside the flat's main door at eye level, on the right as you face the door from outside",house:"on the gate pillar and again beside the main door, at eye level",farm:"on the right-hand gate pillar, facing the approach road",plot:"on a board at the gate or the boundary wall, facing the road"};
    out.push(kkSec("House and farm nameplate blueprint",`<h3>Names that are kind to ${many?"every owner":"you"}</h3><p>${P.best.length?`These starting sounds are Dhanada for ${many?"every owner at once":"you"}, so a house, farm or estate named with them gives back to its owners:`:`No varga is Dhanada for every owner at once. These are balanced or better for everyone:`}</p>${kkPoolList(FO,P)}${names.length?`<p>House and estate names that start with these sounds:</p><ul class="kkfix">${names.map(([n,v])=>`<li><strong>${n}</strong> <span class="hint">${KK_NAME[v-1]}</span></li>`).join("")}</ul>`:""}
     ${K.props.map((p,i)=>{const nm=names[i%Math.max(1,names.length)],farm=p.type==="farm"||p.type==="plot";const ctl=CO?kkTone(FO,CO):null;
-     return `<h3>${pname(p,i)}</h3><p><strong>Material for ${/^[EAIOU]/.test(DIRNAME[p.door][1])?"an":"a"} ${DIRNAME[p.door][1].toLowerCase()}-facing ${farm?"gate":"entrance"}:</strong> ${farm?KK_PLATE[p.door].replace(/^(.)/,c=>c.toLowerCase()).replace(/^/,"a stone or granite pillar plaque, or "):KK_PLATE[p.door].toLowerCase()}.</p>
-      <p><strong>Placement:</strong> ${place[p.type]}. Keep it rectangular or rounded, clean, well lit at night and free of cracks or rust.</p>
+     return `<h3>${pname(p,i)}</h3>${p.door?`<p><strong>Material for ${/^[EAIOU]/.test(DIRNAME[p.door][1])?"an":"a"} ${DIRNAME[p.door][1].toLowerCase()}-facing ${farm?"gate":"entrance"}:</strong> ${farm?KK_PLATE[p.door].replace(/^(.)/,c=>c.toLowerCase()).replace(/^/,"a stone or granite pillar plaque, or "):KK_PLATE[p.door].toLowerCase()}.</p>`:""}
+      <p><strong>Placement:</strong> ${place[p.type]||"beside the main door or on the gate, at eye level"}. Keep it rectangular or rounded, clean, well lit at night and free of cracks or rust.</p>
       <div class="item"><h4>Wording, top to bottom</h4><ol>${nm?`<li><strong>${nm[0]}${p.type==="farm"?" Farm":""}</strong></li>`:""}${fam?`<li>${esc(fam)}</li>`:""}${CO&&ctl!=="rn"?`<li class="hint">${esc(CO.name)} (small line, only if you want the holding shown)</li>`:""}${p.unit?`<li>${esc(p.unit)}</li>`:""}${p.type==="farm"&&p.loc.city?`<li>${esc(p.loc.city.name)}${p.loc.tehsil?", "+esc(p.loc.tehsil.name):""}</li>`:""}</ol>${CO&&ctl==="rn"?`<p class="hint">Keep ${esc(CO.name)} off the nameplate: it is Rinada for the owners, so the family name should face the world.</p>`:""}</div>`;}).join("")}
     <p class="hint">Nameplate materials by direction follow common Vastu practice, and the North choice is our default, since the classical list does not give one. A Vastu expert can refine the finish for your home.</p>`));}
 }
