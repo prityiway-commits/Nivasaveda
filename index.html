@@ -588,6 +588,7 @@ footer{display:flex;flex-direction:column;gap:4px}
       <div class="grid2"><div class="field"><label for="nFloors">How many floors, including the ground floor?</label><select id="nFloors"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option></select></div>
       <div class="field"><span class="flabel">Terrace</span><div class="checks"><label><input type="checkbox" id="hasTerrace" checked>Upload the terrace plan too</label></div></div></div>
       <div class="rlist" id="floorSlots"></div>
+      <div class="rlist"><div class="rrow flrow"><strong>Floor levels</strong><input type="file" id="upLevels" accept="image/png,image/jpeg,image/webp,application/pdf,.pdf" aria-label="Upload floor levels drawing"><button type="button" class="btn plain" id="lvReadBtn" disabled>Read with Gemini</button><span class="hint" id="lvst">Optional: a level plan or section with marks like +0.45 or FFL +450</span></div></div>
       <p class="hint">Put the ground floor plan in the first box above. Every other floor uses the same North as the ground floor. With a Gemini key, each plan is read as soon as you upload it.</p></div>
     <p class="err" id="err3" role="alert"></p>
     <div class="navrow"><button class="btn ghost" type="button" data-back>← Back</button><button class="btn" type="submit">Next: rooms</button></div>
@@ -968,7 +969,9 @@ function flBind(){const b=$("#floorsBox");if(!b||b.dataset.b)return;b.dataset.b=
   b.addEventListener("change",async e=>{const inp=e.target.closest("[data-fl]");if(!inp||!inp.files[0])return;const i=+inp.dataset.fl,f=inp.files[0],x=FLOORX[i];x.read=null;x.err="";
     try{x.img=(f.type==="application/pdf"||/\.pdf$/i.test(f.name))?await pdfToPng(f):await new Promise((ok,no)=>{const r=new FileReader();r.onload=()=>ok(r.result);r.onerror=no;r.readAsDataURL(f);});}catch(err){x.err="This file could not be opened. Try a PNG or JPG.";}
     flBuild();if(x.img&&gemGet())flRead(i);});
-  b.addEventListener("click",e=>{const r=e.target.closest("[data-flread]");if(r)flRead(+r.dataset.flread);});flBuild();}
+  b.addEventListener("click",e=>{const r=e.target.closest("[data-flread]");if(r)flRead(+r.dataset.flread);if(e.target.id==="lvReadBtn")lvRead();});
+  $("#upLevels").addEventListener("change",async e=>{const f=e.target.files[0];if(!f)return;LEVELX={img:null,read:null,err:""};try{LEVELX.img=(f.type==="application/pdf"||/\.pdf$/i.test(f.name))?await pdfToPng(f):await new Promise((ok,no)=>{const r=new FileReader();r.onload=()=>ok(r.result);r.onerror=no;r.readAsDataURL(f);});}catch(err){LEVELX.err="This file could not be opened. Try a PNG or JPG.";}
+    $("#lvReadBtn").disabled=!LEVELX.img;$("#lvst").textContent=lvStatus();if(LEVELX.img&&gemGet())lvRead();});flBuild();}
 function floorsPanel(f){const F=(f.floorsX||[]).filter(x=>x);if(!F.length)return "";const M=MODES[f.mode]||MODES.house;
   const g0={};(f.rooms&&f.rooms.list||[]).forEach(r=>{if(r.k&&r.dir)(g0[r.k]=g0[r.k]||[]).push(r.dir);});
   const below=(z,k)=>(g0[k]||[]).includes(z);const rows=F.map(x=>{if(!x.read)return `<h3>${esc(x.name)}</h3><p class="hint">Not read yet. Upload the plan in step 3 and press Read with Gemini.</p>`;
@@ -978,6 +981,29 @@ function floorsPanel(f){const F=(f.floorsX||[]).filter(x=>x);if(!F.length)return
       return {...r,st,note};});
     return `<h3>${esc(x.name)}</h3><div class="scroll"><table class="vzfix"><thead><tr><th>Room</th><th>Zone</th><th>Result</th><th>Can change?</th><th>Fix</th></tr></thead><tbody>${its.map(r=>`<tr><td>${esc(r.name)}</td><td>${DIRNAME[r.zone]?DIRNAME[r.zone][1]:r.zone}</td><td><span class="pill ${r.st}">${{good:"✅ Good",ok:"⚠️ Fixable",bad:"❌ Serious",neutral:"Note"}[r.st]}</span></td><td class="nw">${r.st==="good"?"":canChange(r.type||"",M)}</td><td>${esc(r.note||"")}</td></tr>`).join("")}</tbody></table></div>`;}).join("");
   return `<div class="panel"><h2>Upper floors and terrace</h2><p class="hint">Each floor uses the same North as the ground floor. Zones are worked out from the outer walls of that floor.</p>${rows}</div>`;}
+/* v112.4 (Prity): optional floor-levels drawing; Gemini reads each level mark and we check SW highest, NE lowest */
+let LEVELX={img:null,read:null,err:""};
+function lvSchema(){const BOX={type:"ARRAY",items:{type:"NUMBER"},minItems:4,maxItems:4};return {type:"OBJECT",properties:{drawing_type:{type:"STRING",enum:["plan","section","other"]},building_box:BOX,levels:{type:"ARRAY",items:{type:"OBJECT",properties:{box_2d:BOX,label:{type:"STRING"},value_mm:{type:"NUMBER"},side:{type:"STRING",enum:["N","NE","E","SE","S","SW","W","NW","C","unknown"]}},required:["box_2d","label","value_mm"]}}},required:["drawing_type","levels"]};}
+function lvStatus(){const x=LEVELX;if(x.err)return "⚠ "+esc(x.err);if(x.read)return `✓ ${x.read.levels.length} level marks read`;return x.img?"Uploaded. Press Read with Gemini.":"Optional: a level plan or section with marks like +0.45 or FFL +450";}
+async function lvRead(){const x=LEVELX;const key=gemGet();const st=$("#lvst");if(!x.img)return;if(!key){x.err="Add your Gemini key in Gemini AI Settings above, then press Read.";st.textContent=lvStatus();return;}
+  st.innerHTML='<span class="spin" aria-hidden="true"></span> Reading…';x.err="";
+  try{const url=await flRotate(x.img);const prompt=`You are reading an architectural drawing that shows floor levels of a house: a level plan, a floor plan with level marks, or a section. The image is turned so North is at the top (for a plan).
+Return JSON. drawing_type: "plan" if it is seen from above, "section" if it is a vertical cut.
+levels: every floor or ground level mark (for example "+0.45", "FFL +450", "±0.00", "-0.15", "LVL +3'-0\\""). value_mm is that level in millimetres (convert metres and feet-inches). box_2d [ymin,xmin,ymax,xmax] 0-1000 of the mark on THIS image. label is the room or area name next to it if printed, else the text of the mark.
+For a section, also set side to the direction of that end of the section if it is written on the drawing (for example "NORTH" at one end), else "unknown". For a plan, building_box is the outer walls of the house.`;
+    const body=JSON.stringify({contents:[{role:"user",parts:[{text:prompt},{inline_data:{mime_type:"image/jpeg",data:url.split(",")[1]}}]}],generationConfig:{temperature:0.1,responseMimeType:"application/json",responseSchema:lvSchema()}});
+    const {text:t}=await callGeminiWithFallback(body,key);const J=JSON.parse(t||"{}");const n=gemNormalize({building_box:J.building_box,rooms:(J.levels||[]).map(l=>({box_2d:l.box_2d,printed_label:l.label,category:"Other"})),toilets:[]});
+    const R=n.box||{x0:0.04,y0:0.04,x1:0.96,y1:0.96};const L=(J.levels||[]).map((l,i)=>{const p=n.rooms[i];let z=J.drawing_type==="plan"&&p?(zoneAt(R,Math.min(Math.max(p.x,R.x0),R.x1),Math.min(Math.max(p.y,R.y0),R.y1))||{}).zone:(l.side&&l.side!=="unknown"?l.side:"");return {label:String(l.label||""),mm:+l.value_mm,zone:z||""};}).filter(l=>isFinite(l.mm));
+    x.read={type:J.drawing_type||"other",levels:L};}catch(e){x.err=e.message||String(e);}st.textContent=lvStatus();}
+function lvPanel(f){const R=f.levelsX;if(!R||!R.levels||!R.levels.length)return "";const by={};R.levels.forEach(l=>{if(l.zone)(by[l.zone]=by[l.zone]||[]).push(l.mm);});
+  const av=z=>by[z]?Math.max(...by[z]):null;const rows=[];const add=(st,h,t)=>rows.push([st,h,t]);const m=v=>(v/1000).toFixed(2)+" m";
+  const ne=av("NE"),sw=av("SW");if(ne!=null&&sw!=null)add(sw>=ne?"good":"bad","South-West vs North-East",sw>ne?`South-West ${m(sw)} is higher than North-East ${m(ne)}. Correct.`:sw===ne?`Both at ${m(sw)}. Raise the South-West a little, or keep the North-East the lowest when you lay the floor.`:`The North-East ${m(ne)} is higher than the South-West ${m(sw)}. This is a dosha: the North-East should be the lowest and the South-West the highest. Raise the South-West floor or lower the North-East where you can.`);
+  const g=a=>{const v=a.map(av).filter(x=>x!=null);return v.length?Math.max(...v):null;};const sw2=g(["S","SW","W"]),ne2=g(["N","NE","E"]);
+  if(sw2!=null&&ne2!=null)add(sw2>=ne2?"good":"ok","South and West vs North and East",sw2>=ne2?"The South and West are at or above the North and East. Correct.":"Part of the North or East is higher than the South or West. Keep the North and East lower: slope drains and the floor finish towards the North-East.");
+  const c=av("C");const all=R.levels.map(l=>l.mm);if(c!=null&&c<Math.max(...all)&&c<=Math.min(...all))add("bad","Centre (Brahmasthan)",`The centre is the lowest point (${m(c)}). It should not be sunken. Level it with the rest of the floor.`);
+  if(!rows.length)add("neutral","Levels read",`${R.levels.length} level marks read, but their directions are not clear${R.type==="section"?" on this section":""}. A level plan seen from above gives a direct check.`);
+  return `<div class="panel"><h2>Floor levels</h2><div class="items">${rows.map(([st,h,t])=>`<div class="item ${st}"><h4>${h} <span class="pill ${st}">${{good:"✅ Good",ok:"⚠️ Fixable",bad:"❌ Serious",neutral:"Note"}[st]}</span></h4><p>${t}</p></div>`).join("")}</div>
+   <div class="scroll"><table class="vzfix"><thead><tr><th>Mark</th><th>Level</th><th>Zone</th></tr></thead><tbody>${R.levels.map(l=>`<tr><td>${esc(l.label)}</td><td class="mono">${m(l.mm)}</td><td>${DIRNAME[l.zone]?DIRNAME[l.zone][1]:"–"}</td></tr>`).join("")}</tbody></table></div></div>`;}
 async function processPlan(key){
   if(!images[key]){PLANS[key]=null;return;}
   const img=await loadImg(images[key]);const angle=+$("#north"+CAP[key]).value||0;
@@ -1039,9 +1065,9 @@ function bindPlanDrag(box){
   box.addEventListener("pointermove",e=>{if(!drag)return;const b=drag.st.getBoundingClientRect(),r=PLANS[drag.key].rect;const V=PLANS[drag.key].view;const nx=V.x0+Math.min(1,Math.max(0,(e.clientX-b.left)/b.width))*(V.x1-V.x0),ny=V.y0+Math.min(1,Math.max(0,(e.clientY-b.top)/b.height))*(V.y1-V.y0);
     if(drag.edge==="t")r.y0=Math.min(ny,r.y1-0.1);if(drag.edge==="b")r.y1=Math.max(ny,r.y0+0.1);if(drag.edge==="l")r.x0=Math.min(nx,r.x1-0.1);if(drag.edge==="r")r.x1=Math.max(nx,r.x0+0.1);
     drag.st.querySelector(".prect").setAttribute("style",rectStyle(r,V));});
-  const end=()=>{if(drag){PLANS[drag.key].rect.auto=true;}drag=null;};box.addEventListener("pointerup",end);box.addEventListener("pointercancel",end);
+  const end=()=>{if(drag){const P=PLANS[drag.key];P.rect.auto=true;if(drag.key==="floor"){NV_BOUNDS_PLAN={angle:P.angle||0,r:{...P.rect}};try{nvRezone();}catch(e){}}}drag=null;};box.addEventListener("pointerup",end);box.addEventListener("pointercancel",end);
   box.addEventListener("click",async e=>{const f=e.target.closest("[data-full]");if(f){const P=PLANS[f.dataset.full];P.full=!P.full;showStep(3);return;}
-    const b=e.target.closest("[data-refit]");if(!b)return;await processPlan(b.dataset.refit);showStep(3);});
+    const b=e.target.closest("[data-refit]");if(!b)return;const k=b.dataset.refit;if(k==="floor")NV_BOUNDS_PLAN=null;if(PLANS[k])PLANS[k]._src=null;await processPlan(k);showStep(3);});
 }
 
 /* ---------- Router ---------- */
@@ -1362,7 +1388,7 @@ function collect(){
   if(!dw&&!dd){dw=30;dd=Math.round(30*ratio);}else if(!dd)dd=Math.round(dw*ratio);else if(!dw)dw=Math.round(dd/ratio);
   const nv=(id,d)=>{const x=parseInt($("#"+id).value,10);return isFinite(x)&&x>=0?x:d;};
   const design={w:dw,d:dd,beds:Math.max(1,nv("dBeds",3)),puja:$("#dPuja").checked,study:$("#dStudy").checked,park:$("#dPark").checked,floors:Math.min(4,Math.max(1,nv("dFloors",1))),toilets:nv("dToilets",2),living:nv("dLiving",1),dining:nv("dDining",1),guest:nv("dGuest",0),servant:nv("dServant",0),parkN:nv("dParkN",1),lift:$("#dLift").value==="yes",stairs:$("#dStairs").value,svc:$$("#dSvc input:checked").map(x=>x.value)};
-  return {...O,rtype,purpose,vpath:rtype==="vastu"&&VPATH?{...VPATH}:null,floorsX:rtype==="vastu"&&VPATH&&VPATH.p==="C"&&VPATH.sub==="check"?FLOORX.map(x=>({name:x.name,read:x.read?JSON.parse(JSON.stringify(x.read)):null})):[],vedha:$$("#pVedha input:checked").map(x=>x.value),design,name:displayName(O),date:M.date,time:M.time,place:M.place,lat:M.lat,lon:M.lon,tzLabel:M.tzLabel,utc:M.utc,
+  return {...O,rtype,purpose,vpath:rtype==="vastu"&&VPATH?{...VPATH}:null,levelsX:rtype==="vastu"&&LEVELX.read?JSON.parse(JSON.stringify(LEVELX.read)):null,floorsX:rtype==="vastu"&&VPATH&&VPATH.p==="C"&&VPATH.sub==="check"?FLOORX.map(x=>({name:x.name,read:x.read?JSON.parse(JSON.stringify(x.read)):null})):[],vedha:$$("#pVedha input:checked").map(x=>x.value),design,name:displayName(O),date:M.date,time:M.time,place:M.place,lat:M.lat,lon:M.lon,tzLabel:M.tzLabel,utc:M.utc,
     addr:$("#pAddr").value.trim(),pLat:$("#pLat").value,pLon:$("#pLon").value,mode:curMode(),ptype:MODES[curMode()].label,plotShape:MODES[curMode()].inBuilding?"":$("#pShape").value,slope:MODES[curMode()].inBuilding?"":$("#pSlope").value,facing:purpose==="design"?(["N","E","W","S"].find(d=>$("#road"+d).checked)||nvFacing()):nvFacing(),floor:"",
     roads:["N","E","S","W"].filter(r=>$("#road"+r).checked),bvm:true?{L:$("#bvmL").value,B:$("#bvmB").value,villageEn:$("#bvmVillageEn").value.trim(),vLat:$("#bvmVillageEn").dataset.lat||"",vLon:$("#bvmVillageEn").dataset.lon||"",village:$("#bvmVillage").value.trim()||tlName($("#bvmVillageEn").value),ownerHi:$("#bvmOwnerHi").value.trim()||tlName(bvmOwnerEn()),ownerHiFor:$("#bvmOwnerHi").dataset.user||"",villageFor:$("#bvmVillage").dataset.user||"",varna:$("#bvmVarna").value,soil_colour:$("#bvmSoilColour").value,soil_smell:$("#bvmSoilSmell").value,soil_taste:$("#bvmSoilTaste").value,soil_grass:$("#bvmSoilGrass").value,vdir:$("#bvmVdir").value,prishtha:$("#bvmPrishtha").value,live:$("#bvmLive").value,water:$("#bvmWater").value,soil:$("#bvmSoil").value,faults:Array.from(document.querySelectorAll("#bvmFaults input:checked")).map(x=>x.value),finds:Array.from(document.querySelectorAll("#bvmFinds input:checked")).map(x=>x.value)}:null,shoola:$("#pShoola").value,streets:$("#pStreets").value.trim(),
     flats:purpose==="pick"?PICK.flats.map(x=>({...x,door:x.door?{...x.door}:null,cuts:[...(x.cuts||[])],name:(x.name||"").trim()||"Flat"})):[],furniture:[],shape:shapeState(),northFloor:+$("#northFloor").value,northSite:+$("#northSite").value,flatNote:$("#flatNote").value.trim(),rooms,gem:GEM_LAST?JSON.parse(JSON.stringify(GEM_LAST)):null,marks:JSON.parse(JSON.stringify(MARKS)),geo:PLANS.floor&&PLANS.floor.rect?{rect:{...PLANS.floor.rect},W:PLANS.floor.W,H:PLANS.floor.H}:null};
@@ -4100,8 +4126,9 @@ function nvRezone(){const P=PLANS.floor;if(!P)return;for(const id in MARKS){cons
   if(m.src){const q=gemToPlan(m.src[0],m.src[1]);if(q){m.x=q[0];m.y=q[1];}}
   const z=zoneAt(P.rect,Math.min(Math.max(m.x,P.rect.x0),P.rect.x1),Math.min(Math.max(m.y,P.rect.y0),P.rect.y1));if(z){Object.assign(m,z);nvSetSel(id,z.zone);}}
   showParts();if(typeof step!=="undefined"&&step===4)drawRoomsPlan();nvLive();}
-processPlan=(orig=>async function(key){if(key==="floor")nvSrcAll();await orig(key);
-  if(key==="floor"&&PLANS.floor){const br=nvBoundsRect();if(br)PLANS.floor.rect=br;nvRezone();}nvSyncDeg();})(processPlan);
+processPlan=(orig=>async function(key){const prev=PLANS[key]&&PLANS[key]._src===images[key]?{a:PLANS[key].angle||0,r:{...PLANS[key].rect}}:null;if(key==="floor")nvSrcAll();await orig(key);if(PLANS[key])PLANS[key]._src=images[key];
+  if(key==="floor"&&PLANS.floor){const br=nvBoundsRect();if(br)PLANS.floor.rect=br;else if(prev&&prev.a===(PLANS.floor.angle||0))PLANS.floor.rect=prev.r;nvRezone();}
+  else if(prev&&PLANS[key]&&prev.a===(PLANS[key].angle||0))PLANS[key].rect=prev.r;nvSyncDeg();})(processPlan);
 /* North: slider, exact degree box and Rotate 90° stay in step */
 function nvSyncDeg(){["Floor","Site"].forEach(k=>{const s=$("#north"+k),n=$("#north"+k+"N");if(s&&n&&document.activeElement!==n)n.value=s.value;});}
 function nvSetNorth(k,v){v=((Math.round(+v)%360)+360)%360;const s=$("#north"+k);if(!s)return;s.value=v;s.dispatchEvent(new Event("input",{bubbles:true}));s.dispatchEvent(new Event("change",{bubbles:true}));
@@ -5859,7 +5886,7 @@ ${f.rtype==="astro"?"":`  ${f.purpose==="buy"?buyPanel(f,vr,roads,ents):""}${f.p
 
   ${gemPanel(f)}<div class="panel"><h2>10. Vastu analysis</h2>
     <div class="two"><div>${gridSVG(vr,zoneG)}</div><div><p class="label">Vastu score</p><p class="mono" style="font-size:40px;line-height:1.1;color:var(--${b})">${vr.score}<span style="font-size:18px;color:var(--muted)">/100</span></p><div class="vtally"><span class="pill good">✅ Good ${vr.items.filter(i=>i.status==="good").length}</span><span class="pill ok">⚠️ Fixable ${vr.items.filter(i=>i.status==="ok").length}</span><span class="pill bad">❌ Serious ${vr.items.filter(i=>i.status==="bad").length}</span></div><p class="hint" style="margin-top:8px">${vr.items.filter(i=>i.status==="bad").length} placements need attention, ${vr.items.filter(i=>i.status==="ok").length} are acceptable, ${vr.items.filter(i=>i.status==="good").length} are ideal. Small letters in each zone show the graha that rules it.</p></div></div>
-    </div>${vastuDetailHTML(vr,f,ents)}${f.rtype==="vastu"?floorsPanel(f):""}${f.purpose==="design"?"":z16HTML(f,ents)}
+    </div>${vastuDetailHTML(vr,f,ents)}${f.rtype==="vastu"?floorsPanel(f)+lvPanel(f):""}${f.purpose==="design"?"":z16HTML(f,ents)}
 
   ${(()=>{const fi=furnItems(f.furniture||[]);return fi.length?`<div class="panel"><h2>Furniture placement</h2><div class="items">${fi.map(x=>`<div class="item ${x.status}"><h4>${esc(x.label)} in ${DIRNAME[x.dir][1]}${x.face?` · ${esc(x.faceLabel.toLowerCase())} ${DIRNAME[x.face][1]}`:""} <span class="pill ${x.status}">${{good:"Good",ok:"Acceptable",bad:"Change it"}[x.status]}</span></h4><p>${x.text}</p></div>`).join("")}</div></div>`:"";})()}`}
 `}${f.rtype!=="av"||f.purpose==="pick"?"":`  <div class="panel"><h2>11. Astro-Vastu: ${many?"all charts in your home":"your grahas in your home"}</h2>
