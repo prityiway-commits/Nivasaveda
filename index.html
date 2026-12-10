@@ -3101,8 +3101,8 @@ function bvmMuhurtas(f){const lon=+f.pLon||77.2;const off=lon/15*36e5;const res=
     /* main door frame (BVM 167-171, Prity v111.7): dvara chakra from the Sun's nakshatra, good nakshatras, tithis 5, 7, 8, 9 */
     {const kd=((D.nak-D.sunNak+27)%27)+1,part=kd<=4?["top of the door","prosperity",1]:kd<=12?["corners","restlessness",0]:kd<=20?["side frames","happiness",1]:kd<=23?["threshold","danger to the head of the house",0]:["middle","happiness",1];
      const pt=((D.tithi-1)%15)+1;
-     if(part[2]&&[0,3,11,14,20,25,26].includes(D.nak)&&[5,7,8,9].includes(pt)&&D.tithi!==30&&![0,2].includes(wd)&&!D.juC&&!D.veC&&!BVM_BADYOGA.includes(D.yoga)&&!(GM&&gkHits(GM,D,wd).length)&&res.door.length<8)
-       res.door.push(`${lbl}: ${bvmTithiName(D.tithi)}, ${BVM_NAK[D.nak]}. Dvara chakra count ${kd} falls on the ${part[0]} (${part[1]}).${gkT}`);}
+     if(part[2]&&[0,3,11,14,20,25,26].includes(D.nak)&&[5,7,8,9].includes(pt)&&D.tithi!==30&&![2,6].includes(wd)&&!D.juC&&!D.veC&&!BVM_BADYOGA.includes(D.yoga)&&res.door.length<8)
+       res.door.push(`${lbl}: ${bvmTithiName(D.tithi)}, ${BVM_NAK[D.nak]}. Dvara chakra count ${kd} falls on the ${part[0]} (${part[1]}).`);}
     if(res.found.length>=8&&res.enter.length>=8&&res.door.length>=8)break;}
   return res;}
 /* Ayadi: nearby sizes that pass every check */
@@ -3183,8 +3183,10 @@ function bvmLandHTML(f){const land=BVM_MODES.includes(f.mode);const b=f.bvm||{};
    <p><strong>Fixing the main door frame (dvara sthapana).</strong> Give these rules (167–171) to your pandit ji so he can choose the date and time:</p>
    <ul><li><strong>Dvara chakra (167):</strong> count from the Sun's nakshatra to the day's nakshatra. Counts 1–4 fall on the top of the door (prosperity), 5–12 on the corners (restlessness, urge to leave home), 13–20 on the side frames (happiness), 21–23 on the threshold (danger to the head of the house), 24–27 in the middle (happiness). Use only 1–4, 13–20 or 24–27.</li>
    <li><strong>Nakshatras (168):</strong> Ashwini, Rohini, Uttara Phalguni, Uttara Ashadha, Uttara Bhadrapada, Swati and Revati.</li>
-   <li><strong>Tithis (169–171):</strong> Panchami (wealth), Saptami, Ashtami and Navami. Avoid Pratipada, Dwitiya, Tritiya, Chaturthi, Shashthi, Dashami, Purnima and Amavasya.</li></ul>
-   ${land?(MU.door.length?`<p>Probable dates in the next 12 months that pass all three rules (also avoiding Sunday, Tuesday, bad yogas, combust Guru or Shukra and the main owner's ghatak days):</p><ul>${MU.door.map(x=>`<li>${x}</li>`).join("")}</ul>`:`<p class="hint">No date in the next 12 months passes every rule.</p>`):""}
+   <li><strong>Tithis (169–171):</strong> Panchami (wealth), Saptami, Ashtami and Navami. Avoid Pratipada, Dwitiya, Tritiya, Chaturthi, Shashthi, Dashami, Purnima and Amavasya.</li>
+   <li><strong>Weekdays (172):</strong> Sunday, Monday, Wednesday, Thursday or Friday. Not Tuesday or Saturday.</li>
+   <li><strong>Also (173–175):</strong> a fixed (dhruva) nakshatra with a fixed lagna is good, and Mrigashira and Chitra increase family prosperity. Hang the door shutters on a Wednesday or Friday in a dual-sign lagna. Door fixing follows the same muhurta rules as raising pillars: avoid the bad yogas and a weak or combust Sun, Moon, Guru or Shukra.</li></ul>
+   ${land?(MU.door.length?`<p>Probable dates in the next 12 months that pass all three rules (also avoiding Tuesday, Saturday, the bad yogas and a combust Guru or Shukra):</p><ul>${MU.door.map(x=>`<li>${x}</li>`).join("")}</ul>`:`<p class="hint">No date in the next 12 months passes every rule.</p>`):""}
    <p class="hint">These are day-level checks at 7 am local time. The lagna (16) and the owner's own Chandra and tara bala need a jyotishi to pick the exact time.</p>`;
   return `<div class="panel"><h2>${land?"Shastra checks for the place, the land and the house":"Shastra checks for the place"}</h2><p class="srcnote">Source: Brihad Vastu Mala (Pt. Ram Nihor Dwivedi, Hindi tika), verse numbers in brackets, with Bhavan Bhaskar (Gita Press) and Vastushastra ka Swaroop where named. ${land?"The land, ayadi and foundation checks apply to independent houses, plots and farm land.":"For a flat, shop or office the books' place checks still apply: they judge the town or colony for each person. The land, size and foundation checks are for houses, plots and farm land only."}</p>
    <div class="items">${it.join("")}</div>
