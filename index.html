@@ -3585,7 +3585,7 @@ function gemSchema(){const BOX={type:"ARRAY",items:{type:"NUMBER"},minItems:4,ma
   return {type:"OBJECT",properties:{building_box:{...BOX,description:"[ymin, xmin, ymax, xmax] of the exterior walls of the home only, 0-1000"},rooms:{type:"ARRAY",items:IT},toilets:{type:"ARRAY",items:IT},main_door:IT},required:["building_box","rooms","toilets","main_door"]};}
 function gemPrompt(){return `You are reading an architectural floor plan image. The image is already turned so that North is at the top. Detect positions only. Do not work out any directions, zones or Vastu results.
 Return JSON following the schema. Every box is box_2d = [ymin, xmin, ymax, xmax] on a 0-1000 scale of THIS image, exactly as given (0,0 is the top-left corner and 1000,1000 the bottom-right; do not rotate the image).
-- building_box: the outer face of the exterior walls of the home (the apartment or house itself). Exclude title blocks, legends, notes, key plans, north arrows, stamps, dimension lines and the page margin.
+- building_box: the outer face of the exterior walls of the home (the apartment or house itself). Exclude title blocks, legends, notes, key plans, north arrows, stamps, dimension lines and the page margin Its edges must touch the outermost walls of the home, including balconies and utility areas: no empty paper, corridor, lift lobby or neighbouring flat inside it. List every balcony, utility and wash area as a room too.
 - rooms: one entry for every enclosed room or space of the home except toilets. box_2d is the inside of that room's walls. printed_label is the text printed in it, exactly as written.
 - toilets: every toilet, bathroom, WC or powder room, including a servant's toilet (labels such as TOILET, TOI., BATH, W.C., SER. TOI.), with category "Toilet / Bathroom".
 - main_door: the main entrance door of the home (the door from the common corridor, lobby, porch or outside into the home), with category "Main entrance". box_2d is the door opening itself.
@@ -3645,7 +3645,12 @@ const GEM_MAP={"Living room":["living","reception","lobby"],"Kitchen":["kitchen"
 function gemNormalize(J){J=J||{};const boxes=[J.building_box,...(J.rooms||[]).map(r=>r&&r.box_2d),...(J.toilets||[]).map(r=>r&&r.box_2d),J.main_door&&J.main_door.box_2d].filter(b=>Array.isArray(b)&&b.length===4&&b.every(v=>isFinite(+v)));
   const nums=boxes.flat().map(v=>Math.abs(+v));const mx=nums.length?Math.max(...nums):0;const k=mx<=1.0001?1000:mx<=100.5?10:mx>1000.5?1000/mx:1;
   const box=b=>{if(!Array.isArray(b)||b.length!==4||!b.every(v=>isFinite(+v)))return null;const v=b.map(x=>Math.min(1,Math.max(0,+x*k/1000)));return {y0:Math.min(v[0],v[2]),x0:Math.min(v[1],v[3]),y1:Math.max(v[0],v[2]),x1:Math.max(v[1],v[3])};};
-  const bb=box(J.building_box),ok=bb&&bb.x1-bb.x0>0.05&&bb.y1-bb.y0>0.05?bb:null;const cl=(v,a,b)=>Math.min(b,Math.max(a,v));
+  let bb=box(J.building_box);
+  /* fit the home's box to the rooms Gemini found: an edge that runs more than 3% past every room, balcony and door is pulled in (Prity, v111.5) */
+  const all=[...(J.rooms||[]),...(J.toilets||[]),J.main_door].map(it=>it&&box(it.box_2d)).filter(Boolean);
+  if(all.length>=3){const U={x0:Math.min(...all.map(b=>b.x0)),y0:Math.min(...all.map(b=>b.y0)),x1:Math.max(...all.map(b=>b.x1)),y1:Math.max(...all.map(b=>b.y1))},pad=0.008;
+    if(!bb)bb={...U};else{if(U.x0-bb.x0>0.03)bb.x0=U.x0-pad;if(U.y0-bb.y0>0.03)bb.y0=U.y0-pad;if(bb.x1-U.x1>0.03)bb.x1=U.x1+pad;if(bb.y1-U.y1>0.03)bb.y1=U.y1+pad;}}
+  const ok=bb&&bb.x1-bb.x0>0.05&&bb.y1-bb.y0>0.05?bb:null;const cl=(v,a,b)=>Math.min(b,Math.max(a,v));
   const pin=it=>{const b=it&&box(it.box_2d);if(!b)return null;let x=(b.x0+b.x1)/2,y=(b.y0+b.y1)/2;if(ok){x=cl(x,ok.x0,ok.x1);y=cl(y,ok.y0,ok.y1);}
     return {x,y,area:(b.x1-b.x0)*(b.y1-b.y0),cat:GEM_CATS.includes(it.category)?it.category:"Other",name:String(it.printed_label||"").trim()||it.category||"Room"};};
   const rooms=(J.rooms||[]).map(pin).filter(Boolean),toilets=(J.toilets||[]).map(pin).filter(Boolean);
