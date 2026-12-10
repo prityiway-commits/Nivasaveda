@@ -3080,7 +3080,7 @@ function gkPeople(f){return (f.owners||[]).map(o=>{try{if(!o.ch)return null;cons
 function gkHits(P,D,wd){const tg=((((D.tithi-1)%15)+1)-1)%5+1,h=[];if(GK_WD[P.r]===wd)h.push("weekday");if(GK_TG[P.r]===tg)h.push("tithi");if(GK_NAK[P.r]===D.nak)h.push("nakshatra");if(gkMoon(P.r,P.fem)===D.moon)h.push("Moon's rashi");return h;}
 function gkHTML(f){const ps=gkPeople(f);if(!ps.length)return null;
   return ["neutral","Ghatak Chakra for each person who lives here",`The Ghatak Chakra (from later muhurta texts, not Brihad Vastu Mala) lists, for each Moon sign, a month, tithi group, weekday, nakshatra and Moon position that are harmful for that person. Avoid them for griha pravesh, the foundation, signing the purchase and moving in. The dates below already skip the main owner's ghatak days and name anyone else they affect.<br>${ps.map(P=>`<strong>${esc(P.name)}</strong> (Moon in ${RASHI[P.r]}): ${GHATAK[P.r][0]} month, ${GK_TGN[GK_TG[P.r]]} tithis, ${GK_WDN[GK_WD[P.r]]}, ${BVM_NAK[GK_NAK[P.r]]} nakshatra, Moon in ${RASHI[gkMoon(P.r,P.fem)]}.`).join("<br>")}<br><span class="hint">Texts agree on the month, tithi, weekday and nakshatra. The ghatak Moon differs between texts, and many give a separate one for men and women, as used here. Ask a jyotishi to confirm.</span>`];}
-function bvmMuhurtas(f){const lon=+f.pLon||77.2;const off=lon/15*36e5;const res={found:[],enter:[]};const GP=gkPeople(f),GM=GP.find(p=>p.main)||GP[0];
+function bvmMuhurtas(f){const lon=+f.pLon||77.2;const off=lon/15*36e5;const res={found:[],enter:[],door:[]};const GP=gkPeople(f),GM=GP.find(p=>p.main)||GP[0];
   const fac=f.facing,side={N:"N",S:"S",E:"E",W:"W"}[fac]||null;
   const start=new Date();start.setUTCHours(0,0,0,0);
   for(let d=1;d<=366;d++){const local=start.getTime()+d*864e5;const ms=local+7*36e5-off;const D=bvmDay(ms);const wd=new Date(local).getUTCDay();
@@ -3098,7 +3098,12 @@ function bvmMuhurtas(f){const lon=+f.pLon||77.2;const off=lon/15*36e5;const res=
     const k=((D.nak-D.sunNak+27)%27)+1,kOk=(k>=6&&k<=13)||k>=22;
     const doorT={E:[5,10,15],S:[1,6,11],W:[2,7,12],N:[3,8,13]}[side];const best=doorT&&doorT.includes(((D.tithi-1)%15)+1);
     if(common&&eSun&&eNak&&eTithi&&kOk&&res.enter.length<8)res.enter.push(`${lbl}: ${bvmTithiName(D.tithi)}, ${BVM_NAK[D.nak]}, ${BVM_YOGA[D.yoga]} yoga, Sun in ${RASHI[D.sun]}${[9,10,0,1].includes(D.sun)?" (best months)":" (middling months)"}. Kumbha chakra position ${k} is good${best?`, and the tithi suits ${side==="E"?"an":"a"} ${DIRNAME[side][1].toLowerCase()}-facing door (18)`:""}.${gkT}`);
-    if(res.found.length>=8&&res.enter.length>=8)break;}
+    /* main door frame (BVM 167-171, Prity v111.7): dvara chakra from the Sun's nakshatra, good nakshatras, tithis 5, 7, 8, 9 */
+    {const kd=((D.nak-D.sunNak+27)%27)+1,part=kd<=4?["top of the door","prosperity",1]:kd<=12?["corners","restlessness",0]:kd<=20?["side frames","happiness",1]:kd<=23?["threshold","danger to the head of the house",0]:["middle","happiness",1];
+     const pt=((D.tithi-1)%15)+1;
+     if(part[2]&&[0,3,11,14,20,25,26].includes(D.nak)&&[5,7,8,9].includes(pt)&&D.tithi!==30&&![0,2].includes(wd)&&!D.juC&&!D.veC&&!BVM_BADYOGA.includes(D.yoga)&&!(GM&&gkHits(GM,D,wd).length)&&res.door.length<8)
+       res.door.push(`${lbl}: ${bvmTithiName(D.tithi)}, ${BVM_NAK[D.nak]}. Dvara chakra count ${kd} falls on the ${part[0]} (${part[1]}).${gkT}`);}
+    if(res.found.length>=8&&res.enter.length>=8&&res.door.length>=8)break;}
   return res;}
 /* Ayadi: nearby sizes that pass every check */
 function bvmBetter(Lh,Bh,owner){const out=[];for(let dl=-6;dl<=6;dl++)for(let db=-6;db<=6;db++){const L=Lh+dl,B=Bh+db;if(L<4||B<4||(!dl&&!db))continue;const a=bvmAyadi(L,B,owner);if(!a.bad)out.push([Math.abs(dl)+Math.abs(db),L,B]);}
@@ -3175,11 +3180,16 @@ function bvmLandHTML(f){const land=BVM_MODES.includes(f.mode);const b=f.bvm||{};
    ${MU.found.length?`<ul>${MU.found.map(x=>`<li>${x}</li>`).join("")}</ul>`:`<p class="hint">No date in the next 12 months passes every rule.</p>`}`:""}
    <p><strong>Griha pravesh${land?"":" (moving in)"}.</strong> Best in Magh, Phalgun, Vaishakh and Jyeshtha, middling in Kartik and Margashirsha (4–5), on the nakshatras of verse 8, avoiding rikta tithis, Amavasya, Sunday and Tuesday, with Guru and Shukra not combust (9–11) and a good place in the Kumbha chakra (19):</p>
    ${MU.enter.length?`<ul>${MU.enter.map(x=>`<li>${x}</li>`).join("")}</ul>`:`<p class="hint">No date in the next 12 months passes every rule.</p>`}
+   <p><strong>Fixing the main door frame (dvara sthapana).</strong> Give these rules (167–171) to your pandit ji so he can choose the date and time:</p>
+   <ul><li><strong>Dvara chakra (167):</strong> count from the Sun's nakshatra to the day's nakshatra. Counts 1–4 fall on the top of the door (prosperity), 5–12 on the corners (restlessness, urge to leave home), 13–20 on the side frames (happiness), 21–23 on the threshold (danger to the head of the house), 24–27 in the middle (happiness). Use only 1–4, 13–20 or 24–27.</li>
+   <li><strong>Nakshatras (168):</strong> Ashwini, Rohini, Uttara Phalguni, Uttara Ashadha, Uttara Bhadrapada, Swati and Revati.</li>
+   <li><strong>Tithis (169–171):</strong> Panchami (wealth), Saptami, Ashtami and Navami. Avoid Pratipada, Dwitiya, Tritiya, Chaturthi, Shashthi, Dashami, Purnima and Amavasya.</li></ul>
+   ${land?(MU.door.length?`<p>Probable dates in the next 12 months that pass all three rules (also avoiding Sunday, Tuesday, bad yogas, combust Guru or Shukra and the main owner's ghatak days):</p><ul>${MU.door.map(x=>`<li>${x}</li>`).join("")}</ul>`:`<p class="hint">No date in the next 12 months passes every rule.</p>`):""}
    <p class="hint">These are day-level checks at 7 am local time. The lagna (16) and the owner's own Chandra and tara bala need a jyotishi to pick the exact time.</p>`;
   return `<div class="panel"><h2>${land?"Shastra checks for the place, the land and the house":"Shastra checks for the place"}</h2><p class="srcnote">Source: Brihad Vastu Mala (Pt. Ram Nihor Dwivedi, Hindi tika), verse numbers in brackets, with Bhavan Bhaskar (Gita Press) and Vastushastra ka Swaroop where named. ${land?"The land, ayadi and foundation checks apply to independent houses, plots and farm land.":"For a flat, shop or office the books' place checks still apply: they judge the town or colony for each person. The land, size and foundation checks are for houses, plots and farm land only."}</p>
    <div class="items">${it.join("")}</div>
    ${land?`<details class="bh"><summary><span><strong>Ayadi: the measurements of the house</strong></span></summary><div class="bhin">${ayT}</div></details>`:""}
-   <details class="bh"><summary><span><strong>Muhurta: ${land?"foundation and griha pravesh dates":"dates to move in"}</strong></span></summary><div class="bhin">${muT}</div></details></div>`;}
+   <details class="bh"><summary><span><strong>Muhurta: ${land?"foundation, door frame and griha pravesh dates":"door frame rules and dates to move in"}</strong></span></summary><div class="bhin">${muT}</div></details></div>`;}
 
 /* ---------- Devanagari helpers for Brihad Vastu Mala name checks ---------- */
 const DV_HAL="्",DV_MATRA="ािीुूृेैोौ",DV_VOW="अआइईउऊऋएऐओऔ";
