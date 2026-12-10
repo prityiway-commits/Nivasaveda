@@ -216,7 +216,7 @@ details.person>.inner>.panel{border:0;border-top:1px solid var(--line);border-ra
 .vpath:hover,.vpath:focus-visible{border-color:#D97706}.vpath.on{border:2px solid #9A3412;background:#FFF7ED}
 .vpath strong{font-size:1.2rem}.vpath span{color:#475569}.vpath small{color:#475569;font-size:.85rem}.vtag{font-size:.75rem;letter-spacing:.06em;color:#9A3412}
 .vchips{display:flex;flex-wrap:wrap;gap:8px;margin:6px 0 12px}.vchip{all:unset;cursor:pointer;border:1px solid #E7E5E4;background:#fff;border-radius:999px;padding:9px 16px;font:inherit}.vchip.on{border:2px solid #9A3412;background:#FFF7ED}
-.vq{margin:0 0 4px}.vtip{display:inline-block;width:18px;height:18px;border-radius:50%;background:#E7E5E4;text-align:center;font-size:12px;line-height:18px;cursor:help;margin-left:4px}
+.vq{margin:0 0 4px}.mpov{position:fixed;inset:0;background:rgba(30,41,59,.45);z-index:9999;display:flex;align-items:center;justify-content:center;padding:12px}.mpbox{background:#fff;border-radius:14px;padding:16px;width:min(760px,100%);max-height:96vh;display:flex;flex-direction:column;gap:8px}.mphead,.mpfoot{display:flex;justify-content:space-between;align-items:center;gap:10px}.mpmap{height:min(58vh,460px);border:1px solid #E7E5E4;border-radius:10px;overflow:hidden}.mpsearch{display:flex;gap:8px}.mpsearch input{flex:1}.mpres{display:flex;flex-direction:column;gap:4px;max-height:140px;overflow:auto;font-size:.9rem}.mpres .linkbtn{text-align:left}.vtip{display:inline-block;width:18px;height:18px;border-radius:50%;background:#E7E5E4;text-align:center;font-size:12px;line-height:18px;cursor:help;margin-left:4px}
 .vtally{display:flex;gap:8px;flex-wrap:wrap;margin:6px 0}.vtally .pill{font-size:.95rem;padding:6px 12px}
 .cchg{font-size:.78rem;font-weight:600;color:#475569;border:1px solid #E7E5E4;border-radius:999px;padding:2px 8px;margin-left:6px;white-space:nowrap}
 .vzfloors{display:flex;flex-wrap:wrap;gap:22px;align-items:flex-start}.vzf{display:flex;flex-direction:column;align-items:center;gap:6px}
@@ -501,7 +501,7 @@ footer{display:flex;flex-direction:column;gap:4px}
       <div class="field"><label for="pLon">Longitude</label><input id="pLon" type="number" step="0.000001" placeholder="77.234567"></div>
       <div class="field"><label for="pType">Property type</label><select id="pType"><option value="apartment">Apartment / flat</option><option value="house">Independent house / villa</option><option value="plot">Plot / land</option><option value="commercial">Commercial building</option><option value="office">Office</option><option value="shop">Shop / showroom</option><option value="commland">Commercial land</option><option value="farm">Farm land</option></select></div>
     </div>
-    <p class="hint">In Google Maps, long-press on your building and copy the two numbers shown.</p>
+    <p class="hint">In Google Maps, long-press on your building and copy the two numbers shown, or <button type="button" class="linkbtn" data-mp="home">mark your property on our map</button>.</p>
     <div class="grid2">
       <div hidden><select id="pFacing" aria-hidden="true" tabindex="-1"></select><input id="pFloor" aria-hidden="true" tabindex="-1"></div><!-- v107.2 (Prity): door direction now comes from the room step (Gemini or the Door pin); Floor removed -->
     </div>
@@ -516,7 +516,7 @@ footer{display:flex;flex-direction:column;gap:4px}
       <div class="grid3">
         <div class="field bvmLandOnly"><label for="bvmL">House length (feet)</label><input id="bvmL" type="number" min="1" step="0.5" placeholder="outer walls, e.g. 45"></div>
         <div class="field bvmLandOnly"><label for="bvmB">House breadth (feet)</label><input id="bvmB" type="number" min="1" step="0.5" placeholder="outer walls, e.g. 30"></div>
-        <div class="field psearch"><label for="bvmVillageEn">Village, town or colony name</label><input id="bvmVillageEn" autocomplete="off" placeholder="e.g. Rajpur"><div class="res" id="bvmVillageRes" hidden></div><span class="psel" id="bvmVillageSel"></span><span class="hint" style="display:block">Living in a village? Enter the village name here.</span></div>
+        <div class="field psearch"><label for="bvmVillageEn">Village, town or colony name</label><input id="bvmVillageEn" autocomplete="off" placeholder="e.g. Rajpur"><div class="res" id="bvmVillageRes" hidden></div><span class="psel" id="bvmVillageSel"></span><span class="hint" style="display:block">Living in a village? Enter the village name here.</span><button type="button" class="linkbtn" data-mp="colony">Don't know the exact name? Pick it on the map</button></div>
       </div>
       <div class="grid2">
         <div class="field"><label for="bvmOwnerHi">Main owner's first name in Hindi (filled for you)</label><input id="bvmOwnerHi" lang="hi" placeholder="from step 1, e.g. अनन्या"></div>
@@ -536,7 +536,7 @@ footer{display:flex;flex-direction:column;gap:4px}
         <div class="field"><label for="bvmSoilGrass">Grass that grows</label><select id="bvmSoilGrass"><option value="">Not sure</option><option value="kusha">Kusha</option><option value="shara">Shara or munj</option><option value="kasha">Kusha and kasha mixed</option><option value="all">All kinds of grass</option></select></div>
       </div>
       <div class="grid2">
-        <div class="field"><label for="bvmVdir">In which part of your locality is the property? <span class="vtip" title="This is not the direction your door faces.">i</span></label><select id="bvmVdir"><option value="">Not sure</option><option value="C">Centre</option><option value="N">North</option><option value="NE">North-East</option><option value="E">East</option><option value="SE">South-East</option><option value="S">South</option><option value="SW">South-West</option><option value="W">West</option><option value="NW">North-West</option></select><span class="hint" style="display:block">This is where the house sits in the locality, not the direction your door faces. It is used to work out the planetary period for your home.</span><span class="hint" id="bvmDirNote" style="display:block"></span></div>
+        <div class="field"><label for="bvmVdir">In which part of your locality is the property? <span class="vtip" title="This is not the direction your door faces.">i</span></label><select id="bvmVdir"><option value="">Not sure</option><option value="C">Centre</option><option value="N">North</option><option value="NE">North-East</option><option value="E">East</option><option value="SE">South-East</option><option value="S">South</option><option value="SW">South-West</option><option value="W">West</option><option value="NW">North-West</option></select><span class="hint" style="display:block">This is where the house sits in the locality, not the direction your door faces. It is used to work out the planetary period for your home.</span><button type="button" class="linkbtn" data-mp="centre">Mark the centre of the locality on the map</button><span class="hint" id="bvmDirNote" style="display:block"></span></div>
         <div class="field bvmLandOnly"><label for="bvmPrishtha">Where is the land higher?</label><select id="bvmPrishtha"><option value="">Not sure</option><option value="gaja">Higher in the south, west and south-west</option><option value="kurma">Higher in the middle, lower all round</option><option value="daitya">Higher in the east and north-east, lower in the west</option><option value="naga">Long east to west, higher on the north and south</option><option value="level">It is level</option></select></div>
       </div>
       <div class="grid3 bvmLandOnly">
@@ -563,13 +563,13 @@ footer{display:flex;flex-direction:column;gap:4px}
     <details class="gem" id="gemBox"><summary><span><strong>Gemini AI Settings</strong> <span class="pill neutral" id="gemBadge">No key</span></span></summary>
       <div class="gemin"><p class="hint">Paste your own Google AI Studio API key (free at aistudio.google.com). It is saved only in this browser (localStorage), never in our code, on GitHub or on any server, and is sent only to Google when you press Read.</p><p class="hint"><strong>Where AI auto-read works:</strong> on our live website, <a href="https://prityiway-commits.github.io/Nivasaveda/" target="_blank" rel="noopener">prityiway-commits.github.io/Nivasaveda</a>. Inside the Claude preview the page cannot reach Google, so use the demo plan there.</p>
       <div class="gemkey"><input id="gemKey" type="password" autocomplete="off" spellcheck="false" placeholder="AIzaSy…" aria-label="Google AI Studio API key"><button type="button" class="btn" id="gemSave">Save key</button><button type="button" class="btn plain" id="gemClear" hidden>Clear Key</button></div></div></details>
-    <div class="gemrow"><button type="button" class="btn" id="gemRun">Read my floor plan with Gemini</button><button type="button" class="btn plain" id="gemDemo">Load Demo Floor Plan (No API Key Needed)</button></div>
+    <div class="gemrow" id="gemRow"><button type="button" class="btn" id="gemRun">Read my floor plan with Gemini</button><button type="button" class="btn plain" id="gemDemo">Load Demo Floor Plan (No API Key Needed)</button></div>
     <p class="gemmsg" id="gemMsg" role="status"></p>
     <p class="hint">Upload a clear photo or image of each plan. Move the slider until North on your plan points straight up. You can also type the exact angle in the degree box (for example 181) or press Rotate plan 90°. The plan turns, and the Vastu grid fits itself to the outer walls: the 3×3 zones, the 81 padas (9×9) with the Brahmasthan box in the middle, and the 16 zone lines drawn from the centre. If the red frame is not on the outer walls, drag its round handles onto them.</p>
     <div class="uploads">
       <div class="drop">
         <h3 id="floorH">Floor plan of your home</h3>
-        <input type="file" id="upFloor" accept="image/*" aria-label="Upload floor plan">
+        <input type="file" id="upFloor" accept="image/png,image/jpeg,image/webp,application/pdf,.pdf" aria-label="Upload floor plan">
         <div class="planbox" id="boxFloor"><p class="empty">No floor plan yet</p></div>
         <div class="field" id="shapeBox"><span class="flabel" id="shapeLbl">Shape of the home</span><p class="hint" id="shapeHint">Upload a plan and we will look for cut corners.</p><div class="grid2" id="shapeFields"></div></div>
         <div class="field"><label for="northQuick">North on this plan points</label><select id="northQuick"><option value="0">Up (top of the plan is North)</option><option value="45">Up-right (NE of the page)</option><option value="90">Right</option><option value="135">Down-right</option><option value="180">Down</option><option value="225">Down-left</option><option value="270">Left</option><option value="315">Up-left</option></select></div>
@@ -577,7 +577,7 @@ footer{display:flex;flex-direction:column;gap:4px}
       </div>
       <div class="drop">
         <h3 id="siteH">Building or site plan</h3>
-        <input type="file" id="upSite" accept="image/*" aria-label="Upload building plan">
+        <input type="file" id="upSite" accept="image/png,image/jpeg,image/webp,application/pdf,.pdf" aria-label="Upload building plan">
         <div class="planbox" id="boxSite"><p class="empty">No building plan yet</p></div>
         <div class="field"><label for="northSite">Where North points on this plan (degrees clockwise from the top)</label><div class="range"><input type="range" id="northSite" min="0" max="359" value="0"><span class="mono" id="northSiteV" hidden>0°</span><input type="number" class="degbox" id="northSiteN" min="0" max="360" step="1" value="0" inputmode="numeric" aria-label="North angle in degrees, 0 to 360"><span class="hint">°</span><button type="button" class="btn plain" data-rot90="Site" title="Turn the plan a quarter turn">Rotate plan 90°</button></div></div>
         <p class="hint" id="siteHint">Highlight your flat on the plan before uploading, or describe it below.</p>
@@ -1049,7 +1049,7 @@ function vpRender(){const S=VP_SEL;$$("#stepV0 .vpath").forEach(b=>b.classList.t
   $$("#vSubBox .vchip").forEach(b=>b.classList.toggle("on",b.dataset.vsub===S.sub));
   let has=false;try{has=!!localStorage.getItem(VDRAFT);}catch(e){}$("#vDraftRow").hidden=!has;}
 function vpNames(){const P=VPATH||{};const z=P.p==="C"&&P.sub==="zone",fl=P.type==="apartment"||P.type==="office"||P.type==="shop";
-  return z?["People","Location and plot","Plot picture (optional)","Building brief"]:["People",fl?"Location and building":"Location and site","Plans",P.p==="C"?"Rooms and services on the plan":"Rooms and services"];}
+  return z?["People","Location and plot","Plot layout (optional)","Building brief"]:["People",fl?"Location and building":"Location and site","Plans",P.p==="C"?"Rooms and services on the plan":"Rooms and services"];}
 function vpProg(n){const N=vpNames();$("#vProgT").textContent=`Step ${n} of ${N.length} · ${N[n-1]}`;$("#vBar").style.width=(n/N.length*100)+"%";}
 function vpApply(){const P=VPATH;const pt=P.p==="C"?(P.sub==="zone"?"plot":"house"):P.type;$("#pType").value=pt;
   $("#pPurpose").value=P.p==="B"?"buy":P.p==="C"&&P.sub==="zone"?"design":"own";applyMode(true);}
@@ -1193,7 +1193,8 @@ function applyPurpose(){const po=$('#pPurpose option[value="pick"]'),ib=!!MODES[
   const d=$("#pPurpose").value==="design";$("#designBox").hidden=!d;
   ["#roomCountF","#roomHint","#toiletF","#shaftCountF","#furnF"].forEach(id=>{if(d)$(id).hidden=true;});$("#roomsLbl").parentElement.hidden=d;
   ["#bvmL","#bvmB"].forEach(id=>{const e=$(id);if(e)e.closest(".field").style.display=d?"none":(BVM_MODES.includes(curMode())?"":"none");});
-  if(d){$("#shaftField").hidden=true;$("#floorH").textContent="Picture or sketch of your plot (optional)";}}
+  const sd=$("#upSite").closest(".drop");if(sd)sd.hidden=d;$("#gemRow").hidden=d;$("#gemBox").hidden=d;$("#upFloor").setAttribute("aria-label",d?"Upload plot layout":"Upload floor plan");
+  if(d){$("#shaftField").hidden=true;$("#floorH").textContent="Plot layout (optional): survey map, plot sketch or registry drawing";}}
 function clampN(el,max){let n=Math.round(+el.value);if(!isFinite(n)||n<0)n=0;return Math.min(n,max);}
 function buildRoomRows(preset){
   const keep=sel=>$$(sel).map(s=>s.value);
@@ -1300,8 +1301,15 @@ function fillSample(){
   Promise.all([processPlan("floor"),processPlan("site")]).then(()=>{const R=PLANS.floor&&PLANS.floor.rect;if(R){[["r0",.20,.82],["r1",.12,.30],["r2",.80,.12],["r3",.82,.45],["r4",.55,.15],["r5",.18,.55],["t0",.70,.10],["t1",.12,.62],["door",.95,.47]].forEach(([id,x,y])=>{const z=zoneAt(R,x,y);if(z){MARKS[id]={x,y,...z};const el=$(selId(id));if(el)el.value=z.zone;}});}showStep(step);});
   showStep(step);toast("Sample details filled in");
 }
-function readFile(input,key){const f=input.files[0];if(!f)return;if(!f.type.startsWith("image/")){toast("Upload an image file (JPG or PNG). PDF support comes in the full site.");input.value="";return;}
-  const r=new FileReader();r.onload=async()=>{images[key]=r.result;if(key==="floor"){GEM_LAST=null;NV_BOUNDS=null;NV_BOUNDS_PLAN=null;NV_DOORSEL=false;if($("#gemMsg"))gemMsg("Plan uploaded. Set where North points, then press Read my floor plan with Gemini, or mark the rooms yourself on the next step.","");}try{await processPlan(key);}catch(err){images[key]=null;PLANS[key]=null;toast("That image could not be read. Try a JPG or PNG.");}showStep(3);};r.readAsDataURL(f);}
+let PDFJS_P=null;function pdfjsLoad(){if(window.pdfjsLib)return Promise.resolve(window.pdfjsLib);if(PDFJS_P)return PDFJS_P;const V="3.11.174",B=`https://cdn.jsdelivr.net/npm/pdfjs-dist@${V}/build/`;
+  PDFJS_P=new Promise((ok,no)=>{const s=document.createElement("script");s.src=B+"pdf.min.js";s.onload=()=>{try{window.pdfjsLib.GlobalWorkerOptions.workerSrc=B+"pdf.worker.min.js";ok(window.pdfjsLib);}catch(e){no(e);}};s.onerror=()=>{PDFJS_P=null;no(new Error("load"));};document.head.appendChild(s);});return PDFJS_P;}
+async function pdfToPng(file){const lib=await pdfjsLoad();const doc=await lib.getDocument({data:await file.arrayBuffer()}).promise;const pg=await doc.getPage(1);const v0=pg.getViewport({scale:1});const sc=Math.min(3,2200/Math.max(v0.width,v0.height));const v=pg.getViewport({scale:sc});
+  const c=document.createElement("canvas");c.width=Math.round(v.width);c.height=Math.round(v.height);const x=c.getContext("2d");x.fillStyle="#fff";x.fillRect(0,0,c.width,c.height);await pg.render({canvasContext:x,viewport:v}).promise;return c.toDataURL("image/png");}
+function readFile(input,key){const f=input.files[0];if(!f)return;const isPdf=f.type==="application/pdf"||/\.pdf$/i.test(f.name);
+  if(isPdf){toast("Reading the first page of the PDF…");pdfToPng(f).then(url=>{images[key]=url;return planLoaded(key);}).catch(()=>{toast("This PDF could not be opened here. Save the page as a PNG or JPG and upload that.");input.value="";});return;}
+  if(!/^image\/(png|jpe?g|webp)$/.test(f.type)){toast("Upload a PDF, PNG or JPG file.");input.value="";return;}
+  const r=new FileReader();r.onload=()=>{images[key]=r.result;planLoaded(key);};r.readAsDataURL(f);}
+async function planLoaded(key){{if(key==="floor"){GEM_LAST=null;NV_BOUNDS=null;NV_BOUNDS_PLAN=null;NV_DOORSEL=false;if($("#gemMsg"))gemMsg("Plan uploaded. Set where North points, then press Read my floor plan with Gemini, or mark the rooms yourself on the next step.","");}try{await processPlan(key);}catch(err){images[key]=null;PLANS[key]=null;toast("That image could not be read. Try a JPG or PNG.");}showStep(3);}}
 
 /* v107.2: the door direction is read from the room step: the wall of the marked Door pin, else the entrance or gate zone chosen there, else the first road */
 function nvFacing(){const P=PLANS.floor,m=MARKS.door;if(P&&m){const dw=doorWall(P.rect,m.x,m.y,P.W,P.H);if(dw)return dw.wall;}
@@ -3467,6 +3475,33 @@ function bvmDirVarga(ov,vd){if(!ov||!vd||vd==="C")return null;const dv=BVM_VARGA
 /* direction of the property from the place's centre */
 function bvmBearing(la1,lo1,la2,lo2){const dN=(la2-la1)*111.2,dE=(lo2-lo1)*111.2*Math.cos(la1*Math.PI/180);const km=Math.hypot(dN,dE);
   if(km<0.3)return {dir:"C",km};const a=(Math.atan2(dE,dN)*180/Math.PI+360)%360;return {dir:["N","NE","E","SE","S","SW","W","NW"][Math.round(a/45)%8],km};}
+/* v112.2: map pickers (OpenStreetMap via Leaflet, loaded only when a picker opens) */
+let LF_P=null;function lfLoad(){if(window.L&&window.L.map)return Promise.resolve();if(LF_P)return LF_P;
+  LF_P=new Promise((ok,no)=>{const c=document.createElement("link");c.rel="stylesheet";c.href="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.css";document.head.appendChild(c);
+    const s=document.createElement("script");s.src="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.js";s.onload=()=>ok();s.onerror=()=>{LF_P=null;no(new Error("load"));};document.head.appendChild(s);setTimeout(()=>{if(!(window.L&&window.L.map)){LF_P=null;no(new Error("timeout"));}},9000);});return LF_P;}
+async function nomi(path){const r=await fetch("https://nominatim.openstreetmap.org/"+path,{headers:{"Accept":"application/json"}});if(!r.ok)throw new Error("geo");return r.json();}
+function mapPick(title,hint,start){return new Promise(async res=>{const ov=document.createElement("div");ov.className="mpov";ov.innerHTML=`<div class="mpbox" role="dialog" aria-label="${esc(title)}"><div class="mphead"><strong>${esc(title)}</strong><button type="button" class="btn plain" data-mpx>Close</button></div><p class="hint">${esc(hint)}</p><form class="mpsearch"><input placeholder="Search a place, e.g. Ravindrapuri Varanasi" aria-label="Search a place"><button class="btn plain" type="submit">Search</button></form><div class="mpres" hidden></div><div class="mpmap"><p class="hint" style="padding:14px">Loading the map…</p></div><div class="mpfoot"><span class="hint mpsel">Tap the map to drop a pin.</span><button type="button" class="btn" data-mpok disabled>Use this point</button></div><p class="hint" style="font-size:.75rem">Map © OpenStreetMap contributors. The point you choose is sent to OpenStreetMap to find the place name.</p></div>`;
+  document.body.appendChild(ov);let pt=null,mk=null,map=null;const close=v=>{ov.remove();res(v);};ov.querySelector("[data-mpx]").onclick=()=>close(null);ov.onclick=e=>{if(e.target===ov)close(null);};
+  try{await lfLoad();}catch(e){ov.querySelector(".mpmap").innerHTML=`<p class="hint" style="padding:14px">The map could not load here. On the live website it works; or type the name and coordinates by hand.</p>`;return;}
+  const el=ov.querySelector(".mpmap");el.innerHTML="";const c=start&&isFinite(start[0])?start:[22.5,79];map=L.map(el).setView(c,start&&isFinite(start[0])?(start[2]||14):5);
+  L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png",{maxZoom:19,attribution:"© OpenStreetMap"}).addTo(map);setTimeout(()=>map.invalidateSize(),60);
+  const set=(la,lo)=>{pt={lat:+la,lon:+lo};if(mk)mk.setLatLng([la,lo]);else mk=L.marker([la,lo]).addTo(map);ov.querySelector(".mpsel").textContent=`Pin at ${(+la).toFixed(5)}, ${(+lo).toFixed(5)}`;ov.querySelector("[data-mpok]").disabled=false;};
+  map.on("click",e=>set(e.latlng.lat,e.latlng.lng));
+  ov.querySelector(".mpsearch").onsubmit=async e=>{e.preventDefault();const q=ov.querySelector(".mpsearch input").value.trim();if(!q)return;const R=ov.querySelector(".mpres");R.hidden=false;R.textContent="Searching…";
+    try{const j=await nomi(`search?format=jsonv2&limit=5&countrycodes=in&q=${encodeURIComponent(q)}`);R.innerHTML=j.length?j.map((x,i)=>`<button type="button" class="linkbtn" data-i="${i}">${esc(x.display_name)}</button>`).join(""):"No match. Move the map by hand.";
+      R.querySelectorAll("[data-i]").forEach(b=>b.onclick=()=>{const x=j[+b.dataset.i];map.setView([+x.lat,+x.lon],15);set(x.lat,x.lon);R.hidden=true;});}catch(err){R.textContent="Search is not reachable here. Move the map by hand.";}};
+  ov.querySelector("[data-mpok]").onclick=()=>close(pt);});}
+function mpStart(){const la=parseFloat($("#pLat").value),lo=parseFloat($("#pLon").value);const ve=$("#bvmVillageEn");if(ve&&ve.dataset.lat)return [+ve.dataset.lat,+ve.dataset.lon,14];return isFinite(la)&&isFinite(lo)?[la,lo,15]:null;}
+async function mpColony(){const p=await mapPick("Find your colony or village","Move to your area and tap inside your colony, village or locality. We fill in its name.",mpStart());if(!p)return;const ve=$("#bvmVillageEn");
+  try{const j=await nomi(`reverse?format=jsonv2&zoom=14&accept-language=en&lat=${p.lat}&lon=${p.lon}`);const a=j.address||{};const nm=a.suburb||a.neighbourhood||a.quarter||a.village||a.hamlet||a.town||a.city_district||a.city||j.name;
+    if(!nm){toast("No place name found there. Type it by hand.");return;}ve.value=nm+(a.city&&a.city!==nm?", "+a.city:a.state_district&&a.state_district!==nm?", "+a.state_district:"");delete $("#bvmVillage").dataset.user;
+    if(!ve.dataset.lat&&j.lat){ve.dataset.lat=j.lat;ve.dataset.lon=j.lon;$("#bvmVillageSel").textContent=`✓ Centre of ${nm} taken from the map · ${(+j.lat).toFixed(3)}°N, ${(+j.lon).toFixed(3)}°E. Mark the centre yourself if it is elsewhere.`;}
+    try{bvmAutoHindi();}catch(e){}bvmAutoDir();toast(`Place set to ${nm}`);}catch(e){toast("The place name could not be found here. Type it by hand.");}}
+async function mpCentre(){const p=await mapPick("Mark the centre of your locality","Tap the centre of the colony, village or town: its main crossing, temple or market. We use it to work out which part of the locality your property is in.",mpStart());if(!p)return;
+  const ve=$("#bvmVillageEn"),sel=$("#bvmVdir");ve.dataset.lat=p.lat;ve.dataset.lon=p.lon;$("#bvmVillageSel").textContent=`✓ Centre marked on the map · ${p.lat.toFixed(4)}°N, ${p.lon.toFixed(4)}°E`;sel.dataset.auto=sel.value;
+  if(!$("#pLat").value){toast("Now mark your property on the map too, so we can work out the direction.");return;}bvmAutoDir();toast("Direction worked out from the centre");}
+async function mpHome(){const p=await mapPick("Mark your property","Tap exactly on your house, flat building or plot.",mpStart());if(!p)return;$("#pLat").value=p.lat.toFixed(6);$("#pLon").value=p.lon.toFixed(6);bvmAutoDir();toast("Property location set");}
+document.addEventListener("click",e=>{const b=e.target.closest("[data-mp]");if(!b)return;e.preventDefault();({colony:mpColony,centre:mpCentre,home:mpHome})[b.dataset.mp]();});
 function bvmAutoDir(){const ve=$("#bvmVillageEn"),sel=$("#bvmVdir"),note=$("#bvmDirNote");if(!ve||!sel)return;const la=+$("#pLat").value,lo=+$("#pLon").value;
   if(!ve.dataset.lat||!isFinite(la)||!isFinite(lo)||!$("#pLat").value){if(note)note.textContent="";return;}
   const r=bvmBearing(+ve.dataset.lat,+ve.dataset.lon,la,lo);if(r.km>40){if(note)note.textContent=`The property is ${r.km.toFixed(0)} km from ${ve.value.split(",")[0]}. Check the place name, or choose the part by hand.`;return;}
