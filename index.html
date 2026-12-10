@@ -654,8 +654,8 @@ const ROOMS={
     fix:"Cook facing east. Keep a red or orange element in the kitchen's own south-east corner and keep water and fire apart.",ideal:"South-East (Agni zone)"},
   bedroom:{label:"Master bedroom",good:["SW","S"],ok:["W"],
     fix:"Sleep with the head to the south. Use earthy colours and keep the heaviest furniture on the south-west wall of the room.",ideal:"South-West (Nairutya)"},
-  toilet:{label:"Toilet",good:["NW","W"],ok:["S","SE"],
-    fix:"Keep the door shut, add a bowl of sea salt changed weekly, and use a copper or Vastu strip at the threshold.",ideal:"North-West or West"},
+  toilet:{label:"Toilet",good:["S","SW","NW"],ok:["W"],
+    fix:"Keep the door shut, add a bowl of sea salt changed weekly, and use a copper or Vastu strip at the threshold. Never build a toilet under the stairs, and set the commode so you face north or south.",ideal:"Between South and South-West, or the North-West"},
   puja:{label:"Puja room",good:["NE"],ok:["E","N","C"],
     fix:"Shift the idols to face east or west, keep the area clutter free and avoid placing it under a staircase or beside a toilet wall.",ideal:"North-East (Ishanya)"},
   water:{label:"Underground tank",good:["NE","N"],ok:["E","W"],
@@ -686,8 +686,8 @@ const ROOMS={
     fix:"Water stored up high in the North-East or Centre puts weight where the home should be light. Keep it on a raised platform away from that corner and plan to shift it to the south-west.",ideal:"South-West, West or South"},
   septic:{label:"Septic tank",short:"Septic",good:["NW","W"],ok:["S","SE"],
     fix:"A septic tank in the North-East, South-West or Centre is a strong dosha. Keep it sealed and leak-free, mark its edge with a Vastu metal strip, and move it when you next rebuild.",ideal:"North-West or West"},
-  borewell:{label:"Borewell / well",short:"Borewell",good:["NE","N","E"],ok:["W"],
-    fix:"Brihad Vastu Mala (115, Ramdaivajna) says a well in the north-east brings nourishment, in the east prosperity, in the north happiness and in the west wealth, but in the centre loss of wealth, in the south-east harm to a son, in the south harm to the wife, in the south-west danger to life and in the north-west trouble from enemies. If a new borewell is possible, put it in the north-east and cap the old one.",ideal:"North-East, North or East"},
+  borewell:{label:"Borewell / well",short:"Borewell",good:["NE","N","E","W"],ok:[],
+    fix:"Brihad Vastu Mala (115, Ramdaivajna) says a well in the north-east brings nourishment, in the east prosperity, in the north happiness and in the west wealth, but in the centre loss of wealth, in the south-east harm to a son, in the south harm to the wife, in the south-west danger to life and in the north-west trouble from enemies. If a new borewell is possible, put it in the north-east and cap the old one.",ideal:"North-East, North, East or West"},
   generator:{label:"Generator / transformer",short:"Generator",good:["SE"],ok:["S","NW"],
     fix:"Electrical fire belongs in the South-East (Agni). Elsewhere, keep it caged, painted red or orange, and away from the North-East.",ideal:"South-East"},
   trees:{label:"Tall trees",short:"Trees",good:["S","W","SW"],ok:["SE","NW"],
@@ -2403,7 +2403,7 @@ const Z16={
  NNW:{nm:"North-North-West",el:"Water",pl:"Chandra and Budh",gov:"attraction, intimacy and pleasure",gain:"attraction and closeness between the couple, and the simple pleasures of life",loss:"a lack of attraction and closeness between the couple, and a dull, tired feeling",sleep:"it is very good for a couple, because it supports attraction and closeness",col:"white and light blue",keep:"the couple's bedroom, beauty and grooming items",avoid:"toilets, dustbins, the stove"},
  C:{nm:"Centre (Brahmasthan)",el:"Space",pl:"Brahma",gov:"the life force of the whole home",gain:"health and harmony for everyone in the home",loss:"problems that touch every part of life: health, money and relationships",sleep:"the centre should stay open and light, so sleeping here is not advised",col:"white and light yellow",keep:"open space, light, a rangoli or a light fixture",avoid:"toilets, the kitchen, staircases, pillars, heavy furniture"}};
 const CAT_OF={kitchen:"kitchen",pantry:"kitchen",bedroom:"master",parents:"master",md:"master",bedroom2:"bedroom",guest:"bedroom",kids:"study",study:"study",staff:"study",puja:"puja",living:"living",reception:"living",lobby:"living",conference:"living",display:"living",dining:"dining",store:"store",godown:"store",grain:"store",basement:"store",stairs:"stairs",toilet:"toilet"};
-const Z16V={toilet:{g:"ESE SSW WNW",o:"W NW"},kitchen:{g:"SE SSE",o:"S E ESE NW"},master:{g:"SW S NNW",o:"W WSW SSW NW SSE"},bedroom:{g:"W NW NNW S SW",o:"WSW N E ENE SSE SSW"},
+const Z16V={toilet:{g:"S SSW SW NW WNW",o:"W"},kitchen:{g:"SE SSE",o:"S E ESE NW"},master:{g:"SW S NNW",o:"W WSW SSW NW SSE"},bedroom:{g:"W NW NNW S SW",o:"WSW N E ENE SSE SSW"},
   study:{g:"WSW E NE N W ENE",o:"NNE NW NNW S"},puja:{g:"NE E N NNE ENE",o:"W C"},living:{g:"N NE E NW ENE NNE",o:"W NNW WSW S SSE SW SE C"},dining:{g:"W E N",o:"NW S SSE WSW NNW SE ENE C"},
   store:{g:"SW S SSW W WSW",o:"NW SSE WNW SE N ENE"},stairs:{g:"SW S W SSW WSW",o:"SSE SE NW WNW ESE"}};
 function rate16(cat,z){const v=Z16V[cat];if(!v)return null;return v.g.split(" ").includes(z)?"good":v.o.split(" ").includes(z)?"ok":"bad";}
@@ -2432,7 +2432,7 @@ function effect16(cat,st,z,lab){const L=lab.toLowerCase();const head={good:"",ok
   if(st==="ok")return head+(cat==="toilet"?`Keep it clean, shut and dry, or it can slowly bring ${z.loss}.`:cat==="kitchen"?`Keep the stove in the south-east part of the kitchen to stay on the safe side.`:`The ${z.nm} is the zone of ${z.gov}: ${["master","bedroom"].includes(cat)?z.sleep+".":"use it well and keep it tidy."}`);
   return t[st]||"";}
 const FIX16={
- toilet:[["easy","Keep the toilet door shut and the seat lid down. Keep the floor dry and run the exhaust fan after use."],["easy","Keep a bowl of rock salt or sea salt on a shelf, not on the wet floor, and change it every week."],["mod","Paint the walls or use tiles in COL, the colours of this zone, so its element stays strong."],["mod","Fix a brass or copper strip under the toilet door threshold."],["major","Turn this toilet into a wash or store area, and build the new toilet in the East-South-East, South-South-West or West-North-West."]],
+ toilet:[["easy","Keep the toilet door shut and the seat lid down. Keep the floor dry and run the exhaust fan after use."],["easy","Keep a bowl of rock salt or sea salt on a shelf, not on the wet floor, and change it every week."],["mod","Paint the walls or use tiles in COL, the colours of this zone, so its element stays strong."],["mod","Fix a brass or copper strip under the toilet door threshold."],["major","Turn this toilet into a wash or store area, and build the new toilet between South and South-West, or in the North-West."]],
  kitchen:[["easy","Cook facing east. Put the stove in the south-east part of the kitchen."],["easy","Keep water (sink, filter, fridge) away from the stove, with at least a hand's width between them."],["mod","Avoid red or orange tiles in this kitchen. Use COL instead, the colours of this zone."],["major","Move the cooking platform to the South-East or South-South-East of the home when you next renovate."]],
  master:[["easy","Sleep with your head to the south, or to the east if south is not possible."],["easy","Move the bed into the south-west part of this room, and keep the room's north-east light and open."],["mod","Use calm, earthy colours in the bedding and curtains, such as cream, beige or light yellow."],["mod","Swap rooms if you can: the South-West, South or North-North-West are the best zones for the main couple."]],
  study:[["easy","Sit facing east or north while you study or work, with a solid wall behind you."],["easy","Move the desk to the west-south-west, east or north-east part of the room."],["mod","Put the bookshelf on the west-south-west wall of the room, and keep the desk free of clutter."]],
@@ -2628,7 +2628,7 @@ function pickPanel(f,ents){const R=pickRank(f,ents);if(!R.length)return `<div cl
      ${x.V.cons.length?`<p><strong>What to watch:</strong></p><ul>${x.V.cons.map(t=>`<li>${t}</li>`).join("")}</ul>`:""}
      ${x.per.map(p=>`<p><strong>${many?esc(p.e.name)+"'s chart":"Your chart"}: ${p.s}/100.</strong> ${[...p.pros,...p.cons].join(" ")||"The chart is neutral for this flat's directions."}</p>`).join("")}
      ${rem.length?`<p><strong>If you choose this flat:</strong></p><ul>${rem.map(t=>`<li>${t}</li>`).join("")}</ul>`:""}
-     <p class="hint">Inside the flat, check the kitchen (best in the south-east), the main bedroom (south-west) and toilets (not in the north-east or south-west). Upload its own plan with the "property I am thinking of buying" option for a room-by-room report.</p></div></details>`;};
+     <p class="hint">Inside the flat, check the kitchen (best in the south-east), the main bedroom (south-west) and toilets (best between south and south-west or in the north-west; never north-east, east, south-east, north or the centre). Upload its own plan with the "property I am thinking of buying" option for a room-by-room report.</p></div></details>`;};
   const timing=ce.map(e=>{let b;try{b=buyerAstro({...e,utc:e.utc||(f.company&&f.company.utc)},f);}catch(err){return "";}
     return `<li>${many?`<strong>${esc(e.name)}:</strong> `:""}${b.win.length?b.win.map(a=>`${PL[a.lord]} antardasha, ${fmt(Math.max(a.start,Date.now()))} to ${fmt(a.end)}`).join("; or ")+".":"no strongly favourable window shows soon, so choose a muhurta with a jyotishi."}</li>`;}).join("");
   return `<div class="panel"><h2>Which flat suits you</h2>
