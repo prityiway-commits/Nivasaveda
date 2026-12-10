@@ -512,10 +512,10 @@ footer{display:flex;flex-direction:column;gap:4px}
 
     <div id="bvmBox" hidden>
       <p class="flabel" style="margin-top:14px" id="bvmTitle">Shastra checks for the place and the land (optional)</p>
-      <p class="hint" id="bvmIntro">The books check the town you live in for each person, and the land itself, its size and the best dates to start. Fill in what you know; leave the rest blank.</p>
+      <p class="hint" id="bvmIntro" hidden>The books check the town you live in for each person, and the land itself, its size and the best dates to start. Fill in what you know; leave the rest blank.</p>
       <div class="grid3">
-        <div class="field bvmLandOnly"><label for="bvmL">Length (feet)</label><input id="bvmL" type="number" min="1" step="0.5" placeholder="e.g. 60"></div>
-        <div class="field bvmLandOnly"><label for="bvmB">Breadth (feet)</label><input id="bvmB" type="number" min="1" step="0.5" placeholder="e.g. 40"></div>
+        <div class="field bvmLandOnly"><label for="bvmL">House length (feet)</label><input id="bvmL" type="number" min="1" step="0.5" placeholder="outer walls, e.g. 45"></div>
+        <div class="field bvmLandOnly"><label for="bvmB">House breadth (feet)</label><input id="bvmB" type="number" min="1" step="0.5" placeholder="outer walls, e.g. 30"></div>
         <div class="field psearch"><label for="bvmVillageEn">Village, town or colony name</label><input id="bvmVillageEn" autocomplete="off" placeholder="e.g. Rajpur"><div class="res" id="bvmVillageRes" hidden></div><span class="psel" id="bvmVillageSel"></span><span class="hint" style="display:block">Living in a village? Enter the village name here.</span></div>
       </div>
       <div class="grid2">
@@ -1192,6 +1192,7 @@ function applyPurpose(){const po=$('#pPurpose option[value="pick"]'),ib=!!MODES[
   const pk=$("#pPurpose").value==="pick";$("#step4").classList.toggle("pick",pk);$("#pickBox").hidden=!pk;$("#shapeBox").hidden=pk;if(pk){$("#floorH").textContent="Floor plan of the building: one floor showing all the flats";$("#siteH").textContent="Site plan of the building (optional)";buildPickRows();}
   const d=$("#pPurpose").value==="design";$("#designBox").hidden=!d;
   ["#roomCountF","#roomHint","#toiletF","#shaftCountF","#furnF"].forEach(id=>{if(d)$(id).hidden=true;});$("#roomsLbl").parentElement.hidden=d;
+  ["#bvmL","#bvmB"].forEach(id=>{const e=$(id);if(e)e.closest(".field").style.display=d?"none":(BVM_MODES.includes(curMode())?"":"none");});
   if(d){$("#shaftField").hidden=true;$("#floorH").textContent="Picture or sketch of your plot (optional)";}}
 function clampN(el,max){let n=Math.round(+el.value);if(!isFinite(n)||n<0)n=0;return Math.min(n,max);}
 function buildRoomRows(preset){
@@ -3303,7 +3304,7 @@ function bvmLandHTML(f){const land=BVM_MODES.includes(f.mode);const b=f.bvm||{};
   const hnOk=dvIsHindi(hn),vilOk=dvIsHindi(vil);
   let owner=null;try{if(main.ch){const M=main.ch.planets.find(p=>p.k==="Mo");owner={rashi:M.sign,nak:Math.floor(M.lon/(360/27))%27,src:"Moon sign"};}}catch(e){}
   const nr=hnOk?dvNameRashi(hn):null;if(nr)owner={rashi:nr.rashi,nak:nr.nak,src:`name rashi (${esc(hn)} starts with ${nr.syl}, ${BVM_NAK[nr.nak]} pada ${nr.pada})`};
-  const vd=b.vdir,Lf=+b.L||0,Bf=+b.B||0,Lh=Lf?Math.max(1,Math.round(Lf/1.5)):0,Bh=Bf?Math.max(1,Math.round(Bf/1.5)):0;
+  const vd=b.vdir,est=!(+b.L)&&f.purpose==="design"&&!!f.design,Lf=+b.L||(est?Math.round(Math.max(f.design.w,f.design.d)*0.75):0),Bf=+b.B||(est?Math.round(Math.min(f.design.w,f.design.d)*0.75):0),Lh=Lf?Math.max(1,Math.round(Lf/1.5)):0,Bh=Bf?Math.max(1,Math.round(Bf/1.5)):0;
   /* 1. Jagrit / Samangati / Rakshasi (94-95) and dig-dasha (21-26) */
   const ov=hnOk?dvVarga(hn):null,gv=vilOk?dvVarga(vil):null;
   if(hnOk||vilOk)add("neutral","Names in Hindi",`The book counts Hindi letters, so the checks below use ${hnOk?`<strong>${esc(hn)}</strong> for the owner`:""}${hnOk&&vilOk?" and ":""}${vilOk?`<strong>${esc(vil)}</strong> for the place`:""}. If your family spells these differently, correct them in step 2.`);
@@ -3356,7 +3357,7 @@ function bvmLandHTML(f){const land=BVM_MODES.includes(f.mode);const b=f.bvm||{};
   if(land){const so=bvmSoilHTML(b);if(so)add(...so);else add("neutral","Soil by varna","Choose the soil colour, smell, taste and the grass that grows, and the main owner's kind of work, in step 2. The book (27–34) reads the land as Brahmani, Kshatriya, Vaishya or Shudra, and the land that matches the owner's own work (varna) is the auspicious one.");}
   /* 7. Ayadi */
   let ayT="";if(!land){}else if(Lh&&Bh){const A=bvmAyadi(Lh,Bh,owner);const better=A.bad?bvmBetter(Lh,Bh,owner):[];
-    ayT=`<p>Ayadi checks the size of the house. The area in hastas is the "pinda". Your ${Lf} × ${Bf} ft is ${Lh} × ${Bh} hastas (taking 1 hasta as 1.5 ft), so the pinda is ${A.P}. The book (Ramdaivajna 1–2 and the verses after) multiplies and divides it to get each value. ${A.bad?`${A.bad} of the ${A.rows.length} checks are not favourable.`:"All checks are favourable."}</p>
+    ayT=`${est?`<p><strong>Your house is not built yet.</strong> We started from a house of about ${Lf} × ${Bf} ft, about three-quarters of your ${f.design.w} × ${f.design.d} ft plot, leaving open space around it. Give your architect a size from the list below that passes every check.</p>`:""}<p>Ayadi checks the size of the house. The area in hastas is the "pinda". Your ${Lf} × ${Bf} ft is ${Lh} × ${Bh} hastas (taking 1 hasta as 1.5 ft), so the pinda is ${A.P}. The book (Ramdaivajna 1–2 and the verses after) multiplies and divides it to get each value. ${A.bad?`${A.bad} of the ${A.rows.length} checks are not favourable.`:"All checks are favourable."}</p>
     <div class="scroll"><table><thead><tr><th>Check</th><th>How</th><th>Result</th><th>Meaning</th></tr></thead><tbody>${A.rows.map(r=>`<tr><td>${r[0]}</td><td>${r[1]}</td><td><span class="pill ${r[4]}">${esc(r[2])}</span></td><td>${r[3]}.</td></tr>`).join("")}</tbody></table></div>
     ${better.length?`<p><strong>Nearby sizes that pass every check:</strong> ${better.map(x=>`${x[1]} × ${x[2]} hastas (${(x[1]*1.5).toFixed(1)} × ${(x[2]*1.5).toFixed(1)} ft)`).join(", ")}. ${f.mode==="house"?"Useful if you are still building or extending.":"Use these when you plan the house on this land."}</p>`:""}
     <p class="hint">The book measures in the owner's own hasta (forearm). Ask a Vastu expert to measure this way, because a different hasta changes every value.</p>`;}
