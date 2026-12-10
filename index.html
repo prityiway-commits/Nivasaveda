@@ -571,7 +571,7 @@ footer{display:flex;flex-direction:column;gap:4px}
         <h3 id="floorH">Floor plan of your home</h3>
         <input type="file" id="upFloor" accept="image/png,image/jpeg,image/webp,application/pdf,.pdf" aria-label="Upload floor plan">
         <div class="planbox" id="boxFloor"><p class="empty">No floor plan yet</p></div>
-        <div class="field" id="shapeBox"><span class="flabel" id="shapeLbl">Shape of the home</span><p class="hint" id="shapeHint">Upload a plan and we will look for cut corners.</p><div class="grid2" id="shapeFields"></div></div>
+        <div class="field" id="shapeBox"><span class="flabel" id="shapeLbl">Shape of the home</span><p class="hint" id="shapeHint">Gemini reads the shape when it reads your plan: cut corners, extensions and curves.</p><details id="shapeEdit"><summary class="hint">Correct the shape by hand</summary><div class="grid2" id="shapeFields"></div></details></div>
         <div class="field"><label for="northQuick">North on this plan points</label><select id="northQuick"><option value="0">Up (top of the plan is North)</option><option value="45">Up-right (NE of the page)</option><option value="90">Right</option><option value="135">Down-right</option><option value="180">Down</option><option value="225">Down-left</option><option value="270">Left</option><option value="315">Up-left</option></select></div>
         <div class="field"><label for="northFloor">Where North points on this plan (degrees clockwise from the top)</label><div class="range"><input type="range" id="northFloor" min="0" max="359" value="0"><span class="mono" id="northFloorV" hidden>0°</span><input type="number" class="degbox" id="northFloorN" min="0" max="360" step="1" value="0" inputmode="numeric" aria-label="North angle in degrees, 0 to 360"><span class="hint">°</span><button type="button" class="btn plain" data-rot90="Floor" title="Turn the plan a quarter turn">Rotate plan 90°</button></div></div>
       </div>
@@ -584,6 +584,11 @@ footer{display:flex;flex-direction:column;gap:4px}
         <div class="field" id="flatNoteF"><label for="flatNote" id="flatNoteLbl">Where is your flat in the building?</label><input id="flatNote" placeholder="e.g. Tower B, north-east corner"></div>
       </div>
     </div>
+    <div class="drop" id="floorsBox" hidden><h3>Other floors and the terrace</h3>
+      <div class="grid2"><div class="field"><label for="nFloors">How many floors, including the ground floor?</label><select id="nFloors"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option></select></div>
+      <div class="field"><span class="flabel">Terrace</span><div class="checks"><label><input type="checkbox" id="hasTerrace" checked>Upload the terrace plan too</label></div></div></div>
+      <div class="rlist" id="floorSlots"></div>
+      <p class="hint">Put the ground floor plan in the first box above. Every other floor uses the same North as the ground floor. With a Gemini key, each plan is read as soon as you upload it.</p></div>
     <p class="err" id="err3" role="alert"></p>
     <div class="navrow"><button class="btn ghost" type="button" data-back>← Back</button><button class="btn" type="submit">Next: rooms</button></div>
   </form>
@@ -941,6 +946,38 @@ function sampleSite(){
 const PLANS={floor:null,site:null};
 const CAP={floor:"Floor",site:"Site"};
 function loadImg(src){return new Promise((res,rej)=>{const i=new Image();i.onload=()=>res(i);i.onerror=rej;i.src=src;});}
+/* v112.3 (Prity): upper floors and terrace for "Check my architect's plan"; Gemini reads each floor */
+let FLOORX=[];const FL_NAMES=["First floor","Second floor","Third floor","Fourth floor"];
+function flBuild(){const n=Math.max(1,+$("#nFloors").value||1),t=$("#hasTerrace").checked;const want=[...FL_NAMES.slice(0,n-1),...(t?["Terrace"]:[])];
+  FLOORX=want.map((nm,i)=>FLOORX.find(x=>x.name===nm)||{name:nm,img:null,read:null,err:""});
+  $("#floorSlots").innerHTML=FLOORX.map((x,i)=>`<div class="rrow flrow"><strong>${x.name}</strong><input type="file" data-fl="${i}" accept="image/png,image/jpeg,image/webp,application/pdf,.pdf" aria-label="Upload ${x.name} plan"><button type="button" class="btn plain" data-flread="${i}" ${x.img?"":"disabled"}>Read with Gemini</button><span class="hint" id="flst${i}">${flStatus(x)}</span></div>`).join("");}
+function flStatus(x){if(x.err)return "⚠ "+esc(x.err);if(x.read)return `✓ ${x.read.rooms.length} rooms read${x.read.box?"":" (outer walls not found)"}`;return x.img?"Uploaded. Press Read with Gemini.":"Not uploaded yet";}
+async function flRotate(url){const img=await loadImg(url);const angle=+$("#northFloor").value||0;const sc=Math.min(1,1600/Math.max(img.naturalWidth||img.width,img.naturalHeight||img.height));const w=(img.naturalWidth||img.width)*sc,h=(img.naturalHeight||img.height)*sc;
+  const th=-angle*Math.PI/180,c=Math.abs(Math.cos(th)),si=Math.abs(Math.sin(th));const cv=document.createElement("canvas");cv.width=Math.round(w*c+h*si);cv.height=Math.round(w*si+h*c);const g=cv.getContext("2d");g.fillStyle="#fff";g.fillRect(0,0,cv.width,cv.height);g.translate(cv.width/2,cv.height/2);g.rotate(th);g.drawImage(img,-w/2,-h/2);return cv.toDataURL("image/jpeg",0.9);}
+const FL_TER=[[/tank|o\.?h\.?t/i,"overhead"],[/solar|pv/i,"solar"],[/stair|mumty|mumti|head ?room/i,"stairs"],[/lift|machine/i,"lift"]];
+async function flRead(i){const x=FLOORX[i];const key=gemGet();const st=$("#flst"+i);if(!x||!x.img)return;if(!key){x.err="Add your Gemini key in Gemini AI Settings above, then press Read.";st.textContent=flStatus(x);return;}
+  st.innerHTML='<span class="spin" aria-hidden="true"></span> Reading…';x.err="";
+  try{const url=await flRotate(x.img);const b64=url.split(",")[1];const ter=x.name==="Terrace";
+    const extra=ter?"\nThis is the TERRACE (roof) plan. List the stair head room, lift machine room, overhead water tanks and solar panels as rooms with category Other, with their printed label. building_box is the outline of the roof.":`\nThis is the ${x.name.toUpperCase()} of the house. Read it the same way.`;
+    const body=JSON.stringify({contents:[{role:"user",parts:[{text:gemPrompt()+extra},{inline_data:{mime_type:"image/jpeg",data:b64}}]}],generationConfig:{temperature:0.1,responseMimeType:"application/json",responseSchema:gemSchema()}});
+    const {text:t}=await callGeminiWithFallback(body,key);const N=gemNormalize(JSON.parse(t||"{}"));const R=N.box||{x0:0.04,y0:0.04,x1:0.96,y1:0.96};const types=[...MODES.house.rooms,"stairs","lift","overhead","solar"];
+    const zone=p=>{const z=zoneAt(R,Math.min(Math.max(p.x,R.x0),R.x1),Math.min(Math.max(p.y,R.y0),R.y1));return z?z.zone:"";};
+    const rooms=[...N.rooms.map(r=>{let ty=r.cat==="Staircase"?"stairs":gemKey(r.cat,types);const lt=FL_TER.find(([re])=>re.test(r.name));if(lt)ty=lt[1];return {name:r.name,type:ty,zone:zone(r)};}),...N.toilets.map(r=>({name:r.name||"Toilet",type:"toilet",zone:zone(r)}))].filter(r=>r.zone);
+    x.read={box:!!N.box,rooms};}catch(e){x.err=e.message||String(e);}st.textContent=flStatus(x);}
+function flBind(){const b=$("#floorsBox");if(!b||b.dataset.b)return;b.dataset.b=1;$("#nFloors").onchange=flBuild;$("#hasTerrace").onchange=flBuild;
+  b.addEventListener("change",async e=>{const inp=e.target.closest("[data-fl]");if(!inp||!inp.files[0])return;const i=+inp.dataset.fl,f=inp.files[0],x=FLOORX[i];x.read=null;x.err="";
+    try{x.img=(f.type==="application/pdf"||/\.pdf$/i.test(f.name))?await pdfToPng(f):await new Promise((ok,no)=>{const r=new FileReader();r.onload=()=>ok(r.result);r.onerror=no;r.readAsDataURL(f);});}catch(err){x.err="This file could not be opened. Try a PNG or JPG.";}
+    flBuild();if(x.img&&gemGet())flRead(i);});
+  b.addEventListener("click",e=>{const r=e.target.closest("[data-flread]");if(r)flRead(+r.dataset.flread);});flBuild();}
+function floorsPanel(f){const F=(f.floorsX||[]).filter(x=>x);if(!F.length)return "";const M=MODES[f.mode]||MODES.house;
+  const g0={};(f.rooms&&f.rooms.list||[]).forEach(r=>{if(r.k&&r.dir)(g0[r.k]=g0[r.k]||[]).push(r.dir);});
+  const below=(z,k)=>(g0[k]||[]).includes(z);const rows=F.map(x=>{if(!x.read)return `<h3>${esc(x.name)}</h3><p class="hint">Not read yet. Upload the plan in step 3 and press Read with Gemini.</p>`;
+    const its=x.read.rooms.map(r=>{const t=ROOMS[r.type]?r.type:null;let st=t?rateRoom(t,r.zone):"neutral";let note=t&&st!=="good"?ROOMS[t].fix:"";
+      if(r.type==="toilet"&&(below(r.zone,"puja")||below(r.zone,"kitchen"))){st="bad";note=`This toilet is above the ${below(r.zone,"puja")?"puja room":"kitchen"} on the floor below. Move it, or at least never place the commode directly above it.`+(note?" "+note:"");}
+      if(r.zone==="C"&&["toilet","stairs","lift","kitchen","overhead"].includes(r.type)){st="bad";note="The centre (Brahmasthan) should stay open on every floor. "+note;}
+      return {...r,st,note};});
+    return `<h3>${esc(x.name)}</h3><div class="scroll"><table class="vzfix"><thead><tr><th>Room</th><th>Zone</th><th>Result</th><th>Can change?</th><th>Fix</th></tr></thead><tbody>${its.map(r=>`<tr><td>${esc(r.name)}</td><td>${DIRNAME[r.zone]?DIRNAME[r.zone][1]:r.zone}</td><td><span class="pill ${r.st}">${{good:"✅ Good",ok:"⚠️ Fixable",bad:"❌ Serious",neutral:"Note"}[r.st]}</span></td><td class="nw">${r.st==="good"?"":canChange(r.type||"",M)}</td><td>${esc(r.note||"")}</td></tr>`).join("")}</tbody></table></div>`;}).join("");
+  return `<div class="panel"><h2>Upper floors and terrace</h2><p class="hint">Each floor uses the same North as the ground floor. Zones are worked out from the outer walls of that floor.</p>${rows}</div>`;}
 async function processPlan(key){
   if(!images[key]){PLANS[key]=null;return;}
   const img=await loadImg(images[key]);const angle=+$("#north"+CAP[key]).value||0;
@@ -1166,7 +1203,7 @@ function fillSelects(){
   $("#pSlope").innerHTML=`<option value="">Not sure</option><option value="flat">It is level</option>`+["N","NE","E","SE","S","SW","W","NW"].map(d=>`<option value="${d}">Down towards the ${DIRNAME[d][1]}</option>`).join("");
   $("#pType").onchange=()=>{if($("#pPurpose").value==="design"&&!DESIGN_OK.includes(curMode()))$("#pPurpose").value="own";applyMode(true);};
   $("#pPurpose").onchange=()=>{if($("#pPurpose").value==="design"&&!DESIGN_OK.includes(curMode()))$("#pType").value="plot";applyMode(true);};
-  $("#shapeFields").innerHTML=SHAPE_DIRS.map(d=>`<div class="field"><label for="sh_${d}">${DIRNAME[d][1]}${d.length===2?" corner":" side"}</label><select id="sh_${d}"><option value="">${d.length===2?"Square":"Straight"}</option><option value="cut">Cut (missing)</option><option value="ext">Extended</option></select></div>`).join("");
+  $("#shapeFields").innerHTML=SHAPE_DIRS.map(d=>`<div class="field"><label for="sh_${d}">${DIRNAME[d][1]}${d.length===2?" corner":" side"}</label><select id="sh_${d}"><option value="">${d.length===2?"Square":"Straight"}</option><option value="cut">Cut (missing)</option><option value="ext">Extended</option><option value="curved">Curved</option></select></div>`).join("");
   $("#shapeFields").addEventListener("change",()=>{shapeTouched=true;drawPlan("#boxFloor","floor",true,"No floor plan yet");});
   $("#nShafts").oninput=()=>buildShaftRows();buildFurnRows();
   $("#nRooms").oninput=()=>buildRoomRows();$("#nToilets").oninput=()=>buildRoomRows();applyMode(false);
@@ -1193,7 +1230,7 @@ function applyPurpose(){const po=$('#pPurpose option[value="pick"]'),ib=!!MODES[
   const d=$("#pPurpose").value==="design";$("#designBox").hidden=!d;
   ["#roomCountF","#roomHint","#toiletF","#shaftCountF","#furnF"].forEach(id=>{if(d)$(id).hidden=true;});$("#roomsLbl").parentElement.hidden=d;
   ["#bvmL","#bvmB"].forEach(id=>{const e=$(id);if(e)e.closest(".field").style.display=d?"none":(BVM_MODES.includes(curMode())?"":"none");});
-  const sd=$("#upSite").closest(".drop");if(sd)sd.hidden=d;$("#gemRow").hidden=d;$("#gemBox").hidden=d;$("#upFloor").setAttribute("aria-label",d?"Upload plot layout":"Upload floor plan");
+  const cc=rtype==="vastu"&&VPATH&&VPATH.p==="C"&&VPATH.sub==="check";const sd=$("#upSite").closest(".drop");if(sd)sd.hidden=d||cc;$("#floorsBox").hidden=!cc;if(cc){flBind();$("#floorH").textContent="Ground floor plan";}$("#gemRow").hidden=d;$("#gemBox").hidden=d;$("#upFloor").setAttribute("aria-label",d?"Upload plot layout":"Upload floor plan");
   if(d){$("#shaftField").hidden=true;$("#floorH").textContent="Plot layout (optional): survey map, plot sketch or registry drawing";}}
 function clampN(el,max){let n=Math.round(+el.value);if(!isFinite(n)||n<0)n=0;return Math.min(n,max);}
 function buildRoomRows(preset){
@@ -1223,6 +1260,7 @@ const SHAFT={light:{label:"Light or air shaft",good:["NE","N","E","C"],ok:["NW",
   plumbing:{label:"Plumbing or drain duct",good:["W","NW"],ok:["N","E","S","SE"],fix:"Waste water in the North-East, Centre or South-West is a strong dosha. Keep the duct sealed and leak-free, and fix a Vastu metal strip along it."},
   lift:{label:"Lift or stair well",good:["S","W","NW"],ok:["SE","SW","N","E"],fix:"A lift or deep well in the North-East or Centre burdens the most sacred zones. Keep the area bright and clean, and place a Vastu pyramid nearby."}};
 const SHAPE_RULES={
+ curved:Object.fromEntries(["NW","N","NE","E","SE","S","SW","W"].map(d=>[d,[["NE","SW"].includes(d)?"ok":"good",["NE","SW"].includes(d)?`A curved wall in the ${DIRNAME[d][1]} softens this important ${d.length===2?"corner":"side"}, so the zone is not fully complete.`:`A curve in the ${DIRNAME[d][1]} is minor and has no real effect.`,["NE","SW"].includes(d)?"Square off the corner inside with a straight cupboard, planter or partition.":""]])),
  cut:{NE:["bad","A cut in the North-East (Ishanya) is one of the most serious Vastu doshas, linked to blocked growth, health and children's progress.","Fix a Vastu pyramid or a large mirror on the walls of the cut so the corner looks complete, keep the area spotless, and keep a tulsi or water bowl nearby."],
   SE:["ok","A cut in the South-East (Agni) weakens the fire element: digestion, cash flow and the health of women in the house.","Keep a red lamp lit in the evening near the cut, and fix a copper strip along it."],
   SW:["ok","A cut in the South-West weakens stability, so the head of the family may feel less in control and savings may not stay. Texts differ on how serious this is.","Add weight in the remaining south-west with heavy furniture, stone or a brass pyramid, and keep this corner closed."],
@@ -1240,7 +1278,7 @@ const SHAPE_RULES={
 const UNIT_SHAPE_FIX={ext:{SW:"You cannot change the walls, so place a tall, heavy cupboard across the mouth of the extension so the main shape reads as square, and add weight in the true south-west corner.",
   SE:"Use the extended part for storage and calm cream or yellow colours, and avoid a stove or heater there.",S:"Keep this part closed and heavy with storage, and do not use it as the way in."}};
 function shapeItems(shape,mode){const unit=mode&&MODES[mode]&&MODES[mode].inBuilding;return Object.entries(shape||{}).filter(([d,v])=>v).map(([d,v])=>{const R=SHAPE_RULES[v][d];const fix=unit&&UNIT_SHAPE_FIX[v]&&UNIT_SHAPE_FIX[v][d]||R[2];
-  return {k:"shape",dir:d,label:`${v==="cut"?(d.length===2?"Cut corner":"Sunken side"):"Extension"} in the ${DIRNAME[d][1]}`,short:v==="cut"?"Cut":"Extension",status:R[0],text:R[1]+(fix?" Remedy: "+fix:"")};});}
+  return {k:"shape",dir:d,label:`${v==="cut"?(d.length===2?"Cut corner":"Sunken side"):v==="curved"?"Curved "+(d.length===2?"corner":"side"):"Extension"} in the ${DIRNAME[d][1]}`,short:v==="cut"?"Cut":v==="curved"?"Curve":"Extension",status:R[0],text:R[1]+(fix?" Remedy: "+fix:"")};});}
 function shaftItems(list){const cnt=list.length;return list.map(x=>{const st=rateShaft(x.type,x.dir),R=SHAFT[x.type];
   return {k:"shaft",dir:x.dir,part:x.part,label:R.label+(cnt>1?` ${x.n}`:""),short:"Shaft"+(cnt>1?" "+x.n:""),status:st,partStatus:x.part?rateShaft(x.type,x.part):null,
     text:st==="good"?"A suitable zone for this shaft. Keep it clean and leak-free.":`Better in the ${R.good.map(d=>DIRNAME[d][1]).join(", ")}. Remedy: ${R.fix}`};});}
@@ -1324,7 +1362,7 @@ function collect(){
   if(!dw&&!dd){dw=30;dd=Math.round(30*ratio);}else if(!dd)dd=Math.round(dw*ratio);else if(!dw)dw=Math.round(dd/ratio);
   const nv=(id,d)=>{const x=parseInt($("#"+id).value,10);return isFinite(x)&&x>=0?x:d;};
   const design={w:dw,d:dd,beds:Math.max(1,nv("dBeds",3)),puja:$("#dPuja").checked,study:$("#dStudy").checked,park:$("#dPark").checked,floors:Math.min(4,Math.max(1,nv("dFloors",1))),toilets:nv("dToilets",2),living:nv("dLiving",1),dining:nv("dDining",1),guest:nv("dGuest",0),servant:nv("dServant",0),parkN:nv("dParkN",1),lift:$("#dLift").value==="yes",stairs:$("#dStairs").value,svc:$$("#dSvc input:checked").map(x=>x.value)};
-  return {...O,rtype,purpose,vpath:rtype==="vastu"&&VPATH?{...VPATH}:null,vedha:$$("#pVedha input:checked").map(x=>x.value),design,name:displayName(O),date:M.date,time:M.time,place:M.place,lat:M.lat,lon:M.lon,tzLabel:M.tzLabel,utc:M.utc,
+  return {...O,rtype,purpose,vpath:rtype==="vastu"&&VPATH?{...VPATH}:null,floorsX:rtype==="vastu"&&VPATH&&VPATH.p==="C"&&VPATH.sub==="check"?FLOORX.map(x=>({name:x.name,read:x.read?JSON.parse(JSON.stringify(x.read)):null})):[],vedha:$$("#pVedha input:checked").map(x=>x.value),design,name:displayName(O),date:M.date,time:M.time,place:M.place,lat:M.lat,lon:M.lon,tzLabel:M.tzLabel,utc:M.utc,
     addr:$("#pAddr").value.trim(),pLat:$("#pLat").value,pLon:$("#pLon").value,mode:curMode(),ptype:MODES[curMode()].label,plotShape:MODES[curMode()].inBuilding?"":$("#pShape").value,slope:MODES[curMode()].inBuilding?"":$("#pSlope").value,facing:purpose==="design"?(["N","E","W","S"].find(d=>$("#road"+d).checked)||nvFacing()):nvFacing(),floor:"",
     roads:["N","E","S","W"].filter(r=>$("#road"+r).checked),bvm:true?{L:$("#bvmL").value,B:$("#bvmB").value,villageEn:$("#bvmVillageEn").value.trim(),vLat:$("#bvmVillageEn").dataset.lat||"",vLon:$("#bvmVillageEn").dataset.lon||"",village:$("#bvmVillage").value.trim()||tlName($("#bvmVillageEn").value),ownerHi:$("#bvmOwnerHi").value.trim()||tlName(bvmOwnerEn()),ownerHiFor:$("#bvmOwnerHi").dataset.user||"",villageFor:$("#bvmVillage").dataset.user||"",varna:$("#bvmVarna").value,soil_colour:$("#bvmSoilColour").value,soil_smell:$("#bvmSoilSmell").value,soil_taste:$("#bvmSoilTaste").value,soil_grass:$("#bvmSoilGrass").value,vdir:$("#bvmVdir").value,prishtha:$("#bvmPrishtha").value,live:$("#bvmLive").value,water:$("#bvmWater").value,soil:$("#bvmSoil").value,faults:Array.from(document.querySelectorAll("#bvmFaults input:checked")).map(x=>x.value),finds:Array.from(document.querySelectorAll("#bvmFinds input:checked")).map(x=>x.value)}:null,shoola:$("#pShoola").value,streets:$("#pStreets").value.trim(),
     flats:purpose==="pick"?PICK.flats.map(x=>({...x,door:x.door?{...x.door}:null,cuts:[...(x.cuts||[])],name:(x.name||"").trim()||"Flat"})):[],furniture:[],shape:shapeState(),northFloor:+$("#northFloor").value,northSite:+$("#northSite").value,flatNote:$("#flatNote").value.trim(),rooms,gem:GEM_LAST?JSON.parse(JSON.stringify(GEM_LAST)):null,marks:JSON.parse(JSON.stringify(MARKS)),geo:PLANS.floor&&PLANS.floor.rect?{rect:{...PLANS.floor.rect},W:PLANS.floor.W,H:PLANS.floor.H}:null};
@@ -1334,7 +1372,7 @@ function validate(n){
   if(n===1)return validateOwners();
   if(n===2){if(!f.addr)return "Enter the property address.";const la=parseFloat(f.pLat),lo=parseFloat(f.pLon);
     if(!isFinite(la)||!isFinite(lo)||Math.abs(la)>90||Math.abs(lo)>180)return "Enter the property latitude and longitude. You can copy them from Google Maps.";}
-  if(n===3&&f.purpose==="own"){if(!images.floor)return "Upload your floor plan, or use the sample details button above.";if(!images.site&&!MODES[curMode()].siteOpt)return `Upload the ${MODES[curMode()].siteL.toLowerCase()}.`;}
+  if(n===3&&f.purpose==="own"){if(!images.floor)return "Upload your floor plan, or use the sample details button above.";if(!images.site&&!MODES[curMode()].siteOpt&&!(rtype==="vastu"&&VPATH&&VPATH.p==="C"))return `Upload the ${MODES[curMode()].siteL.toLowerCase()}.`;}
   if(n===3&&f.purpose==="pick"&&!images.floor)return "Upload the floor plan of the building, or go to the next step and use the sample building.";
   if(n===4&&f.purpose==="pick"){if(!PLANS.floor)return "Upload the floor plan of the building in step 3, or press Use a sample building.";if(PICK.flats.filter(x=>x.x1>x.x0).length<2)return "Mark at least two flats on the plan, or press Find flats with AI.";return "";}
   if(n===4){const bad=f.rooms.list.find(r=>!r.k||!r.dir);if(bad)return `Choose what ${MODES[f.mode].word.toLowerCase()} ${bad.n} is used for and which zone it is in.`;
@@ -3817,7 +3855,7 @@ function gemTypes(){return [...new Set([...MODES[curMode()].rooms,"toilet","entr
 const GEM_CATS=["Living room","Kitchen","Utility","Master bedroom","Bedroom","Balcony","Pooja room","Servant room","Toilet / Bathroom","Main entrance","Dining room","Study","Store room","Staircase","Other"];
 function gemSchema(){const BOX={type:"ARRAY",items:{type:"NUMBER"},minItems:4,maxItems:4,description:"[ymin, xmin, ymax, xmax] on a 0-1000 scale of this image"};
   const IT={type:"OBJECT",properties:{box_2d:BOX,printed_label:{type:"STRING",description:"Text printed on the plan for this space, exactly as written (empty if none)"},category:{type:"STRING",enum:GEM_CATS}},required:["box_2d","printed_label","category"]};
-  return {type:"OBJECT",properties:{building_box:{...BOX,description:"[ymin, xmin, ymax, xmax] of the exterior walls of the home only, 0-1000"},rooms:{type:"ARRAY",items:IT},toilets:{type:"ARRAY",items:IT},main_door:IT},required:["building_box","rooms","toilets","main_door"]};}
+  return {type:"OBJECT",properties:{building_box:{...BOX,description:"[ymin, xmin, ymax, xmax] of the exterior walls of the home only, 0-1000"},rooms:{type:"ARRAY",items:IT},toilets:{type:"ARRAY",items:IT},main_door:IT,shape:{type:"OBJECT",description:"Outline of the main body of the home compared with a full rectangle",properties:Object.fromEntries(["NW","N","NE","E","SE","S","SW","W"].map(d=>[d,{type:"STRING",enum:["none","cut","extended","curved"]}]))}},required:["building_box","rooms","toilets","main_door"]};}
 function gemPrompt(){return `You are reading an architectural floor plan image. The image is already turned so that North is at the top. Detect positions only. Do not work out any directions, zones or Vastu results.
 Return JSON following the schema. Every box is box_2d = [ymin, xmin, ymax, xmax] on a 0-1000 scale of THIS image, exactly as given (0,0 is the top-left corner and 1000,1000 the bottom-right; do not rotate the image).
 - building_box: the outer face of the exterior walls of the home (the apartment or house itself). Exclude title blocks, legends, notes, key plans, north arrows, stamps, dimension lines and the page margin Its edges must touch the outermost walls of the home, including balconies and utility areas: no empty paper, corridor, lift lobby or neighbouring flat inside it. List every balcony, utility and wash area as a room too.
@@ -3828,7 +3866,8 @@ Reading labels:
 - Labels may be rotated by 90 or 180 degrees to fit inside a room. Read them in any orientation, for example BED ROOM, M. BED ROOM, LIVING/DINING, KITCHEN, UTILITY, SER. ROOM, BALCONY, TOILET, SER. TOI., POOJA.
 - category for each room: Living room (LIVING, LIVING/DINING, DRAWING, LOUNGE, FOYER), Kitchen, Utility (UTILITY, WASH or DRY area), Master bedroom (labelled MASTER or M. BED, otherwise the largest bedroom), Bedroom (every other bedroom), Balcony, Pooja room, Servant room (SER. ROOM, SERVANT, MAID), Dining room (only when it is a separate room), Study, Store room, Staircase, Other.
 - Use Balcony only for a narrow strip outside the main exterior wall (an open deck or sit-out). A large enclosed room is never a Balcony: it is a Master bedroom, Bedroom or Living room.
-- List each room once. Do not invent rooms that have no walls and no label.`;}
+- List each room once. Do not invent rooms that have no walls and no label.
+- shape: compare the outline of the main body of the home (its enclosed rooms) with a full rectangle, North at the top. For each corner (NW, NE, SE, SW) and side (N, E, S, W) answer: "cut" when a notch bigger than about one tenth of that side is missing from the main body; "extended" when an enclosed wing or room projects out beyond the main body there; "curved" when a large curved wall replaces the straight side or square corner; otherwise "none". Open courts, porches, entry steps, planters, landscape and small curves are "none".`;}
 async function gemImage(){if(!PLANS.floor||!PLANS.floor.url)await processPlan("floor");const img=await loadImg(PLANS.floor.url);const W=img.naturalWidth||img.width,H=img.naturalHeight||img.height,k=Math.min(1,1600/Math.max(W,H));
   const c=document.createElement("canvas");c.width=Math.round(W*k);c.height=Math.round(H*k);const g=c.getContext("2d");g.fillStyle="#fff";g.fillRect(0,0,c.width,c.height);g.drawImage(img,0,0,c.width,c.height);return c.toDataURL("image/jpeg",0.9).split(",")[1];}
 const GEM_API="https://generativelanguage.googleapis.com/v1beta";
@@ -3920,6 +3959,8 @@ function gemApply(J0,model){const N=gemNormalize(J0);const P=PLANS.floor;const t
   GEM_LAST={building_box:N.box,plan_bounds:NV_BOUNDS,model:model||GEM_MODEL,at:Date.now(),brahmasthan_status:bs,
     entrance:door?{deg:Math.round(door.deg),z16:door.z16,pada:PADA[door.pada][0],wall:door.dw&&door.dw.wall,ninth:door.dw&&door.dw.seg,verdict:door.dw&&DW_V[door.dw.v]}:null,
     rooms:out.map(r=>({name:r.name,type:r.type,deg:Math.round(r.g.deg),z16:r.g.z16,z8:r.g.z8}))};
+  if(J0&&J0.shape&&typeof J0.shape==="object"){const mp={none:"",cut:"cut",extended:"ext",curved:"curved"};const got=[];SHAPE_DIRS.forEach(d=>{const v=mp[J0.shape[d]];const el=$("#sh_"+d);if(el&&v!=null){el.value=v;if(v)got.push((v==="ext"?"extension":v)+" in the "+DIRNAME[d][1]);}});shapeTouched=true;
+    const h=$("#shapeHint");if(h)h.textContent=got.length?`Gemini read the shape: ${got.join(", ")}. Open "Correct the shape by hand" if it is wrong.`:"Gemini read the shape: the main body of the home is a complete rectangle.";}
   const pos=out.map(r=>Math.round(r.g.deg));const same=out.length>2&&new Set(pos).size===1;GEM_LAST.scale=N.k;
   showParts();nvLive();
   return {rooms:rooms.length,toilets:toil.length,skipped,door:GEM_LAST.entrance,bs,same,box:!!N.box};}
@@ -5818,7 +5859,7 @@ ${f.rtype==="astro"?"":`  ${f.purpose==="buy"?buyPanel(f,vr,roads,ents):""}${f.p
 
   ${gemPanel(f)}<div class="panel"><h2>10. Vastu analysis</h2>
     <div class="two"><div>${gridSVG(vr,zoneG)}</div><div><p class="label">Vastu score</p><p class="mono" style="font-size:40px;line-height:1.1;color:var(--${b})">${vr.score}<span style="font-size:18px;color:var(--muted)">/100</span></p><div class="vtally"><span class="pill good">✅ Good ${vr.items.filter(i=>i.status==="good").length}</span><span class="pill ok">⚠️ Fixable ${vr.items.filter(i=>i.status==="ok").length}</span><span class="pill bad">❌ Serious ${vr.items.filter(i=>i.status==="bad").length}</span></div><p class="hint" style="margin-top:8px">${vr.items.filter(i=>i.status==="bad").length} placements need attention, ${vr.items.filter(i=>i.status==="ok").length} are acceptable, ${vr.items.filter(i=>i.status==="good").length} are ideal. Small letters in each zone show the graha that rules it.</p></div></div>
-    </div>${vastuDetailHTML(vr,f,ents)}${f.purpose==="design"?"":z16HTML(f,ents)}
+    </div>${vastuDetailHTML(vr,f,ents)}${f.rtype==="vastu"?floorsPanel(f):""}${f.purpose==="design"?"":z16HTML(f,ents)}
 
   ${(()=>{const fi=furnItems(f.furniture||[]);return fi.length?`<div class="panel"><h2>Furniture placement</h2><div class="items">${fi.map(x=>`<div class="item ${x.status}"><h4>${esc(x.label)} in ${DIRNAME[x.dir][1]}${x.face?` · ${esc(x.faceLabel.toLowerCase())} ${DIRNAME[x.face][1]}`:""} <span class="pill ${x.status}">${{good:"Good",ok:"Acceptable",bad:"Change it"}[x.status]}</span></h4><p>${x.text}</p></div>`).join("")}</div></div>`:"";})()}`}
 `}${f.rtype!=="av"||f.purpose==="pick"?"":`  <div class="panel"><h2>11. Astro-Vastu: ${many?"all charts in your home":"your grahas in your home"}</h2>
