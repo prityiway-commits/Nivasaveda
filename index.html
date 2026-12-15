@@ -362,6 +362,7 @@ footer{display:flex;flex-direction:column;gap:4px}
 .chatpanel.min{height:auto!important}.chatpanel.min>*:not(header):not(.chatctx){display:none!important}.chatpanel.min header{cursor:pointer}
 .b77{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:6px 0 14px;align-items:start}.b77card{border:1px solid var(--line);border-radius:10px;padding:12px 14px;background:#FFFCF7}.b77card h3{margin:0 0 8px;font-size:17px;color:#9A3412}.b77row{margin:0 0 8px;line-height:1.55}.b77row:last-child{margin-bottom:0}.b77sum{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:10px}.b77sum ul{margin:4px 0 0;padding-left:20px}.b77sum li{margin:0 0 4px;line-height:1.5}@media (max-width:760px){.b77,.b77sum{grid-template-columns:1fr}}@media print{.b77card{break-inside:avoid}}
 .b77p p{margin:0 0 12px}
+.akd{border:1px solid #F3D9A4;background:linear-gradient(180deg,#FFF8EA,#FFFFFF 180px);border-radius:14px;padding:14px 16px;margin:14px 0}.akd h3{margin:0;font-size:1.1rem;color:#9A3412}.akdtop{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap}.akdverd .pill{font-size:.9rem;padding:2px 10px;font-weight:600}.akdwho{margin:6px 0 8px}.akdfac{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:6px;margin:8px 0}.akdf{border:1px solid var(--line);border-left:4px solid var(--ok);border-radius:8px;padding:6px 10px;background:#fff;font-size:.92rem}.akdf span{display:block;font-size:.78rem;color:var(--muted);text-transform:uppercase;letter-spacing:.03em}.akdf b{font-weight:500}.akdf.akdgood{border-left-color:var(--good)}.akdf.akdcare{border-left-color:var(--bad)}.akdrows{display:grid;gap:8px;margin-top:8px}.akdrow{background:#fff;border:1px solid var(--line);border-radius:10px;padding:8px 12px}.akdrow p{margin:4px 0 0}.akdov{background:#FFFBF2;border-color:#F3D9A4}.akdh{display:flex;justify-content:space-between;align-items:center;gap:8px}.akdin{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:flex-end;margin:8px 0}.akdin .field{min-width:150px;flex:1;margin:0}.akdchk{display:flex;gap:6px;align-items:center;font-size:.92rem;padding-bottom:8px}.akdmore summary{cursor:pointer;color:#9A3412;font-size:.92rem}@media print{.akd .akdin,.akd .akdmore,.akd .pnact{display:none}}
 </style>
 
 <div class="wrap">
@@ -5623,6 +5624,7 @@ function pnDayHTML(D,share){const st=pnStatus(D);
     ["Abhijit Muhurta",D.abhi?`${hm(D.abhi[0],D.tz)} – ${hm(D.abhi[1],D.tz)}${D.wd===3?` <span class="hint">${pnL("(not used on Wednesdays)","(बुधवार को नहीं लिया जाता)")}</span>`:""}`:"–"],
     ["Lunar month (masa)",`${pnTr(MASA[D.masa])} <span class="hint">${pnL(CHART_STYLE==="south"?"Amanta":"Purnimanta",CHART_STYLE==="south"?"अमांत":"पूर्णिमांत")}</span>`],["Disha shool",D.shool?pnTr(DIRNAME[D.shool][1]):"–"]];
   return `<div class="pnday"><h3 class="pndate">${pnDate(D)}</h3>${pnBanner(D)}<div class="scroll"><table class="pntab"><tbody>${rows.map(r=>`<tr><th>${r[0]}</th><td>${r[1]}</td></tr>`).join("")}</tbody></table></div>
+   ${share?akdHTML(D):""}
    ${share?`<div class="pnact"><button type="button" class="btn wa" id="pnWA">Share Today's Panchang on WhatsApp</button></div>`:""}
    <p class="pnhook">${st.lvl==="green"?`<a href="#details" data-start data-rtype="kakini">Planning a property deed or business launch on a Green date? Check Name & Location Compatibility with Kakini Vichar →</a>`:`<a href="#details" data-start data-rtype="astro">Want to know which dasha you are running and the best months ahead? See your full Kundli →</a>`}</p></div>`;}
 function pnShareText(D){const H=pnHi(),st=pnStatus(D),C=pnCity(),L=[];
@@ -5632,6 +5634,137 @@ function pnShareText(D){const H=pnHi(),st=pnStatus(D),C=pnCity(),L=[];
     `• ${H?"राहुकाल":"Rahu Kaal"}: ${hm(D.rahu[0],D.tz)} – ${hm(D.rahu[1],D.tz)}`,`• ${H?"अभिजीत मुहूर्त":"Abhijit Muhurta"}: ${hm(D.abhi[0],D.tz)} – ${hm(D.abhi[1],D.tz)}`);
   if(st.G)L.push(st.H.length?`⚠️ ${H?`${pnRashiName()} के लिए घातक`:`Ghatak for ${RASHI[+PN.prof.rashi]}`}: ${st.H.map(h=>pnTr(h[1])).join(", ")}`:`✅ ${H?`${pnRashiName()} के लिए शुभ दिन`:`Clear day for ${RASHI[+PN.prof.rashi]}`}`);
   L.push("",`${H?"अपना व्यक्तिगत पंचांग देखें":"See your personal Panchang"}: ${NV_SITE}#panchang`,"",H?"*वेदसूत्र द्वारा निर्मित*":"*Generated via VedaSutra*");return L.join("\n");}
+/* ===== v113 (Prity): Aaj Ka Din, a personal day prediction under the Daily Panchang. Pure JS, deterministic: Tara Bala + Chandra Bala + tithi + vara ===== */
+const AKD_TARA=[["Janma","जन्म"],["Sampat","सम्पत्"],["Vipat","विपत्"],["Kshema","क्षेम"],["Pratyak","प्रत्यक्"],["Sadhaka","साधक"],["Vadha","वध"],["Mitra","मित्र"],["Ati-Mitra","अति-मित्र"]];
+const AKD_TARA_M=[["your own star, so body and mind feel the day strongly","आपका अपना तारा, इसलिए दिन का असर तन-मन पर अधिक"],["wealth and gain","धन और लाभ"],["obstacles and delays","बाधाएँ और देरी"],["well-being and safety","कुशलता और सुरक्षा"],["opposition and friction","विरोध और टकराव"],["achievement of goals","कार्य सिद्धि"],["loss and risk","हानि और जोखिम"],["friendly support","मित्रवत सहयोग"],["strong support","प्रबल सहयोग"]];
+const AKD_TARA_S=[-1,2,-2,2,-2,2,-3,2,2];
+const AKD_CB_M=[["your own sign","आपकी अपनी राशि"],["2nd: money and speech","दूसरा: धन और वाणी"],["3rd: courage and effort","तीसरा: साहस और पराक्रम"],["4th: home and peace of mind","चौथा: घर और मन की शांति"],["5th: children and learning","पाँचवाँ: संतान और विद्या"],["6th: victory over rivals","छठा: शत्रु पर विजय"],["7th: partners and dealings","सातवाँ: साझेदार और व्यवहार"],["8th: Chandrashtama","आठवाँ: चंद्राष्टम"],["9th: luck and elders","नौवाँ: भाग्य और बड़े"],["10th: work and status","दसवाँ: कार्य और प्रतिष्ठा"],["11th: gains","ग्यारहवाँ: लाभ"],["12th: expenses and rest","बारहवाँ: व्यय और विश्राम"]];
+const AKD_CB_GOOD=[1,3,6,7,10,11];
+const akdCbS=p=>AKD_CB_GOOD.includes(p)?2:p===8?-3:(p===4||p===12)?-1:0;
+const AKD_VL=["Su","Mo","Ma","Me","Ju","Ve","Sa"];
+const AKD_GR={Su:["Surya","सूर्य"],Mo:["Chandra","चंद्र"],Ma:["Mangal","मंगल"],Me:["Budh","बुध"],Ju:["Guru","गुरु"],Ve:["Shukra","शुक्र"],Sa:["Shani","शनि"]};
+/* Naisargika maitri: friends and enemies of each graha (the rest are neutral) */
+const AKD_MF={Su:["Mo","Ma","Ju"],Mo:["Su","Me"],Ma:["Su","Mo","Ju"],Me:["Su","Ve"],Ju:["Su","Mo","Ma"],Ve:["Me","Sa"],Sa:["Me","Ve"]};
+const AKD_ME={Su:["Ve","Sa"],Mo:[],Ma:["Me"],Me:["Mo"],Ju:["Me","Ve"],Ve:["Su","Mo"],Sa:["Su","Mo","Ma"]};
+const akdRel=(a,b)=>a===b?2:AKD_MF[a].includes(b)?1:AKD_ME[a].includes(b)?-1:0;
+const akdV=s=>s>=3?"good":s<=-2?"care":"mixed";
+const AKD_VL_TXT={good:["Good","शुभ"],mixed:["Mixed","मिश्रित"],care:["Take Care","सावधानी"]};
+const AKD_PILL={good:"good",mixed:"ok",care:"bad"};
+function akdLoad(){return store.get("akd",{})||{};}
+function akdSave(o){store.set("akd",o);}
+let AKD_BIRTH=null;
+/* Janma nakshatra and rashi: manual choice, else birth details saved in the Panchang profile, else the name (Avakahada chakra) */
+function akdJanma(){const P=PN.prof||{},A=akdLoad();const name=(A.name!=null?A.name:P.name||"").trim();
+  if(A.nak!=null&&A.nak!==""){const n=+A.nak,p=+A.pada||1;return {nak:n,pada:p,rashi:Math.floor((n*4+p-1)/9),src:"manual",name};}
+  if(P.src==="birth"&&P.d&&P.t&&P.plat!=null){const k=[P.d,P.t,P.plat,P.plon,P.tzb].join("|");
+    try{if(!AKD_BIRTH||AKD_BIRTH.k!==k){const ch=computeChart(toUtc(isoDate(P.d),P.t,P.tzb).utc,+P.plat,+P.plon);AKD_BIRTH={k,nak:ch.nak,pada:ch.pada,rashi:ch.moonSign};}
+      return {...AKD_BIRTH,src:"birth",name};}catch(e){}}
+  if(!name)return {src:"none",name};
+  const hi=dvIsHindi(name)?name:tlName(name),r=dvNameRashi(hi);if(!r)return {src:"none",name,hi};
+  return {nak:r.nak,pada:r.pada,rashi:r.rashi,src:"name",name,hi,syl:r.syl};}
+function akdAge(){const A=akdLoad(),P=PN.prof||{};let by=A.by?+A.by:null;if(!by&&P.d){const m=String(P.d).match(/(\d{4})\s*$/);if(m)by=+m[1];}
+  return {by,age:by?pnToday()[0]-by:null};}
+function akdTara(jn,mn){const c=((mn-jn+27)%27)+1;return {c,t:((c-1)%9)+1};}
+/* The whole reading for one Panchang day */
+function akdRead(D){const J=akdJanma();if(J.nak==null)return {J};
+  const T=akdTara(J.nak,D.nak),cb=((D.moon-J.rashi+12)%12)+1,vl=AKD_VL[D.wd],rl=SIGN_LORD[J.rashi],rel=akdRel(rl,vl);
+  const rikta=D.grp==="Rikta",ama=D.t===30,st=pnStatus(D),gh=st.H.some(h=>h[0]==="major");
+  const ts=AKD_TARA_S[T.t-1],cs=akdCbS(cb),tiS=(rikta?-1:0)+(ama?-1:0),vs=rel>0?1:rel<0?-1:0;
+  const base=ts+cs+tiS+vs+(gh?-2:0);
+  const hard=cb===8||T.t===7;
+  const cap=(s)=>{let v=akdV(s);if(hard&&v==="good")v="mixed";if(cb===8&&T.t===7)v="care";return v;};
+  const A={overall:base,
+    money:base+(T.t===2||T.t===9?1:0)+(cb===11||cb===2?1:0)-(cb===12?1:0)+(["Me","Ju","Ve"].includes(vl)?1:0)-(rikta?1:0),
+    work:base+(cb===10||cb===6||cb===3?1:0)+(T.t===6?1:0)+(["Su","Ju","Me"].includes(vl)?1:0)-(T.t===5?1:0),
+    edu:base+(["Me","Ju"].includes(vl)?1:0)+(T.t===4||T.t===6?1:0)+(cb===5?1:0)-(cb===12?1:0),
+    family:base+(["Mo","Ve"].includes(vl)?1:0)+(cb===7||cb===11?1:0)-(cb===4?1:0)-(T.t===5?1:0)};
+  const V={};for(const k in A)V[k]=cap(A[k]);
+  /* Moon changes nakshatra or sign during the day */
+  const next=[];const nr=D.rise+864e5*1.02;
+  if(D.nEnd&&D.nEnd<nr){const T2=akdTara(J.nak,(D.nak+1)%27);next.push(["tara",D.nEnd,T2.t]);}
+  if(D.mEnd&&D.mEnd<nr){const cb2=((D.moon+1-J.rashi+12)%12)+1;next.push(["cb",D.mEnd,cb2]);}
+  return {J,T,cb,vl,rl,rel,rikta,ama,gh,V,next};}
+/* Guidance lines, two short sentences at most */
+function akdLines(R,D){const L=pnL,v=R.V,ag=akdAge().age,kid=ag!=null&&ag<18,t=R.T.t,cb=R.cb,vl=R.vl;const hm2=ms=>hm(ms,D.tz);
+  const rk=D.rahu?`${hm2(D.rahu[0])}–${hm2(D.rahu[1])}`:"",ab=D.abhi?`${hm2(D.abhi[0])}–${hm2(D.abhi[1])}`:"";
+  const o={};
+  o.overall={good:R.rikta||R.ama?L("A supportive day for ongoing work and plans already in hand.","चल रहे कामों और हाथ में ली गई योजनाओं के लिए सहयोगी दिन।"):L("A supportive day. Begin what matters most in the morning and keep plans moving.","सहयोगी दिन। ज़रूरी काम सुबह शुरू करें और योजनाओं को आगे बढ़ाएँ।"),
+    mixed:L("An average day. Routine work goes fine; give new beginnings a second thought.","सामान्य दिन। रोज़ का काम ठीक चलेगा; नई शुरुआत से पहले एक बार और सोचें।"),
+    care:L("A day to go slow. Put off new beginnings, avoid arguments and travel only if needed.","धीमे चलने का दिन। नई शुरुआत टालें, बहस से बचें और ज़रूरत हो तभी यात्रा करें।")}[v.overall];
+  if(cb===8)o.overall+=" "+L("The Moon is in your 8th (Chandrashtama): keep the mind calm and avoid risky decisions.","चंद्रमा आपकी राशि से आठवें (चंद्राष्टम) है: मन शांत रखें और जोखिम भरे निर्णय न लें।");
+  else if(t===7)o.overall+=" "+L("Vadha tara: avoid risky drives, big deals and needless strain.","वध तारा: जोखिम भरी यात्रा, बड़े सौदे और अनावश्यक तनाव से बचें।");
+  else if(R.gh)o.overall+=" "+L("It is also one of your Ghatak days.","आज आपका घातक दिन भी है।");
+  else if(R.rikta||R.ama)o.overall+=" "+L(R.ama?"Amavasya is better for prayer than for new starts.":"Rikta tithi is avoided for new starts.",R.ama?"अमावस्या नई शुरुआत से अधिक पूजा-पाठ के लिए है।":"रिक्ता तिथि में नई शुरुआत नहीं की जाती।");
+  else if(t===2||t===9||t===6)o.overall+=" "+L(`${AKD_TARA[t-1][0]} tara brings ${AKD_TARA_M[t-1][0]}.`,`${AKD_TARA[t-1][1]} तारा ${AKD_TARA_M[t-1][1]} देता है।`);
+  o.money={good:L("Fine for planned purchases, payments and saving.","योजनाबद्ध ख़रीदारी, भुगतान और बचत के लिए ठीक।"),
+    mixed:L("Stick to budgeted spending and compare before you buy.","बजट के भीतर ख़र्च करें और ख़रीदने से पहले तुलना करें।"),
+    care:L("Avoid lending, borrowing, big purchases and new investments; pay only routine bills.","उधार देना-लेना, बड़ी ख़रीदारी और नया निवेश टालें; केवल नियमित बिल चुकाएँ।")}[v.money];
+  if(cb===12)o.money+=" "+L("The Moon in your 12th brings extra spending.","चंद्रमा बारहवें में है, ख़र्च बढ़ सकता है।");
+  else if(cb===11)o.money+=" "+L("The Moon in your 11th supports gains.","चंद्रमा ग्यारहवें में लाभ का साथ देता है।");
+  else if(t===2)o.money+=" "+L("Sampat tara favours wealth.","सम्पत् तारा धन के लिए अनुकूल है।");
+  else if(vl==="Ju"||vl==="Ve")o.money+=" "+L(`${AKD_GR[vl][0]}'s day suits gold, savings and family purchases.`,`${AKD_GR[vl][1]} का दिन सोना, बचत और पारिवारिक ख़रीदारी के लिए ठीक है।`);
+  o.work={good:L("Good for meetings, proposals and sign-offs.","मीटिंग, प्रस्ताव और स्वीकृतियों के लिए अच्छा।"),
+    mixed:L("Keep to planned tasks and double-check mails and numbers.","तय कामों पर टिके रहें और मेल व आँकड़े दोबारा जाँचें।"),
+    care:L("Do not start new projects or confront seniors; finish pending work.","नया प्रोजेक्ट शुरू न करें और वरिष्ठों से टकराव न करें; बाकी काम पूरे करें।")}[v.work];
+  const ov=D.rahu&&D.abhi&&D.rahu[0]<D.abhi[1]&&D.rahu[1]>D.abhi[0],free=ov?(D.rahu[1]<D.abhi[1]?[D.rahu[1],D.abhi[1]]:D.rahu[0]>D.abhi[0]?[D.abhi[0],D.rahu[0]]:null):null;
+  if(ov&&D.wd!==3)o.work+=" "+(free?L(`Rahu Kaal (${rk}) overlaps Abhijit today, so use only ${hm2(free[0])}–${hm2(free[1])} for key work.`,`आज राहुकाल (${rk}) अभिजीत से मिलता है, इसलिए ज़रूरी काम केवल ${hm2(free[0])}–${hm2(free[1])} में करें।`):L(`Rahu Kaal (${rk}) covers Abhijit today, so pick another time for key work.`,`आज राहुकाल (${rk}) अभिजीत को ढक लेता है, इसलिए ज़रूरी काम के लिए अन्य समय चुनें।`));
+  else o.work+=" "+(D.wd===3||!ab?L(`Abhijit is not used on Wednesdays, so pick any time outside Rahu Kaal (${rk}).`,`बुधवार को अभिजीत नहीं लिया जाता, इसलिए राहुकाल (${rk}) के बाहर कोई समय चुनें।`)
+    :L(`Start key work in Abhijit Muhurta (${ab}); avoid Rahu Kaal (${rk}).`,`ज़रूरी काम अभिजीत मुहूर्त (${ab}) में शुरू करें; राहुकाल (${rk}) से बचें।`));
+  o.edu={good:L(kid?"Focused study goes well; a good day for tests, new chapters or projects.":"Focused study goes well; a good day for exams, new topics or applications.",kid?"मन लगाकर पढ़ाई अच्छी होगी; टेस्ट, नए पाठ या प्रोजेक्ट के लिए अच्छा दिन।":"मन लगाकर पढ़ाई अच्छी होगी; परीक्षा, नए विषय या आवेदन के लिए अच्छा दिन।"),
+    mixed:L("Revise what you know rather than start a new topic; take short breaks.","नया विषय शुरू करने के बजाय दोहराएँ; बीच में छोटे विराम लें।"),
+    care:L("Focus may waver; revise, sleep on time and avoid last-minute cramming.","ध्यान भटक सकता है; दोहराएँ, समय पर सोएँ और आख़िरी समय में रटने से बचें।")}[v.edu];
+  if(vl==="Me")o.edu+=" "+L("Budh's day helps memory and maths.","बुध का दिन स्मरण और गणित में सहायक है।");
+  else if(vl==="Ju")o.edu+=" "+L("Guru's day blesses learning and teachers' guidance.","गुरु का दिन विद्या और शिक्षकों के मार्गदर्शन के लिए शुभ है।");
+  else if(cb===5)o.edu+=" "+L("The Moon in your 5th lifts learning.","चंद्रमा पाँचवें में विद्या को बल देता है।");
+  o.family={good:L("A warm day at home; good for family plans, visits and small celebrations.","घर में स्नेह भरा दिन; पारिवारिक योजना, मिलने-जुलने और छोटे उत्सव के लिए अच्छा।"),
+    mixed:L("Listen more than you speak; small differences settle with patience.","बोलने से अधिक सुनें; छोटे मतभेद धैर्य से सुलझेंगे।"),
+    care:L("Moods may run high; avoid arguments and big household decisions today.","मन जल्दी बिगड़ सकता है; आज बहस और घर के बड़े निर्णय टालें।")}[v.family];
+  if(cb===4)o.family+=" "+L("The Moon in your 4th asks for a calm home.","चंद्रमा चौथे में है, घर का वातावरण शांत रखें।");
+  else if(vl==="Mo"||vl==="Ve")o.family+=" "+L(`${AKD_GR[vl][0]}'s day favours home and togetherness.`,`${AKD_GR[vl][1]} का दिन घर और आपसी मेल के लिए अनुकूल है।`);
+  return o;}
+const AKD_AREAS=[["overall","Overall Day","आज का दिन"],["money","Money & Spending","धन और ख़र्च"],["work","Office & Work","कार्यालय और काम"],["edu","Education & Exams","शिक्षा और परीक्षा"],["family","Family & Home","परिवार और घर"]];
+function akdShowEdu(){const A=akdLoad(),a=akdAge().age;return A.edu!=null?!!A.edu:(a!=null&&a<=30);}
+function akdPill(v){return `<span class="pill ${AKD_PILL[v]}">${pnL(...AKD_VL_TXT[v])}</span>`;}
+function akdHTML(D){const A=akdLoad(),P=PN.prof||{},R=akdRead(D),J=R.J,ag=akdAge(),isT=pnToday().join()===[D.y,D.m,D.d].join();
+  const title=isT?pnL("Today's Personal Prediction (Aaj Ka Din)","आज का दिन: व्यक्तिगत फलादेश"):pnL(`Personal Prediction for ${D.d} ${PN_MON[D.m]}`,`${D.d} ${PN_MON_HI[D.m]} का व्यक्तिगत फलादेश`);
+  const nm=J.name||"";
+  const form=`<div class="akdin"><div class="field"><label for="akdName">${pnL("Name","नाम")}</label><input id="akdName" autocomplete="off" placeholder="${pnL("e.g. Priya","जैसे प्रिया")}" value="${esc(nm)}"></div>
+    <div class="field"><label for="akdBy">${pnL("Birth year (optional)","जन्म वर्ष (वैकल्पिक)")}</label><input id="akdBy" inputmode="numeric" maxlength="4" placeholder="${pnL("e.g. 1998","जैसे 1998")}" value="${ag.by||""}"></div>
+    <label class="akdchk"><input type="checkbox" id="akdEdu" ${akdShowEdu()?"checked":""}> ${pnL("Student / Age ≤ 30 (show Education)","विद्यार्थी / आयु ≤ 30 (शिक्षा दिखाएँ)")}</label></div>`;
+  const nakSel=`<details class="akdmore"${J.src==="manual"?" open":""}><summary>${pnL("Know your Janma nakshatra? Set it here","जन्म नक्षत्र पता है? यहाँ चुनें")}</summary><div class="akdin"><div class="field"><label for="akdNak">${pnL("Janma nakshatra","जन्म नक्षत्र")}</label><select id="akdNak"><option value="">${pnL("Work it out for me","मेरे लिए निकालें")}</option>${NAK.map((n,i)=>`<option value="${i}" ${A.nak!=null&&A.nak!==""&&+A.nak===i?"selected":""}>${pnTr(n)}</option>`).join("")}</select></div>
+    <div class="field"><label for="akdPada">${pnL("Pada","चरण")}</label><select id="akdPada">${[1,2,3,4].map(p=>`<option ${+A.pada===p?"selected":""}>${p}</option>`).join("")}</select></div></div></details>`;
+  if(J.nak==null)return `<section class="akd" aria-label="${title}"><h3>🌅 ${title}</h3>${form}<p class="hint">${pnL("Enter your name (as you are called) and we read your nakshatra and rashi from its first syllable, or set your Janma nakshatra below.","अपना नाम (जिससे आपको पुकारा जाता है) भरें, उसके पहले अक्षर से नक्षत्र और राशि निकलेगी, या नीचे अपना जन्म नक्षत्र चुनें।")}</p>${nakSel}</section>`;
+  const src=J.src==="birth"?pnL("from your birth details","आपके जन्म विवरण से"):J.src==="manual"?pnL("as you set it","आपके चुनाव से"):pnL(`from the first syllable of your name, ${J.syl}`,`आपके नाम के पहले अक्षर ${J.syl} से`);
+  const clash=J.src==="name"&&P.rashi!=null&&P.rashi!==""&&+P.rashi!==J.rashi?`<p class="hint">${pnL(`Your saved Janma rashi is ${RASHI[+P.rashi]}, but the name gives ${RASHI[J.rashi]}. If you know your Janma nakshatra, set it below for a truer reading.`,`आपकी सहेजी जन्म राशि ${pnTr(RASHI[+P.rashi])} है, पर नाम से ${pnTr(RASHI[J.rashi])} आती है। जन्म नक्षत्र पता हो तो नीचे चुनें।`)}</p>`:"";
+  const t=R.T.t,tv=AKD_TARA_S[t-1]>0?"good":t===1?"mixed":"care",cbv=AKD_CB_GOOD.includes(R.cb)?"good":R.cb===8?"care":"mixed";
+  const ord=n=>pnHi()?`${n}वाँ`:n+(n===1?"st":n===2?"nd":n===3?"rd":"th");
+  const fac=[[pnL("Tara Bala","तारा बल"),`${pnL(AKD_TARA[t-1][0],AKD_TARA[t-1][1])} (${t}) · ${pnL(AKD_TARA_M[t-1][0],AKD_TARA_M[t-1][1])}`,tv],
+    [pnL("Chandra Bala","चंद्र बल"),`${pnTr(RASHI[D.moon])} · ${pnL(AKD_CB_M[R.cb-1][0],AKD_CB_M[R.cb-1][1])}`,cbv],
+    [pnL("Tithi","तिथि"),`${pnTiName(D.t)}${R.rikta?pnL(" (Rikta)"," (रिक्ता)"):""}`,R.rikta||R.ama?"care":"good"],
+    [pnL("Vara","वार"),`${pnTr(WEEKDAY[D.wd])} · ${pnL(AKD_GR[R.vl][0],AKD_GR[R.vl][1])}, ${R.rel>1?pnL(`your rashi lord's own day`,`आपके राशि स्वामी का अपना दिन`):R.rel>0?pnL(`friendly to your rashi lord ${AKD_GR[R.rl][0]}`,`आपके राशि स्वामी ${AKD_GR[R.rl][1]} का मित्र`):R.rel<0?pnL(`at odds with your rashi lord ${AKD_GR[R.rl][0]}`,`आपके राशि स्वामी ${AKD_GR[R.rl][1]} से विरोध`):pnL(`neutral to your rashi lord ${AKD_GR[R.rl][0]}`,`आपके राशि स्वामी ${AKD_GR[R.rl][1]} से सम`)}`,R.rel>0?"good":R.rel<0?"care":"mixed"]];
+  const nx=R.next.map(([k,ms,x])=>k==="tara"?pnL(`From ${pnTime(ms,D)} the Moon enters ${NAK[(D.nak+1)%27]}: Tara becomes ${AKD_TARA[x-1][0]}.`,`${pnTime(ms,D)} से चंद्रमा ${pnTr(NAK[(D.nak+1)%27])} में: तारा ${AKD_TARA[x-1][1]} होगा।`)
+    :pnL(`From ${pnTime(ms,D)} the Moon moves to ${RASHI[(D.moon+1)%12]}, your ${ord(x)}${x===8?" (Chandrashtama)":""}.`,`${pnTime(ms,D)} से चंद्रमा ${pnTr(RASHI[(D.moon+1)%12])} में, आपकी राशि से ${ord(x)}${x===8?" (चंद्राष्टम)":""}।`)).join(" ");
+  const Lx=akdLines(R,D),edu=akdShowEdu();
+  const rows=AKD_AREAS.filter(a=>a[0]!=="edu"||edu).map(([k,en,hi])=>`<div class="akdrow${k==="overall"?" akdov":""}"><div class="akdh"><strong>${pnL(en,hi)}</strong>${akdPill(R.V[k])}</div><p>${Lx[k]}</p></div>`).join("");
+  return `<section class="akd" aria-label="${title}"><div class="akdtop"><h3>🌅 ${title}</h3><span class="akdverd">${pnL("Overall","कुल")}: ${akdPill(R.V.overall)}</span></div>
+   <p class="akdwho">${nm?`<strong>${esc(nm)}</strong>${J.hi&&!dvIsHindi(nm)?` <span lang="hi">(${esc(J.hi)})</span>`:""} · `:""}${pnL("Janma nakshatra","जन्म नक्षत्र")} <strong>${pnTr(NAK[J.nak])}</strong> ${pnL("pada","चरण")} ${J.pada} · ${pnL("Rashi","राशि")} <strong>${pnTr(RASHI[J.rashi])}</strong> <span class="hint">(${src})</span></p>${clash}
+   <div class="akdfac">${fac.map(f=>`<div class="akdf akd${f[2]}"><span>${f[0]}</span><b>${f[1]}</b></div>`).join("")}</div>
+   ${nx?`<p class="hint">${nx}</p>`:""}
+   <div class="akdrows">${rows}</div>
+   <div class="pnact"><button type="button" class="btn wa" id="akdWA">${pnL("Share on WhatsApp","WhatsApp पर भेजें")}</button></div>
+   ${form}${nakSel}
+   <p class="hint">${pnL("Read from the Moon at sunrise: Tara Bala (your nakshatra to today's), Chandra Bala (your rashi to today's), tithi and weekday lord. General guidance only.","सूर्योदय के चंद्रमा से: तारा बल (आपके नक्षत्र से आज का), चंद्र बल (आपकी राशि से आज की), तिथि और वार स्वामी। केवल सामान्य मार्गदर्शन।")}</p></section>`;}
+function akdShareText(D){const R=akdRead(D);if(R.J.nak==null)return "";const H=pnHi(),Lx=akdLines(R,D),isT=pnToday().join()===[D.y,D.m,D.d].join(),J=R.J,out=[];
+  out.push(`*${H?"वेदसूत्र":"VedaSutra"} · ${isT?(H?"आज का दिन":"Aaj Ka Din"):(H?"दिन का फलादेश":"Day prediction")}*`,`${pnDate(D)}${J.name?` · ${J.name}`:""}`);
+  out.push(`${H?"नक्षत्र":"Nakshatra"} ${pnTr(NAK[J.nak])} · ${H?"राशि":"Rashi"} ${pnTr(RASHI[J.rashi])}`,`${H?"तारा":"Tara"}: ${H?AKD_TARA[R.T.t-1][1]:AKD_TARA[R.T.t-1][0]} · ${H?"चंद्र बल":"Chandra Bala"}: ${R.cb}${R.cb===8?(H?" (चंद्राष्टम)":" (Chandrashtama)"):""}`,"");
+  AKD_AREAS.filter(a=>a[0]!=="edu"||akdShowEdu()).forEach(([k,en,hi])=>out.push(`${R.V[k]==="good"?"🟢":R.V[k]==="mixed"?"🟡":"🔴"} *${H?hi:en}* (${H?AKD_VL_TXT[R.V[k]][1]:AKD_VL_TXT[R.V[k]][0]}): ${Lx[k]}`));
+  out.push("",`${H?"अपना आज का दिन देखें":"See your own Aaj Ka Din"}: ${NV_SITE}#panchang`,"",H?"*वेदसूत्र द्वारा निर्मित*":"*Generated via VedaSutra*");return out.join("\n");}
+function akdBind(D){const box=$("#pnBox");if(!box||!$(".akd",box))return;const upd=f=>{const A=akdLoad();f(A);akdSave(A);pnRender();};
+  const n=$("#akdName");if(n)n.onchange=()=>upd(A=>{A.name=n.value.trim();});
+  const b=$("#akdBy");if(b)b.onchange=()=>upd(A=>{const v=b.value.trim();A.by=/^\d{4}$/.test(v)?+v:null;delete A.edu;});
+  const e=$("#akdEdu");if(e)e.onchange=()=>upd(A=>{A.edu=e.checked;});
+  const k=$("#akdNak"),p=$("#akdPada");if(k)k.onchange=()=>upd(A=>{A.nak=k.value===""?null:+k.value;A.pada=+p.value||1;});if(p)p.onchange=()=>upd(A=>{A.pada=+p.value||1;});
+  const w=$("#akdWA");if(w)w.onclick=()=>{try{trackNivasaEvent("share_whatsapp",{report_type:"aaj_ka_din"});}catch(x){}window.open("https://wa.me/?text="+encodeURIComponent(akdShareText(D)),"_blank","noopener");};}
 function pnMonthHTML(){const [y,m]=PN.mon,first=new Date(Date.UTC(y,m,1)).getUTCDay(),n=new Date(Date.UTC(y,m+1,0)).getUTCDate(),now=pnToday();
   let cells="";for(let i=0;i<first;i++)cells+=`<div class="pncell pnempty"></div>`;
   for(let d=1;d<=n;d++){const D=pnDay(y,m,d,false),st=pnStatus(D),sel=PN.sel&&PN.sel[0]===y&&PN.sel[1]===m&&PN.sel[2]===d,today=now[0]===y&&now[1]===m&&now[2]===d;
@@ -5650,7 +5783,7 @@ function pnRender(){const box=$("#pnBox");if(!box)return;if(!PN.prof&&!PN.edit){
   const td=pnToday();if(!PN.sel)PN.sel=td;if(!PN.mon)PN.mon=[td[0],td[1]];if(!PN.year)PN.year=td[0];
   let view="";try{view=PN.tab==="day"?(()=>{const D=pnDay(...PN.sel,true);return `<div class="pnnav"><button type="button" class="btn ghost" data-pndd="-1">‹</button><input type="date" id="pnPick" value="${PN.sel[0]}-${String(PN.sel[1]+1).padStart(2,"0")}-${String(PN.sel[2]).padStart(2,"0")}" aria-label="Date"><button type="button" class="btn ghost" data-pndd="1">›</button><button type="button" class="btn plain" id="pnTodayB">${pnL("Today","आज")}</button></div>${pnDayHTML(D,true)}`;})():PN.tab==="month"?pnMonthHTML():pnYearHTML();}catch(e){view=`<p class="err">${esc(e.message)}</p>`;}
   box.innerHTML=`${pnProfHTML()}<div class="pntabs" role="tablist">${[["day","Daily Panchang"],["month","Monthly Calendar"],["year","Yearly Planner"]].map(([k,l])=>`<button type="button" role="tab" data-pntab="${k}" aria-selected="${PN.tab===k}">${l}</button>`).join("")}</div><div class="pnview">${view}</div>`;
-  pnBindProf();const wa=$("#pnWA");if(wa)wa.onclick=()=>window.open("https://wa.me/?text="+encodeURIComponent(pnShareText(pnDay(...PN.sel,true))),"_blank","noopener");
+  pnBindProf();if(PN.tab==="day")try{akdBind(pnDay(...PN.sel,true));}catch(e){}const wa=$("#pnWA");if(wa)wa.onclick=()=>window.open("https://wa.me/?text="+encodeURIComponent(pnShareText(pnDay(...PN.sel,true))),"_blank","noopener");
   const pk=$("#pnPick");if(pk)pk.onchange=()=>{const [a,b,c]=pk.value.split("-").map(Number);if(a){PN.sel=[a,b-1,c];pnRender();}};const tb=$("#pnTodayB");if(tb)tb.onclick=()=>{PN.sel=pnToday();pnRender();};
   if(currentLang==="hi")i18nApply(box);}
 function pnInit(){const box=$("#pnBox");if(!box)return;PN.prof=pnLoad();
@@ -5687,6 +5820,7 @@ function guruPanchang(){if(!PN.sel)PN.sel=pnToday();const D=pnDay(...PN.sel,true
   const has=P&&P.rashi!=null&&P.rashi!=="";
   o.person=has?{name:P.name||"",janma_rashi:RASHI[+P.rashi],gender:P.gender||"",...guruGk(+P.rashi,P.gender==="Female")}:null;
   o.day_status_for_person={green:"Green: clear of this person's Ghatak factors and of Rikta tithi and Amavasya",amber:"Amber: a minor Ghatak factor, a Rikta tithi or Amavasya, so take care with new beginnings",red:"Red: a major Ghatak factor falls today, so avoid new beginnings"}[st.lvl]+(has?"":" (no personal profile saved, so only the general tithi is checked)");
+  try{const R=akdRead(D);if(R.J.nak!=null)o.aaj_ka_din={janma_nakshatra:NAK[R.J.nak],rashi:RASHI[R.J.rashi],read_from:R.J.src,tara_bala:`${AKD_TARA[R.T.t-1][0]} (${R.T.t})`,chandra_bala:`${R.cb} from janma rashi${R.cb===8?" (Chandrashtama)":""}`,verdicts:Object.fromEntries(Object.entries(R.V).map(([k,v])=>[k,AKD_VL_TXT[v][0]]))};}catch(e){}
   o.ghatak_matches_today=st.H.map(h=>`${h[1]}: ${h[2]} (${h[0]})`);o.is_rikta_tithi=st.rikta;o.is_amavasya=st.ama;
   if(PN.tab==="month"&&PN.mon){const [y,m]=PN.mon,n=new Date(Date.UTC(y,m+1,0)).getUTCDate(),G={green:[],amber:[],red:[]};for(let d=1;d<=n;d++){const s=pnStatus(pnDay(y,m,d,false));G[s.lvl].push(d);}
     o.month_on_screen={month:`${PN_MON[m]} ${y}`,green_dates:G.green,amber_dates:G.amber,red_dates:G.red};}
