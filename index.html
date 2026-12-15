@@ -2739,8 +2739,13 @@ function dwShort(w,v){const R=DW_WALL_REM[w];return v==="HA"||v==="A"?"Keep it c
 /* nearest wall of the building box, then t clockwise along it (0-1) and the ninth it falls in */
 function doorWall(r,x,y,W,H){const w=r.x1-r.x0,h=r.y1-r.y0;if(!(w>0&&h>0))return null;W=W||1;H=H||1;
   const d={N:Math.abs(y-r.y0)*H,E:Math.abs(r.x1-x)*W,S:Math.abs(r.y1-y)*H,W:Math.abs(x-r.x0)*W};const wall=DW_WALLS.reduce((a,b)=>d[b]<d[a]?b:a);
-  const cl=v=>Math.min(1,Math.max(0,v)),t=cl(wall==="N"?(x-r.x0)/w:wall==="E"?(y-r.y0)/h:wall==="S"?(r.x1-x)/w:(r.y1-y)/h);
-  const seg=Math.min(9,Math.floor(t*9)+1),pada=dwPada(wall,seg);return {wall,t,seg,pada,code:PADA[pada][0],deity:PADA[pada][1],v:dwVerdict(wall,seg)};}
+  const cl=v=>Math.min(1,Math.max(0,v));let t=cl(wall==="N"?(x-r.x0)/w:wall==="E"?(y-r.y0)/h:wall==="S"?(r.x1-x)/w:(r.y1-y)/h),span=null;
+  /* v112.6: the verdict follows the book (full side of the home); the wall-to-wall ninth along the wall that holds the door (Gemini door_wall) is shown alongside */
+  let alt=null;const D=r.dw;if(D&&D.wall===wall&&Math.abs(D.b-D.a)>0.03){const c=wall==="N"||wall==="S"?x:y,u=(c-D.a)/(D.b-D.a);if(u>-0.05&&u<1.05){const sg=Math.min(9,Math.floor(cl(u)*9)+1),pd=dwPada(wall,sg);alt={seg:sg,pada:pd,code:PADA[pd][0],deity:PADA[pd][1],v:dwVerdict(wall,sg)};}}
+  const seg=Math.min(9,Math.floor(t*9)+1),pada=dwPada(wall,seg);return {wall,t,seg,pada,code:PADA[pada][0],deity:PADA[pada][1],v:dwVerdict(wall,seg),span,alt};}
+function dwLine(dw,r,X,Y){const S=dw.span;if(S){const p=S.pos;return {N:[[X(S.a),Y(p)],[X(S.b),Y(p)],[0,-1]],E:[[X(p),Y(S.a)],[X(p),Y(S.b)],[1,0]],S:[[X(S.a),Y(p)],[X(S.b),Y(p)],[0,1]],W:[[X(p),Y(S.a)],[X(p),Y(S.b)],[-1,0]]}[dw.wall];}
+  return {N:[[X(r.x0),Y(r.y0)],[X(r.x1),Y(r.y0)],[0,-1]],E:[[X(r.x1),Y(r.y0)],[X(r.x1),Y(r.y1)],[1,0]],S:[[X(r.x1),Y(r.y1)],[X(r.x0),Y(r.y1)],[0,1]],W:[[X(r.x0),Y(r.y1)],[X(r.x0),Y(r.y0)],[-1,0]]}[dw.wall];}
+function dwSpanNote(dw){const a=dw&&dw.alt;return a?`Measured on the full side of the home, as the shastra does. Measured only along the ${DW_NAME[dw.wall].toLowerCase()} wall that holds the door (wall-to-wall), it would be ninth ${a.seg} · ${a.code} ${a.deity} (${DW_V[a.v]}).`:"";}
 function door36HTML(dw){return `<details class="bh"><summary><span><strong>All 36 door positions</strong> <span class="hint">4 walls × 9 ninths, with devta, verdict and remedy</span></span></summary><div class="bhin"><div class="scroll"><table><thead><tr><th>Wall</th><th>Ninth</th><th>Pada</th><th>Verdict</th><th>Remedy (no breaking)</th></tr></thead><tbody>${DW_WALLS.map(w=>[1,2,3,4,5,6,7,8,9].map(s=>{const p=PADA[dwPada(w,s)],v=dwVerdict(w,s),on=dw&&dw.wall===w&&dw.seg===s;
   return `<tr${on?' style="outline:2px solid var(--peacock)"':""}><td>${DW_NAME[w]}</td><td class="mono">${s}${on?" ◀":""}</td><td><strong>${p[0]}</strong> ${p[1]}</td><td><span class="pill ${DW_CLS[v]}">${DW_V[v]}</span></td><td>${dwShort(w,v)}</td></tr>`;}).join("")).join("")}</tbody></table></div>
   <p class="hint">Ninths are counted clockwise: North from the North-West corner, East from the North-East, South from the South-East, West from the South-West. Ninths 1 and 9 are the corner cells, shared with the next wall.</p></div></details>`;}
@@ -2764,7 +2769,7 @@ function z16SVG(f,its,door){const g=f.geo,P=PLANS.floor;if(!g||!P||!P.url)return
   for(let k=1;k<9;k++){o+=`<line x1="${X0+(X1-X0)*k/9}" y1="${Y0}" x2="${X0+(X1-X0)*k/9}" y2="${Y1}" stroke="#D97706" stroke-width="${fs/20}" opacity=".45"/><line x1="${X0}" y1="${Y0+(Y1-Y0)*k/9}" x2="${X1}" y2="${Y0+(Y1-Y0)*k/9}" stroke="#D97706" stroke-width="${fs/20}" opacity=".45"/>`;}
   const WL={N:[[X0,Y0],[X1,Y0],[0,-1]],E:[[X1,Y0],[X1,Y1],[1,0]],S:[[X1,Y1],[X0,Y1],[0,1]],W:[[X0,Y1],[X0,Y0],[-1,0]]};
   DW_WALLS.forEach(w=>{const [A,B,n]=WL[w];for(let k=1;k<9;k++){const x=A[0]+(B[0]-A[0])*k/9,y=A[1]+(B[1]-A[1])*k/9;o+=`<line x1="${x}" y1="${y}" x2="${x+n[0]*fs*0.7}" y2="${y+n[1]*fs*0.7}" stroke="#555" stroke-width="${fs/12}"/>`;}});
-  if(door&&door.dw){const dw=door.dw,[A,B,n]=WL[dw.wall],off=fs*2.3,th=fs*0.8;for(let k=1;k<=9;k++){const v=dwVerdict(dw.wall,k),on=k===dw.seg;
+  if(door&&door.dw){const dw=door.dw,[A,B,n]=dwLine(dw,r,x=>x*W,y=>y*H),off=fs*2.3,th=fs*0.8;for(let k=1;k<=9;k++){const v=dwVerdict(dw.wall,k),on=k===dw.seg;
     const pts=[[(k-1)/9,off],[k/9,off],[k/9,off+th],[(k-1)/9,off+th]].map(([t,d])=>[A[0]+(B[0]-A[0])*t+n[0]*d,A[1]+(B[1]-A[1])*t+n[1]*d].map(v=>v.toFixed(1)).join(","));
     o+=`<polygon points="${pts.join(" ")}" fill="${DW_COL[v]}" fill-opacity="${on?0.95:0.3}" stroke="${on?"#1f3b3e":"#fff"}" stroke-width="${fs/10}"/>`;}}
   for(let k=0;k<16;k++){const [x,y]=ray(11.25+k*22.5);o+=`<line x1="${cx}" y1="${cy}" x2="${x}" y2="${y}" stroke="#c99a06" stroke-width="${fs/9}" opacity=".9"/>`;}
@@ -2777,7 +2782,7 @@ function doorHTML(f,M){const g=geoOf(f,"door");const facing=f.facing;const dw=g&
   const side=dw?dw.wall:({N:"N",E:"E",S:"S",W:"W",NE:"N",NW:"N",SE:"E",SW:"S"})[facing]||"E";const sideNm=DW_NAME[side].toLowerCase();
   const strip=`<div class="scroll"><table><thead><tr><th>Ninth of the ${sideNm} wall</th><th>Pada and devta</th><th>Verdict</th><th>What it brings</th></tr></thead><tbody>${[1,2,3,4,5,6,7,8,9].map(s=>{const p=PADA[dwPada(side,s)],v=dwVerdict(side,s),on=dw&&dw.seg===s;
     return `<tr${on?' style="outline:2px solid var(--peacock)"':""}><td class="mono">${s} of 9${on?" ◀ your door":""}</td><td><strong>${p[0]}</strong> ${p[1]}</td><td><span class="pill ${DW_CLS[v]}">${DW_V[v]}</span></td><td>${p[3]}</td></tr>`;}).join("")}</tbody></table></div>`;
-  const how=`<p>Each outer wall is read in nine equal parts, counted clockwise around the home: the north wall from its north-west end, the east wall from its north-east end, the south wall from its south-east end and the west wall from its south-west end. Each ninth is one cell of the outer ring of the 81-pada Vastu Purusha Mandala and is ruled by a devta; the two end cells are the corners, shared with the next wall. The classical rule puts the door in the 4th ninth from the left as you step out (five parts to its right, three to its left), and names the ${({E:"3rd",S:"6th",W:"5th",N:"5th"})[side]} ninth as another good place on the ${sideNm} wall.</p>`;
+  const how=`<p>${dwSpanNote(dw)} Each outer wall is read in nine equal parts, counted clockwise around the home: the north wall from its north-west end, the east wall from its north-east end, the south wall from its south-east end and the west wall from its south-west end. Each ninth is one cell of the outer ring of the 81-pada Vastu Purusha Mandala and is ruled by a devta; the two end cells are the corners, shared with the next wall. The classical rule puts the door in the 4th ninth from the left as you step out (five parts to its right, three to its left), and names the ${({E:"3rd",S:"6th",W:"5th",N:"5th"})[side]} ninth as another good place on the ${sideNm} wall.</p>`;
   if(!dw)return `<p>You have not marked the main door on the plan, so its exact position is not known. It faces ${DIRNAME[facing]?DIRNAME[facing][1]:"the direction you chose"}. The ${sideNm} wall has these nine door positions. Mark the door on the plan in step 4 to see which one is yours.</p>${strip}${door36HTML(null)}`;
   const p=PADA[dw.pada],v=dw.v,rem=dwRem(dw.wall,dw.seg,v),good=[1,2,3,4,5,6,7,8,9].filter(s=>dwVerdict(side,s)==="HA").map(s=>`ninth ${s} (${PADA[dwPada(side,s)][1]})`);
   return `<div class="item ${DW_CLS[v]}"><h4>Your main door: ${DW_NAME[dw.wall]} wall, ninth ${dw.seg} of 9 · ${p[0]} ${p[1]} <span class="pill ${DW_CLS[v]}">${DW_V[v]}</span></h4>${how}
@@ -3883,13 +3888,14 @@ function gemTypes(){return [...new Set([...MODES[curMode()].rooms,"toilet","entr
 const GEM_CATS=["Living room","Kitchen","Utility","Master bedroom","Bedroom","Balcony","Pooja room","Servant room","Toilet / Bathroom","Main entrance","Dining room","Study","Store room","Staircase","Other"];
 function gemSchema(){const BOX={type:"ARRAY",items:{type:"NUMBER"},minItems:4,maxItems:4,description:"[ymin, xmin, ymax, xmax] on a 0-1000 scale of this image"};
   const IT={type:"OBJECT",properties:{box_2d:BOX,printed_label:{type:"STRING",description:"Text printed on the plan for this space, exactly as written (empty if none)"},category:{type:"STRING",enum:GEM_CATS}},required:["box_2d","printed_label","category"]};
-  return {type:"OBJECT",properties:{building_box:{...BOX,description:"[ymin, xmin, ymax, xmax] of the exterior walls of the home only, 0-1000"},rooms:{type:"ARRAY",items:IT},toilets:{type:"ARRAY",items:IT},main_door:IT,shape:{type:"OBJECT",description:"Outline of the main body of the home compared with a full rectangle",properties:Object.fromEntries(["NW","N","NE","E","SE","S","SW","W"].map(d=>[d,{type:"STRING",enum:["none","cut","extended","curved"]}]))},shape_pct:{type:"OBJECT",description:"For each direction marked cut or extended: the missing or extra area as a percent (0-100) of that quarter of the main body",properties:Object.fromEntries(["NW","N","NE","E","SE","S","SW","W"].map(d=>[d,{type:"NUMBER"}]))}},required:["building_box","rooms","toilets","main_door"]};}
+  return {type:"OBJECT",properties:{building_box:{...BOX,description:"[ymin, xmin, ymax, xmax] of the exterior walls of the home only, 0-1000"},rooms:{type:"ARRAY",items:IT},toilets:{type:"ARRAY",items:IT},main_door:IT,door_wall:{type:"OBJECT",description:"The straight outer wall that holds the main door, from one structural corner of that wall to the other",properties:{side:{type:"STRING",enum:["N","E","S","W"]},box_2d:BOX}},shape:{type:"OBJECT",description:"Outline of the main body of the home compared with a full rectangle",properties:Object.fromEntries(["NW","N","NE","E","SE","S","SW","W"].map(d=>[d,{type:"STRING",enum:["none","cut","extended","curved"]}]))},shape_pct:{type:"OBJECT",description:"For each direction marked cut or extended: the missing or extra area as a percent (0-100) of that quarter of the main body",properties:Object.fromEntries(["NW","N","NE","E","SE","S","SW","W"].map(d=>[d,{type:"NUMBER"}]))}},required:["building_box","rooms","toilets","main_door"]};}
 function gemPrompt(){return `You are reading an architectural floor plan image. The image is already turned so that North is at the top. Detect positions only. Do not work out any directions, zones or Vastu results.
 Return JSON following the schema. Every box is box_2d = [ymin, xmin, ymax, xmax] on a 0-1000 scale of THIS image, exactly as given (0,0 is the top-left corner and 1000,1000 the bottom-right; do not rotate the image).
 - building_box: the outer face of the exterior walls of the home (the apartment or house itself). Exclude title blocks, legends, notes, key plans, north arrows, stamps, dimension lines and the page margin Its edges must touch the outermost walls of the home, including balconies and utility areas: no empty paper, corridor, lift lobby or neighbouring flat inside it. List every balcony, utility and wash area as a room too.
 - rooms: one entry for every enclosed room or space of the home except toilets. box_2d is the inside of that room's walls. printed_label is the text printed in it, exactly as written.
 - toilets: every toilet, bathroom, WC or powder room, including a servant's toilet (labels such as TOILET, TOI., BATH, W.C., SER. TOI.), with category "Toilet / Bathroom".
 - main_door: the main entrance door of the home (the door from the common corridor, lobby, porch or outside into the home), with category "Main entrance". box_2d is the door opening itself.
+- door_wall: the exterior wall on which the main door is mounted, measured wall-to-wall: from the structural corner where that wall starts to the corner where it ends. side is the side of the home it faces (N at the top). box_2d is a thin box along that wall. Carry it across a shallow door alcove (less than about 1.5 m deep) when the same wall continues on both sides. Stop where the outline of the home steps in or out (a setback, balcony, court or a room that sticks out): do not stretch it across empty space to the far corner of the whole home.
 Reading labels:
 - Labels may be rotated by 90 or 180 degrees to fit inside a room. Read them in any orientation, for example BED ROOM, M. BED ROOM, LIVING/DINING, KITCHEN, UTILITY, SER. ROOM, BALCONY, TOILET, SER. TOI., POOJA.
 - category for each room: Living room (LIVING, LIVING/DINING, DRAWING, LOUNGE, FOYER), Kitchen, Utility (UTILITY, WASH or DRY area), Master bedroom (labelled MASTER or M. BED, otherwise the largest bedroom), Bedroom (every other bedroom), Balcony, Pooja room, Servant room (SER. ROOM, SERVANT, MAID), Dining room (only when it is a separate room), Study, Store room, Staircase, Other.
@@ -3946,7 +3952,7 @@ function gemMark(id,xp,yp){const P=PLANS.floor;const q=gemToPlan(xp,yp);if(!P||!
 /* Read Gemini's answer: boxes [ymin,xmin,ymax,xmax] on 0-1000 of the North-up plan. Models sometimes answer in fractions or percent, so the scale is detected from all numbers. */
 const GEM_MAP={"Living room":["living","reception","lobby"],"Kitchen":["kitchen","pantry"],"Utility":["utility","store","balcony"],"Master bedroom":["bedroom","md","parents","bedroom2"],"Bedroom":["bedroom2","kids","guest","bedroom"],"Balcony":["balcony"],"Pooja room":["puja"],
   "Servant room":["guest","bedroom2","staff"],"Dining room":["dining","living"],"Study":["study","staff"],"Store room":["store","godown"],"Staircase":["stairs"],"Other":[]};
-function gemNormalize(J){J=J||{};const boxes=[J.building_box,...(J.rooms||[]).map(r=>r&&r.box_2d),...(J.toilets||[]).map(r=>r&&r.box_2d),J.main_door&&J.main_door.box_2d].filter(b=>Array.isArray(b)&&b.length===4&&b.every(v=>isFinite(+v)));
+function gemNormalize(J){J=J||{};const boxes=[J.building_box,...(J.rooms||[]).map(r=>r&&r.box_2d),...(J.toilets||[]).map(r=>r&&r.box_2d),J.main_door&&J.main_door.box_2d,J.door_wall&&J.door_wall.box_2d].filter(b=>Array.isArray(b)&&b.length===4&&b.every(v=>isFinite(+v)));
   const nums=boxes.flat().map(v=>Math.abs(+v));const mx=nums.length?Math.max(...nums):0;const k=mx<=1.0001?1000:mx<=100.5?10:mx>1000.5?1000/mx:1;
   const box=b=>{if(!Array.isArray(b)||b.length!==4||!b.every(v=>isFinite(+v)))return null;const v=b.map(x=>Math.min(1,Math.max(0,+x*k/1000)));return {y0:Math.min(v[0],v[2]),x0:Math.min(v[1],v[3]),y1:Math.max(v[0],v[2]),x1:Math.max(v[1],v[3])};};
   let bb=box(J.building_box);
@@ -3962,7 +3968,10 @@ function gemNormalize(J){J=J||{};const boxes=[J.building_box,...(J.rooms||[]).ma
   const md=rooms.find(r=>r.cat==="Main entrance");
   if(!R.some(r=>r.cat==="Master bedroom")){const bd=R.filter(r=>r.cat==="Bedroom").sort((a,b)=>b.area-a.area)[0];if(bd)bd.cat="Master bedroom";}
   let mb=0;R.forEach(r=>{if(r.cat==="Master bedroom"&&mb++)r.cat="Bedroom";});
-  return {k,box:ok,rooms:R,toilets,door:pin(J.main_door)||(md?{...md}:null)};}
+  let dwall=null;const DB=J.door_wall&&box(J.door_wall.box_2d),sd=J.door_wall&&J.door_wall.side;
+  if(DB&&["N","E","S","W"].includes(sd)){const v=sd==="E"||sd==="W";const lo=v?DB.y0:DB.x0,hi=v?DB.y1:DB.x1,pos=v?(DB.x0+DB.x1)/2:(DB.y0+DB.y1)/2;
+    dwall={wall:sd,pos,a:sd==="N"||sd==="E"?lo:hi,b:sd==="N"||sd==="E"?hi:lo};}
+  return {k,box:ok,rooms:R,toilets,door:pin(J.main_door)||(md?{...md}:null),dwall};}
 function gemKey(cat,types){return (GEM_MAP[cat]||[]).find(t=>types.includes(t))||null;}
 /* pin on the North-up plan (0-1): clamp inside the home, zone it, remember where it is on the uploaded image */
 function gemMarkPlan(id,x,y){const P=PLANS.floor;if(!P)return "";x=Math.min(Math.max(x,P.rect.x0),P.rect.x1);y=Math.min(Math.max(y,P.rect.y0),P.rect.y1);const z=zoneAt(P.rect,x,y);if(!z)return "";
@@ -3970,7 +3979,7 @@ function gemMarkPlan(id,x,y){const P=PLANS.floor;if(!P)return "";x=Math.min(Math
 function nvDoorGeo(P,m){const g=geoPt(P.rect,m.x,m.y,P.W,P.H),dw=doorWall(P.rect,m.x,m.y,P.W,P.H);if(dw){g.pada=dw.pada;g.dw=dw;}return g;}
 let NV_BOUNDS_PLAN=null;/* building box from Gemini on the North-up plan, with the angle it was read at */
 function gemApply(J0,model){const N=gemNormalize(J0);const P=PLANS.floor;const types=MODES[curMode()].rooms;
-  if(N.box&&P){P.rect={...N.box,auto:true,ai:true};NV_BOUNDS_PLAN={angle:P.angle||0,r:{...P.rect}};
+  if(N.box&&P){P.rect={...N.box,auto:true,ai:true};if(N.dwall)P.rect.dw=N.dwall;NV_BOUNDS_PLAN={angle:P.angle||0,r:{...P.rect}};
     const cs=[[N.box.x0,N.box.y0],[N.box.x1,N.box.y0],[N.box.x0,N.box.y1],[N.box.x1,N.box.y1]].map(([x,y])=>planToSrc(x,y)).filter(Boolean);
     NV_BOUNDS=cs.length===4?{x0_pct:Math.min(...cs.map(c=>c[0])),y0_pct:Math.min(...cs.map(c=>c[1])),x1_pct:Math.max(...cs.map(c=>c[0])),y1_pct:Math.max(...cs.map(c=>c[1]))}:null;}
   const used=[],skipped=[];let st=null;
@@ -4095,8 +4104,8 @@ function nvBoundsRect(){const P=PLANS.floor,B=NV_BOUNDS;if(P&&NV_BOUNDS_PLAN&&NV
 /* v107: Door ruler on step 4. Tap the Door pin to show the 9-part ruler on its wall; drag the pin and the ruler, pada, devta and remedies follow live. */
 var NV_DOORSEL=false,NV_DDRAG=null;
 function nvRulerSVG(P,dw){const V=P.view,vw=V.x1-V.x0,vh=V.y1-V.y0,ar=(vw*P.W)/(vh*P.H),SW=1000*ar,SH=1000,X=x=>(x-V.x0)/vw*SW,Y=y=>(y-V.y0)/vh*SH,r=P.rect;
-  const WL={N:[[r.x0,r.y0],[r.x1,r.y0],[0,-1]],E:[[r.x1,r.y0],[r.x1,r.y1],[1,0]],S:[[r.x1,r.y1],[r.x0,r.y1],[0,1]],W:[[r.x0,r.y1],[r.x0,r.y0],[-1,0]]}[dw.wall];
-  const ax=X(WL[0][0]),ay=Y(WL[0][1]),bx=X(WL[1][0]),by=Y(WL[1][1]),n=WL[2],off=8,th=38;let o="";
+  const WL=dwLine(dw,r,X,Y);
+  const ax=WL[0][0],ay=WL[0][1],bx=WL[1][0],by=WL[1][1],n=WL[2],off=8,th=38;let o="";
   const pt=(t,d)=>[ax+(bx-ax)*t+n[0]*d,ay+(by-ay)*t+n[1]*d];
   for(let k=1;k<=9;k++){const v=dwVerdict(dw.wall,k),on=k===dw.seg;const pts=[pt((k-1)/9,off),pt(k/9,off),pt(k/9,off+th),pt((k-1)/9,off+th)].map(q=>q.map(z=>z.toFixed(1)).join(","));
     o+=`<polygon points="${pts.join(" ")}" fill="${DW_COL[v]}" fill-opacity="${on?0.95:0.32}" stroke="${on?"#1f3b3e":"#fff"}" stroke-width="${on?4:2}"/>`;
@@ -4107,7 +4116,7 @@ function nvRulerSVG(P,dw){const V=P.view,vw=V.x1-V.x0,vh=V.y1-V.y0,ar=(vw*P.W)/(
   return `<svg class="nvruler" viewBox="0 0 ${SW.toFixed(1)} ${SH}" preserveAspectRatio="none" aria-hidden="true">${o}</svg>`;}
 function nvDoorCardHTML(dw){const p=PADA[dw.pada],v=dw.v;
   return `<div class="item ${DW_CLS[v]} nvdoorcard" id="nvDoorCard"><h4>Main door: ${DW_NAME[dw.wall]} wall, ninth ${dw.seg} of 9 · ${p[0]} ${p[1]} <span class="pill ${DW_CLS[v]}">${DW_V[v]}</span></h4>
-   <p class="hint">${p[3].charAt(0).toUpperCase()+p[3].slice(1)}. The wall is read clockwise in nine parts (${({N:"from the North-West corner",E:"from the North-East corner",S:"from the South-East corner",W:"from the South-West corner"})[dw.wall]}). Drag the Door pin along the wall to compare positions.</p>
+   <p class="hint">${p[3].charAt(0).toUpperCase()+p[3].slice(1)}. The wall is read clockwise in nine parts (${({N:"from the North-West corner",E:"from the North-East corner",S:"from the South-East corner",W:"from the South-West corner"})[dw.wall]}). ${dwSpanNote(dw)} Drag the Door pin along the wall to compare positions.</p>
    <ul class="opts">${dwRem(dw.wall,dw.seg,v).map(t=>`<li>${t}</li>`).join("")}</ul></div>`;}
 function nvDoorPaint(st){const box=$("#boxRooms");if(!box)return;st=st||box.querySelector(".pstage");const P=PLANS.floor,m=MARKS.door;
   box.querySelectorAll(".nvruler,#nvDoorCard").forEach(e=>e.remove());if(!st||!P||!m||!NV_DOORSEL||$("#pPurpose").value==="pick")return;
