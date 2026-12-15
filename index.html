@@ -1232,7 +1232,7 @@ function fillSelects(){
   $("#pType").onchange=()=>{if($("#pPurpose").value==="design"&&!DESIGN_OK.includes(curMode()))$("#pPurpose").value="own";applyMode(true);};
   $("#pPurpose").onchange=()=>{if($("#pPurpose").value==="design"&&!DESIGN_OK.includes(curMode()))$("#pType").value="plot";applyMode(true);};
   $("#shapeFields").innerHTML=SHAPE_DIRS.map(d=>`<div class="field"><label for="sh_${d}">${DIRNAME[d][1]}${d.length===2?" corner":" side"}</label><select id="sh_${d}"><option value="">${d.length===2?"Square":"Straight"}</option><option value="cut">Cut (missing)</option><option value="ext">Extended</option><option value="curved">Curved</option></select></div>`).join("");
-  $("#shapeFields").addEventListener("change",()=>{shapeTouched=true;drawPlan("#boxFloor","floor",true,"No floor plan yet");});
+  $("#shapeFields").addEventListener("change",e=>{shapeTouched=true;const d=(e.target.id||"").replace("sh_","");if(SHAPE_GRADE[d])delete SHAPE_GRADE[d];drawPlan("#boxFloor","floor",true,"No floor plan yet");});
   $("#nShafts").oninput=()=>buildShaftRows();buildFurnRows();
   $("#nRooms").oninput=()=>buildRoomRows();$("#nToilets").oninput=()=>buildRoomRows();applyMode(false);
 
@@ -1303,10 +1303,32 @@ const SHAPE_RULES={
   NW:["ok","An extension in the North-West can bring instability and frequent change.","Use it as a guest room or store, not the master bedroom."],
   S:["bad","An extension on the South side can bring disputes and health strain.","Keep it heavy and closed, and do not use it as an entrance."],
   W:["ok","An extension on the West side can slow down gains.","Use it for storage or dining, and keep it heavy."]}};
+/* v112.8 (Prity): grade each cut / extension by size. Book has no size rule, so these limits are best practice (src:"practice"):
+   ignore = area < 5% of the main body and depth < 4 ft; significant = area > 10% and length >= 1/3 of the side; minor = the rest.
+   Balconies are open space, not extensions. Shape takes at most 10 points off the score and never decides the verdict alone. */
+let SHAPE_GRADE={},SHAPE_OPEN=[];
+const SHAPE_SIZE={src:"practice",ignorePct:5,ignoreFt:4,sigPct:10,sigLen:1/3,cap:10};
+const SHAPE_W={cut:{NE:8,SW:6,N:4,E:4,SE:2,NW:2,S:0,W:0},ext:{SW:6,SE:3,S:3,NW:2,W:1,NE:0,N:0,E:0},curved:{NE:2,SW:2}};
+function shapeFtScale(rooms,W,H){const v=[];(rooms||[]).forEach(r=>{const m=String(r.name||"").match(/(\d+)\s*'\s*(?:(\d+)\s*(?:"|''|”)?)?\s*[xX×]\s*(\d+)\s*'\s*(?:(\d+))?/);if(!m||!r.bw||!r.bh)return;
+  const a=+m[1]+(+m[2]||0)/12,b=+m[3]+(+m[4]||0)/12;if(!(a>2&&b>2))return;const pw=r.bw*W,ph=r.bh*H;const [lp,sp]=pw>=ph?[pw,ph]:[ph,pw],[lf,sf]=a>=b?[a,b]:[b,a];v.push(lp/lf,sp/sf);});
+  if(!v.length)return null;v.sort((x,y)=>x-y);return v[Math.floor(v.length/2)];}
+function shapeGrade(part,body,W,H,ppf){const bw=(body.x1-body.x0)*W,bh=(body.y1-body.y0)*H,pw=(part.x1-part.x0)*W,ph=(part.y1-part.y0)*H,d=part.dir;
+  const pct=100*pw*ph/(bw*bh);let along,depth;
+  if(d==="N"||d==="S"){along=pw/bw;depth=ph;}else if(d==="E"||d==="W"){along=ph/bh;depth=pw;}else{along=Math.max(pw/bw,ph/bh);depth=Math.min(pw,ph);}
+  const ft=ppf?depth/ppf:null;const S=SHAPE_SIZE;
+  const grade=pct<S.ignorePct&&(ft==null||ft<S.ignoreFt)?"ignore":pct>S.sigPct&&along>=S.sigLen?"significant":"minor";
+  return {grade,pct:Math.round(pct*10)/10,along:Math.round(along*100)/100,ft:ft==null?null:Math.round(ft*10)/10};}
+function openItems(list){const T={E:["good","Open space in the East is the best place for it. Keep it clear and bright."],N:["good","Open space in the North is good. Keep it clear and bright."],NE:["good","Open space in the North-East is ideal. Keep it clean and light."],
+  W:["ok","Open space in the West is fine. Keep a few heavy planters here."],NW:["ok","Open space in the North-West is fine. Keep it airy, with a few planters."],
+  S:["ok","Open space in the South should be the least. Keep it heavy, with planters or furniture."],SW:["ok","Open space in the South-West should be kept heavy, with planters or furniture, and never left empty."],SE:["ok","Open space in the South-East is fine. Keep it heavy, with planters, and no water feature."]};
+  const seen={};return list.filter(o=>T[o.dir]&&!seen[o.dir]&&(seen[o.dir]=1)).map(o=>({k:"open",dir:o.dir,label:`Open balcony in the ${DIRNAME[o.dir][1]}`,short:"Balcony",status:T[o.dir][0],text:T[o.dir][1],minor:true}));}
+function shapePenalty(items){let p=0;items.filter(i=>i.k==="shape"&&i.status!=="good").forEach(i=>{const w=((SHAPE_W[i.kind]||{})[i.dir])||0;p+=i.grade==="minor"?Math.min(2,w/2):w;});return Math.min(SHAPE_SIZE.cap,Math.round(p));}
 const UNIT_SHAPE_FIX={ext:{SW:"You cannot change the walls, so place a tall, heavy cupboard across the mouth of the extension so the main shape reads as square, and add weight in the true south-west corner.",
   SE:"Use the extended part for storage and calm cream or yellow colours, and avoid a stove or heater there.",S:"Keep this part closed and heavy with storage, and do not use it as the way in."}};
-function shapeItems(shape,mode){const unit=mode&&MODES[mode]&&MODES[mode].inBuilding;return Object.entries(shape||{}).filter(([d,v])=>v).map(([d,v])=>{const R=SHAPE_RULES[v][d];const fix=unit&&UNIT_SHAPE_FIX[v]&&UNIT_SHAPE_FIX[v][d]||R[2];
-  return {k:"shape",dir:d,label:`${v==="cut"?(d.length===2?"Cut corner":"Sunken side"):v==="curved"?"Curved "+(d.length===2?"corner":"side"):"Extension"} in the ${DIRNAME[d][1]}`,short:v==="cut"?"Cut":v==="curved"?"Curve":"Extension",status:R[0],text:R[1]+(fix?" Remedy: "+fix:"")};});}
+function shapeItems(shape,mode,grades){const unit=mode&&MODES[mode]&&MODES[mode].inBuilding;grades=grades||{};return Object.entries(shape||{}).filter(([d,v])=>v&&!(grades[d]&&grades[d].grade==="ignore")).map(([d,v])=>{const R=SHAPE_RULES[v][d];const fix=unit&&UNIT_SHAPE_FIX[v]&&UNIT_SHAPE_FIX[v][d]||R[2];
+  const g=grades[d]&&grades[d].grade==="minor"?"minor":"significant";const minor=g==="minor"&&R[0]!=="good";
+  const label=`${minor?(v==="cut"?"Small recess":v==="curved"?"Small curve":"Small projection"):v==="cut"?(d.length===2?"Cut corner":"Sunken side"):v==="curved"?"Curved "+(d.length===2?"corner":"side"):"Extension"} in the ${DIRNAME[d][1]}`;
+  return {k:"shape",kind:v,grade:g,dir:d,label,short:v==="cut"?"Cut":v==="curved"?"Curve":"Extension",status:minor?"ok":R[0],text:minor?`Small ${v==="cut"?"recess":v==="curved"?"curve":"projection"}. Minor effect.${fix?" Optional remedy: "+fix:""}`:R[1]+(fix?" Remedy: "+fix:"")};});}
 function shaftItems(list){const cnt=list.length;return list.map(x=>{const st=rateShaft(x.type,x.dir),R=SHAFT[x.type];
   return {k:"shaft",dir:x.dir,part:x.part,label:R.label+(cnt>1?` ${x.n}`:""),short:"Shaft"+(cnt>1?" "+x.n:""),status:st,partStatus:x.part?rateShaft(x.type,x.part):null,
     text:st==="good"?"A suitable zone for this shaft. Keep it clean and leak-free.":`Better in the ${R.good.map(d=>DIRNAME[d][1]).join(", ")}. Remedy: ${R.fix}`};});}
@@ -1375,7 +1397,7 @@ function readFile(input,key){const f=input.files[0];if(!f)return;const isPdf=f.t
   if(isPdf){toast("Reading the first page of the PDF…");pdfToPng(f).then(url=>{images[key]=url;return planLoaded(key);}).catch(()=>{toast("This PDF could not be opened here. Save the page as a PNG or JPG and upload that.");input.value="";});return;}
   if(!/^image\/(png|jpe?g|webp)$/.test(f.type)){toast("Upload a PDF, PNG or JPG file.");input.value="";return;}
   const r=new FileReader();r.onload=()=>{images[key]=r.result;planLoaded(key);};r.readAsDataURL(f);}
-async function planLoaded(key){{if(key==="floor"){GEM_LAST=null;NV_BOUNDS=null;NV_BOUNDS_PLAN=null;NV_DOORSEL=false;if($("#gemMsg"))gemMsg("Plan uploaded. Set where North points, then press Read my floor plan with Gemini, or mark the rooms yourself on the next step.","");}try{await processPlan(key);}catch(err){images[key]=null;PLANS[key]=null;toast("That image could not be read. Try a JPG or PNG.");}showStep(3);}}
+async function planLoaded(key){{if(key==="floor"){SHAPE_GRADE={};SHAPE_OPEN=[];GEM_LAST=null;NV_BOUNDS=null;NV_BOUNDS_PLAN=null;NV_DOORSEL=false;if($("#gemMsg"))gemMsg("Plan uploaded. Set where North points, then press Read my floor plan with Gemini, or mark the rooms yourself on the next step.","");}try{await processPlan(key);}catch(err){images[key]=null;PLANS[key]=null;toast("That image could not be read. Try a JPG or PNG.");}showStep(3);}}
 
 /* v107.2: the door direction is read from the room step: the wall of the marked Door pin, else the entrance or gate zone chosen there, else the first road */
 function nvFacing(){const P=PLANS.floor,m=MARKS.door;if(P&&m){const dw=doorWall(P.rect,m.x,m.y,P.W,P.H);if(dw)return dw.wall;}
@@ -1393,7 +1415,7 @@ function collect(){
   return {...O,rtype,purpose,vpath:rtype==="vastu"&&VPATH?{...VPATH}:null,levelsX:rtype==="vastu"&&LEVELX.read?JSON.parse(JSON.stringify(LEVELX.read)):null,floorsX:rtype==="vastu"&&VPATH&&VPATH.p==="C"&&VPATH.sub==="check"?FLOORX.map(x=>({name:x.name,read:x.read?JSON.parse(JSON.stringify(x.read)):null})):[],vedha:$$("#pVedha input:checked").map(x=>x.value),design,name:displayName(O),date:M.date,time:M.time,place:M.place,lat:M.lat,lon:M.lon,tzLabel:M.tzLabel,utc:M.utc,
     addr:$("#pAddr").value.trim(),pLat:$("#pLat").value,pLon:$("#pLon").value,mode:curMode(),ptype:MODES[curMode()].label,plotShape:MODES[curMode()].inBuilding?"":$("#pShape").value,slope:MODES[curMode()].inBuilding?"":$("#pSlope").value,facing:purpose==="design"?(["N","E","W","S"].find(d=>$("#road"+d).checked)||nvFacing()):nvFacing(),floor:"",
     roads:["N","E","S","W"].filter(r=>$("#road"+r).checked),bvm:true?{L:$("#bvmL").value,B:$("#bvmB").value,villageEn:$("#bvmVillageEn").value.trim(),vLat:$("#bvmVillageEn").dataset.lat||"",vLon:$("#bvmVillageEn").dataset.lon||"",village:$("#bvmVillage").value.trim()||tlName($("#bvmVillageEn").value),ownerHi:$("#bvmOwnerHi").value.trim()||tlName(bvmOwnerEn()),ownerHiFor:$("#bvmOwnerHi").dataset.user||"",villageFor:$("#bvmVillage").dataset.user||"",varna:$("#bvmVarna").value,soil_colour:$("#bvmSoilColour").value,soil_smell:$("#bvmSoilSmell").value,soil_taste:$("#bvmSoilTaste").value,soil_grass:$("#bvmSoilGrass").value,vdir:$("#bvmVdir").value,prishtha:$("#bvmPrishtha").value,live:$("#bvmLive").value,water:$("#bvmWater").value,soil:$("#bvmSoil").value,faults:Array.from(document.querySelectorAll("#bvmFaults input:checked")).map(x=>x.value),finds:Array.from(document.querySelectorAll("#bvmFinds input:checked")).map(x=>x.value)}:null,shoola:$("#pShoola").value,streets:$("#pStreets").value.trim(),
-    flats:purpose==="pick"?PICK.flats.map(x=>({...x,door:x.door?{...x.door}:null,cuts:[...(x.cuts||[])],name:(x.name||"").trim()||"Flat"})):[],furniture:[],shape:shapeState(),northFloor:+$("#northFloor").value,northSite:+$("#northSite").value,flatNote:$("#flatNote").value.trim(),rooms,gem:GEM_LAST?JSON.parse(JSON.stringify(GEM_LAST)):null,marks:JSON.parse(JSON.stringify(MARKS)),geo:PLANS.floor&&PLANS.floor.rect?{rect:{...PLANS.floor.rect},W:PLANS.floor.W,H:PLANS.floor.H}:null};
+    flats:purpose==="pick"?PICK.flats.map(x=>({...x,door:x.door?{...x.door}:null,cuts:[...(x.cuts||[])],name:(x.name||"").trim()||"Flat"})):[],furniture:[],shape:shapeState(),shapeGrade:JSON.parse(JSON.stringify(SHAPE_GRADE)),shapeOpen:SHAPE_OPEN.map(o=>({...o})),northFloor:+$("#northFloor").value,northSite:+$("#northSite").value,flatNote:$("#flatNote").value.trim(),rooms,gem:GEM_LAST?JSON.parse(JSON.stringify(GEM_LAST)):null,marks:JSON.parse(JSON.stringify(MARKS)),geo:PLANS.floor&&PLANS.floor.rect?{rect:{...PLANS.floor.rect},W:PLANS.floor.W,H:PLANS.floor.H}:null};
 }
 function validate(n){
   const f=collect();
@@ -2266,12 +2288,13 @@ function generate(){
   const items=[...R.list.map(r=>({n:r.n,room:true,k:r.k,dir:r.dir,part:r.part,label:ROOMS[r.k].label+(cnt[r.k]>1?` (${MODES[f.mode].word.toLowerCase()} ${r.n})`:""),short:(shortName[r.k]||ROOMS[r.k].short||ROOMS[r.k].label)+(cnt[r.k]>1?` ${r.n}`:"")})),
     ...R.toilets.map((d,i)=>({k:"toilet",dir:d,part:(R.toiletParts||[])[i],label:R.toilets.length>1?`Toilet ${i+1}`:"Toilet",short:R.toilets.length>1?`Toilet ${i+1}`:"Toilet"})),
     ...MODES[f.mode].features.filter(k=>R[k]).map(k=>({k,dir:R[k],label:ROOMS[k].label,short:ROOMS[k].short||{entrance:"Entrance",stairs:"Staircase",water:"Water tank"}[k]||ROOMS[k].label}))].map(i=>({...i,status:rateRoom(i.k,i.dir),partStatus:i.part?rateRoom(i.k,i.part):null}));
-  items.push(...shaftItems(R.shafts||[]),...shapeItems(f.shape,f.mode));if(f.rtype==="astro"||f.purpose==="pick")items.length=0;
+  items.push(...shaftItems(R.shafts||[]),...shapeItems(f.shape,f.mode,f.shapeGrade),...openItems(f.shapeOpen||[]));if(f.rtype==="astro"||f.purpose==="pick")items.length=0;
   f.owners=f.owners.map(o=>({...o,ch:f.rtype==="vastu"?null:computeChart(o.utc,o.lat,o.lon)}));f.owners.forEach(o=>{if(o.ch)o.ch.tz=tzH(o.tzLabel);});
   f.companyCh=f.rtype!=="vastu"&&f.company&&f.company.utc?computeChart(f.company.utc,f.company.lat,f.company.lon):null;
   const ch=(f.owners.find(o=>o.main)||f.owners[0]).ch;
   const pts={good:10,ok:6,bad:0};const roadsA=f.rtype==="astro"?[]:analyseRoads(f);const scored=items.length?items:roadsA.map(r=>({status:r[0]}));
-  const vr={items,facing:f.facing,score:scored.length?Math.round(scored.reduce((s,i)=>s+pts[i.status],0)/(scored.length*10)*100):0};
+  const sc0=scored.filter(i=>i.k!=="shape"&&i.k!=="open"),geo=items.length?shapePenalty(items):0;
+  const vr={items,facing:f.facing,shapePenalty:geo,score:sc0.length?Math.max(0,Math.round(sc0.reduce((s,i)=>s+pts[i.status],0)/(sc0.length*10)*100)-geo):scored.length?Math.round(scored.reduce((s,i)=>s+pts[i.status],0)/(scored.length*10)*100):0};
   const av=f.rtype==="av";const co=av?computeCombo(ch,items):null;const ents=f.rtype==="vastu"?[]:ownerWeights(f);const multi=av?computeComboMulti(ents,items):[];
   result={multi,ents,id:[f.rtype,user.email,f.name,JSON.stringify(f.owners.map(o=>[o.name,o.date,o.time,o.place,o.share,o.main])),JSON.stringify(f.company),f.addr,JSON.stringify(f.rooms),f.roads.join(""),f.shoola].join("|"),f,ch,vr,co,roads:roadsA};
   data={purpose:f.purpose,mode:f.mode,plotShape:f.plotShape,slope:f.slope,addr:f.addr,pLat:f.pLat,pLon:f.pLon,facing:f.facing,floor:f.floor,shoola:f.shoola,streets:f.streets,flatNote:f.flatNote,bvm:f.bvm,name:f.name,plans:{northFloor:f.northFloor,northSite:f.northSite}};store.set("data",data);
@@ -2377,7 +2400,7 @@ function buyerAstro(e,f){const ch=e.ch,kind=MODES[f.mode].kind;const P=Object.fr
   return {s:Math.max(0,Math.min(100,Math.round(s))),pros,cons,win};}
 const SERIOUS_K=["toilet","kitchen","septic","overhead","stairs","pond","compost","shaft","parking","yard","generator","server","entrance","gate","borewell"];
 function buyVerdict(f,vr,roads,ents){const crit=[];
-  vr.items.filter(i=>i.status==="bad").forEach(i=>{const serious=i.k==="shape"?["NE","SW"].includes(i.dir):["NE","C","SW"].includes(i.dir)&&SERIOUS_K.includes(i.k);if(serious)crit.push(i.k==="shape"?i.label:`${i.label} in the ${DIRNAME[i.dir][1]}`);});
+  vr.items.filter(i=>i.status==="bad").forEach(i=>{const serious=i.k==="shape"||i.k==="open"?false:["NE","C","SW"].includes(i.dir)&&SERIOUS_K.includes(i.k);if(serious)crit.push(i.k==="shape"?i.label:`${i.label} in the ${DIRNAME[i.dir][1]}`);});
   roads.filter(r=>r[0]==="bad").forEach(r=>crit.push(r[1]));
   const per=ents.filter(e=>e.ch).map(e=>({e,...buyerAstro({...e,utc:e.utc||(f.company&&f.company.utc)},f)}));
   const wsum=per.reduce((a,x)=>a+x.e.w,0)||1;const astro=Math.round(per.reduce((a,x)=>a+x.s*x.e.w,0)/wsum);
@@ -2611,7 +2634,7 @@ function astroLine(dir,main){const k=ZONE_PL[dir];if(!k||!main||!main.ch)return 
   return `<p><strong>From ${nm}'s chart:</strong> ${PL[k]} rules the ${DIRNAME[dir][1]} and is neutral in the chart. Lighting a lamp in this zone on ${r.day}s supports the fixes above.</p>`;}
 function effPill(e){return `<span class="pill ${e==="easy"?"good":e==="mod"?"ok":"bad"}" title="${EFF[e][1]}">${EFF[e][0]}</span>`;}
 const CC_EASY=["bedroom","parents","bedroom2","kids","guest","living","dining","study","store","balcony","puja","servant"],CC_WORK=["db","solar","ac","generator","parking","gate","trees","rainwater","overhead"];
-function canChange(k,M){if(k==="shape")return M&&M.inBuilding?"No":"With layout";if(CC_EASY.includes(k))return "Yes, easy";if(CC_WORK.includes(k))return M&&M.inBuilding&&k!=="db"&&k!=="ac"?"No":"Yes, some work";return M&&M.inBuilding?"No":"Hard: rebuild";}
+function canChange(k,M){if(k==="open")return "Yes, easy";if(k==="shape")return M&&M.inBuilding?"No":"With layout";if(CC_EASY.includes(k))return "Yes, easy";if(CC_WORK.includes(k))return M&&M.inBuilding&&k!=="db"&&k!=="ac"?"No":"Yes, some work";return M&&M.inBuilding?"No":"Hard: rebuild";}
 function ccPill(i,M){return i.status==="good"?"":`<span class="cchg">Can change: ${canChange(i.k,M)}</span>`;}
 function detailCard(i,ctx){const {M,rooms,main}=ctx;const D=ROOM_DETAIL[i.k]||genericDetail(i.k);const R=ROOMS[i.k];const Z=ZONE_GUIDE[i.dir];
   const opts=[];const nm=r=>`Room ${r.n} (${DIRNAME[r.dir][1]}, now the ${ROOMS[r.k].label.toLowerCase()})`;
@@ -2638,7 +2661,7 @@ function vastuDetailHTML(vr,f,ents){const M=MODES[f.mode]||MODES.apartment;const
      <div class="scroll"><table><thead><tr><th>Room</th><th>Zone</th><th>Used now as</th><th>Better use</th></tr></thead><tbody>${arr.map(c=>`<tr><td>Room ${c.n}</td><td>${DIRNAME[c.dir][1]}</td><td>${ROOMS[c.k0].label} <span class="pill ${rateRoom(c.k0,c.dir)}">${{good:"Ideal",ok:"Acceptable",bad:"Dosha"}[rateRoom(c.k0,c.dir)]}</span></td><td>${ROOMS[c.k].label} <span class="pill ${rateRoom(c.k,c.dir)}">${{good:"Ideal",ok:"Acceptable",bad:"Dosha"}[rateRoom(c.k,c.dir)]}</span></td></tr>`).join("")}</tbody></table></div></div>`:""}
    <div class="panel"><h2>What needs attention, and how to fix it</h2><p class="hint">Each dosha lists several options, easiest first. <span class="pill good">Easy</span> costs nothing. <span class="pill ok">Moderate</span> needs a small purchase or rearranging. <span class="pill bad">Major</span> needs construction${M.inBuilding?", so it is left out for a "+M.unit+" you cannot alter":""}. Do the easy ones first. You do not need to do every option.</p>
    <div class="items">${needs.length?needs.map(i=>detailCard(i,ctx)).join(""):`<div class="item good"><p>No room is in a wrong zone.</p></div>`}
-   ${other.map(i=>`<div class="item ${i.status}"><h4>${i.k==="shape"?esc(i.label):esc(i.label)+" in "+DIRNAME[i.dir][1]}${i.part?` (partly ${DIRNAME[i.part][1]})`:""} <span class="pill ${i.status}">${i.k==="shape"?{good:"Good",ok:"Mild dosha",bad:"Dosha"}[i.status]:{good:"Ideal",ok:"Acceptable",bad:"Dosha"}[i.status]}</span>${ccPill(i,M)}</h4><p>${i.text}</p></div>`).join("")}</div>
+   ${other.map(i=>`<div class="item ${i.status}"><h4>${i.k==="shape"||i.k==="open"?esc(i.label):esc(i.label)+" in "+DIRNAME[i.dir][1]}${i.part?` (partly ${DIRNAME[i.part][1]})`:""} <span class="pill ${i.status}">${i.k==="shape"&&i.grade==="minor"?"Minor effect":i.k==="shape"?{good:"Good",ok:"Mild dosha",bad:"Dosha"}[i.status]:{good:"Ideal",ok:"Acceptable",bad:"Dosha"}[i.status]}</span>${ccPill(i,M)}</h4><p>${i.text}</p></div>`).join("")}</div>
    ${fine.length?`<p class="hint">Already in an ideal zone: ${fine.map(i=>esc(i.label)+" ("+DIRNAME[i.dir][1]+")").join(", ")}. Keep these clean and well maintained.</p>`:""}</div>
    <div class="panel"><h2>Zone by zone: what to keep and what to avoid</h2><p class="hint">Use this for cupboards, shelves and storage you already have. It covers the zones used in your home.</p>
    <div class="items">${usedZones.map(z=>{const Z=ZONE_GUIDE[z];return `<div class="item"><h4>${DIRNAME[z][1]} · ${DIRNAME[z][2]} <span class="pill neutral">${Z.el} · ${Z.col}</span></h4><p>The zone of ${Z.means}.</p><p><strong>Keep here:</strong> ${Z.keep.join("; ")}.</p><p><strong>Do not keep here:</strong> ${Z.avoid.join("; ")}.</p><p><strong>If cupboards are already here:</strong> ${Z.cupboard}</p></div>`;}).join("")}</div></div>`;}
@@ -3888,7 +3911,7 @@ function gemTypes(){return [...new Set([...MODES[curMode()].rooms,"toilet","entr
 const GEM_CATS=["Living room","Kitchen","Utility","Master bedroom","Bedroom","Balcony","Pooja room","Servant room","Toilet / Bathroom","Main entrance","Dining room","Study","Store room","Staircase","Other"];
 function gemSchema(){const BOX={type:"ARRAY",items:{type:"NUMBER"},minItems:4,maxItems:4,description:"[ymin, xmin, ymax, xmax] on a 0-1000 scale of this image"};
   const IT={type:"OBJECT",properties:{box_2d:BOX,printed_label:{type:"STRING",description:"Text printed on the plan for this space, exactly as written (empty if none)"},category:{type:"STRING",enum:GEM_CATS}},required:["box_2d","printed_label","category"]};
-  return {type:"OBJECT",properties:{building_box:{...BOX,description:"[ymin, xmin, ymax, xmax] of the exterior walls of the home only, 0-1000"},rooms:{type:"ARRAY",items:IT},toilets:{type:"ARRAY",items:IT},main_door:IT,door_wall:{type:"OBJECT",description:"The straight outer wall that holds the main door, from one structural corner of that wall to the other",properties:{side:{type:"STRING",enum:["N","E","S","W"]},box_2d:BOX}},shape:{type:"OBJECT",description:"Outline of the main body of the home compared with a full rectangle",properties:Object.fromEntries(["NW","N","NE","E","SE","S","SW","W"].map(d=>[d,{type:"STRING",enum:["none","cut","extended","curved"]}]))},shape_pct:{type:"OBJECT",description:"For each direction marked cut or extended: the missing or extra area as a percent (0-100) of that quarter of the main body",properties:Object.fromEntries(["NW","N","NE","E","SE","S","SW","W"].map(d=>[d,{type:"NUMBER"}]))}},required:["building_box","rooms","toilets","main_door"]};}
+  return {type:"OBJECT",properties:{building_box:{...BOX,description:"[ymin, xmin, ymax, xmax] of the exterior walls of the home only, 0-1000"},rooms:{type:"ARRAY",items:IT},toilets:{type:"ARRAY",items:IT},main_door:IT,door_wall:{type:"OBJECT",description:"The straight outer wall that holds the main door, from one structural corner of that wall to the other",properties:{side:{type:"STRING",enum:["N","E","S","W"]},box_2d:BOX}},shape:{type:"OBJECT",description:"Outline of the main body of the home compared with a full rectangle",properties:Object.fromEntries(["NW","N","NE","E","SE","S","SW","W"].map(d=>[d,{type:"STRING",enum:["none","cut","extended","curved"]}]))},main_body:{...BOX,description:"[ymin, xmin, ymax, xmax] of the main body: the largest rectangle that holds most of the enclosed rooms"},shape_parts:{type:"ARRAY",items:{type:"OBJECT",properties:{dir:{type:"STRING",enum:["NW","N","NE","E","SE","S","SW","W"]},kind:{type:"STRING",enum:["cut","extended","curved","balcony"]},box_2d:BOX},required:["dir","kind","box_2d"]}}},required:["building_box","rooms","toilets","main_door"]};}
 function gemPrompt(){return `You are reading an architectural floor plan image. The image is already turned so that North is at the top. Detect positions only. Do not work out any directions, zones or Vastu results.
 Return JSON following the schema. Every box is box_2d = [ymin, xmin, ymax, xmax] on a 0-1000 scale of THIS image, exactly as given (0,0 is the top-left corner and 1000,1000 the bottom-right; do not rotate the image).
 - building_box: the outer face of the exterior walls of the home (the apartment or house itself). Exclude title blocks, legends, notes, key plans, north arrows, stamps, dimension lines and the page margin Its edges must touch the outermost walls of the home, including balconies and utility areas: no empty paper, corridor, lift lobby or neighbouring flat inside it. List every balcony, utility and wash area as a room too.
@@ -3903,7 +3926,8 @@ Reading labels:
 - List each room once. Do not invent rooms that have no walls and no label.
 - shape: compare the outline of the main body of the home (its enclosed rooms) with a full rectangle, North at the top. For each corner (NW, NE, SE, SW) and side (N, E, S, W) answer: "cut" when a notch bigger than about one tenth of that side is missing from the main body; "extended" when an enclosed wing or room projects out beyond the main body there; "curved" when a large curved wall replaces the straight side or square corner; otherwise "none". Open courts, porches, entry steps, planters, landscape and small curves are "none".
 - The main body is the large rectangle that holds most of the rooms. Ventilation shafts and ducts (boxes drawn with an X), recessed window bays, AC ledges, balcony setbacks and stepped balconies are NOT cuts: ignore them. A room or wing that sticks out of the main body is "extended" in that direction; it does not make the neighbouring corners "cut".
-- shape_pct: for every direction you marked "cut" or "extended", estimate the missing or extra area as a percent of that quarter of the main body. Mark "cut" only when it is 15 or more.`;}
+- main_body: the largest rectangle that holds most of the enclosed rooms. ${(MODES[curMode()]||{}).inBuilding?"For a flat use enclosed rooms only: leave out open balconies, utility ledges, ventilation shafts, ducts and service cut-outs.":"For a house use the enclosed built outline: leave out porches, sit-outs and open balconies."}
+- shape_parts: one entry for every cut (a part missing from the main body), every extension (an enclosed room or wing outside the main body) and every open balcony (kind "balcony", never "extended"). box_2d is the missing or extra part itself on THIS image. dir is where it sits on the home. Do not list ventilation shafts or ducts.`;}
 async function gemImage(){if(!PLANS.floor||!PLANS.floor.url)await processPlan("floor");const img=await loadImg(PLANS.floor.url);const W=img.naturalWidth||img.width,H=img.naturalHeight||img.height,k=Math.min(1,1600/Math.max(W,H));
   const c=document.createElement("canvas");c.width=Math.round(W*k);c.height=Math.round(H*k);const g=c.getContext("2d");g.fillStyle="#fff";g.fillRect(0,0,c.width,c.height);g.drawImage(img,0,0,c.width,c.height);return c.toDataURL("image/jpeg",0.9).split(",")[1];}
 const GEM_API="https://generativelanguage.googleapis.com/v1beta";
@@ -3962,7 +3986,7 @@ function gemNormalize(J){J=J||{};const boxes=[J.building_box,...(J.rooms||[]).ma
     if(!bb)bb={...U};else{if(U.x0-bb.x0>0.03)bb.x0=U.x0-pad;if(U.y0-bb.y0>0.03)bb.y0=U.y0-pad;if(bb.x1-U.x1>0.03)bb.x1=U.x1+pad;if(bb.y1-U.y1>0.03)bb.y1=U.y1+pad;}}
   const ok=bb&&bb.x1-bb.x0>0.05&&bb.y1-bb.y0>0.05?bb:null;const cl=(v,a,b)=>Math.min(b,Math.max(a,v));
   const pin=it=>{const b=it&&box(it.box_2d);if(!b)return null;let x=(b.x0+b.x1)/2,y=(b.y0+b.y1)/2;if(ok){x=cl(x,ok.x0,ok.x1);y=cl(y,ok.y0,ok.y1);}
-    return {x,y,area:(b.x1-b.x0)*(b.y1-b.y0),cat:GEM_CATS.includes(it.category)?it.category:"Other",name:String(it.printed_label||"").trim()||it.category||"Room"};};
+    return {x,y,area:(b.x1-b.x0)*(b.y1-b.y0),bw:b.x1-b.x0,bh:b.y1-b.y0,cat:GEM_CATS.includes(it.category)?it.category:"Other",name:String(it.printed_label||"").trim()||it.category||"Room"};};
   const rooms=(J.rooms||[]).map(pin).filter(Boolean),toilets=(J.toilets||[]).map(pin).filter(Boolean);
   rooms.filter(r=>r.cat==="Toilet / Bathroom").forEach(r=>toilets.push(r));const R=rooms.filter(r=>r.cat!=="Toilet / Bathroom"&&r.cat!=="Main entrance");
   const md=rooms.find(r=>r.cat==="Main entrance");
@@ -3971,7 +3995,8 @@ function gemNormalize(J){J=J||{};const boxes=[J.building_box,...(J.rooms||[]).ma
   let dwall=null;const DB=J.door_wall&&box(J.door_wall.box_2d),sd=J.door_wall&&J.door_wall.side;
   if(DB&&["N","E","S","W"].includes(sd)){const v=sd==="E"||sd==="W";const lo=v?DB.y0:DB.x0,hi=v?DB.y1:DB.x1,pos=v?(DB.x0+DB.x1)/2:(DB.y0+DB.y1)/2;
     dwall={wall:sd,pos,a:sd==="N"||sd==="E"?lo:hi,b:sd==="N"||sd==="E"?hi:lo};}
-  return {k,box:ok,rooms:R,toilets,door:pin(J.main_door)||(md?{...md}:null),dwall};}
+  const body=box(J.main_body);const parts=(J.shape_parts||[]).map(p=>{const b=p&&box(p.box_2d);return b&&SHAPE_DIRS.includes(p.dir)?{...b,dir:p.dir,kind:p.kind}:null;}).filter(Boolean);
+  return {k,box:ok,rooms:R,toilets,door:pin(J.main_door)||(md?{...md}:null),dwall,body,parts,allRooms:rooms};}
 function gemKey(cat,types){return (GEM_MAP[cat]||[]).find(t=>types.includes(t))||null;}
 /* pin on the North-up plan (0-1): clamp inside the home, zone it, remember where it is on the uploaded image */
 function gemMarkPlan(id,x,y){const P=PLANS.floor;if(!P)return "";x=Math.min(Math.max(x,P.rect.x0),P.rect.x1);y=Math.min(Math.max(y,P.rect.y0),P.rect.y1);const z=zoneAt(P.rect,x,y);if(!z)return "";
@@ -3998,8 +4023,11 @@ function gemApply(J0,model){const N=gemNormalize(J0);const P=PLANS.floor;const t
   GEM_LAST={building_box:N.box,plan_bounds:NV_BOUNDS,model:model||GEM_MODEL,at:Date.now(),brahmasthan_status:bs,
     entrance:door?{deg:Math.round(door.deg),z16:door.z16,pada:PADA[door.pada][0],wall:door.dw&&door.dw.wall,ninth:door.dw&&door.dw.seg,verdict:door.dw&&DW_V[door.dw.v]}:null,
     rooms:out.map(r=>({name:r.name,type:r.type,deg:Math.round(r.g.deg),z16:r.g.z16,z8:r.g.z8}))};
-  if(J0&&J0.shape&&typeof J0.shape==="object"){const mp={none:"",cut:"cut",extended:"ext",curved:"curved"};const got=[];const SP=J0.shape_pct||{};SHAPE_DIRS.forEach(d=>{let v=mp[J0.shape[d]];if(v==="cut"&&isFinite(+SP[d])&&SP[d]!==""&&+SP[d]<15)v="";const el=$("#sh_"+d);if(el&&v!=null){el.value=v;if(v)got.push((v==="ext"?"extension":v)+" in the "+DIRNAME[d][1]);}});shapeTouched=true;
-    const h=$("#shapeHint");if(h)h.textContent=got.length?`Gemini read the shape: ${got.join(", ")}. Open "Correct the shape by hand" if it is wrong.`:"Gemini read the shape: the main body of the home is a complete rectangle.";}
+  if(J0&&(J0.shape&&typeof J0.shape==="object"||Array.isArray(J0.shape_parts))){const mp={none:"",cut:"cut",extended:"ext",curved:"curved"};const got=[];SHAPE_GRADE={};SHAPE_OPEN=[];
+    const body=N.body||N.box;const ppf=P?shapeFtScale(N.allRooms,P.W||1,P.H||1):null;const PK={};
+    if(body&&P)N.parts.forEach(p=>{if(p.kind==="balcony"){SHAPE_OPEN.push({dir:p.dir});return;}const k=mp[p.kind];if(!k)return;const g=shapeGrade(p,body,P.W||1,P.H||1,ppf);const o=SHAPE_GRADE[p.dir];if(!o||["ignore","minor","significant"].indexOf(g.grade)>["ignore","minor","significant"].indexOf(o.grade)){SHAPE_GRADE[p.dir]={...g,kind:k};PK[p.dir]=k;}});
+    SHAPE_DIRS.forEach(d=>{let v=mp[(J0.shape||{})[d]];if(PK[d])v=PK[d];else if(N.parts.length&&v&&v!=="curved")v="";if(SHAPE_GRADE[d]&&SHAPE_GRADE[d].grade==="ignore")v="";const el=$("#sh_"+d);if(el&&v!=null){el.value=v;if(v)got.push((SHAPE_GRADE[d]&&SHAPE_GRADE[d].grade==="minor"?"small ":"")+(v==="ext"?"extension":v)+" in the "+DIRNAME[d][1]);}});shapeTouched=true;if(SHAPE_OPEN.length)got.push("open balcon"+(SHAPE_OPEN.length>1?"ies":"y")+" in the "+[...new Set(SHAPE_OPEN.map(o=>DIRNAME[o.dir][1]))].join(", "));
+    const h=$("#shapeHint");if(h)h.textContent=got.length?`Gemini read the shape: ${got.join(", ")}. Open "Correct the shape by hand" if it is wrong.`:"Gemini read the shape: the main body of the home is a complete rectangle. Small recesses and shafts are ignored.";}
   const pos=out.map(r=>Math.round(r.g.deg));const same=out.length>2&&new Set(pos).size===1;GEM_LAST.scale=N.k;
   showParts();nvLive();
   return {rooms:rooms.length,toilets:toil.length,skipped,door:GEM_LAST.entrance,bs,same,box:!!N.box};}
