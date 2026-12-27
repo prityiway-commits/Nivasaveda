@@ -1,0 +1,7 @@
+# Netlify settings for VedaSutra: the site is the repo root as-is (no build step).
+[build]
+  publish = "."
+  functions = "netlify/functions"
+
+[functions]
+  node_bundler = "esbuild"

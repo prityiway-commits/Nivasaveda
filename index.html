@@ -3949,7 +3949,11 @@ function genderFix(html,g){if(g!=="Female")return html;return html.replace(/BPHS
 const GEM_LS="vedasutra_gemini_key",GEM_MODEL="gemini-3.5-flash-lite";let GEM_LAST=null,GEM_USED=null;
 /* Tried in order; a 404 (model not available for this key) moves on to the next. If all fail, we ask Google which flash models this key can use. */
 const GEM_MODELS=["gemini-3.5-flash-lite","gemini-3.8-flash","gemini-3.6-flash"];
-const gemGet=()=>{try{return localStorage.getItem(GEM_LS)||"";}catch(e){return "";}};
+/* Live Gemini (Netlify): when the site runs with its server function, calls go through /.netlify/functions/gemini, which holds the key as a secret. A visitor's own key, if saved, is used first. */
+const GEM_PX="__site__",GEM_PROXY="/.netlify/functions/gemini";let GEM_LIVE=false;
+const gemOwn=()=>{try{return localStorage.getItem(GEM_LS)||"";}catch(e){return "";}};
+const gemGet=()=>gemOwn()||(GEM_LIVE?GEM_PX:"");
+(function gemLiveCheck(){try{if(!/^https?:$/.test(location.protocol))return;fetch(GEM_PROXY,{method:"GET"}).then(r=>r.ok?r.json():null).then(j=>{if(j&&j.live){GEM_LIVE=true;try{gemUI();}catch(e){}}}).catch(()=>{});}catch(e){}})();
 const gemSet=v=>{try{v?localStorage.setItem(GEM_LS,v):localStorage.removeItem(GEM_LS);return true;}catch(e){return false;}};
 const GD8=["N","NE","E","SE","S","SW","W","NW"],GZ16=["N","NNE","NE","ENE","E","ESE","SE","SSE","S","SSW","SW","WSW","W","WNW","NW","NNW","C"];
 const GZ16TO8={N:"N",NNE:"N",NE:"NE",ENE:"E",E:"E",ESE:"E",SE:"SE",SSE:"S",S:"S",SSW:"S",SW:"SW",WSW:"W",W:"W",WNW:"W",NW:"NW",NNW:"N",C:"C"};
@@ -3980,10 +3984,11 @@ Reading labels:
 async function gemImage(){if(!PLANS.floor||!PLANS.floor.url)await processPlan("floor");const img=await loadImg(PLANS.floor.url);const W=img.naturalWidth||img.width,H=img.naturalHeight||img.height,k=Math.min(1,1600/Math.max(W,H));
   const c=document.createElement("canvas");c.width=Math.round(W*k);c.height=Math.round(H*k);const g=c.getContext("2d");g.fillStyle="#fff";g.fillRect(0,0,c.width,c.height);g.drawImage(img,0,0,c.width,c.height);return c.toDataURL("image/jpeg",0.9).split(",")[1];}
 const GEM_API="https://generativelanguage.googleapis.com/v1beta";
-async function gemPost(key,model,body){let r;try{r=await fetch(`${GEM_API}/models/${encodeURIComponent(model)}:generateContent`,{method:"POST",headers:{"Content-Type":"application/json","x-goog-api-key":key},body});}
+async function gemPost(key,model,body){let r;if(key===GEM_PX){try{r=await fetch(GEM_PROXY,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({model,body})});}catch(e){throw Object.assign(new Error("We could not reach the site's AI service. Check your internet connection and try again."),{net:true});}let j=null;try{j=await r.json();}catch(e){}return {r,j};}
+  try{r=await fetch(`${GEM_API}/models/${encodeURIComponent(model)}:generateContent`,{method:"POST",headers:{"Content-Type":"application/json","x-goog-api-key":key},body});}
   catch(e){throw Object.assign(new Error("We could not reach Google from this page. AI auto-read works on our live site (prityiway-commits.github.io/Nivasaveda), not inside the Claude preview. Also check your internet connection."),{net:true});}
   let j=null;try{j=await r.json();}catch(e){}return {r,j};}
-async function gemListFlash(key,tried){try{const r=await fetch(`${GEM_API}/models?pageSize=200`,{headers:{"x-goog-api-key":key}});if(!r.ok)return [];const j=await r.json();
+async function gemListFlash(key,tried){if(key===GEM_PX)return [];try{const r=await fetch(`${GEM_API}/models?pageSize=200`,{headers:{"x-goog-api-key":key}});if(!r.ok)return [];const j=await r.json();
   const v=n=>(n.match(/(\d+(?:\.\d+)?)/)||[0,0])[1]*1;
   return (j.models||[]).filter(m=>(m.supportedGenerationMethods||[]).includes("generateContent")&&/flash/.test(m.name)&&!/(tts|audio|image|live|embedding|thinking-exp)/.test(m.name)).map(m=>m.name.replace(/^models\//,"")).filter(n=>!tried.includes(n)).sort((a,b)=>v(b)-v(a)||(/lite/.test(a)?1:0)-(/lite/.test(b)?1:0)).slice(0,3);}catch(e){return [];}}
 /* v105 (Prity): one resilient path for every Gemini call.
@@ -4080,7 +4085,7 @@ function gemApply(J0,model){const N=gemNormalize(J0);const P=PLANS.floor;const t
   const pos=out.map(r=>Math.round(r.g.deg));const same=out.length>2&&new Set(pos).size===1;GEM_LAST.scale=N.k;
   showParts();nvLive();
   return {rooms:rooms.length,toilets:toil.length,skipped,door:GEM_LAST.entrance,bs,same,box:!!N.box};}
-function gemUI(){const k=gemGet();$("#gemBadge").textContent=k?"Key Saved ✓":"No key";$("#gemBadge").className="pill "+(k?"good":"neutral");$("#gemClear").hidden=!k;$("#gemKey").value="";$("#gemKey").placeholder=k?"Saved: AIza…"+k.slice(-4):"AIzaSy…";}
+function gemUI(){const k=gemOwn();$("#gemBadge").textContent=k?"Key Saved ✓":GEM_LIVE?"AI ready ✓":"No key";$("#gemBadge").className="pill "+(k||GEM_LIVE?"good":"neutral");$("#gemClear").hidden=!k;$("#gemKey").value="";$("#gemKey").placeholder=k?"Saved: AIza…"+k.slice(-4):"AIzaSy…";}
 function gemMsg(t,cls){const m=$("#gemMsg");m.className="gemmsg "+(cls||"");m.innerHTML=t;}
 async function gemRun(){const key=gemGet();if(!images.floor){gemMsg("Upload your floor plan image first (PNG, JPG or WebP).","bad");return;}
   if(!key){$("#gemBox").open=true;gemMsg("Paste your Google AI Studio key in Gemini AI Settings above, or try the demo plan.","bad");return;}
