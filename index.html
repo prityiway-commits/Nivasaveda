@@ -2328,12 +2328,12 @@ function keyFacts(ch){
     <p class="hint" style="margin-top:10px">Su Surya · Mo Chandra · Ma Mangal · Me Budh · Ju Guru · Ve Shukra · Sa Shani · Ra Rahu · Ke Ketu</p></div></div>${chartReadHTML(ch)}`;
 }
 /* Prity (27 Dec 2026): a written reading for each divisional chart, compared with D1, with dasha timing */
-const VR_SPEC={D9:{h:[[7,"marriage and the partner"]],kar:g=>g==="Female"?["Ve","Ju"]:["Ve"],d1:7,what:"marriage"},
- D10:{h:[[10,"career and status"]],kar:()=>["Su","Sa","Me"],d1:10,what:"career"},
- D4:{h:[[4,"home and property"]],kar:()=>["Ma","Ve"],d1:4,what:"home and property"},
- D7:{h:[[5,"the first child"],[7,"the second child"],[9,"the third child"]],kar:()=>["Ju"],d1:5,what:"children"},
- D3:{h:[[3,"younger siblings, courage and effort"],[11,"elder siblings and gains"]],kar:()=>["Ma"],d1:3,what:"siblings and effort"},
- D2:{h:[],kar:()=>["Ju"],d1:2,what:"wealth"}};
+const VR_SPEC={D9:{kar:g=>g==="Female"?[["Ve","love and marriage"],["Ju","the husband"]]:[["Ve","love and marriage"]],d1:7,what:"marriage",pl:"marriage planet"},
+ D10:{kar:()=>[["Su","authority and recognition"],["Me","skills and business"],["Sa","hard work and long-term status"]],d1:10,what:"career",pl:"career planet"},
+ D4:{kar:()=>[["Ma","land and property"],["Ve","comfort and vehicles"]],d1:4,what:"home and property",pl:"home planet"},
+ D7:{kar:()=>[["Ju","children"]],d1:5,what:"children",pl:"children's planet"},
+ D3:{kar:()=>[["Ma","courage and siblings"]],d1:3,what:"siblings and effort",pl:"siblings' planet"},
+ D2:{kar:()=>[["Ju","wealth"]],d1:2,what:"wealth",pl:"wealth planet"}};
 const VR_BEN=["Ju","Ve","Me","Mo"];
 function vrDig(p,c){const d=dignityIn(p.k,p.sign);if(d==="Exalted")return ["exalted (very strong)",2];if(d==="Own sign")return ["in its own sign (strong)",2];
   if(d==="Debilitated"){const lord=SIGN_LORD[p.sign],ex=Object.keys(EXALT).find(k=>EXALT[k]===p.sign);const fr=[lord,ex].filter(Boolean).map(k=>c.planets.find(x=>x.k===k)).filter(Boolean);
@@ -2358,27 +2358,28 @@ function vrHouse(c,h,what,soft){const sg=(c.lagna+h-1)%12,occ=c.planets.filter(p
   const verdict=sc>=2?"Clearly promised and well supported.":sc>=0?(soft?"Promised. Some patience may be needed.":"Promised, with some delay or effort."):(soft?"Possible, with patience and care.":"Needs patience and care.");
   return {sc,verdict,why:why.join("; ").replace(/; and /g," and ")+"."};}
 function vrWindows(ch,keys){const now=Date.now(),end=now+15*365.2425*864e5;const K=new Map();keys.forEach(([k,why])=>{if(!K.has(k))K.set(k,[]);K.get(k).push(why);});
-  return allADs(ch).filter(a=>a.end>now&&a.start<end&&K.has(a.ad)).map(a=>({...a,w:K.get(a.ad).length+(K.has(a.md)?1:0)})).sort((x,y)=>y.w-x.w||x.start-y.start).slice(0,4).sort((x,y)=>x.start-y.start).map(a=>`<li><strong>${fmtM(Math.max(a.start,now))} – ${fmtM(a.end)}</strong> <span class="hint">(${PL[a.md]}–${PL[a.ad]} period: ${PL[a.ad]} is the ${K.get(a.ad)[0]})</span></li>`).join("");}
+  return allADs(ch).filter(a=>a.end>now&&a.start<end&&K.has(a.ad)).map(a=>({...a,w:K.get(a.ad).length+(K.has(a.md)?1:0)})).sort((x,y)=>y.w-x.w||x.start-y.start).slice(0,4).sort((x,y)=>x.start-y.start).map(a=>`<li><strong>${fmtM(Math.max(a.start,now))} – ${fmtM(a.end)}</strong> <span class="hint">(${PL[a.md]}–${PL[a.ad]} period: ${PL[a.ad]} is ${K.get(a.ad)[0]})</span></li>`).join("");}
 function vargaReadHTML(ch,c,k,I){const S=VR_SPEC[k];if(!S)return "";const g=(I&&I.g)||"";const P1=Object.fromEntries(ch.planets.map(p=>[p.k,p]));const items=[];
   const LL=SIGN_LORD[c.lagna],lp=c.planets.find(p=>p.k===LL),ld=vrDig(lp,c);let tot=ld[1];
-  const kar=S.kar(g),kp=kar.map(x=>c.planets.find(q=>q.k===x));kp.forEach(p=>{const d=vrDig(p,c)[1];tot+=d>0?1:d<0?-1:0;});
+  const karR=S.kar(g),kar=karR.map(x=>x[0]),kp=kar.map(x=>c.planets.find(q=>q.k===x));kp.forEach(p=>{const d=vrDig(p,c)[1];tot+=d>0?1:d<0?-1:0;});
   if(k==="D2"){const sun=c.planets.filter(p=>p.sign===4),moon=c.planets.filter(p=>p.sign===3);
     items.push(["How your money comes",sun.length>moon.length?"Mostly self-made, through your own work and initiative.":moon.length>sun.length?"Mostly steady, through family, savings and dealing with people.":"From both your own effort and steady saving.",`In this chart every planet sits in either the Sun's half (Simha: money from your own effort) or the Moon's half (Karka: money from family, savings and people). Yours: Sun's half ${sun.length?nrAnd(sun.map(p=>PL[p.k])):"none"}; Moon's half ${moon.length?nrAnd(moon.map(p=>PL[p.k])):"none"}.`]);}
   VR_LBL[k].forEach(([h,lab])=>{const x=vrHouse(c,h,lab,k==="D7");tot+=x.sc;items.push([lab,x.verdict,`The ${ORD(h)} house shows this: ${x.why}`]);});
   if(k==="D9"){const rk=(x,sg)=>{const d=dignityIn(x,sg);return d==="Exalted"?3:d==="Own sign"?2:d==="Debilitated"?0:1;};const S7=["Su","Mo","Ma","Me","Ju","Ve","Sa"];
     const up=S7.filter(x=>rk(x,c.planets.find(p=>p.k===x).sign)>rk(x,P1[x].sign)),dn=S7.filter(x=>rk(x,c.planets.find(p=>p.k===x).sign)<rk(x,P1[x].sign)),vo=S7.filter(x=>c.planets.find(p=>p.k===x).sign===P1[x].sign);
     items.push(["Which planets are really strong",`${up.length?`${nrAnd(up.map(x=>PL[x]))} ${up.length>1?"give":"gives"} better results than the main chart shows. `:""}${dn.length?`${nrAnd(dn.map(x=>PL[x]))} ${dn.length>1?"give":"gives"} a little less. `:""}${vo.length?`${nrAnd(vo.map(x=>PL[x]))} ${vo.length>1?"are":"is"} in the same sign in both charts, which makes ${vo.length>1?"them":"it"} very reliable.`:""}`||"No big change from the main chart.","D9 shows the inner strength of each planet. A planet that is stronger here than in the main chart does better in its periods."]);}
-  const ov=`${ld[1]>0?`The chart's ruler ${PL[LL]} is ${vrPlainDig(lp,c)}, a good sign overall.`:ld[1]<0?`The chart's ruler ${PL[LL]} is weak, so this area needs more effort.`:`The chart's ruler ${PL[LL]} is of average strength.`} ${kar.map((x,i)=>{if(x===LL)return `${PL[x]} is also the main planet for ${S.what}.`;const pd=vrPlainDig(kp[i],c);return `${PL[x]}, the main planet for ${S.what}${k==="D9"&&x==="Ju"&&g==="Female"?" and the husband":""}, is ${pd||"of average strength"}.`;}).join(" ")}`;
+  const h0=S.d1,sg0=(ch.lagna+h0-1)%12,L0=SIGN_LORD[sg0],hn=VR_D1N[h0];const pL0=c.planets.find(p=>p.k===L0);
+  const ov=`<strong>Your ${S.pl} is ${PL[L0]}</strong>, because it rules your ${hn} (${ORD(h0)}) in the main chart. In this chart it is ${vrPlainDig(pL0,c)||"of average strength"}.${karR.filter(([x])=>x!==L0).length?` <br><span class="hint">Helpers that support ${S.what} for everyone: ${karR.filter(([x])=>x!==L0).map(([x,role])=>{const p=c.planets.find(q=>q.k===x);return `${PL[x]} for ${role} (${vrPlainDig(p,c)||"average"})`;}).join("; ")}.</span>`:""}${LL!==L0?` <br><span class="hint">The ruler of this chart, ${PL[LL]}, is ${vrPlainDig(lp,c)||"of average strength"}${ld[1]>0?", a good sign overall":ld[1]<0?", so this area needs more effort":""}.</span>`:""}`;
   /* D1 check */
-  const h0=S.d1,sg0=(ch.lagna+h0-1)%12,L0=SIGN_LORD[sg0],o0=ch.planets.filter(p=>p.house===h0),a0=vrAsp({planets:ch.planets},sg0),x1=vrHouse({lagna:ch.lagna,planets:ch.planets},h0,"",k==="D7");
-  const agree=(x1.sc>=0)===(tot>=0);const hn=VR_D1N[h0];
+  const o0=ch.planets.filter(p=>p.house===h0),a0=vrAsp({planets:ch.planets},sg0),x1=vrHouse({lagna:ch.lagna,planets:ch.planets},h0,"",k==="D7");
+  const agree=(x1.sc>=0)===(tot>=0);
   const d1t=`In your main chart the ${hn} (${ORD(h0)}) is ${x1.sc>=2?"strong":x1.sc>=0?"reasonably supported":"under some pressure"}: ${x1.why} ${agree?"This agrees with the divisional chart.":x1.sc>=0?"This adds support to the divisional chart.":"This adds a note of caution."}`;
-  const keys=[[L0,`ruler of your ${hn}`],...kar.map(x=>[x,`main planet for ${S.what}`]),...o0.map(p=>[p.k,`planet in your ${hn}`]),...a0.map(p=>[p.k,`planet that looks at your ${hn}`])];
+  const keys=[[L0,`your ${S.pl}`],...karR.map(([x,role])=>[x,`a helper for ${role}`]),...o0.map(p=>[p.k,`in your ${hn}`]),...a0.map(p=>[p.k,`looking at your ${hn}`])];
   const w=vrWindows(ch,keys);
   const sumT=k==="D7"?items.map(([l,v])=>`${l.toLowerCase()}: ${(v[0].toLowerCase()+v.slice(1)).replace(/\.$/,"").replace(/\. S/g,", s")}`).join("; "):tot>=3?"well supported":tot>=0?"promising, with some delay or effort":"needs patience and care";
   return `<div class="narr"><p><strong>In simple words:</strong> ${k==="D7"?sumT[0].toUpperCase()+sumT.slice(1)+".":`For ${S.what}, this chart is ${sumT}.`}</p>
    ${items.map(([l,v,y])=>`<p><strong>${l}: ${v}</strong><br><span class="hint">Why: ${y}</span></p>`).join("")}
-   <p><strong>Overall:</strong> ${ov}</p>
+   <p>${ov}</p>
    <p><strong>Main chart check:</strong> ${d1t}</p>
    ${w?`<p><strong>Periods when this area of life is highlighted:</strong></p><ul>${w}</ul>`:""}${k==="D7"?`<p class="hint"><strong>For family planning, your doctor's advice comes first.</strong> These periods are not a reason to wait or to time anything; a chart cannot predict a pregnancy or its outcome.</p>`:""}<p class="hint">Divisional charts need an accurate birth time; a difference of a few minutes can change them. Confirm important readings with a jyotishi.</p></div>`;}
 /* Prity (27 Dec 2026): a plain table under the D1 chart so a layman can read it house by house */
