@@ -6342,7 +6342,7 @@ function vxCardHTML(i,X,f,seen,swapOf){const M=X.M,z=i.zz,L=(ROOMS[i.k]?ROOMS[i.
    ${i.st!=="good"?`<p class="hint"><strong>Can it move?</strong> ${vxMove(i.cat,M)}</p>`:""}
    ${sw?`<p><strong>Swap:</strong> use this room as the ${esc(sw.label.toLowerCase())} (room ${sw.no}, ${(Z16[sw.z]||{}).nm||""}) and move the ${esc(L)} there. Only furniture moves.</p>`:""}
    ${fresh.length?`<p style="margin-top:6px"><strong>What you can do${fresh.length>1?", easiest first":""}:</strong></p><ol class="opts">${fresh.map(([e,t])=>`<li>${effPill(e)} ${t}</li>`).join("")}</ol>`:""}
-   ${repFrom.length?`<p class="hint">${fresh.length?"Also":"Same"} steps as for ${repFrom.map(esc).join(" and ")}.</p>`:""}${i.st!=="good"?inside:""}</div>`;}
+   ${repFrom.length?`<p class="hint">${fresh.length?"Also":"Same"} steps as for ${repFrom.map(esc).join(" and ")}.</p>`:""}${i.st==="bad"?`<p><strong>Remedy in the shastra:</strong> a Vastu shanti puja${["toilet","kitchen","stairs"].includes(i.cat)?", since this dosha cannot be corrected without construction":", if you cannot swap or move this room"}. See your action plan.</p>`:""}${i.st!=="good"?inside:""}</div>`;}
 function vastuPlainHTML(f,vr,roads,ents){const X=vxModel(f,vr,roads),M=X.M,its=X.its;const u=M.unit||"home";
   const dt=new Date().toLocaleDateString("en-GB",{day:"numeric",month:"long",year:"numeric"});
   const SP=swapPairs(its.filter(i=>i.exact&&!["toilet","stairs"].includes(i.cat)&&i.k!=="balcony").map(i=>({...i,n:i.no})),f);
@@ -6400,7 +6400,8 @@ function vastuPlainHTML(f,vr,roads,ents){const X=vxModel(f,vr,roads),M=X.M,its=X
   const ap=`<div class="panel"><h2>Your action plan</h2><div class="scroll"><table><thead><tr><th>Stage</th><th>What to do</th><th>Effort</th></tr></thead><tbody>
     <tr><td><strong>1. Check first</strong></td><td><ol class="opts">${ver.map(t=>`<li>${t}</li>`).join("")}</ol></td><td>A few minutes</td></tr>
     ${acts.easy.size?`<tr><td><strong>2. Simple adjustments</strong></td><td><ol class="opts">${lst(acts.easy)}</ol></td><td>Free</td></tr>`:""}
-    ${acts.mod.size||SP.length?`<tr><td><strong>3. Optional improvements</strong></td><td><ol class="opts">${SP.length?`<li>Room swaps listed under "Room by room".</li>`:""}${lst(acts.mod)}<li>A Vastu shanti puja, if you wish (optional traditional practice).</li></ol></td><td>Low cost</td></tr>`:""}
+    ${acts.mod.size||SP.length?`<tr><td><strong>3. Optional improvements</strong></td><td><ol class="opts">${SP.length?`<li>Room swaps listed under "Room by room".</li>`:""}${lst(acts.mod)}</ol></td><td>Low cost</td></tr>`:""}
+    ${need.length||(D&&D.st==="bad")||(X.brahma&&X.brahma.st==="bad")?`<tr><td><strong>Remedy in the shastra</strong></td><td><p>For ${[...need.map(i=>esc(i.label)),...(D&&D.st==="bad"?["the main door"]:[]),...(X.brahma&&X.brahma.st==="bad"?["the Brahmasthan"]:[])].join(", ")}: where a dosha cannot be corrected, the shastra's remedy is a <strong>Vastu shanti puja</strong>, done by a pandit at an auspicious time.</p><p>The shastra also says not to break a house that is already built to fix a dosha. If a wall or room must change, start the work only after the puja.</p></td><td>One puja covers the whole home</td></tr>`:""}
     <tr><td><strong>4. Professional help</strong></td><td><ol class="opts">${pro.map(t=>`<li>${t}</li>`).join("")}</ol></td><td>Only if needed</td></tr>
    </tbody></table></div><p class="hint">You do not need to do everything. Traditional remedies such as salt bowls or copper strips are optional practices and do not change the Vastu index, which measures the layout itself.</p></div>`;
   const meth=`<div class="panel vxmeth"><h2>How this report was made</h2>
