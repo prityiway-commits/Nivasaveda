@@ -6134,7 +6134,7 @@ function ypHTML(){const C=ypChart(),y=PN.year;
       if(k==="kid"){const plan=(kids==="plan"||kids==="both")&&age<44,have=kids==="have"||kids==="both";
         if(kids==="none")return `<div class="yparea"><h4>${title} <span class="pill ${YP_PC[S.tone]}">${lbl[S.tone]}</span></h4><p class="hint">You told us this does not apply to you now.</p></div>`;
         const lines=[];if(plan)lines.push(S.tone==="good"?"If you are planning a child, this is a supportive time.":S.tone==="bad"?"If you are planning a child, this is not the easiest time; rest and look after yourselves.":"If you are planning a child, this is an ordinary time, neither especially easy nor hard.");
-        if(have||!kids)lines.push(S.tone==="good"?"For existing children, a calm and happy month.":S.tone==="bad"?"For existing children, a harder month; one of them may need you more, so stay close and supportive.":"For existing children, a mostly steady month.");
+        
         if(plan)lines.push("A doctor's advice comes first.");extra=" "+lines.join(" ");if(kids==="plan"){const pg=S.tone==="bad"?"rest, patience and looking after each other as a couple":"calm, rest and togetherness as a couple";return `<div class="yparea"><h4>${title} <span class="pill ${YP_PC[S.tone]}">${lbl[S.tone]}</span></h4><p>${YP_OPEN[S.tone](plain)}${why}</p><p><strong class="ypg">Good:</strong> The month supports ${pg}.${spot}${extra}</p><p><strong class="ypc">Challenging:</strong> Watch for stress and worry; keep life calm and follow your doctor's guidance.</p></div>`;}}
       if(k==="hea")extra=" For any health concern, see a doctor.";
       return `<div class="yparea"><h4>${title} <span class="pill ${YP_PC[S.tone]}">${lbl[S.tone]}</span></h4>
